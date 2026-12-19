@@ -26,7 +26,7 @@ P = {
     5: dict(n="Lenka Maryšková", y="* 1962", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Nováková, nyní Čermáková. Místo narození nejisté – asi Jičín nebo okolí."),
     6: dict(n="Zdeněk Janoušek", y="1940–2016", st="fam", f=["* 17. 5. 1940 Kostelní Lhota (?)", "† 23. 12. 2016"], note="Údaje od dcery Ireny. Místo narození nejisté – „asi Kostelní Lhota (u Poděbrad)“; pak žil v Praze. Místo úmrtí a hrobu: zatím neznámé."),
     7: dict(n="Dagmar Fagošová", y="* 1948", st="fam", f=[], note="Žijící – údaje jen základní. Podle dcery Ireny narozena ve Fiľakově (Slovensko), pak žila ve Velkém Oseku. Provdaná Janoušková."),
-    8: dict(n="Miloslav Novák", y="?", st="fam", f=[], note="Od Ireny. „Asi od Jičína.“ Už nežije; roky zatím neznámé."),
+    8: dict(n="Miloslav Novák", y="?", st="fam", f=[], note="Od Ireny. „Asi od Jičína.“ Už nežije; roky zatím neznámé. Otec Josefa Nováka (* 1958); Josefův starší bratr se také jmenuje Miloslav (zatím není v rodokmenu). Svatba s Marií 1951 nebo později."),
     9: dict(n="Marie Komárková (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Nováková; rodné příjmení Komárková nejisté („asi“). Už nežije. „Asi od Jičína.“"),
     10: dict(n="Vratislav Maryška", y="?", st="fam", f=[], note="Od Ireny. Už nežije; roky a místo zatím neznámé (Lenka asi z Jičínska)."),
     11: dict(n="Vlasta Najmanová (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Maryšková; rodné příjmení Najmanová nejisté („asi“). Už nežije."),
