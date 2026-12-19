@@ -8,8 +8,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   druhé dítě v `SIDE` jako sourozenec (k=1). Č. 1 = Tereza Nováková (* 2018), sourozenec David (* 2022);
   rodiče č. 2 Michal Novák (* 1983 Jičín), č. 3 Irena Janoušková (* 1987 Praha).
 - Kdo s Claudem pracuje: rodič obou dětí, začátečník v genealogii i technice; česky, stručně.
-- Ukládání: cloudové sezení, záloha do GitHub repozitáře ingirenanovakova/rodokmen (remote `origin` nastaven,
-  push zatím čeká na propojení GitHub účtu).
+- Ukládání: cloudové sezení (/home/user/Rodokmen, dočasné). GitHub nejde (uživatelka nemá práva) – zálohovat jako ZIP
+  do /home/user a poslat uživatelce (SendUserFile) na konci každého sezení / po větším nálezu.
 
 ## Kde co je
 | Soubor | Obsah |
