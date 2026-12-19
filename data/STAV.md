@@ -38,6 +38,16 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- **19. 12. 2026 odpoledne – projekt přesunut na počítač Ireny (Windows), složka Dokumenty\RODO\Rodokmen.**
+  Python 3.12 nainstalován (pravidla v CLAUDE.md). Node a ImageMagick chybí (potřebují práva správce → IT) –
+  bez nich nejde web ani výřezy (`vyrez.py`). eBadatelnu čtu ve vestavěném prohlížeči: snímek se načte celý,
+  výřezy si zobrazuji přes canvas (JS) a čtu ze snímku obrazovky; vyhledávání (menu) nefunguje (jQuery z http CDN blokováno).
+- **Janouškovi/Zita (priorita):** čs. církev Kostelní Lhota: O 8/1934–6/1940 bez Josefa × Zity (deník 31);
+  Z 5/1944–7/1947 bez Zity (deník 34, 35). STOPA: Alžběta Janoušková * 25. 1. 1915 K. Lhota 140, rodiče František
+  Janoušek × Alžběta Sedláčková (× 1905), sňatek 15. 8. 1937 s Josefem Čmugrem (deník 32) – možná sestra Josefa.
+  Irena: Janouškovi „byli evangelíci“; Zita zemřela, když bylo Zdeňkovi 5–6 let. Další: **evangelická kniha zemřelých
+  Pečky** (id neznám – najít vyhledáním podle lokality, ideálně Irena ve svém prohlížeči a pošle odkaz), ev. Pečky N
+  (Zdeněk 1940?), civilní matriky okresu Poděbrady. Karbanovi až po Zitě.
 - Příběh Fagošů (rod 14) uložen do `data/pribeh.md` a nastaven ve `web.json` → `pribeh` (19. 12. 2026, schválila Irena).
   Odkazy na osoby podle pravidla adres z `export_web.py` – po `npm run data` zkontrolovat hlášky nefunkčních odkazů.
   Rozvod Rudolfa a datum narození Dagmar v příběhu záměrně nejsou (jen se souhlasem Dagmar). Otevřené: proč Fiľakovo.

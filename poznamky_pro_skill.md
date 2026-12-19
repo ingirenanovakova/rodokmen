@@ -16,3 +16,10 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - MZA (Acta Publica) z cloudového Playwrightu (headless Chromium za proxy): detail knihy se načte, ale dlaždice snímku
   vrací **HTTP 426** („Unable to open … HTTP 426 attempting to load TileSource“), prvek altcha na stránce není. Návod
   426 nezmiňuje – doplnit, že jde nejspíš o neprošlé ověření a je třeba přestat a předat snímek uživateli.
+- **Vestavěný prohlížeč Claude desktop (Windows) a eBadatelna:** snímek `/d/<id>/<n>` se načte v plném rozlišení
+  (`#scanImage`, 4196×3200). Čtení: JS nakreslí výřezy z `scanImage` do `<canvas>` přes celou stránku a pak snímek
+  obrazovky – rychlé a čitelné (4–8 řádků jmen z jednoho snímku na jedné obrazovce), archiv nedostane žádný další dotaz.
+  Uložit snímek na disk nejde (javascript_tool nevrací soubor). Vyhledávání/menu nefunguje: stránka tahá jQuery
+  z http://ajax.aspnetcdn.com → „Mixed Content“ blokováno. Návod by mohl uvést, jak najít matrikaId bez vyhledávání.
+- Windows: Python z winget `--scope user` jde bez práv správce; Node.js LTS (winget) jen jako MSI pro celý počítač →
+  na firemních počítačích potřeba IT. Návod by mohl zmínit uživatelskou variantu Node (nvm-windows / portable).
