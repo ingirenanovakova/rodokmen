@@ -29,7 +29,10 @@
  },
  "Škrámník": {
   "re": "Škrám",
-  "dotaz": "Škrámník, okres Kolín"
+  "dotaz": "Skramníky, okres Kolín",
+  "lat": 50.0858,
+  "lon": 14.9599,
+  "osm": "Skramníky, Klučov, okres Kolín, Středočeský kraj, Česko"
  },
  "Kolín": {
   "re": "Kolín",
@@ -114,5 +117,19 @@
   "lat": 49.9994,
   "lon": 15.3774,
   "osm": "Habrkovice, Záboří nad Labem, okres Kutná Hora, Středočeský kraj, 285 74, Česko"
+ },
+ "Tatce": {
+  "re": "Tatce",
+  "dotaz": "Tatce, Česko",
+  "lat": 50.0911,
+  "lon": 14.9772,
+  "osm": "Tatce, okres Kolín, Středočeský kraj, Česko"
+ },
+ "Lipany": {
+  "re": "Lipan",
+  "dotaz": "Lipany, Vitice",
+  "lat": 50.0347,
+  "lon": 14.939,
+  "osm": "Lipany, Vitice, okres Kolín, Středočeský kraj, 281 06, Česko"
  }
 }
