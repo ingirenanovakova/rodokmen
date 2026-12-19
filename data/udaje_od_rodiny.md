@@ -28,3 +28,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Zita Janoušková zemřela, „když Zdeňkovi bylo 5 nebo 6 let“ (Irena, 19. 12. 2026) → asi 5/1945 – 5/1947.
 - Zdeněk Janoušek měl sestru **Vlastu, * 1939** (Irena, 19. 12. 2026).
 - Zita „pracovala myslím v azbestové továrně“, asi někde v okolí (Irena, 19. 12. 2026).
+- Zita pracovala v továrně ve **Zvěřínku** (Irena, 19. 12. 2026; „azbestová továrna“).
