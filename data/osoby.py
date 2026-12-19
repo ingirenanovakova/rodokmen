@@ -42,8 +42,9 @@ P = {
     57: dict(n="Anna Kubejová", y="?", st="doc", f=["z Juřinky (u Valašského Meziříčí)"], r=["jarcova_krest_josef_fagos_1866", "jasenna_snatek_josef_fagos_1895", "jasenna_krest_rudolf_fagos_1910"], note="Matka Josefa Fagoše; dcera Jiřího Kubeje, domkaře na Juřince."),
     58: dict(n="Jan Křížek", y="?", st="doc", f=["čtvrtník v Lutonině (1895)", "domkař v Lutonině (1910)"], r=["jasenna_snatek_josef_fagos_1895", "jasenna_krest_rudolf_fagos_1910"], note="Otec Terezie Fagošové; 1895 dal nezletilé dceři svolení ke sňatku."),
     59: dict(n="Terezie Koldová", y="? – před 1895", st="doc", f=["z Lutoniny", "† před 22. 10. 1895"], r=["jasenna_snatek_josef_fagos_1895", "jasenna_krest_rudolf_fagos_1910"], note="Matka Terezie Fagošové; dcera Pavla Koldy, rolníka v Lutonině. Při dceřině sňatku 1895 už nežila."),
-    112: dict(n="Jan Fagoš (?)", y="?", st="doc", f=["domkař v Jarcové"], r=["jarcova_krest_josef_fagos_1866"], note="Otec Martina Fagoše; z křestního zápisu vnuka Josefa 1866 (německy „Johann Fagosch“, příjmení čteno nejistě)."),
+    112: dict(n="Jan Fagoš", y="?", st="doc", f=["domkař v Jarcové"], r=["jarcova_krest_josef_fagos_1866"], note="Otec Martina Fagoše; z křestního zápisu vnuka Josefa 1866 (německy „Johann Fagosch“)."),
     113: dict(n="Marianna", y="?", st="doc", f=[], r=["jarcova_krest_josef_fagos_1866"], note="Matka Martina Fagoše; rodné příjmení a obec v křestním zápisu vnuka 1866 nečitelné."),
+    115: dict(n="Anna", y="?", st="doc", f=[], r=["jarcova_krest_josef_fagos_1866"], note="Manželka Jiřího Kubeje, matka Anny Fagošové; rodné příjmení v křestním zápisu vnuka 1866 nečitelné."),
     114: dict(n="Jiří Kubej", y="?", st="doc", f=["domkař na Juřince"], r=["jarcova_krest_josef_fagos_1866", "jasenna_snatek_josef_fagos_1895"], note="Otec Anny Fagošové; z oddacího zápisu vnuka Josefa 1895."),
     118: dict(n="Pavel Kolda", y="?", st="doc", f=["rolník v Lutonině"], r=["jasenna_krest_rudolf_fagos_1910"], note="Otec Terezie Křížkové; z křestního zápisu pravnuka Rudolfa 1910."),
 }
