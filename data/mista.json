@@ -51,5 +51,33 @@
   "lat": 49.2597,
   "lon": 17.9039,
   "osm": "Jasenná, okres Zlín, Zlínský kraj, 763 13, Česko"
+ },
+ "Juřinka": {
+  "re": "Juřin",
+  "dotaz": "Juřinka, okres Vsetín",
+  "lat": 49.4885,
+  "lon": 17.9396,
+  "osm": "Juřinka, Valašské Meziříčí, okres Vsetín, Zlínský kraj, Česko"
+ },
+ "Jarcová": {
+  "re": "Jarcov",
+  "dotaz": "Jarcová, okres Vsetín",
+  "lat": 49.4445,
+  "lon": 17.9659,
+  "osm": "Jarcová, okres Vsetín, Zlínský kraj, 756 24, Česko"
+ },
+ "Lutonina": {
+  "re": "Luton",
+  "dotaz": "Lutonina, okres Zlín",
+  "lat": 49.2429,
+  "lon": 17.8854,
+  "osm": "Lutonina, okres Zlín, Zlínský kraj, Česko"
+ },
+ "Vizovice": {
+  "re": "Vizovic",
+  "dotaz": "Vizovice, okres Zlín",
+  "lat": 49.2231,
+  "lon": 17.8545,
+  "osm": "Vizovice, okres Zlín, Zlínský kraj, 763 12, Česko"
  }
 }
