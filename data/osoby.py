@@ -30,7 +30,9 @@ P = {
     9: dict(n="Marie Komárková (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Nováková; rodné příjmení Komárková nejisté („asi“). Už nežije. „Asi od Jičína.“"),
     10: dict(n="Vratislav Maryška", y="?", st="fam", f=[], note="Od Ireny. Už nežije; roky a místo zatím neznámé (Lenka asi z Jičínska)."),
     11: dict(n="Vlasta Najmanová (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Maryšková; rodné příjmení Najmanová nejisté („asi“). Už nežije."),
-    12: dict(n="Josef Janoušek", y="asi 1912–1952", st="fam", f=["* asi 1912 Kostelní Lhota", "† asi 1952"], note="Od vnučky Ireny; roky odhadem („asi“). Syn Zdeněk * 1940 asi Kostelní Lhota."),
+    12: dict(n="Josef Janoušek", y="1912 – asi 1952", st="prob", f=["* 1. 3. 1912 Kostelní Lhota čp. 140", "† asi 1952"], note="Narození z řk. rejstříku narozených Kostelní Lhota 16 (sn. 25: „Janoušek Josef m. s. Františka a Alžběty K. L. č. 140“, 1. března 1912, matrika IV DK fol. 132) – samotná matrika narozených po 1891 není online, proto zatím jen pravděpodobné. Rok úmrtí asi 1952 od vnučky Ireny. Děti Vlasta * 1939 a Zdeněk * 1940. Rodina byla podle Ireny evangelická."),
+    24: dict(n="František Janoušek", y="?", st="prob", f=["dělník v Kostelní Lhotě čp. 140", "× 10. 10. 1905 Kostelní Lhota, Alžběta Sedláčková"], note="Otec Josefa (* 1912) podle rejstříku narozených; sňatek 1905 z rejstříku oddaných (Kostelní Lhota 17, fol. 65). Jako otec Alžběty Janouškové * 1915 doložen oddacím zápisem dcery 1937 (čs. církev, deník 32)."),
+    25: dict(n="Alžběta Sedláčková", y="?", st="prob", f=["z Kostelní Lhoty čp. 91", "× 10. 10. 1905 Kostelní Lhota, František Janoušek"], note="Matka Josefa (* 1912) podle rejstříku narozených; rodné příjmení z rejstříku oddaných 1905 a z oddacího zápisu dcery Alžběty 1937."),
     13: dict(n="Zita Kadeřábková", y="asi 1914–1945", st="fam", f=["* asi 1914 Kostelní Lhota", "† asi 1945"], note="Od vnučky Ireny; roky odhadem („asi“). Provdaná Janoušková."),
     14: dict(n="Rudolf Fagoš", y="1910 – asi 1982", st="doc", f=["* 28. 1. 1910 Lutonina, pokřtěn týž den (farnost Jasenná)", "1. × 7. 12. 1931 Vizovice, Marie Zachová (?)", "pracoval v továrně (předák?), bydlel ve Velkém Oseku", "2. × 22. 5. 1948 Kolín, Miroslava Karbanová (civilní sňatek; ženich rozvedený)", "† asi 1982"], r=["kolin_snatek_rudolf_fagos_1948", "jasenna_krest_rudolf_fagos_1910"], note="Narození doloženo křestním zápisem (Jasenná 1910) i oddacím zápisem 1948. První sňatek 1931 z poznámky v křestní matrice, příjmení nevěsty čteno nejistě. Úmrtí asi 1982 jen od vnučky Ireny. První manželství rozloučeno krajským soudem v Praze 4/1948. Dcera Dagmar * 1948 Fiľakovo (Slovensko)."),
     15: dict(n="Miroslava Karbanová", y="1926–2009", st="doc", f=["* 19. 3. 1926 Velký Osek", "úřednice", "× 22. 5. 1948 Kolín, Rudolf Fagoš (civilní sňatek)", "† 2009"], r=["kolin_snatek_rudolf_fagos_1948"], note="Narození a rodiče doloženy oddacím zápisem 1948 (ne křtem). Úmrtí 2009 od vnučky Ireny."),
@@ -73,6 +75,7 @@ LINES = {
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
     dict(k=1, n="David Novák (* 2022)", t="Bratr Terezy. Žijící – údaje jen základní."),
+    dict(k=12, n="Alžběta Zita Janoušková (* 1915)", t="Sestra Josefa. * 25. 1. 1915 Kostelní Lhota čp. 140 (rejstřík narozených), tovární dělnice, × 15. 8. 1937 Kostelní Lhota (čs. církev) Josef Čmugr z Nymburka."),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
