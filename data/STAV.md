@@ -5,7 +5,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
 - Rodokmen je pro dvě děti uživatelky (sourozenci – mají stejné předky). Výchozí osoba (č. 1): jedno z dětí,
-  druhé dítě v `SIDE` jako sourozenec (k=1). Jména a roky: (doplnit)
+  druhé dítě v `SIDE` jako sourozenec (k=1). Č. 1 = Tereza Nováková (* 2018), sourozenec David (* 2022);
+  rodiče č. 2 Michal Novák (* 1983 Jičín), č. 3 Irena Janoušková (* 1987 Praha).
 - Kdo s Claudem pracuje: rodič obou dětí, začátečník v genealogii i technice; česky, stručně.
 - Ukládání: cloudové sezení, záloha do GitHub repozitáře ingirenanovakova/rodokmen (remote `origin` nastaven,
   push zatím čeká na propojení GitHub účtu).
@@ -37,4 +38,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- (zatím nic)
+- Fáze 1 – rozhovor s rodinou: další na řadě prarodiče (č. 4–7), rodiče Michala a Ireny.

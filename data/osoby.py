@@ -19,6 +19,9 @@
 # Neznámý otec nemanželského dítěte: dict(n="otec neuveden", st="unk", f=[], note="…")
 
 P = {
+    1: dict(n="Tereza Nováková", y="* 2018", st="fam", sex="F", f=[], note="Žijící – údaje jen základní."),
+    2: dict(n="Michal Novák", y="* 1983", st="fam", f=[], note="Žijící – údaje jen základní. Podle matky dětí narozen v Jičíně."),
+    3: dict(n="Irena Janoušková", y="* 1987", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Nováková, podle vlastních slov narozena v Praze."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
@@ -29,6 +32,7 @@ LINES = {
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
+    dict(k=1, n="David Novák (* 2022)", t="Bratr Terezy. Žijící – údaje jen základní."),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
