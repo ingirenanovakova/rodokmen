@@ -86,5 +86,12 @@
   "lat": 49.8729,
   "lon": 14.8021,
   "osm": "Chocerady, okres Benešov, Středočeský kraj, 257 24, Česko"
+ },
+ "Veletov": {
+  "re": "Velet",
+  "dotaz": "Veletov, Česko",
+  "lat": 50.0311,
+  "lon": 15.3045,
+  "osm": "Veletov, okres Kolín, Středočeský kraj, Česko"
  }
 }
