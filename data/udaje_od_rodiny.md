@@ -25,3 +25,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Janouškovi „myslím, že byli z církve bratrské“ (Irena, 19. 12. 2026).
 - Rodiče Miroslavy Karbanové: **Anna a Jan Karbanovi** (Irena, 19. 12. 2026) – potvrzeno oddacím zápisem 1948.
 - Janouškovi „byli to evangelíci, pokud vím“ (Irena, 19. 12. 2026; dříve „asi z církve bratrské“). Pozn.: sestra (?) Alžběta Janoušková se 1937 vdávala v církvi československé (deník 32).
+- Zita Janoušková zemřela, „když Zdeňkovi bylo 5 nebo 6 let“ (Irena, 19. 12. 2026) → asi 5/1945 – 5/1947.
