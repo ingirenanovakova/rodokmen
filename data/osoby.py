@@ -103,7 +103,7 @@ P = {
     237: dict(n="Alžběta […] (?)", y="?", st="doc", f=["manželka Pavla Koldy"], r=["lutonina_krest_terezie_koldova_1846"], note="Rodné příjmení v německém zápisu 1846 nečtu."),
     238: dict(n="Jan Matiaštík (?)", y="?", st="doc", f=["z Jasenné (?)"], r=["lutonina_krest_terezie_koldova_1846", "lutonina_krest_anezka_krizkova_1877", "lutonina_krest_terezie_krizkova_1871"], note="Otec Anny Koldové; 1877 podsedník z Jasenné. Příjmení psáno různě: Matiaštík (1871, nejčitelněji), Matúšík (1877), Matyášík (1879), Matieschtschik (?) (1846)."),
     239: dict(n="Marianna Brávencová (?)", y="?", st="doc", f=["manželka Jana Matyášíka (?)"], r=["lutonina_krest_terezie_koldova_1846"], note="Rodné příjmení čteno nejistě (Brawenec?)."),
-    119: dict(n="Anna Matušíková (?)", y="?", st="doc", f=["dcera Jana Matušíka (?), podsedníka z Jasenné"], r=["lutonina_krest_anezka_krizkova_1877", "lutonina_krest_frantiska_krizkova_1879", "lutonina_krest_terezie_koldova_1846", "lutonina_krest_terezie_krizkova_1871"], note="Matka Terezie Koldové; příjmení otce čteno nejistě: 1877 „Matúšík“, 1879 „Matyášík“ (?)."),
+    119: dict(n="Anna Matiaštíková (?)", y="?", st="doc", f=["dcera Jana Matušíka (?), podsedníka z Jasenné"], r=["lutonina_krest_anezka_krizkova_1877", "lutonina_krest_frantiska_krizkova_1879", "lutonina_krest_terezie_koldova_1846", "lutonina_krest_terezie_krizkova_1871"], note="Matka Terezie Koldové; příjmení otce čteno nejistě: 1877 „Matúšík“, 1879 „Matyášík“ (?)."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
