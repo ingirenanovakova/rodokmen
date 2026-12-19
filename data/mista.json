@@ -79,5 +79,12 @@
   "lat": 49.2231,
   "lon": 17.8545,
   "osm": "Vizovice, okres Zlín, Zlínský kraj, 763 12, Česko"
+ },
+ "Chocerady": {
+  "re": "Chocerad|Kocerad",
+  "dotaz": "Chocerady, okres Benešov",
+  "lat": 49.8729,
+  "lon": 14.8021,
+  "osm": "Chocerady, okres Benešov, Středočeský kraj, 257 24, Česko"
  }
 }
