@@ -100,5 +100,19 @@
   "lat": 50.2196,
   "lon": 15.0535,
   "osm": "Bobnice, okres Nymburk, Středočeský kraj, 289 31, Česko"
+ },
+ "Ovčáry": {
+  "re": "Ovčár",
+  "dotaz": "Ovčáry, Česko",
+  "lat": 50.0649,
+  "lon": 15.2438,
+  "osm": "Ovčáry, okres Kolín, Středočeský kraj, Česko"
+ },
+ "Habrkovice": {
+  "re": "Habrk",
+  "dotaz": "Habrkovice, Česko",
+  "lat": 49.9994,
+  "lon": 15.3774,
+  "osm": "Habrkovice, Záboří nad Labem, okres Kutná Hora, Středočeský kraj, 285 74, Česko"
  }
 }
