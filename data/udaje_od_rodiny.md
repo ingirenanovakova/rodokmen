@@ -34,3 +34,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Anna Karbanová, matka Miroslavy, byla rozená **Viktorinová** (Irena, 19. 12. 2026; v oddacím zápisu 1948 čteno nejistě „Viklarinová“).
 - Anna Viktorinová (matka Miroslavy) se narodila **1905 ve Veletově** (Irena, 19. 12. 2026).
 - Jan Karban starší (zámečník, otec Jana * 1900) žil **1864–1947**, Kateřina Karbanová roz. Grospičová **1868–1940**; zemřeli „asi ve Velkém Oseku, ale nevím“ (Irena, 19. 12. 2026).
+- Stopy z MyHeritage k Zitě Kadeřábkové (Irena poslala snímky 19. 12. 2026; cizí strom = jen vodítko, stav mh): Kadeřábkové ze Strak (farnost Všejany, okr. Mladá Boleslav) – Matěj Kadeřábek (1825–1878) ∞ 1852 Anna Pařízková (1829–1861); jejich syn Josef (1858–1913) byl obchodník v Kostelní Lhotě (noviny 25. 1. 1914); Václav (1854–1922) ∞ Kateřina Pýchová; František * 1885 Straky čp. 121 (rodiče Jan * 1860 a Kateřina Pařízková). Že Zita patří do této rodiny, nevíme.
