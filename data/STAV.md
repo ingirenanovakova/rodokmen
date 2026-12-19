@@ -38,6 +38,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- Příběh Fagošů (rod 14) uložen do `data/pribeh.md` a nastaven ve `web.json` → `pribeh` (19. 12. 2026, schválila Irena).
+  Odkazy na osoby podle pravidla adres z `export_web.py` – po `npm run data` zkontrolovat hlášky nefunkčních odkazů.
+  Rozvod Rudolfa a datum narození Dagmar v příběhu záměrně nejsou (jen se souhlasem Dagmar). Otevřené: proč Fiľakovo.
 - Fagošovi/Karbanovi: civilní sňatek 22. 5. 1948 nalezen (deník 9) → 28–31 doloženy. Křest Rudolfa 1910 nalezen
   (deník 13, MZA kn. 4273 sn. 46, snímky obrazovky od Ireny – MZA v cloudu vrací 426) → 56–59. Sňatek Josefa × Terezie
   22. 10. 1895 nalezen (deník 14, MZA kn. 4277 sn. 12) → Fagošové pocházejí z Jarcové u Val. Meziříčí (= ZA Opava,
