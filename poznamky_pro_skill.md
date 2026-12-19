@@ -5,3 +5,11 @@ Jen technické věci, žádné údaje o rodině. Nic se neposílá automaticky �
 a vy je zkopírujete do e-mailu na sarsonj@gmail.com. Klidně připište i vlastní zkušenosti – užitečné změny autor rád
 zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 
+
+- **Cloudové prostředí (claude.ai/code) bez Playwright MCP:** eBadatelna jde číst přes vlastní Playwright skript
+  (jeden prohlížeč na pozadí, příkazy po jednom, pauza 10 s před každým načtením stránky/snímku). Síť cloudu blokuje
+  CDN (code.jquery.com, ajax.aspnetcdn.com) → hledání podle lokality nefunguje (našeptávač je jQuery UI). Pomohlo
+  podstrčit jQuery 1.11 a jquery-ui-dist 1.12 z npm přes `context.route`. Archivní weby je třeba nejdřív povolit
+  v nastavení sítě prostředí (ebadatelna.soapraha.cz, www.mza.cz, aron.vychodoceskearchivy.cz).
+- Rejstřík oddaných Kostelní Lhota (SOA Praha, kniha 17) je po r. 1930 zřejmě neúplný – návod by mohl obecně
+  upozornit, že pozdní dopisky v rejstřících nebývají úplné.
