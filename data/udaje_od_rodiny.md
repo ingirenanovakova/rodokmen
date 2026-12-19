@@ -46,3 +46,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Irena (19. 12. 2026): hledání Marie Komárkové – „svatbu nevím, zkus podle narození Josefa (* 1958) mínus 7 let a víc, Miloslav jeho bratr byl starší“. **Pozor, rozpor:** dříve uvedeno, že Miloslav Novák je Josefův otec; teď „Miloslav jeho bratr“ – zeptat se, o koho jde.
 - Irena (19. 12. 2026) upřesnění: svatba Miloslava Nováka a Marie byla **1951 nebo později** (ne dřív); Josef * 1958, jeho (starší) sourozenec Miloslav – vztah Miloslava k Josefovi (otec, nebo bratr) potvrdit.
 - Irena (19. 12. 2026): rozpor vyřešen – **otec Josefa Nováka i jeho starší bratr se jmenují Miloslav** (jeden je otec, druhý bratr). Svatba rodičů (Miloslav × Marie) 1951 nebo později.
+- Irena (20. 12. 2026): **Veselá** leží u **Fryštáku, Hvozdné, Slušovic a Štípy** (okolí Zlína). Čtení „Hroz…“ v zápisu sňatku 1869 (křestní list ženicha od farního úřadu) je tedy nejspíš **„Hvoz…“ = Hvozdná**.
