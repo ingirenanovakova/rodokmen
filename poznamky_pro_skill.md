@@ -13,3 +13,6 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   v nastavení sítě prostředí (ebadatelna.soapraha.cz, www.mza.cz, aron.vychodoceskearchivy.cz).
 - Rejstřík oddaných Kostelní Lhota (SOA Praha, kniha 17) je po r. 1930 zřejmě neúplný – návod by mohl obecně
   upozornit, že pozdní dopisky v rejstřících nebývají úplné.
+- MZA (Acta Publica) z cloudového Playwrightu (headless Chromium za proxy): detail knihy se načte, ale dlaždice snímku
+  vrací **HTTP 426** („Unable to open … HTTP 426 attempting to load TileSource“), prvek altcha na stránce není. Návod
+  426 nezmiňuje – doplnit, že jde nejspíš o neprošlé ověření a je třeba přestat a předat snímek uživateli.
