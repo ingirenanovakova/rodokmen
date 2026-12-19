@@ -28,3 +28,4 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   releases na PATH) a spustit s `NODE_USE_ENV_PROXY=1` (Netlify Build jinak proxy ignoruje → „getaddrinfo ENOTFOUND“).
   `overit.mjs` potřebuje povolenou i adresu webu (<název>.netlify.app). Návod by mohl tyhle hosty vyjmenovat předem.
 - 2026-12-19: aron_img.py na Windows bez ImageMagicku skončí hláškou „Chybí ImageMagick“ i u náhledu (úroveň 1); bez magicku nelze číst snímky z ARONu ani přes nástroj. Zvážit zálohu bez magicku (např. uložit sken a oříznout v Pythonu s Pillow).
+- 2026-12-19: ARON v prohlížeči jde i bez ImageMagicku: adresa .../apu/<apu>/dao/<apu>/file/<id>, číslo snímku se přepíná v poli nahoře (kliknout, napsat, Enter; adresa se změní), tlačítko „celá obrazovka“ přidá ?fullscreen=true a snímek je pak čitelný. Akce zoom v prohlížeči nezvětšuje, jen ořízne; drobné písmo rejstříků je čitelné jen zhruba. Skript aron_img.py by měl mít záložní cestu bez magicku.
