@@ -12,3 +12,8 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   **Dagmar Janoušková**, roz. **Fagošová**, * 9. 12. 1948 ve Fiľakově na Slovensku, pak žila ve Velkém Oseku.
 - Zdeněk Janoušek zemřel **23. 12. 2016** (místo úmrtí a hrobu zatím neuvedeno). Josef Novák, Lenka Čermáková
   a Dagmar Janoušková žijí.
+- Rodiče Zdeňka Janouška: **Josef Janoušek** a **Zita Janoušková, roz. Kadeřábková**.
+- Rodiče Dagmar Janouškové: **Rudolf Fagoš** a **Miroslava Fagošová, roz. Karbanová** – „jsou asi z oblasti od Poděbrad,
+  Kolína“ (Irena to napsala pod rodiče Dagmar; nejasné, zda i o Janouškových).
+- Rodiče Lenky (Maryškové): **Vratislav Maryška** a **Vlasta Maryšková, roz. „asi Najmanová, ale nevím“**.
+- Rodiče Josefa Nováka: **Miloslav Novák** a **Marie Nováková, roz. „asi Komárková, ale nevím“** – „jsou asi od Jičína“.

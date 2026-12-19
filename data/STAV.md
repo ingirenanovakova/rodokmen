@@ -38,4 +38,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1 – rozhovor s rodinou: prarodiče 4–7 zapsáni (jen od rodiny). Zjistit, zda 4, 6, 7 žijí; další na řadě pradědečci a prababičky (8–15).
+- Fáze 1 – rozhovor s rodinou: zapsáno 15 osob (8–15 jen jména od Ireny, bez roků). Zjistit u 8–15 roky, místa
+  a zda žijí; čí je „oblast Poděbrad, Kolína“; dotazy na žijící prarodiče (Dagmar, Josef, Lenka); doklady po Zdeňkovi.

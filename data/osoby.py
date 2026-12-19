@@ -26,11 +26,27 @@ P = {
     5: dict(n="Lenka Maryšková", y="* 1962", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Nováková, nyní Čermáková. Místo narození nejisté – asi Jičín nebo okolí."),
     6: dict(n="Zdeněk Janoušek", y="1940–2016", st="fam", f=["* 17. 5. 1940 Kostelní Lhota (?)", "† 23. 12. 2016"], note="Údaje od dcery Ireny. Místo narození nejisté – „asi Kostelní Lhota (u Poděbrad)“; pak žil v Praze. Místo úmrtí a hrobu: zatím neznámé."),
     7: dict(n="Dagmar Fagošová", y="* 1948", st="fam", f=[], note="Žijící – údaje jen základní. Podle dcery Ireny narozena ve Fiľakově (Slovensko), pak žila ve Velkém Oseku. Provdaná Janoušková."),
+    8: dict(n="Miloslav Novák", y="?", st="fam", f=[], note="Od Ireny. „Asi od Jičína.“ Roky a zda žije: zatím neznámé."),
+    9: dict(n="Marie Komárková (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Nováková; rodné příjmení Komárková nejisté („asi“). „Asi od Jičína.“"),
+    10: dict(n="Vratislav Maryška", y="?", st="fam", f=[], note="Od Ireny. Roky, místo a zda žije: zatím neznámé (Lenka asi z Jičínska)."),
+    11: dict(n="Vlasta Najmanová (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Maryšková; rodné příjmení Najmanová nejisté („asi“)."),
+    12: dict(n="Josef Janoušek", y="?", st="fam", f=[], note="Od Ireny. Syn Zdeněk * 1940 asi Kostelní Lhota. „Asi z oblasti od Poděbrad, Kolína“ (nejasné, zda platí pro Janouškovy, nebo jen Fagošovy)."),
+    13: dict(n="Zita Kadeřábková", y="?", st="fam", f=[], note="Od Ireny. Provdaná Janoušková."),
+    14: dict(n="Rudolf Fagoš", y="?", st="fam", f=[], note="Od Ireny. Dcera Dagmar * 1948 Fiľakovo (Slovensko). „Asi z oblasti od Poděbrad, Kolína.“"),
+    15: dict(n="Miroslava Karbanová", y="?", st="fam", f=[], note="Od Ireny. Provdaná Fagošová. „Asi z oblasti od Poděbrad, Kolína.“"),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
 # 8: ("Novákové", "Jedna věta, kdo to byli a odkud – ukáže se na webu u rodu."),
 LINES = {
+    8: ("Novákové", "Rod otce dětí, podle rodiny z okolí Jičína."),
+    9: ("Komárkovi", "Rod Marie Novákové (rodné příjmení zatím nejisté), podle rodiny z okolí Jičína."),
+    10: ("Maryškové", "Rod Lenky, babičky dětí, zřejmě z Jičínska."),
+    11: ("Najmanovi", "Rod Vlasty Maryškové (rodné příjmení zatím nejisté)."),
+    12: ("Janouškové", "Rod dědečka Zdeňka, podle rodiny z Kostelní Lhoty u Poděbrad."),
+    13: ("Kadeřábkovi", "Rod Zity Janouškové."),
+    14: ("Fagošové", "Rod babičky Dagmar, narozené ve Fiľakově na Slovensku; rodina asi od Poděbrad a Kolína."),
+    15: ("Karbanovi", "Rod Miroslavy Fagošové, asi od Poděbrad a Kolína."),
 }
 
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
