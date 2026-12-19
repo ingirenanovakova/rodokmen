@@ -70,5 +70,23 @@
   ],
   "status": "ok",
   "note": "Fotka dvoustrany od Ireny; třetí zápis na straně 8."
+ },
+ "jarcova_krest_jan_fagos_1784": {
+  "boxes": [
+   [
+    0.51,
+    0.19,
+    1.0,
+    0.36
+   ],
+   [
+    0.0,
+    0.19,
+    0.51,
+    0.36
+   ]
+  ],
+  "status": "ok",
+  "note": "Fotka dvoustrany od Ireny; druhý zápis na stranách 518/519."
  }
 }
