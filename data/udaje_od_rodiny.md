@@ -38,3 +38,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Zita Janoušková zemřela **1. 5. 1945** (Irena, 19. 12. 2026). Irena navrhla hledat ve Strakách (farnost Všejany, okr. Mladá Boleslav). Dříve: čs. kniha Kostelní Lhota 5/1944–7/1947 a ev. kniha Pečky 1945–1947 ji neobsahují.
 - Irena (19. 12. 2026): Zita (a její rodina Kadeřábkových?) byli „evangelíci nebo bratrská církev“ – tedy ne katolíci; hledat v ev. knihách (Všejany ev.?) a v knihách Církve bratrské.
 - Irena (19. 12. 2026): „Straky nejspíš bylo narození, ne úmrtí“ – Zita se tedy nejspíš narodila ve Strakách (farnost Všejany, okr. Mladá Boleslav), asi 1914. Dřívější údaj „Kostelní Lhota“ (rejstřík narozených 1908–1914 ji tam nemá) se tím nahrazuje jako nepravděpodobný.
+- Irena (19. 12. 2026): ve Strakách (farnost Všejany) byla „možná i svatba“ Josefa a Zity (asi 1936–1939). Sňatek hledat v oddacích knihách Všejany (ev./bratrská/čs./civilní) i v okolních.
