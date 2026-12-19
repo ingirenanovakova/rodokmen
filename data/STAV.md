@@ -41,7 +41,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - Fagošovi/Karbanovi: civilní sňatek 22. 5. 1948 nalezen (deník 9) → 28–31 doloženy. Křest Rudolfa 1910 nalezen
   (deník 13, MZA kn. 4273 sn. 46, snímky obrazovky od Ireny – MZA v cloudu vrací 426) → 56–59. Sňatek Josefa × Terezie
   22. 10. 1895 nalezen (deník 14, MZA kn. 4277 sn. 12) → Fagošové pocházejí z Jarcové u Val. Meziříčí (= ZA Opava,
-  čte Irena sama). Další: křest Josefa 25. 2. 1866 (fara Val. Meziříčí, ZA Opava); křest Terezie 6. 12. 1871 Lutonina
+  čte Irena sama). Křest Josefa 1866 nalezen (deník 16, ZAO VM I 13 sn. 128) → 112–113. Další: sňatek Martin Fagoš × Anna Kubejová
+  (před 1866, fara Val. Meziříčí, ZAO – čte Irena); křest Terezie 6. 12. 1871 Lutonina
   (MZA kn. 4272, id 4084, N 1840–1880). Karbanovi: sňatek Jan Karban × Anna Viklarinová (?) (Veltruby index K po 1925,
   sn. 17; čtení příjmení ověřit). Místa na mapu: mista.py potřebuje nominatim.openstreetmap.org (síť nepovoluje).
   CITLIVÉ: Rudolf rozvedený 4/1948, Dagmar * 12/1948 – na web jen se souhlasem.
