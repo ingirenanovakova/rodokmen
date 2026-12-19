@@ -27,3 +27,4 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   povolit hosty api.netlify.com, api.netlifysdk.com, edge.netlify.com (a dl.deno.land, nebo Deno ≥ 2.4.2 z GitHub
   releases na PATH) a spustit s `NODE_USE_ENV_PROXY=1` (Netlify Build jinak proxy ignoruje → „getaddrinfo ENOTFOUND“).
   `overit.mjs` potřebuje povolenou i adresu webu (<název>.netlify.app). Návod by mohl tyhle hosty vyjmenovat předem.
+- 2026-12-19: aron_img.py na Windows bez ImageMagicku skončí hláškou „Chybí ImageMagick“ i u náhledu (úroveň 1); bez magicku nelze číst snímky z ARONu ani přes nástroj. Zvážit zálohu bez magicku (např. uložit sken a oříznout v Pythonu s Pillow).
