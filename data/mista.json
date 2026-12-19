@@ -1,6 +1,6 @@
 {
  "Kostelní Lhota": {
-  "re": "Kostelní\\ Lhota",
+  "re": "Kostelní\\ Lhot",
   "dotaz": "Kostelní Lhota, Česko",
   "lat": 50.1293,
   "lon": 15.0242,
@@ -39,7 +39,7 @@
   "osm": "Kolín, okres Kolín, Středočeský kraj, Česko"
  },
  "Velký Osek": {
-  "re": "Velký\\ Osek",
+  "re": "Velk\\w*\\ Osek",
   "dotaz": "Velký Osek, Česko",
   "lat": 50.0993,
   "lon": 15.1861,
