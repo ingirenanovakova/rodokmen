@@ -38,4 +38,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1 – rozhovor s rodinou: další na řadě prarodiče (č. 4–7), rodiče Michala a Ireny.
+- Fáze 1 – rozhovor s rodinou: prarodiče 4–7 zapsáni (jen od rodiny). Zjistit, zda 4, 6, 7 žijí; další na řadě pradědečci a prababičky (8–15).

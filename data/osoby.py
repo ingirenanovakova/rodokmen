@@ -22,6 +22,10 @@ P = {
     1: dict(n="Tereza Nováková", y="* 2018", st="fam", sex="F", f=[], note="Žijící – údaje jen základní."),
     2: dict(n="Michal Novák", y="* 1983", st="fam", f=[], note="Žijící – údaje jen základní. Podle matky dětí narozen v Jičíně."),
     3: dict(n="Irena Janoušková", y="* 1987", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Nováková, podle vlastních slov narozena v Praze."),
+    4: dict(n="Josef Novák", y="* 1958", st="fam", f=[], note="Údaje od rodiny (Irena). Místo narození nejisté – asi Jičín nebo okolí. Zda žije: neověřeno."),
+    5: dict(n="Lenka Maryšková", y="* 1962", st="fam", f=[], note="Údaje od rodiny (Irena). Provdaná Nováková, nyní Čermáková. Místo narození nejisté – asi Jičín nebo okolí."),
+    6: dict(n="Zdeněk Janoušek", y="* 1940", st="fam", f=[], note="Údaje od rodiny (Irena): * 17. 5. 1940 asi Kostelní Lhota (u Poděbrad), pak žil v Praze. Zda žije: neověřeno – do té doby jen rok."),
+    7: dict(n="Dagmar Fagošová", y="* 1948", st="fam", f=[], note="Údaje od rodiny (Irena): * 9. 12. 1948 Fiľakovo (Slovensko), pak žila ve Velkém Oseku. Provdaná Janoušková. Zda žije: neověřeno – do té doby jen rok."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
