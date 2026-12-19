@@ -42,15 +42,21 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   Python 3.12 nainstalován (pravidla v CLAUDE.md). Node a ImageMagick chybí (potřebují práva správce → IT) –
   bez nich nejde web ani výřezy (`vyrez.py`). eBadatelnu čtu ve vestavěném prohlížeči: snímek se načte celý,
   výřezy si zobrazuji přes canvas (JS) a čtu ze snímku obrazovky; vyhledávání (menu) nefunguje (jQuery z http CDN blokováno).
-- **Janouškovi/Zita (priorita):** čs. církev Kostelní Lhota: O 8/1934–6/1940 bez Josefa × Zity (deník 31);
-  Z 5/1944–7/1947 bez Zity (deník 34, 35). STOPA: Alžběta Janoušková * 25. 1. 1915 K. Lhota 140, rodiče František
-  Janoušek × Alžběta Sedláčková (× 1905), sňatek 15. 8. 1937 s Josefem Čmugrem (deník 32) – možná sestra Josefa.
-  Irena: Janouškovi „byli evangelíci“; Zita zemřela, když bylo Zdeňkovi 5–6 let (jiné roky nehledat), pracovala asi
-  v azbestové továrně (místo nezjištěno – web nic nenašel); sestra Zdeňka Vlasta * 1939. Prošlé bez Zity: čs. Z 11/1943–1949
-  (deník 34, 35, 37), ev. Pečky Z 1919–1949 jen rejstřík (deník 36). Úmrtí nejspíš jinde (nemocnice, místo továrny). Další:
-  oddací kniha čs. 16125 sn. 1–30 (1928 – 8/1934). Dříve plánováno: **evangelická kniha zemřelých
-  Pečky** (id neznám – najít vyhledáním podle lokality, ideálně Irena ve svém prohlížeči a pošle odkaz), ev. Pečky N
-  (Zdeněk 1940?), civilní matriky okresu Poděbrady. Karbanovi až po Zitě.
+- **Janouškovi – předci Josefa (12), stav 19. 12. 2026 večer:** Josef * 1. 3. 1912 K. Lhota 140 (rejstřík; Irena
+  potvrdila, že je otec Zdeňka). Doloženo: 24 František Janoušek * 5. 10. 1872 Naháč 15 (fara Vranov, okr. Benešov),
+  nemanželský, otec neuveden, † 6. 6. 1953 K. Lhota 140 (deník 51); × 10. 10. 1905 (deník 48) 25 Alžběta Sedláčková
+  * 27. 8. 1885 K. L. 91 (deník 50); 50 František Sedláček × 10. 2. 1873 51 Kateřina Žďárová (deník 53); rodiče
+  100 Václav Sedláček (K. L. 91) × 101 Marie Voknerová (?) z Hořátve 15; 102 Jan Žďára (K. L. 72) × 103 Anna Marečková
+  ze Škrámníku (dcera kováře Josefa M.); 49 Marie Janoušková, rodiče 98 Jan Janoušek (Naháč 18) × 99 Barbora Flamichová
+  (?) z „Kocerad“ = nejspíš Chocerady. Pověst o císaři v zajímavostech; nemanželství schváleno na web.
+  **Další kroky (knihy fary Kostelní Lhota mají id 7008–7020, seznam v deníku 53):** křest Františka Sedláčka asi 1843
+  a Kateřiny Žďárové asi 1852 → rejstřík N 1835–1853 = Kostelní Lhota 09 (7012), pak kniha N (id zjistit, 7013 začíná
+  asi 1848?); křest Marie Janouškové (asi 1840–1855) → knihy Vranova před 1860 (id neznám, Vranov 07 = 7578);
+  sňatek Jana Janouška × Barbory Flamichové. Hořátev a Škrámník patří možná k jiné faře (ověřit).
+- **Zita (13) – odloženo:** nenalezena úmrtí 1944–1949 (řk., čs., ev. Pečky po stránkách, Sadská, Zvěřínek), sňatek
+  s Josefem (řk. K. L. a Sadská, čs. 1934–1940, civ. Poděbrady 7–8/1935; Poděbrady-oú 07 online není), narození
+  v K. L. 1910–1914 (rejstřík). Irena: evangelíci, továrna ve Zvěřínku, Vlasta * 1939. Potřeba rodinné doklady
+  nebo matriční úřad (archivni_dotazy.md). Karbanovi po Janouškách.
 - Příběh Fagošů (rod 14) uložen do `data/pribeh.md` a nastaven ve `web.json` → `pribeh` (19. 12. 2026, schválila Irena).
   Odkazy na osoby podle pravidla adres z `export_web.py` – po `npm run data` zkontrolovat hlášky nefunkčních odkazů.
   Rozvod Rudolfa a datum narození Dagmar v příběhu záměrně nejsou (jen se souhlasem Dagmar). Otevřené: proč Fiľakovo.
