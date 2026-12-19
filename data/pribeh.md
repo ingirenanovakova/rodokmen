@@ -3,8 +3,6 @@ title: Příběh Fagošů
 lead: Od chalupníka z valašské Jarcové přes tesaře z Lutoniny až k babičce Dagmar – sedm generací, které za dvě stě let došly z Valašska do Polabí.
 ---
 
-<!-- Schváleno Irenou 19. 12. 2026. Citlivé (rozvod Rudolfa 4/1948, narození Dagmar 12/1948) záměrně jen zjemněně – podrobnosti jen se souhlasem Dagmar. -->
-
 ## Tři rodiny v jedné vsi (kolem 1755–1760)
 
 Nejstarší Fagoš, kterého známe jménem, je [Jiří Fagoš](/osoba/jiri-fagos/), chalupník v Jarcové u Valašského Meziříčí – latinské matriky ho píšou „Georgius Fagosch“. S manželkou [Kateřinou](/osoba/katerina/) měl v březnu 1757 dvojčata Josefa a Rosinu a 6. prosince 1759 nechal pokřtít syna [Martina](/osoba/martin-fagos-1759/). Kmotry byli pokaždé Martin Šimčík, mlynář z „nového mlýna nad Jarcovou“, a jeho žena Rosina.
