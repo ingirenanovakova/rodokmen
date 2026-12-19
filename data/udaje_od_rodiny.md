@@ -30,3 +30,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Zita „pracovala myslím v azbestové továrně“, asi někde v okolí (Irena, 19. 12. 2026).
 - Zita pracovala v továrně ve **Zvěřínku** (Irena, 19. 12. 2026; „azbestová továrna“).
 - Josef Janoušek * 1. 3. 1912 (z rejstříku) je „určitě tatínek Zdeňka“ (Irena, 19. 12. 2026).
+- František Janoušek (* 1872 Naháč) jako nemanželský syn smí být na webu (Irena, 19. 12. 2026). Rodinná pověst: „prý se nesly drby, že je levobočkem Franze Josefa I., prý v dobu početí projížděl místem“ (Irena) – jen vyprávění, neověřeno.
