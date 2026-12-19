@@ -44,3 +44,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Irena (19. 12. 2026): Ružena Kadeřábek ve sčítání 1921 (dcera Josefa * 1889 Straky) má rok narození **1920** → není Zita (* asi 1914). Stopa vyloučena. Straky u Nymburka zůstávají možným místem Zity, ale Josef * 1889 s Annou k ní nepatří (rodiče Zity musí být starší nebo jiní).
 - Irena (19. 12. 2026): Marie Nováková roz. (asi) Komárková, manželka Miloslava Nováka, byla **z Dolan u Jičína**.
 - Irena (19. 12. 2026): hledání Marie Komárkové – „svatbu nevím, zkus podle narození Josefa (* 1958) mínus 7 let a víc, Miloslav jeho bratr byl starší“. **Pozor, rozpor:** dříve uvedeno, že Miloslav Novák je Josefův otec; teď „Miloslav jeho bratr“ – zeptat se, o koho jde.
+- Irena (19. 12. 2026) upřesnění: svatba Miloslava Nováka a Marie byla **1951 nebo později** (ne dřív); Josef * 1958, jeho (starší) sourozenec Miloslav – vztah Miloslava k Josefovi (otec, nebo bratr) potvrdit.
