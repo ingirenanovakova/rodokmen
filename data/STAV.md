@@ -40,4 +40,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 ## Rozpracováno (aktualizovat průběžně)
 - Fáze 1 – rozhovor s rodinou: 15 osob. 8–15 nikdo nežije; u 12–15 roky a místa (odhad), u 8–11 (Jičínsko) roky chybí.
   Archivy: Kostelní Lhota, Velký Osek → SOA Praha (eBadatelna, jen prohlížeč); Lutonina → MZA Brno (jen prohlížeč);
-  Jičínsko → SOA Zámrsk (ARON, nástroj). Síť cloudového prostředí archivy zatím nepouští – potřeba povolit hosty.
+  Jičínsko → SOA Zámrsk (ARON, nástroj). Síť: povoleny ebadatelna.soapraha.cz, www.mza.cz, aron.vychodoceskearchivy.cz (19. 12. 2026).
+  Prohlížeč: pracovni/pw/prohlizec.js (Playwright na pozadí, jQuery z pracovni/pw/lib, CDN je zablokované),
+  příkazy pracovni/pw/pp.sh, snímek eBadatelny pracovni/pw/snimek.sh <matrikaId> <snímek> (10 s pauza, ukládá do mezipaměti).
+- Fáze 2 – Janouškovi: řk. Kostelní Lhota O 11/1934–6/1940 a Z 1944–1945 bez Janouška/Zity (deník 2–5). Další: knihy
+  čs. církve Kostelní Lhota (O čs 03 = 16125, Z čs 04 = 16126); stopa: František Janoušek × Alžběta Sedláčková 1905 (index O).
