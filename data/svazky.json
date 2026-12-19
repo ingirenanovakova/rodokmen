@@ -124,5 +124,12 @@
   "svazek": "Kostelní Lhota 01 – římskokatolická matrika narozených (N) 1785–1822, fara Kostelní Lhota (Kostelní, Písková, Přední a Vrbová Lhota)",
   "popis": "Dvojstrana na snímek (tištěný formulář „N. II. Geburtsbuch“ od cca 1810); fol. 109 = sn. 111, fol. 110 = sn. 112. Rejstřík v knize Kostelní Lhota 08 (matrikaId 7011; písmeno S = sn. 46–49, P = sn. 40).",
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7004"
+ },
+ "ebad_7007": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Kostelní Lhota 04 – římskokatolická matrika oddaných (O) 1785–1822, fara Kostelní Lhota (po obcích)",
+  "popis": "Dvojstrana na snímek, tištěný formulář „N. I. Traungsbuch“; řazeno po obcích: Kostelní Lhota fol. 19 = sn. 21, Vrbová Lhota fol. 80 = sn. 45. Rejstřík v knize Kostelní Lhota 08 (matrikaId 7011).",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7007"
  }
 }
