@@ -93,5 +93,12 @@
   "lat": 50.0311,
   "lon": 15.3045,
   "osm": "Veletov, okres Kolín, Středočeský kraj, Česko"
+ },
+ "Bobnice": {
+  "re": "Bobni",
+  "dotaz": "Bobnice, Česko",
+  "lat": 50.2196,
+  "lon": 15.0535,
+  "osm": "Bobnice, okres Nymburk, Středočeský kraj, 289 31, Česko"
  }
 }
