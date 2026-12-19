@@ -38,8 +38,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fagošovi/Karbanovi: civilní sňatek 22. 5. 1948 nalezen (deník 9) → 28–31 doloženy. Další: křest Rudolfa 28. 1. 1910
-  Lutonina (MZA Brno, Acta Publica – jen prohlížeč); sňatek Jan Karban × Anna Viklarinová (?) (Veltruby index K po 1925,
+- Fagošovi/Karbanovi: civilní sňatek 22. 5. 1948 nalezen (deník 9) → 28–31 doloženy. Křest Rudolfa 1910 nalezen
+  (deník 13, MZA kn. 4273 sn. 46, snímky obrazovky od Ireny – MZA v cloudu vrací 426) → 56–59. Další Fagošové: sňatek
+  Josefa × Terezie 12. 10. 1895 (Jasenná, oddaní), křest Josefa 25. 2. 1866 a Terezie 6. 12. 1871. Karbanovi: sňatek Jan Karban × Anna Viklarinová (?) (Veltruby index K po 1925,
   sn. 17; čtení příjmení ověřit). Místa na mapu: mista.py potřebuje nominatim.openstreetmap.org (síť nepovoluje).
   CITLIVÉ: Rudolf rozvedený 4/1948, Dagmar * 12/1948 – na web jen se souhlasem.
 - Fáze 1 – rozhovor s rodinou: 15 osob. 8–15 nikdo nežije; u 12–15 roky a místa (odhad), u 8–11 (Jičínsko) roky chybí.
