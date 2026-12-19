@@ -1,1 +1,55 @@
-{}
+{
+ "Kostelní Lhota": {
+  "re": "Kostelní\\ Lhota",
+  "dotaz": "Kostelní Lhota, Česko",
+  "lat": 50.1293,
+  "lon": 15.0242,
+  "osm": "Kostelní Lhota, okres Nymburk, Středočeský kraj, Česko"
+ },
+ "Naháč": {
+  "re": "Naháč",
+  "dotaz": "Naháč, okres Benešov",
+  "lat": 49.862,
+  "lon": 14.7917,
+  "osm": "Naháč, Komorní Hrádek, Vlkovec, Chocerady, okres Benešov, Středočeský kraj, 257 24, Česko"
+ },
+ "Vranov": {
+  "re": "Vrano",
+  "dotaz": "Vranov, okres Benešov",
+  "lat": 49.8506,
+  "lon": 14.7731,
+  "osm": "Vranov, okres Benešov, Středočeský kraj, Česko"
+ },
+ "Hořátev": {
+  "re": "Hořát",
+  "dotaz": "Hořátev, Česko",
+  "lat": 50.1497,
+  "lon": 15.0398,
+  "osm": "Hořátev, okres Nymburk, Středočeský kraj, 289 13, Česko"
+ },
+ "Škrámník": {
+  "re": "Škrám",
+  "dotaz": "Škrámník, okres Kolín"
+ },
+ "Kolín": {
+  "re": "Kolín",
+  "dotaz": "Kolín, Česko",
+  "lat": 50.0289,
+  "lon": 15.2012,
+  "osm": "Kolín, okres Kolín, Středočeský kraj, Česko"
+ },
+ "Velký Osek": {
+  "re": "Velký\\ Osek",
+  "dotaz": "Velký Osek, Česko",
+  "lat": 50.0993,
+  "lon": 15.1861,
+  "osm": "Velký Osek, okres Kolín, Středočeský kraj, 281 51, Česko"
+ },
+ "Jasenná": {
+  "re": "Jasen",
+  "dotaz": "Jasenná, Česko",
+  "lat": 49.2597,
+  "lon": 17.9039,
+  "osm": "Jasenná, okres Zlín, Zlínský kraj, 763 13, Česko"
+ }
+}
