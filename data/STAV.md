@@ -45,7 +45,10 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - **Janouškovi/Zita (priorita):** čs. církev Kostelní Lhota: O 8/1934–6/1940 bez Josefa × Zity (deník 31);
   Z 5/1944–7/1947 bez Zity (deník 34, 35). STOPA: Alžběta Janoušková * 25. 1. 1915 K. Lhota 140, rodiče František
   Janoušek × Alžběta Sedláčková (× 1905), sňatek 15. 8. 1937 s Josefem Čmugrem (deník 32) – možná sestra Josefa.
-  Irena: Janouškovi „byli evangelíci“; Zita zemřela, když bylo Zdeňkovi 5–6 let. Další: **evangelická kniha zemřelých
+  Irena: Janouškovi „byli evangelíci“; Zita zemřela, když bylo Zdeňkovi 5–6 let (jiné roky nehledat), pracovala asi
+  v azbestové továrně (místo nezjištěno – web nic nenašel); sestra Zdeňka Vlasta * 1939. Prošlé bez Zity: čs. Z 11/1943–1949
+  (deník 34, 35, 37), ev. Pečky Z 1919–1949 jen rejstřík (deník 36). Úmrtí nejspíš jinde (nemocnice, místo továrny). Další:
+  oddací kniha čs. 16125 sn. 1–30 (1928 – 8/1934). Dříve plánováno: **evangelická kniha zemřelých
   Pečky** (id neznám – najít vyhledáním podle lokality, ideálně Irena ve svém prohlížeči a pošle odkaz), ev. Pečky N
   (Zdeněk 1940?), civilní matriky okresu Poděbrady. Karbanovi až po Zitě.
 - Příběh Fagošů (rod 14) uložen do `data/pribeh.md` a nastaven ve `web.json` → `pribeh` (19. 12. 2026, schválila Irena).
