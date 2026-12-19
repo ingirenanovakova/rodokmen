@@ -1,12 +1,15 @@
 {
- "nazev": "",
+ "nazev": "Rodokmen Novákových a Janouškových",
  "popis": "",
  "zapati": "Dohledáno v digitalizovaných matrikách státních oblastních archivů",
- "kontakt": {"jmeno": "", "email": ""},
+ "kontakt": {
+  "jmeno": "Irena Nováková",
+  "email": "ingirenanovakova@gmail.com"
+ },
  "prihlaseni": {
   "uvod": "Tenhle web je jen pro rodinu a příbuzné.",
-  "otazka": "",
-  "odpoved": ""
+  "otazka": "Roky narození Michala, Ireny, Terezy a Davida (v tomto pořadí, oddělené mezerou)",
+  "odpoved": "1983 1987 2018 2022"
  },
  "uvod": {
   "nadpis": "",
@@ -14,7 +17,15 @@
   "foto": "",
   "foto_popis": ""
  },
- "pribeh": {"menu": "Příběh Fagošů", "rod": 14, "tlacitko": "Přečíst příběh Fagošů"},
+ "pribeh": {
+  "menu": "Příběh Fagošů",
+  "rod": 14,
+  "tlacitko": "Přečíst příběh Fagošů"
+ },
  "zajimavosti_na_uvodu": [],
- "citlive_schvaleno": ["Nemanželský syn Marie Janouškové", "byl nemanželský syn Marie Janouškové"]
+ "citlive_schvaleno": [
+  "Nemanželský syn Marie Janouškové",
+  "byl nemanželský syn Marie Janouškové",
+  "rozvedený"
+ ]
 }

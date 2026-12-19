@@ -38,6 +38,9 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- **19. 12. 2026 – web zveřejněn na Netlify: https://novakovi-rodokmen.netlify.app** (tým irena-novakova, web novakovi-rodokmen,
+  ochrana týmu vypnutá, přihlášení rodinnou otázkou ověřeno). Nasazeno z cloudu (Node je tam); další nasazení jen na pokyn
+  (asi 20 za měsíc zdarma). Rozvod Rudolfa na webu schválila Irena. Na webu chybí výřezy u 15 zápisů (chyběl ImageMagick).
 - **19. 12. 2026 odpoledne – projekt přesunut na počítač Ireny (Windows), složka Dokumenty\RODO\Rodokmen.**
   Python 3.12 nainstalován (pravidla v CLAUDE.md). Node a ImageMagick chybí (potřebují práva správce → IT) –
   bez nich nejde web ani výřezy (`vyrez.py`). eBadatelnu čtu ve vestavěném prohlížeči: snímek se načte celý,

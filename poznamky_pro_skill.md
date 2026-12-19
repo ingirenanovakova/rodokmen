@@ -23,3 +23,7 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
   z http://ajax.aspnetcdn.com → „Mixed Content“ blokováno. Návod by mohl uvést, jak najít matrikaId bez vyhledávání.
 - Windows: Python z winget `--scope user` jde bez práv správce; Node.js LTS (winget) jen jako MSI pro celý počítač →
   na firemních počítačích potřeba IT. Návod by mohl zmínit uživatelskou variantu Node (nvm-windows / portable).
+- Netlify z cloudového sezení (claude.ai, omezená síť): `login --request` funguje, ale `npm run nasadit` potřebuje
+  povolit hosty api.netlify.com, api.netlifysdk.com, edge.netlify.com (a dl.deno.land, nebo Deno ≥ 2.4.2 z GitHub
+  releases na PATH) a spustit s `NODE_USE_ENV_PROXY=1` (Netlify Build jinak proxy ignoruje → „getaddrinfo ENOTFOUND“).
+  `overit.mjs` potřebuje povolenou i adresu webu (<název>.netlify.app). Návod by mohl tyhle hosty vyjmenovat předem.
