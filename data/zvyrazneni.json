@@ -22,5 +22,17 @@
   ],
   "status": "ok",
   "note": "Složeno ze dvou snímků obrazovky od Ireny (levá a pravá polovina zápisu)."
+ },
+ "jasenna_snatek_josef_fagos_1895": {
+  "boxes": [
+   [
+    0.0,
+    0.25,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Složeno ze dvou snímků obrazovky od Ireny (levá a pravá polovina dvoustrany)."
  }
 }
