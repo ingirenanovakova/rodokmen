@@ -17,3 +17,8 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   Kolína“ (Irena to napsala pod rodiče Dagmar; nejasné, zda i o Janouškových).
 - Rodiče Lenky (Maryškové): **Vratislav Maryška** a **Vlasta Maryšková, roz. „asi Najmanová, ale nevím“**.
 - Rodiče Josefa Nováka: **Miloslav Novák** a **Marie Nováková, roz. „asi Komárková, ale nevím“** – „jsou asi od Jičína“.
+- Nikdo z pradědečků a prababiček dětí (8–15) už nežije. Irena doplnila (roky „asi“ = odhad):
+  - **Josef Janoušek** * Kostelní Lhota asi 1912, † asi 1952;
+  - **Zita Janoušková, roz. Kadeřábková** * Kostelní Lhota, asi 1914 – asi 1945;
+  - **Rudolf Fagoš** * Lutonina u Vizovic, asi 1910 – 1982 (asi);
+  - **Miroslava Fagošová, roz. Karbanová** * 1926 Velký Osek, † 2009.

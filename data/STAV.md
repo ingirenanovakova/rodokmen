@@ -38,5 +38,6 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1 – rozhovor s rodinou: zapsáno 15 osob (8–15 jen jména od Ireny, bez roků). Zjistit u 8–15 roky, místa
-  a zda žijí; čí je „oblast Poděbrad, Kolína“; dotazy na žijící prarodiče (Dagmar, Josef, Lenka); doklady po Zdeňkovi.
+- Fáze 1 – rozhovor s rodinou: 15 osob. 8–15 nikdo nežije; u 12–15 roky a místa (odhad), u 8–11 (Jičínsko) roky chybí.
+  Archivy: Kostelní Lhota, Velký Osek → SOA Praha (eBadatelna, jen prohlížeč); Lutonina → MZA Brno (jen prohlížeč);
+  Jičínsko → SOA Zámrsk (ARON, nástroj). Síť cloudového prostředí archivy zatím nepouští – potřeba povolit hosty.
