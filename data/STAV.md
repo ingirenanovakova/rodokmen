@@ -4,8 +4,11 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
-- Výchozí osoba: (doplnit – jméno, rok a místo narození)
-- Kdo s Claudem pracuje a jak chce komunikovat: (doplnit)
+- Rodokmen je pro dvě děti uživatelky (sourozenci – mají stejné předky). Výchozí osoba (č. 1): jedno z dětí,
+  druhé dítě v `SIDE` jako sourozenec (k=1). Jména a roky: (doplnit)
+- Kdo s Claudem pracuje: rodič obou dětí, začátečník v genealogii i technice; česky, stručně.
+- Ukládání: cloudové sezení, záloha do GitHub repozitáře ingirenanovakova/rodokmen (remote `origin` nastaven,
+  push zatím čeká na propojení GitHub účtu).
 
 ## Kde co je
 | Soubor | Obsah |
