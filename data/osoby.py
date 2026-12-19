@@ -32,8 +32,12 @@ P = {
     11: dict(n="Vlasta Najmanová (?)", y="?", st="fam", f=[], note="Od Ireny. Provdaná Maryšková; rodné příjmení Najmanová nejisté („asi“). Už nežije."),
     12: dict(n="Josef Janoušek", y="asi 1912–1952", st="fam", f=["* asi 1912 Kostelní Lhota", "† asi 1952"], note="Od vnučky Ireny; roky odhadem („asi“). Syn Zdeněk * 1940 asi Kostelní Lhota."),
     13: dict(n="Zita Kadeřábková", y="asi 1914–1945", st="fam", f=["* asi 1914 Kostelní Lhota", "† asi 1945"], note="Od vnučky Ireny; roky odhadem („asi“). Provdaná Janoušková."),
-    14: dict(n="Rudolf Fagoš", y="asi 1910–1982", st="fam", f=["* asi 1910 Lutonina", "† asi 1982"], note="Od vnučky Ireny; roky odhadem („asi“). Lutonina u Vizovic (Morava). Dcera Dagmar * 1948 Fiľakovo (Slovensko)."),
-    15: dict(n="Miroslava Karbanová", y="1926–2009", st="fam", f=["* 1926 Velký Osek", "† 2009"], note="Od vnučky Ireny. Provdaná Fagošová."),
+    14: dict(n="Rudolf Fagoš", y="1910 – asi 1982", st="doc", f=["* 28. 1. 1910 Lutonina", "pracoval v továrně (předák?), bydlel ve Velkém Oseku", "× 22. 5. 1948 Kolín, Miroslava Karbanová (civilní sňatek; ženich rozvedený)", "† asi 1982"], r=["kolin_snatek_rudolf_fagos_1948"], note="Datum a místo narození a rodiče doloženy oddacím zápisem 1948 (ne křtem). Úmrtí asi 1982 jen od vnučky Ireny. První manželství rozloučeno krajským soudem v Praze 4/1948. Dcera Dagmar * 1948 Fiľakovo (Slovensko)."),
+    15: dict(n="Miroslava Karbanová", y="1926–2009", st="doc", f=["* 19. 3. 1926 Velký Osek", "úřednice", "× 22. 5. 1948 Kolín, Rudolf Fagoš (civilní sňatek)", "† 2009"], r=["kolin_snatek_rudolf_fagos_1948"], note="Narození a rodiče doloženy oddacím zápisem 1948 (ne křtem). Úmrtí 2009 od vnučky Ireny."),
+    28: dict(n="Josef Fagoš", y="? – před 1948", st="doc", f=["† před 22. 5. 1948"], r=["kolin_snatek_rudolf_fagos_1948"], note="Otec Rudolfa; v oddacím zápisu syna 1948 uveden jako zemřelý. Nejspíš z Lutoniny (okr. Zlín)."),
+    29: dict(n="Terezie Křížková (?)", y="? – před 1948", st="doc", f=["† před 22. 5. 1948"], r=["kolin_snatek_rudolf_fagos_1948"], note="Matka Rudolfa Fagoše; v oddacím zápisu 1948 „+ Terezie r. Křížková“ – příjmení čteno nejistě (Křížková / Kříčková?)."),
+    30: dict(n="Jan Karban", y="?", st="doc", f=["krejčí ve Velkém Oseku čp. 272 (1948)"], r=["kolin_snatek_rudolf_fagos_1948"], note="Otec Miroslavy; jména rodičů potvrdila i Irena (Jan a Anna Karbanovi)."),
+    31: dict(n="Anna Viklarinová (?)", y="?", st="doc", f=["Velký Osek čp. 272 (1948)"], r=["kolin_snatek_rudolf_fagos_1948"], note="Matka Miroslavy; rodné příjmení v oddacím zápisu 1948 „Anna r. Viklarinová“ – čtení nejisté (háček nad koncem slova, snad Viklařinová?). Ověřit v oddacím zápisu rodičů."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:

@@ -23,3 +23,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   - **Rudolf Fagoš** * Lutonina u Vizovic, asi 1910 – 1982 (asi);
   - **Miroslava Fagošová, roz. Karbanová** * 1926 Velký Osek, † 2009.
 - Janouškovi „myslím, že byli z církve bratrské“ (Irena, 19. 12. 2026).
+- Rodiče Miroslavy Karbanové: **Anna a Jan Karbanovi** (Irena, 19. 12. 2026) – potvrzeno oddacím zápisem 1948.

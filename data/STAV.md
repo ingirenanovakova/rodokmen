@@ -38,6 +38,10 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- Fagošovi/Karbanovi: civilní sňatek 22. 5. 1948 nalezen (deník 9) → 28–31 doloženy. Další: křest Rudolfa 28. 1. 1910
+  Lutonina (MZA Brno, Acta Publica – jen prohlížeč); sňatek Jan Karban × Anna Viklarinová (?) (Veltruby index K po 1925,
+  sn. 17; čtení příjmení ověřit). Místa na mapu: mista.py potřebuje nominatim.openstreetmap.org (síť nepovoluje).
+  CITLIVÉ: Rudolf rozvedený 4/1948, Dagmar * 12/1948 – na web jen se souhlasem.
 - Fáze 1 – rozhovor s rodinou: 15 osob. 8–15 nikdo nežije; u 12–15 roky a místa (odhad), u 8–11 (Jičínsko) roky chybí.
   Archivy: Kostelní Lhota, Velký Osek → SOA Praha (eBadatelna, jen prohlížeč); Lutonina → MZA Brno (jen prohlížeč);
   Jičínsko → SOA Zámrsk (ARON, nástroj). Síť: povoleny ebadatelna.soapraha.cz, www.mza.cz, aron.vychodoceskearchivy.cz (19. 12. 2026).
