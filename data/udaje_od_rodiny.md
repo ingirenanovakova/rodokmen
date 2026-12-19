@@ -33,3 +33,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - František Janoušek (* 1872 Naháč) jako nemanželský syn smí být na webu (Irena, 19. 12. 2026). Rodinná pověst: „prý se nesly drby, že je levobočkem Franze Josefa I., prý v dobu početí projížděl místem“ (Irena) – jen vyprávění, neověřeno.
 - Anna Karbanová, matka Miroslavy, byla rozená **Viktorinová** (Irena, 19. 12. 2026; v oddacím zápisu 1948 čteno nejistě „Viklarinová“).
 - Anna Viktorinová (matka Miroslavy) se narodila **1905 ve Veletově** (Irena, 19. 12. 2026).
+- Jan Karban starší (zámečník, otec Jana * 1900) žil **1864–1947**, Kateřina Karbanová roz. Grospičová **1868–1940**; zemřeli „asi ve Velkém Oseku, ale nevím“ (Irena, 19. 12. 2026).
