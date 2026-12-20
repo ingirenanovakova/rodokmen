@@ -40,5 +40,5 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 - **Narození Zity** (asi 1914): kniha narozených evangelického sboru Hořátev po 1908 online není. Žádat u **farního úřadu ČCE Hořátev** (křestní list) nebo u matričního úřadu (ČCE matriky po 1949 převzal stát; zápis starší 100 let dostane kdokoli).
 - **Úmrtí Zity 1. 5. 1945**: ČCE Hořátev vedl vlastní knihu zemřelých do 1949 → stejná cesta (farní úřad / matriční úřad / SOA Praha). Zápis starší 30 let vydají vnučce v přímé linii.
 - **Sňatek Josefa a Zity** (asi 1936–38): nejspíš také ČCE Hořátev (O po 1868 online není).
-- **Sňatek rodičů Zity** (Josef Kadeřábek × Anna Karbanová, asi 1900–1913): ČCE Hořátev nebo katolická fara Kovanice/Choťánky; zjistit z výpisu o Zitině sňatku nebo narození.
+- **Sňatek rodičů Zity** je nalezen: 1898 Libice, evangelický chrám (Libice-ev 10, sn. 35, č. 9; deník 211). Zbývá **Zitino narození** (narodila-li se 1899–1908: Hořátev-ev 10, bez rejstříku, ~20 sn. na rok; později matriční úřad) a **křest Josefa Kadeřábka 1868** v Chotuticích u Kolína (farnost zjistit; SOA Praha / SOkA Kolín).
 - **Zdenek 1949 v Praze III (Malá Strana)**: farní zápis sv. Tomáš sv. 29 fol. 203 (podmíněný křest) – pražské matriky po 1925 online nejsou; Josef Janoušek (+ asi 1952) mohl zemřít v Praze: úmrtní zápis 1952 přes matriční úřad (Praha 1).

@@ -187,5 +187,19 @@
   "lat": 50.1382,
   "lon": 15.1624,
   "osm": "Choťánky, okres Nymburk, Středočeský kraj, Česko"
+ },
+ "Chotutice": {
+  "re": "Chotutic",
+  "dotaz": "Chotutice, okres Kolín, Česko",
+  "lat": 50.074,
+  "lon": 14.9854,
+  "osm": "Chotutice, okres Kolín, Středočeský kraj, Česko"
+ },
+ "Mečíř": {
+  "re": "Mečíř|Mečíře",
+  "dotaz": "Mečíř, okres Nymburk, Česko",
+  "lat": 50.267,
+  "lon": 15.0939,
+  "osm": "Mečíř, Křinec, okres Nymburk, Středočeský kraj, Česko"
  }
 }

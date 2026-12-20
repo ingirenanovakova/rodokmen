@@ -79,6 +79,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   (AHMP, svazek UP-IZ 17b Ja–Jem, snímky ~72–79, deník 170) – farnost není potřeba; chybí jen čitelné čtení levých (ženských)
   stran u „Janoušková“ (viz poznámka v deníku). Další krok: číst ve větším rozlišení nebo to udělá Irena v Chromu. Malá Strana/Holešovice
   zatím nezkoušeny (rejstřík je dělá zbytečnými, pokud je úmrtí v Praze). Starší shrnutí níže:
+- **Zita (13) – sňatek rodičů nalezen 20. 12. 2026 (deník 211):** Josef Kadeřábek (26, * 10. 8. 1868 Chotutice čp. 70 u Kolína, vdovec, domkář v Kostelní Lhotě čp. 64) × Anna Karbanová (27, * 26. 1. 1873 Choťánky čp. 28), Libice-ev 10 sn. 35, 1898 – Karbanové (54, 55, 108 doloženo) i Annin původ jsou tím potvrzeni; nové 52/53 (rodiče Josefa z Chotutic). **Další krok:** Zitin křest (Hořátev-ev 10, pokud 1899–1908, bez rejstříku) a Josefův křest 1868 (Chotutice u Kolína).
 - **Zita (13) – odloženo:** nenalezena úmrtí 1944–1949 (řk., čs., ev. Pečky po stránkách, Sadská, Zvěřínek), sňatek
   s Josefem (řk. K. L. a Sadská, čs. 1934–1940, civ. Poděbrady 7–8/1935; Poděbrady-oú 07 online není), narození
   v K. L. 1910–1914 (rejstřík). Irena: evangelíci, továrna ve Zvěřínku, Vlasta * 1939. Potřeba rodinné doklady
