@@ -166,5 +166,12 @@
   "lat": 50.3228,
   "lon": 15.4746,
   "osm": "Chotělice, odbočka Vysoké Veselí, 32743, Veselská Lhota, Smidary, okres Hradec Králové, Královéhradecký kraj, 507 53, Česko"
+ },
+ "Sobčice": {
+  "re": "Sobčic",
+  "dotaz": "Sobčice, okres Jičín",
+  "lat": 50.3722,
+  "lon": 15.5147,
+  "osm": "Sobčice, okres Jičín, Královéhradecký kraj, Česko"
  }
 }

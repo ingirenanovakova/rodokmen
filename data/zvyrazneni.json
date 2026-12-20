@@ -112,5 +112,41 @@
   ],
   "status": "ok",
   "note": "Výřez řádku 6. 12. 1759 z fotky dvoustrany od Ireny (vpravo dole na listu 266)."
+ },
+ "slatiny_krest_jan_komarek_1845": {
+  "boxes": [
+   [
+    0.02,
+    0.17,
+    0.89,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": "čteno ze zvětšeného výřezu, nejistá místa viz přepis"
+ },
+ "slatiny_snatek_josef_komarek_1837": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.98,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": "čteno ze zvětšených výřezů; okrajová poznámka z 1859 nečitelná"
+ },
+ "slatiny_snatek_jan_komarek_1873": {
+  "boxes": [
+   [
+    0.01,
+    0.09,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "čteno ze zmenšeného snímku, jména svědků nečitelná"
  }
 }

@@ -27,11 +27,30 @@ def magick():
     return m
 
 
+def _bez_magicku():
+    return not (shutil.which("magick") or glob.glob(r"C:\Program Files\ImageMagick*\magick.exe")
+                or (os.name != "nt" and shutil.which("convert")))
+
+
 def preview(key, boxes):
-    MAGICK = magick()
     src = os.path.join(ROOT, "vyrezy", key + ".jpg")
     out = os.path.join(ROOT, "pracovni", f"ramecek_{key}.jpg")
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    if _bez_magicku():   # záloha: Pillow
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import cache
+        I = cache.pil()
+        if not I:
+            magick()
+        from PIL import ImageDraw
+        im = I.open(src).convert("RGB")
+        w, h = im.size
+        d = ImageDraw.Draw(im)
+        for x0, y0, x1, y1 in boxes:
+            d.rectangle([x0 * w, y0 * h, x1 * w, y1 * h], outline="#d7302a", width=max(3, w // 400))
+        im.save(out)
+        return out
+    MAGICK = magick()
     w, h = (int(v) for v in subprocess.run([MAGICK, src + "[0]", "-format", "%w %h", "info:"],
                                             capture_output=True, text=True, check=True).stdout.split())
     cmd = [MAGICK, src, "-fill", "none", "-stroke", "#d7302a", "-strokewidth", str(max(3, w // 400))]
@@ -45,7 +64,13 @@ def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
     key = sys.argv[1]
-    magick()   # bez ImageMagicku skončit dřív, než se rámeček zapíše
+    if _bez_magicku():
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import cache
+        if not cache.pil():
+            magick()   # ani Pillow – skončit dřív, než se rámeček zapíše
+    else:
+        magick()   # bez ImageMagicku skončit dřív, než se rámeček zapíše
     if not os.path.exists(os.path.join(ROOT, "vyrezy", key + ".jpg")):   # rámeček se kreslí do výřezu – nejdřív výřez
         sys.exit(f"Chybí výřez vyrezy/{key}.jpg – nejdřív ho udělej (tools/vyrez.py), pak rámeček. Nic jsem nezapsal.")
     data = json.load(open(PATH, encoding="utf-8-sig")) if os.path.exists(PATH) else {}

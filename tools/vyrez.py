@@ -31,13 +31,38 @@ def magick():
     return m
 
 
+def _vyrez_pil(I, src, full, small, box, kontrast):
+    """Záloha bez ImageMagicku: stejný výřez přes Pillow (knihovnu najde cache.pil())."""
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(I.open(src)).convert("RGB")
+    if box:
+        x0, y0, x1, y1 = box
+        w, h = im.size
+        im = im.crop((round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h)))
+    if kontrast:
+        g = ImageOps.grayscale(im)
+        hist = g.histogram(); n = sum(hist)
+        lo = hi = 0; acc = 0
+        for i, c in enumerate(hist):
+            acc += c
+            if acc >= 0.02 * n: lo = i; break
+        acc = 0
+        for i in range(255, -1, -1):
+            acc += hist[i]
+            if acc >= 0.35 * n: hi = i; break
+        g = g.point(lambda v: 0 if v <= lo else 255 if v >= hi else round((v - lo) * 255 / max(1, hi - lo)))
+        im = g.convert("RGB")
+    im.save(full, quality=90)
+    im.thumbnail((1800, 1800))
+    im.save(small, quality=85)
+
+
 def main():
     kontrast = "--kontrast" in sys.argv
     args = [a for a in sys.argv[1:] if a != "--kontrast"]
     if len(args) < 2:
         sys.exit(__doc__)
     src, key = args[0], args[1]
-    MAGICK = magick()
     full = os.path.join(ROOT, "zdroje", key + ".jpg")
     small = os.path.join(ROOT, "vyrezy", key + ".jpg")
     if os.path.abspath(src) in (os.path.abspath(full), os.path.abspath(small)):   # jinak by se vstup přepsal výřezem
@@ -46,6 +71,22 @@ def main():
                  "když máš jen tento soubor, zkopíruj ho nejdřív do pracovni/ a výřez udělej z kopie.")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     os.makedirs(os.path.dirname(small), exist_ok=True)
+    box = None
+    if len(args) > 2:
+        box = tuple(float(v) for v in args[2].split(","))
+        if not (0 <= box[0] < box[2] <= 1 and 0 <= box[1] < box[3] <= 1):
+            sys.exit(f"Oblast {args[2]} musí být zlomky 0..1 (x0 < x1, y0 < y1), ne pixely – "
+                     "např. 0.1,0.25,0.9,0.6 = od 10 % do 90 % šířky a od 25 % do 60 % výšky.")
+    if not (shutil.which("magick") or glob.glob(r"C:\Program Files\ImageMagick*\magick.exe") or (os.name != "nt" and shutil.which("convert"))):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import cache
+        I = cache.pil()
+        if not I:
+            magick()   # ani Pillow – skončí srozumitelnou hláškou
+        _vyrez_pil(I, src, full, small, box, kontrast)
+        print("uloženo (Pillow):", full, "a", small)
+        return
+    MAGICK = magick()
     cmd = [MAGICK, src, "-auto-orient"]   # fotky z mobilu: otočit podle EXIF (EXIF i s GPS pak smaže +profile, barevný profil ICC zůstane)
     if len(args) > 2:
         x0, y0, x1, y1 = (float(v) for v in args[2].split(","))
