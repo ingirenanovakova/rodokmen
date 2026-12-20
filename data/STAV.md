@@ -38,6 +38,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- **21. 12. 2026 – Komárkové (osoba 18):** Josef Komárek * 17. 3. 1889 Kostelec čp. 14 (křest ARON 169-3391 sn. 20) × 27. 10. 1919 Rožďalovice **Marie Hájková** * 6. 12. 1899 Beňov (eBadatelna Rožďalovice 31 sn. 102, doc; deník 210–212). Nevěsta není Čapková, takže totožnost s otcem Marie (9) zůstává `prob` (druhé manželství? jiný Josef?). Další krok: úmrtí Marie Hájkové / sňatek Komárek × Čapková / rodný list Marie 1929; Rabasové: Sobčice sn. 10–13, 15, Žeretice (Kabelka × Roubíková), Kykalová nenalezena (deník 210). Civilní index Jičín 1922–1937 prošlý (207–209).
 - **20. 12. 2026 – Novákové/Maryškové z Jičínska:** z rodného listu (1958) a oddacího listu (1982) doplněny osoby 8–11 a nové 16–19
   (Miloslav Novák * 1920 Dolany, Marie Komárková * 1929 Žitětín, Vratislav Maryška * 1922, Vlasta Neumannová * 1937). Další krok:
   matriky Dolan/Jičíněvsi (SOA Zámrsk, ARON): křest Miloslava 1920 (jen do 1925 online? ověřit lhůtu 100 let → až 2020 ano) a
