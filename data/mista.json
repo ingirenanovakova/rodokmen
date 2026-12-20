@@ -236,5 +236,12 @@
   "lat": 50.3228,
   "lon": 15.1392,
   "osm": "Košík, okres Nymburk, Středočeský kraj, 289 35, Česko"
+ },
+ "Rožďalovice": {
+  "re": "Rožďalovic|Podlužan",
+  "dotaz": "Rožďalovice, okres Nymburk, Česko",
+  "lat": 50.3035,
+  "lon": 15.17,
+  "osm": "Rožďalovice, okres Nymburk, Středočeský kraj, 289 34, Česko"
  }
 }
