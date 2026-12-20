@@ -315,5 +315,26 @@
   "svazek": "Libice nad Cidlinou-ev 04 – evangelická matrika narozených 1859–1875 (289 snímků)",
   "popis": "Evangelická reformovaná farnost Libice nad Cidlinou (okr. Nymburk); patří sem i Choťánky",
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9321"
+ },
+ "ebad_7662": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Libice nad Cidlinou 02 – římskokatolická matrika narozených 1816–1840, jen Choťánky (87 snímků)",
+  "popis": "Katolická farnost Libice nad Cidlinou, oddíl Choťánky; evangelíci jsou zapsáni v katolické matrice (sloupec vyznání) a pokřtěni/pohřbeni evangelickým farářem z Libice",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7662"
+ },
+ "ebad_7671": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Libice nad Cidlinou 11 – římskokatolická matrika narozených 1841–1876, jen Choťánky (102 snímků)",
+  "popis": "Katolická farnost Libice nad Cidlinou, oddíl Choťánky; evangelíci jsou zapsáni v katolické matrice (sloupec vyznání) a pokřtěni/pohřbeni evangelickým farářem z Libice",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7671"
+ },
+ "ebad_7676": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Libice nad Cidlinou 16 – římskokatolická matrika zemřelých 1821–1894, jen Choťánky (100 snímků)",
+  "popis": "Katolická farnost Libice nad Cidlinou, oddíl Choťánky; evangelíci jsou zapsáni v katolické matrice (sloupec vyznání) a pokřtěni/pohřbeni evangelickým farářem z Libice",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7676"
  }
 }
