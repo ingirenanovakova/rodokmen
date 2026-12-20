@@ -173,5 +173,12 @@
   "lat": 50.3722,
   "lon": 15.5147,
   "osm": "Sobčice, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Lískovice": {
+  "re": "Lískovic|Lískovice",
+  "dotaz": "Lískovice, okres Hradec Králové",
+  "lat": 50.3362,
+  "lon": 15.5546,
+  "osm": "Lískovice, okres Jičín, Královéhradecký kraj, Česko"
  }
 }
