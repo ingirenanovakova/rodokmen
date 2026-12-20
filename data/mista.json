@@ -138,5 +138,33 @@
   "lat": 49.2375,
   "lon": 17.7755,
   "osm": "Veselá, okres Zlín, Zlínský kraj, Česko"
+ },
+ "Jičíněves": {
+  "re": "Jičíněv",
+  "dotaz": "Jičíněves, okres Jičín",
+  "lat": 50.3731,
+  "lon": 15.3373,
+  "osm": "Jičíněves, okres Jičín, Královéhradecký kraj, 507 31, Česko"
+ },
+ "Veliš": {
+  "re": "Veliš|Veliši",
+  "dotaz": "Veliš, okres Jičín",
+  "lat": 50.4083,
+  "lon": 15.3168,
+  "osm": "Veliš, okres Jičín, Královéhradecký kraj, 507 21, Česko"
+ },
+ "Žeretice": {
+  "re": "Žeretic",
+  "dotaz": "Žeretice, okres Jičín",
+  "lat": 50.3535,
+  "lon": 15.4114,
+  "osm": "Žeretice, okres Jičín, Královéhradecký kraj, 507 02, Česko"
+ },
+ "Šmidary": {
+  "re": "Šmidar",
+  "dotaz": "Šmidary, okres Jičín",
+  "lat": 50.3228,
+  "lon": 15.4746,
+  "osm": "Chotělice, odbočka Vysoké Veselí, 32743, Veselská Lhota, Smidary, okres Hradec Králové, Královéhradecký kraj, 507 53, Česko"
  }
 }
