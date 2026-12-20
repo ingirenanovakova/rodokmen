@@ -38,6 +38,14 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- **20. 12. 2026 – Dagmar (č. 7), hloubka předků (vlákno „Dagmar“):** Karbanové: křest Matěje Karbana (120) nalezen – * 4. 4. 1827 Velký Osek
+  (Veltruby 06 = 13488, sn. 54, deník D1–D2); rodiče 240 Josef Karban (syn Jana Karbana, chalupníka z Oseka čp. ?) × 241 Alžběta Šimonová
+  (dcera Václava Šimona (?) z Hradiště čp. 10); nové osoby 480–483 (Jan Karban, Alžběta Vrkotová (?) z Ovčár, Václav Šimon (?), Dorota z Dobřejovic (?)).
+  **Další krok:** sňatek Josef Karban × Alžběta Šimonová (před 5/1819, nejspíš 1810–1818; Veltruby 05 = 13489 sn. 64–68 Osek,
+  Veltruby 07 = 13487 sn. 26–28 Hradišťko; už prošlé v D3–D4), pak křest Josefa (asi 1790–1795, N 1788–1812 v 13489, rejstřík 1784–1817 jiná kniha).
+  Další hluboké větve Dagmar: Viktorin/Zmátlo/Beneš/Horáček (Veletov, kniha N Konárovice 6754–6756, hotovo jen orientačně, deník 123–124),
+  Fagoš (Jarcová, ZAO – čte Irena; nejhlouběji Jiří Fagoš před 1759), Grospič (Chleby 05, deník 121). eBadatelnu čtu sama ve vestavěném prohlížeči
+  (JS funkce show(x0,y0,x1,y1) kreslí výřez snímku do canvasu).
 - **19. 12. 2026 – web zveřejněn na Netlify: https://novakovi-rodokmen.netlify.app** (tým irena-novakova, web novakovi-rodokmen,
   ochrana týmu vypnutá, přihlášení rodinnou otázkou ověřeno). Nasazeno z cloudu (Node je tam); další nasazení jen na pokyn
   (asi 20 za měsíc zdarma). Rozvod Rudolfa na webu schválila Irena. Na webu chybí výřezy u 15 zápisů (chyběl ImageMagick).
