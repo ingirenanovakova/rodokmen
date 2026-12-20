@@ -68,6 +68,11 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   a Kateřiny Žďárové asi 1852 → rejstřík N 1835–1853 = Kostelní Lhota 09 (7012), pak kniha N (id zjistit, 7013 začíná
   asi 1848?); křest Marie Janouškové (asi 1840–1855) → knihy Vranova před 1860 (id neznám, Vranov 07 = 7578);
   sňatek Jana Janouška × Barbory Flamichové. Hořátev a Škrámník patří možná k jiné faře (ověřit).
+- **Zita (13) – PRŮLOM 20. 12. 2026 (křestní list Zdenka, deník 202):** Zita se narodila v **Kostelní Lhotě čp. 173**, byla evangelička
+  (ČCE, sbor **Hořátev** – proto „pocházela z Hořátve“); rodiče **Josef Kadeřábek** (obchodník, K. L. čp. 211) a **Anna Karbanová**
+  (Choťánky? čp. 28). Straky a „Jaroslav“ jsou mimo. Zdenek * 17. 5. 1940 K. L. čp. 211, 1949 podmíněně pokřtěn u sv. Tomáše Praha III.
+  Evangelické knihy N/Z/O po 1908 online nejsou → další krok: farní úřad ČCE Hořátev / matriční úřad (koncept `pracovni/zadost_o_vypis_snatek_janousek.md`,
+  neodesláno; Irena rozhodne). Online lze zkusit jen rodiče Zity před 1908 (Hořátev-ev 09/10, bez rejstříku – hledat až po zjištění roku sňatku).
 - **Zita (13) – 20. 12. 2026 nová stopa:** Josef se odstěhoval do Prahy (kdy – neví se). Všechny místní knihy 1944–1949 Zitu nemají → úmrtí
   nejspíš mimo Kostelní Lhotu (Praha nebo sanatorium). Čeká na odpovědi Ireny (adresa/čtvrť v Praze, rok stěhování, kde se narodil Zdenek;
   souhlas s čtením AHMP v prohlížeči). Viz archivni_dotazy.md. **Pokrok:** našel jsem celopražský rejstřík zemřelých 1940–1949

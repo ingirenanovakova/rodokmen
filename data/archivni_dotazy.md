@@ -34,3 +34,11 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 - Hořátev (okr. Nymburk) má **evangelickou obec** (knihy Hořátev-ev, SOA Praha) a katolickou faru **Kovanice**. Online jsou jen knihy do 1908 (N), 1907 (Z), 1868 (O); **narození Zity (asi 1914), sňatek (asi 1936–39) a úmrtí (1. 5. 1945) po těchto letech online nejsou.**
 - Nejlevnější cesta: **Obecní úřad Hořátev / matriční úřad**: zápis o narození Zity Kadeřábkové (asi 1914; starší 100 let → vydá i bez příbuzenství) nebo o úmrtí 1945 (starší 30 let). Zeptat se i na evidenci hrobu v Hořátvi.
 - Pro rodiče Zity (narozeni asi 1880–1892): Hořátev-ev 10 (matrikaId 8576, N 1886–1908, 360 sn., bez rejstříku) – hledat až se zná jméno otce/matky. Dotaz na rodinu: jak se jmenovali rodiče Zity?
+
+### Zita – po křestním listu Zdenka (20. 12. 2026)
+- **Zita se narodila v Kostelní Lhotě čp. 173** (asi 1914), byla **evangelička (ČCE, sbor Hořátev)**; rodiče **Josef Kadeřábek** (obchodník, K. L. čp. 211) a **Anna Karbanová**. Dřívější stopy (Straky, Jaroslav, civilní sňatky Poděbrad) tím padají.
+- **Narození Zity** (asi 1914): kniha narozených evangelického sboru Hořátev po 1908 online není. Žádat u **farního úřadu ČCE Hořátev** (křestní list) nebo u matričního úřadu (ČCE matriky po 1949 převzal stát; zápis starší 100 let dostane kdokoli).
+- **Úmrtí Zity 1. 5. 1945**: ČCE Hořátev vedl vlastní knihu zemřelých do 1949 → stejná cesta (farní úřad / matriční úřad / SOA Praha). Zápis starší 30 let vydají vnučce v přímé linii.
+- **Sňatek Josefa a Zity** (asi 1936–38): nejspíš také ČCE Hořátev (O po 1868 online není).
+- **Sňatek rodičů Zity** (Josef Kadeřábek × Anna Karbanová, asi 1900–1913): ČCE Hořátev nebo katolická fara Kovanice/Choťánky; zjistit z výpisu o Zitině sňatku nebo narození.
+- **Zdenek 1949 v Praze III (Malá Strana)**: farní zápis sv. Tomáš sv. 29 fol. 203 (podmíněný křest) – pražské matriky po 1925 online nejsou; Josef Janoušek (+ asi 1952) mohl zemřít v Praze: úmrtní zápis 1952 přes matriční úřad (Praha 1).
