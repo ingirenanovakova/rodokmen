@@ -220,5 +220,17 @@
   ],
   "status": "ok",
   "note": "řádek č. 4: ženich Václav Karban, nevěsta Dorota"
+ },
+ "velenice_krest_frantisek_karban_1805": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.36
+   ]
+  ],
+  "status": "ok",
+  "note": "řádek č. 31: 23. srpna, Úmyslovice čp. 20, František, otec Václav Karban"
  }
 }
