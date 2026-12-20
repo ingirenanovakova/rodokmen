@@ -208,5 +208,19 @@
   "lat": 50.2604,
   "lon": 15.1474,
   "osm": "Zábrdovice, Křinec, okres Nymburk, Středočeský kraj, 289 33, Česko"
+ },
+ "Sovenice": {
+  "re": "Sovenice",
+  "dotaz": "Sovenice, okres Nymburk, Česko",
+  "lat": 50.2839,
+  "lon": 15.1007,
+  "osm": "Sovenice, Křinec, okres Nymburk, Středočeský kraj, 289 36, Česko"
+ },
+ "Doubravany": {
+  "re": "Doubravan",
+  "dotaz": "Doubravany, okres Nymburk, Česko",
+  "lat": 50.3066,
+  "lon": 15.1222,
+  "osm": "Doubravany, Košík, okres Nymburk, Středočeský kraj, Česko"
  }
 }
