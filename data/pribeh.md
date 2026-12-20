@@ -39,4 +39,4 @@ Dne 22. května 1948 se na úřadě v Kolíně oženil s dvaadvacetiletou úřed
 
 ## Dnes
 
-Dagmar se provdala za Zdeňka Janouška. Jeho předci, Janouškové a Sedláčkové z Kostelní Lhoty, mají svůj příběh v zajímavostech. Jejich dcera Irena má s Michalem Novákem děti Terezu a Davida, pro které tento rodokmen vzniká.
+Dagmar se provdala za Zdenka Janouška. Jeho předci, Janouškové a Sedláčkové z Kostelní Lhoty, mají svůj příběh v zajímavostech. Jejich dcera Irena má s Michalem Novákem děti Terezu a Davida, pro které tento rodokmen vzniká.

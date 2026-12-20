@@ -54,7 +54,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   bez nich nejde web ani výřezy (`vyrez.py`). eBadatelnu čtu ve vestavěném prohlížeči: snímek se načte celý,
   výřezy si zobrazuji přes canvas (JS) a čtu ze snímku obrazovky; vyhledávání (menu) nefunguje (jQuery z http CDN blokováno).
 - **Janouškovi – předci Josefa (12), stav 19. 12. 2026 večer:** Josef * 1. 3. 1912 K. Lhota 140 (rejstřík; Irena
-  potvrdila, že je otec Zdeňka). Doloženo: 24 František Janoušek * 5. 10. 1872 Naháč 15 (fara Vranov, okr. Benešov),
+  potvrdila, že je otec Zdenka). Doloženo: 24 František Janoušek * 5. 10. 1872 Naháč 15 (fara Vranov, okr. Benešov),
   nemanželský, otec neuveden, † 6. 6. 1953 K. Lhota 140 (deník 51); × 10. 10. 1905 (deník 48) 25 Alžběta Sedláčková
   * 27. 8. 1885 K. L. 91 (deník 50); 50 František Sedláček × 10. 2. 1873 51 Kateřina Žďárová (deník 53); rodiče
   100 Václav Sedláček (K. L. 91) × 101 Marie Voknerová (?) z Hořátve 15; 102 Jan Žďára (K. L. 72) × 103 Anna Marečková

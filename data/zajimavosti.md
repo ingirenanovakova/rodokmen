@@ -57,9 +57,9 @@ Sedláčkové bydleli v čp. 72. Krejčí [Jan Sedláček](/osoba/jan-sedlacek-1
 Záhadou zůstává narození Františka Sedláčka, který se podle věku narodil asi 1843: ve Lhotě ani v Hořátvi jsem ho nenašel. Hypotéza zatím nepotvrzená: narodil se před svatbou rodičů a je zapsán pod jiným příjmením.
 
 ### Dnes
-Z Františka a Alžběty se narodil Josef (1912) a Alžběta Zita (1915). Josefův syn Zdeněk je dědeček Terezy a Davida.
+Z Františka a Alžběty se narodil Josef (1912) a Alžběta Zita (1915). Josefův syn Zdenek je dědeček Terezy a Davida.
 
-*Nejisté: příjmení s (?), řemeslo Jana Flamicha, narození Františka Sedláčka. Rodinná paměť říká, že Janouškovi byli evangelíci nebo bratrští; matriky dokládají církev československou.*
+*Nejisté: příjmení s (?), řemeslo Jana Flamicha, narození Františka Sedláčka. Církev: matriky dokládají u Františka a Alžběty přestup do církve československé roku 1921.*
 
 
 ## Příběh Křížků a Koldů z Lutoniny

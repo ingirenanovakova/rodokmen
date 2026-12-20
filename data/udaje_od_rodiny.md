@@ -8,11 +8,11 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Otec dětí: Michal Novák, * 1983 Jičín.
 - Rodiče Michala: **Josef Novák** (* 1958) a **Lenka Nováková**, nyní Čermáková, roz. **Maryšková** (* 1962);
   místo narození obou Irena přesně neví, „asi Jičín nebo okolí“.
-- Rodiče Ireny: **Zdeněk Janoušek**, * 17. 5. 1940 „asi v Kostelní Lhotě (u Poděbrad)“, pak žil v Praze;
+- Rodiče Ireny: **Zdenek Janoušek**, * 17. 5. 1940 „asi v Kostelní Lhotě (u Poděbrad)“, pak žil v Praze;
   **Dagmar Janoušková**, roz. **Fagošová**, * 9. 12. 1948 ve Fiľakově na Slovensku, pak žila ve Velkém Oseku.
-- Zdeněk Janoušek zemřel **23. 12. 2016** (místo úmrtí a hrobu zatím neuvedeno). Josef Novák, Lenka Čermáková
+- Zdenek Janoušek zemřel **23. 12. 2016** (místo úmrtí a hrobu zatím neuvedeno). Josef Novák, Lenka Čermáková
   a Dagmar Janoušková žijí.
-- Rodiče Zdeňka Janouška: **Josef Janoušek** a **Zita Janoušková, roz. Kadeřábková**.
+- Rodiče Zdenka Janouška: **Josef Janoušek** a **Zita Janoušková, roz. Kadeřábková**.
 - Rodiče Dagmar Janouškové: **Rudolf Fagoš** a **Miroslava Fagošová, roz. Karbanová** – „jsou asi z oblasti od Poděbrad,
   Kolína“ (Irena to napsala pod rodiče Dagmar; nejasné, zda i o Janouškových).
 - Rodiče Lenky (Maryškové): **Vratislav Maryška** a **Vlasta Maryšková, roz. „asi Najmanová, ale nevím“**.
@@ -25,11 +25,11 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Janouškovi „myslím, že byli z církve bratrské“ (Irena, 19. 12. 2026).
 - Rodiče Miroslavy Karbanové: **Anna a Jan Karbanovi** (Irena, 19. 12. 2026) – potvrzeno oddacím zápisem 1948.
 - Janouškovi „byli to evangelíci, pokud vím“ (Irena, 19. 12. 2026; dříve „asi z církve bratrské“). Pozn.: sestra (?) Alžběta Janoušková se 1937 vdávala v církvi československé (deník 32).
-- Zita Janoušková zemřela, „když Zdeňkovi bylo 5 nebo 6 let“ (Irena, 19. 12. 2026) → asi 5/1945 – 5/1947.
-- Zdeněk Janoušek měl sestru **Vlastu, * 1939** (Irena, 19. 12. 2026).
+- Zita Janoušková zemřela, „když Zdenkovi bylo 5 nebo 6 let“ (Irena, 19. 12. 2026) → asi 5/1945 – 5/1947.
+- Zdenek Janoušek měl sestru **Vlastu, * 1939** (Irena, 19. 12. 2026).
 - Zita „pracovala myslím v azbestové továrně“, asi někde v okolí (Irena, 19. 12. 2026).
 - Zita pracovala v továrně ve **Zvěřínku** (Irena, 19. 12. 2026; „azbestová továrna“).
-- Josef Janoušek * 1. 3. 1912 (z rejstříku) je „určitě tatínek Zdeňka“ (Irena, 19. 12. 2026).
+- Josef Janoušek * 1. 3. 1912 (z rejstříku) je „určitě tatínek Zdenka“ (Irena, 19. 12. 2026).
 - František Janoušek (* 1872 Naháč) jako nemanželský syn smí být na webu (Irena, 19. 12. 2026). Rodinná pověst: „prý se nesly drby, že je levobočkem Franze Josefa I., prý v dobu početí projížděl místem“ (Irena) – jen vyprávění, neověřeno.
 - Anna Karbanová, matka Miroslavy, byla rozená **Viktorinová** (Irena, 19. 12. 2026; v oddacím zápisu 1948 čteno nejistě „Viklarinová“).
 - Anna Viktorinová (matka Miroslavy) se narodila **1905 ve Veletově** (Irena, 19. 12. 2026).
@@ -39,7 +39,7 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Irena (19. 12. 2026): Zita (a její rodina Kadeřábkových?) byli „evangelíci nebo bratrská církev“ – tedy ne katolíci; hledat v ev. knihách (Všejany ev.?) a v knihách Církve bratrské.
 - Irena (19. 12. 2026): „Straky nejspíš bylo narození, ne úmrtí“ – Zita se tedy nejspíš narodila ve Strakách (farnost Všejany, okr. Mladá Boleslav), asi 1914. Dřívější údaj „Kostelní Lhota“ (rejstřík narozených 1908–1914 ji tam nemá) se tím nahrazuje jako nepravděpodobný.
 - Irena (19. 12. 2026): ve Strakách (farnost Všejany) byla „možná i svatba“ Josefa a Zity (asi 1936–1939). Sňatek hledat v oddacích knihách Všejany (ev./bratrská/čs./civilní) i v okolních.
-- Irena (19. 12. 2026): Vlasta Janoušková se narodila **v únoru 1939 v Kostelní Lhotě** (sestra Zdeňka).
+- Irena (19. 12. 2026): Vlasta Janoušková se narodila **v únoru 1939 v Kostelní Lhotě** (sestra Zdenka).
 - Irena (19. 12. 2026), MyHeritage – Sčítání lidu v Česku 1921 (cizí zdroj, jen stopa): **Josef Kadeřábek**, nar. 27. 1. 1889 **Straky, Nymburk** (tedy Straky u Nymburka, ne u Mladé Boleslavi), bydliště 15. 2. 1921 Frýdlant (Čechy), ženatý, manželka **Anna Kadeřábek**, dcera **Ružena Kadeřábek** (věk ve výřezu není). Irena se ptá, zda by „Ružena“ mohla být Zita (jméno Růžena Zita?). Nedoloženo.
 - Irena (19. 12. 2026): Ružena Kadeřábek ve sčítání 1921 (dcera Josefa * 1889 Straky) má rok narození **1920** → není Zita (* asi 1914). Stopa vyloučena. Straky u Nymburka zůstávají možným místem Zity, ale Josef * 1889 s Annou k ní nepatří (rodiče Zity musí být starší nebo jiní).
 - Irena (19. 12. 2026): Marie Nováková roz. (asi) Komárková, manželka Miloslava Nováka, byla **z Dolan u Jičína**.
@@ -47,3 +47,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Irena (19. 12. 2026) upřesnění: svatba Miloslava Nováka a Marie byla **1951 nebo později** (ne dřív); Josef * 1958, jeho (starší) sourozenec Miloslav – vztah Miloslava k Josefovi (otec, nebo bratr) potvrdit.
 - Irena (19. 12. 2026): rozpor vyřešen – **otec Josefa Nováka i jeho starší bratr se jmenují Miloslav** (jeden je otec, druhý bratr). Svatba rodičů (Miloslav × Marie) 1951 nebo později.
 - Irena (20. 12. 2026): **Veselá** leží u **Fryštáku, Hvozdné, Slušovic a Štípy** (okolí Zlína). Čtení „Hroz…“ v zápisu sňatku 1869 (křestní list ženicha od farního úřadu) je tedy nejspíš **„Hvoz…“ = Hvozdná**.
+- Irena (20. 12. 2026): Vlasta Janoušková (* únor 1939) zemřela **14. 7. 2000**. Hrob Zity a Josefa Janouškových má být v Kostelní Lhotě (neověřeno; místo hrobu nevíme).
+- Irena (20. 12. 2026): možná Zita zemřela v **sanatoriu**, měla **azbestózu** (nemoc z povolání, pracovala v továrně ve Zvěřínku). Domněnka rodiny, neověřeno; místo sanatoria neznámé.
