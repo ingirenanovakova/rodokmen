@@ -1,6 +1,6 @@
 ---
 title: Příběh Fagošů
-lead: Od chalupníka z valašské Jarcové přes tesaře z Lutoniny až k babičce Dagmar – sedm generací, které za dvě stě let došly z Valašska do Polabí.
+lead: Od chalupníka z valašské Jarcové přes tesaře z Lutoniny až k babičce Dagmar – sedm generací, které za dvě stě let došly z Valašska do Polabí; jejich sousední rody mají příběhy v zajímavostech.
 ---
 
 ## Tři rodiny v jedné vsi (kolem 1755–1760)
@@ -27,14 +27,16 @@ Martin hospodařil jako domkař v Jarcové čp. 9. Tam se mu 25. února 1866 nar
 
 [Josef Fagoš](/osoba/josef-fagos-1866/) se vyučil tesařem a roku 1895 byl „polír tesařský“ – předák tesařů. Práce ho nejspíš zavedla na Vizovicko (ohlášky se četly i ve Vizovicích), kde poznal [Terezii Křížkovou](/osoba/terezie-krizkova-1871/) z Lutoniny čp. 54. Vzali se 22. října 1895 v Jasenné; ohlašovali je ve třech farnostech – v Jasenné, ve Vizovicích a ve Valašském Meziříčí. Terezii bylo necelých 24 let, podle tehdejšího práva byla ještě nezletilá. Její otec [Jan Křížek](/osoba/jan-krizek/), čtvrtník z Lutoniny, proto do matriky vlastnoručně připsal, že dceři k sňatku „odevzdává své otcovské svolení“.
 
+Terezie pocházela ze dvou rodů, které stojí za vlastní příběh: Křížkové přišli z Veselé u Zlína a její matka [Terezie Koldová](/osoba/terezie-koldova-1846/) byla dcerou lutoninského sedláka. Matka ale už nežila – zemřela před rokem 1895. Víc v [Příběhu Křížků a Koldů](/zajimavosti/).
+
 Josef zůstal v Lutonině, kde je roku 1910 zapsán jako tesař. Fagošové se tak po zhruba 150 letech v Jarcové přestěhovali z Valašska na Zlínsko.
 
 ## Rudolf – z Lutoniny do Velkého Oseku (1910 – asi 1982)
 
 [Rudolf Fagoš](/osoba/rudolf-fagos-1910/) se narodil 28. ledna 1910 v Lutonině a pokřtili ho ještě týž den. Ve 21 letech se oženil ve Vizovicích – a pak jeho cesta vedla do Čech. V roce 1948 bydlel ve Velkém Oseku u Kolína a pracoval v továrně, nejspíš jako předák: „předákem“ byl tedy jako jeho otec, jen místo na tesařském lešení v továrně.
 
-Dne 22. května 1948 se na úřadě v Kolíně oženil s dvaadvacetiletou úřednicí [Miroslavou Karbanovou](/osoba/miroslava-karbanova-1926/) z Velkého Oseku, dcerou krejčího [Jana Karbana](/osoba/jan-karban-1900/). V prosinci téhož roku se jim narodila dcera Dagmar – ve Fiľakově na jižním Slovensku. Proč zrovna tam, zatím nevíme; je to jedna z otázek pro rodinu. Rudolf zemřel podle vzpomínek rodiny kolem roku 1982, Miroslava roku 2009.
+Dne 22. května 1948 se na úřadě v Kolíně oženil s dvaadvacetiletou úřednicí [Miroslavou Karbanovou](/osoba/miroslava-karbanova-1926/) z Velkého Oseku, dcerou krejčího [Jana Karbana](/osoba/jan-karban-1900/). Karbanové byli v Oseku doma nejméně od konce 18. století – chalupníci, gruntovníci, později zámečník a krejčí; jejich příběh je v [Příběhu Karbanů](/zajimavosti/). V prosinci téhož roku se jim narodila dcera Dagmar – ve Fiľakově na jižním Slovensku. Proč zrovna tam, zatím nevíme; je to jedna z otázek pro rodinu. Rudolf zemřel podle vzpomínek rodiny kolem roku 1982, Miroslava roku 2009. Miroslava se narodila 19. března 1926 ve Velkém Oseku.
 
 ## Dnes
 
-Dagmar se provdala za Zdeňka Janouška. Jejich dcera Irena má s Michalem Novákem děti Terezu a Davida, pro které tento rodokmen vzniká.
+Dagmar se provdala za Zdeňka Janouška. Jeho předci, Janouškové a Sedláčkové z Kostelní Lhoty, mají svůj příběh v zajímavostech. Jejich dcera Irena má s Michalem Novákem děti Terezu a Davida, pro které tento rodokmen vzniká.

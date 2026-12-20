@@ -4,3 +4,78 @@
 
 ## Císařův levoboček?
 František Janoušek se narodil 5. října 1872 v Naháči u Benešova jako nemanželský syn Marie Janouškové; jméno otce matrika neuvádí. V rodině se dodnes vypráví, že se o něm šuškalo jako o levobočkovi císaře Františka Josefa I., který prý v době jeho početí projížděl místem. Je to rodinná pověst, kterou matriky nepotvrdí ani nevyvrátí. Jisté je, že František odešel jako čeledín do Kostelní Lhoty, kde se roku 1905 oženil s dcerou místního zedníka Alžbětou Sedláčkovou.
+
+
+## Příběh Karbanů z Velkého Oseku
+
+*Od chalupníků z Velkého Oseku přes zámečníka a krejčího až k Miroslavě, která se vdala za Rudolfa Fagoše.*
+
+### Chalupníci z Oseka (asi 1790–1827)
+[Jan Karban](/osoba/jan-karban/) byl chalupník ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (příjmení čtu nejistě jako Vrkotová). Jejich syn [Josef](/osoba/josef-karban/) se oženil s Alžbětou Šimonovou (?) z Hradiště u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
+
+### Matěj, gruntovník z čísla 15 (1827 – ?)
+Josefův syn [Matěj Karban](/osoba/matej-karban-1827/) se narodil 4. dubna 1827 ve Velkém Oseku a byl pokřtěn týž den. Kmotry byli Jan Mrázek (?) a Anna, žena Jana Karbana. Později hospodařil jako gruntovník, tedy sedlák s celým hospodářstvím, v domě čp. 15. Ženou mu byla Marie Anna z Dolan u Kolína; podle zápisu byl její otec gruntovník v Dolanech čp. 45 (příjmení čtu nejistě jako Kaučinka).
+
+### Zámečník v domě tchána (1864–1947)
+Jejich syn [Jan Karban](/osoba/jan-karban-1864/) se narodil 28. srpna 1864 v Oseku čp. 15. Místo hospodaření se stal zámečníkem a žil v Bobnicích čp. 52, v domě rodiny [Kateřiny Grospičové](/osoba/katerina-grospicova-1868/) (* 1868). Její otec [František Grospič](/osoba/frantisek-grospic-1831/), obuvník a domkář, se narodil 20. srpna 1831 v Kovansku a v tom domě 26. září 1916 zemřel, v 85 letech („sešlost věkem“). V čp. 52 se 9. června 1900 narodil i Janův syn.
+
+Roku 1921 Jan přestoupil z katolické církve k nové církvi československé. Kateřina zemřela 15. ledna 1940 ve Velkém Oseku čp. 272, Jan 27. května 1947 v kolínské nemocnici; pohřben byl ve Velkém Oseku. Podle zápisu byl penzistou státních drah.
+
+### Krejčí a dívka z Veletova (1925)
+[Jan Karban](/osoba/jan-karban-1900/) se stal mistrem krejčovským v Oseku čp. 272. Dne 21. listopadu 1925 se ve Veletově oženil s [Annou Viktorinovou](/osoba/anna-viktorinova-1905/), které bylo dvacet; její otec [Václav Viktorin](/osoba/vaclav-viktorin-1870/) jí jako nezletilé dal písemné svolení.
+
+Viktorinové byli rod z Veletova. V domě čp. 42 žil chalupník Josef Viktorin, pak jeho syn [Jan](/osoba/jan-viktorin-1838/) a v témže domě se roku 1870 narodil Václav. Ten byl dvakrát ženatý: první žena Marie z Konárovic zemřela 18. srpna 1894, a 21. ledna 1896 si vzal [Annu Zmátlovou](/osoba/anna-zmatlova-1868/) z Veletova čp. 40. Jejich dcera Anna se narodila 27. ledna 1905.
+
+### Miroslava (1926–2009)
+[Miroslava](/osoba/miroslava-karbanova-1926/) se narodila 19. března 1926 ve Velkém Oseku, asi čtyři měsíce po svatbě rodičů. Pracovala jako úřednice. Dne 22. května 1948 se v Kolíně provdala za [Rudolfa Fagoše](/osoba/rudolf-fagos-1910/) – a tak se Karbanové potkali s příběhem [Fagošů z Valašska](/pribeh/).
+
+### Dnes
+Z Miroslavy a Rudolfa je Dagmar a z Dagmar Irena, maminka Terezy a Davida.
+
+*Z matrik jsou všechna data; od rodiny jen jména rodičů Miroslavy a rodné příjmení Anny. Příjmení s (?) čteme nejistě.*
+
+
+## Příběh Janoušků a Sedláčků z Kostelní Lhoty
+
+*Od domkářů z Naháče a krejčího z Lhoty k čeledínovi, o kterém se vyprávělo, že je císařův syn.*
+
+### Domkáři z Naháče (asi 1815–1844)
+Kolem roku 1815 se narodil [Jan Janoušek](/osoba/jan-janousek-1815/), syn domkáře Josefa Janouška z Naháče u Benešova (panství Komorní Hrádek). Dne 14. listopadu 1843 se v Choceradech oženil s [Barborou Flamichovou](/osoba/barbora-flamichova-1815/), dcerou mistra Jana Flamicha z Chocerad čp. 39 (řemeslo v zápisu nečtu). Dcera [Marie](/osoba/marie-janouskova-1844/) se narodila 27. března 1844 v Naháči čp. 12, asi čtyři a půl měsíce po svatbě.
+
+### Marie a její syn (1872)
+Dne 5. října 1872, v osmadvaceti letech, Marie porodila syna [Františka](/osoba/frantisek-janousek-1872/). Zápis ve Vranově ho vede jako nemanželského, otec není uveden. V rodině se vypráví, že se o něm povídalo, že je levobočkem císaře Františka Josefa I., který prý tehdy místem projížděl. Matriky to nepotvrzují ani nevyvracejí.
+
+### Čeledín a nezletilá nevěsta (1905)
+František odešel jako čeledín do Kostelní Lhoty. Dne 10. října 1905 se tam oženil s [Alžbětou Sedláčkovou](/osoba/alzbeta-sedlackova-1885/), které bylo dvacet, tedy byla nezletilá; její otec jí dal svolení a podepsal se. Roku 1921 oba vystoupili z katolické církve a přestoupili k církvi československé. František zemřel 6. června 1953 v Kostelní Lhotě čp. 140, kde bydleli.
+
+### Zedník a vojákova nevěsta (1873)
+Alžbětin otec [František Sedláček](/osoba/frantisek-sedlacek/) byl voják c. k. pěšího pluku č. 36, později zedník a domkář. Dne 10. února 1873 si vzal [Kateřinu Žďárovou](/osoba/katerina-zdarova-1852/), narozenou 4. května 1852 v Tatcích čp. 2. Její otec [Jan Žďára](/osoba/jan-zdara-1813/) se roku 1851 jako vdovec oženil podruhé, s [Annou Marečkovou](/osoba/anna-mareckova-1824/), dcerou kovářského mistra ze Škrámníku. Kateřina se narodila rok a dva měsíce po jejich svatbě.
+
+### Krejčí z čísla 72 (1767–1847)
+Sedláčkové bydleli v čp. 72. Krejčí [Jan Sedláček](/osoba/jan-sedlacek-1767/) se 17. července 1808 v domě čp. 72 oženil s dvacetiletou [Annou Petrmichlovou](/osoba/anna-petrmichlova-1788/), dcerou chalupníka z čp. 33; Janovi bylo 41. Jejich syn [Václav](/osoba/vaclav-sedlacek-1818/) se narodil 26. září 1818 v čp. 72. Roku 1844 byl čeledínem v Hořátvi a 30. ledna se tam oženil s Marií Vobnerovou (?). V srpnu 1847 se jim narodila dvojčata Václav a Marie.
+
+Záhadou zůstává narození Františka Sedláčka, který se podle věku narodil asi 1843: ve Lhotě ani v Hořátvi jsem ho nenašel. Hypotéza zatím nepotvrzená: narodil se před svatbou rodičů a je zapsán pod jiným příjmením.
+
+### Dnes
+Z Františka a Alžběty se narodil Josef (1912) a Alžběta Zita (1915). Josefův syn Zdeněk je dědeček Terezy a Davida.
+
+*Nejisté: příjmení s (?), řemeslo Jana Flamicha, narození Františka Sedláčka. Rodinná paměť říká, že Janouškovi byli evangelíci nebo bratrští; matriky dokládají církev československou.*
+
+
+## Příběh Křížků a Koldů z Lutoniny
+
+*Od domkářů z Veselé přes sedláky z Lutoniny k Terezii, která se vdala za tesaře z Jarcové.*
+
+### Pekař a Slabá (1810)
+V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu jako František Pekař) s dvaadvacetiletou [Terezií Slabou](/osoba/terezie-slaba-1787/), dcerou domkáře Josefa Slabého. Jejich dcerou je pravděpodobně [Rosina](/osoba/rosina-pekarova-1819/). Pozor: křestní zápis Rosiny z listopadu 1819 uvádí rodiče Josefa a Alžbětu. Tento rozpor jsem nevyřešil, takže původ Rosiny je zatím jen pravděpodobný.
+
+### Antonín a Rosina (1841)
+[Antonín Křížek](/osoba/antonin-krizek-1816/), narozený asi 10. prosince 1816 ve Veselé, se tam 26. ledna 1841 oženil s Rosinou. Rosina zemřela před rokem 1869. Syn [Jan](/osoba/jan-krizek/) byl při svatbě roku 1869 ještě nezletilý a otec mu dal písemné svolení.
+
+### Plnoletá za deset dní (1869)
+[Terezie Koldová](/osoba/terezie-koldova-1846/) se narodila 5. května 1846 v Lutonině čp. 34. Její otec [Pavel Kolda](/osoba/pavel-kolda-1877/) byl lutoninský sedlák, matka Anna pocházela z Jasenné. Dne 16. října 1869 ji okresní soud ve Vizovicích prohlásil za plnoletou a o deset dní později, 26. října, se provdala za Jana Křížka. Měli dcery Terezii (1871), Anežku (1877) a Františku (1879).
+
+### Terezie a tesař (1895)
+[Terezie Křížková](/osoba/terezie-krizkova-1871/) se narodila 6. prosince 1871. Při svatbě s [Josefem Fagošem](/osoba/josef-fagos-1866/) 22. října 1895 už matka nežila a otec jí dal svolení. Žili v Lutonině; jejich syn Rudolf se narodil roku 1910 (viz [Příběh Fagošů](/pribeh/)).
+
+*Nejisté: příjmení s (?), původ Rosiny Pekařové, rok narození Jana Křížka; Veselou zatím neumíme potvrdit jako Veselou u Zlína.*
