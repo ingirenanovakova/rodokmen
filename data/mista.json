@@ -42,8 +42,8 @@
   "osm": "Kolín, okres Kolín, Středočeský kraj, Česko"
  },
  "Velký Osek": {
-  "re": "Velk\\w*\\ Osek",
-  "dotaz": "Velký Osek, Česko",
+  "re": "Velký Osek|Velkém Oseku",
+  "dotaz": "Velký Osek, okres Kolín, Česko",
   "lat": 50.0993,
   "lon": 15.1861,
   "osm": "Velký Osek, okres Kolín, Středočeský kraj, 281 51, Česko"
