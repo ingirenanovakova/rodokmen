@@ -243,5 +243,12 @@
   "lat": 50.3035,
   "lon": 15.17,
   "osm": "Rožďalovice, okres Nymburk, Středočeský kraj, 289 34, Česko"
+ },
+ "Kanín": {
+  "re": "Kanín|Kanin",
+  "dotaz": "Kanín, okres Nymburk, Česko",
+  "lat": 50.1239,
+  "lon": 15.2014,
+  "osm": "Kanín, Opolany, okres Nymburk, Středočeský kraj, 289 07, Česko"
  }
 }
