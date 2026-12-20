@@ -7,5 +7,21 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
   Rodný zápis uvádí rodiče s daty narození a datum a místo jejich sňatku. Vydá se příbuzným v přímé linii
   (Irena jako dcera Zdenka; Vlasta † 14. 7. 2000, tedy ji už se zeptat nejde – výpis o Vlastě by mohl dostat jen její potomek). Který úřad: podle místa narození (zjistit u obce).
 - **Hrob Zity a Josefa** (podle Ireny v Kostelní Lhotě): online evidence jsem nenašel (hledáno webem, BillionGraves). Ptát se na Obecním úřadě Kostelní Lhota (ou@kostelni-lhota.cz) na evidenci hrobových míst, nebo se jít podívat na náhrobek (data, rodné příjmení, obec) – obecní hřbitov od 1925, starší farní.
+- **Praha (stopa od Ireny 20. 12. 2026: Josef se odstěhoval do Prahy, nevíme kdy):** úmrtí Zity 1945–1947 hledat v pražských matrikách zemřelých (AHMP, digi.ahmp.cz – jen v prohlížeči, archiv automatizované čtení omezuje, rozhodnout musí Irena). Bez farnosti/obvodu je to drahé; zúžit: kde bydleli (ulice, čtvrť), případně které sanatorium (azbestóza). Nejprve zeptat se rodiny na adresu v Praze a rok stěhování.
 - Úmrtní zápis Zity: matrika místa úmrtí (nejspíš nemocnice – Nymburk?) – v archivu, pokud najdeme místo.
 - Narození Vlasty Janouškové (únor 1939, Kostelní Lhota): v archivu online až po 100 letech (2039). Výpis z rodné matriky může dostat rodina na matričním úřadě (Kostelní Lhota → Obecní úřad / Městský úřad Sadská); v zápisu bývá sňatek rodičů (datum, místo) a Zitiny údaje.
+
+## Novákové z Dolan u Jičíněvsi a Komárkovi ze Žitětína (od 20. 12. 2026)
+- **Křest Miloslava Nováka** (* 3. 1. 1920 Dolany čp. 31): řk. matrika Jičíněves po 1899 online (ARON) není. Narození starší 100 let (od 2020) je v archivu – **SOkA Jičín** (součást SOA Zámrsk), případně matriční úřad Jičíněves. Zápis uvede rodiče Václava Nováka a Růženu Rabasovou včetně jejich věku a místa narození a pravděpodobně i sňatek.
+- **Sňatek Václav Novák × Růžena Rabasová** (před 1920, řk. Jičíněves nebo okolí): knihy po 1902 online nejsou; hledat přes křest Miloslava nebo sourozenců.
+- **Narození Marie Komárkové * 14. 10. 1929 Žitětín** (fara Slatiny): mladší 100 let, jen matriční úřad (Irena jako vnučka v přímé linii; úřad Slatiny/Jičín podle obce).
+- **Sňatek Miloslav Novák × Marie Komárková** (po 1951, před 1958): mladší 75 let nebo hraniční – matriční úřad podle místa sňatku; vydá se rodině.
+- Úmrtí Václava a Růženy (Dolany): civilní matrika zemřelých soudního okresu Jičín 1921–1945 (sign. 9733) a index 1896–1949 (9734) jsou v ARONu, ale bez roku úmrtí je to hledání naslepo. Zeptat se rodiny, kdy zemřeli.
+
+## Vlasta Neumannová (* 17. 3. 1937 Jičín), matka Lenky
+- Její rodiče zatím neznáme. **Nejlevnější cesta:** oddací list **Vratislav Maryška × Vlasta Neumannová** (asi 1958–1961, Jičín) – má ho rodina (Lenka). Je v něm Vlastina matka a otec s rodnými příjmeními, případně data narození a místa. Rodný list Lenky (1962) obvykle uvádí jen rodiče Lenky; oddací list rodičů je lepší.
+- Alternativně rodný list Vlasty (1937) – jen rodina (do 2037) na matričním úřadě Jičín, vydá ho Vlastě potomek (Lenka).
+- Parte po Vlastě, osobní doklady (domovský list, očkovací průkaz) – bývá v nich i rodné příjmení matky.
+- **Maryškové (Vratislav):** podle Ireny se jméno Vratislav v rodě předávalo po generace. Při hledání předků Vratislava Maryšky (* 20. 2. 1922 Jičín–Úlibice) hledat Vratislava Maryšku mezi otci/dědy; nejdřív rodný list Vratislava 1922 (narození starší 100 let – SOkA Jičín / matriční úřad) – uvede rodiče. Úlibice patří k farnosti Jičín (Nové Město?) – ověřit.
+- Miloslav Novák † 15. 8. 1977: úmrtí starší 30 let → zápis v matrice úmrtí (okres Jičín) je dostupný v archivu; v ARONu zatím roky po 1949 nejsou. Zápis by uvedl rodiče, místo narození a rodinný stav; vyžádat si u SOkA Jičín nebo matričního úřadu (Jičín).
+- Komárek Jan × Anna Rambousková, 18. 6. 1873 (Slatiny, žitětínská řada s. 154, matrika IX): přečíst zápis (jména rodičů, rodiště, čp. v Žitětíně?) a ověřit, zda je to rodina Josefa Komárka (otec Marie, * 1929 Žitětín). Josef sám v rejstříku ženichů 1870–1932 není.

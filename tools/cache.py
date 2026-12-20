@@ -187,11 +187,45 @@ def _magick():
             or (os.name != "nt" and shutil.which("convert")))
 
 
+def pil():
+    """Modul PIL.Image (Pillow), nebo None. Python s -I uživatelské balíčky (pip install --user) nevidí, proto je přidáme ručně."""
+    try:
+        import PIL.Image as I
+        return I
+    except ImportError:
+        pass
+    try:
+        import site
+        sys.path.append(site.getusersitepackages())
+        import PIL.Image as I
+        return I
+    except Exception:
+        return None
+
+
+def _odvod_pil(I, src, out, crop, zmenseni):
+    """Totéž co odvod(), ale přes Pillow (záloha, když chybí ImageMagick)."""
+    try:
+        im = I.open(src)
+        W, H = im.size
+        if crop:
+            x0, y0, x1, y1 = crop
+            im = im.crop((round(x0 * W), round(y0 * H), round(x1 * W), round(y1 * H)))
+        if zmenseni > 1:
+            im = im.resize((max(1, round(im.width / zmenseni)), max(1, round(im.height / zmenseni))), I.LANCZOS)
+        os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+        im.convert("RGB").save(out, "JPEG", quality=90)
+        return True
+    except Exception:
+        return False
+
+
 def odvod(src, out, crop=None, zmenseni=1):
     """Výřez (zlomky 0–1) a zmenšení (1, 2, 4 …) z uloženého snímku bez sítě. True = povedlo se."""
     M = _magick()
     if not M:
-        return False
+        I = pil()
+        return _odvod_pil(I, src, out, crop, zmenseni) if I else False
     args = [M, src + "[0]"]
     if crop:
         r = subprocess.run([M, src + "[0]", "-format", "%w %h", "info:"], capture_output=True, text=True)

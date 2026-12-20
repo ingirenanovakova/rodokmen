@@ -138,7 +138,10 @@ def sken(vol, n):
 
 def fetch_sken(url, level_offset=1, out="page.jpg", crop=None):
     """Stáhne celý sken a z disku udělá výřez a zmenšení. Vrátí (out, (W, H)), nebo None (pak dlaždice)."""
-    M = magick()
+    M = cache._magick()
+    PILI = None if M else cache.pil()
+    if not M and not PILI:
+        magick()   # ani ImageMagick, ani Pillow: srozumitelná hláška a konec (před stahováním)
     data = get(url, binary=True)
     if cache.pripona(data) != ".jpg" or not cache.cely(data):
         return None
@@ -147,8 +150,12 @@ def fetch_sken(url, level_offset=1, out="page.jpg", crop=None):
     try:
         with open(tmp, "wb") as f:
             f.write(data)
-        r = subprocess.run([M, tmp + "[0]", "-format", "%w %h", "info:"], capture_output=True, text=True)
-        W, H = map(int, r.stdout.split())
+        if M:
+            r = subprocess.run([M, tmp + "[0]", "-format", "%w %h", "info:"], capture_output=True, text=True)
+            W, H = map(int, r.stdout.split())
+        else:
+            with PILI.open(tmp) as im:
+                W, H = im.size
         if level_offset == 0 and not crop:
             os.replace(tmp, out)   # plné rozlišení: původní sken beze změny (bez dalšího ukládání JPEG)
         elif not cache.odvod(tmp, out, crop, 2 ** level_offset):

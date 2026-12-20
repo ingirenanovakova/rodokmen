@@ -38,6 +38,10 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
+- **20. 12. 2026 – Novákové/Maryškové z Jičínska:** z rodného listu (1958) a oddacího listu (1982) doplněny osoby 8–11 a nové 16–19
+  (Miloslav Novák * 1920 Dolany, Marie Komárková * 1929 Žitětín, Vratislav Maryška * 1922, Vlasta Neumannová * 1937). Další krok:
+  matriky Dolan/Jičíněvsi (SOA Zámrsk, ARON): křest Miloslava 1920 (jen do 1925 online? ověřit lhůtu 100 let → až 2020 ano) a
+  sňatek Miloslav × Marie po 1951; předci Václav Novák × Růžena Rabasová, Josef Komárek × Marie Čapková. Rodiče Vratislava a Vlasty zatím neznámí.
 - **20. 12. 2026 – Dagmar (č. 7), hloubka předků (vlákno „Dagmar“):** Karbanové: křest Matěje Karbana (120) nalezen – * 4. 4. 1827 Velký Osek
   (Veltruby 06 = 13488, sn. 54, deník D1–D2); rodiče 240 Josef Karban (syn Jana Karbana, chalupníka z Oseka čp. ?) × 241 Alžběta Šimonová
   (dcera Václava Šimona (?) z Hradiště čp. 10); nové osoby 480–483 (Jan Karban, Alžběta Vrkotová (?) z Ovčár, Václav Šimon (?), Dorota z Dobřejovic (?)).
@@ -64,6 +68,12 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   a Kateřiny Žďárové asi 1852 → rejstřík N 1835–1853 = Kostelní Lhota 09 (7012), pak kniha N (id zjistit, 7013 začíná
   asi 1848?); křest Marie Janouškové (asi 1840–1855) → knihy Vranova před 1860 (id neznám, Vranov 07 = 7578);
   sňatek Jana Janouška × Barbory Flamichové. Hořátev a Škrámník patří možná k jiné faře (ověřit).
+- **Zita (13) – 20. 12. 2026 nová stopa:** Josef se odstěhoval do Prahy (kdy – neví se). Všechny místní knihy 1944–1949 Zitu nemají → úmrtí
+  nejspíš mimo Kostelní Lhotu (Praha nebo sanatorium). Čeká na odpovědi Ireny (adresa/čtvrť v Praze, rok stěhování, kde se narodil Zdenek;
+  souhlas s čtením AHMP v prohlížeči). Viz archivni_dotazy.md. **Pokrok:** našel jsem celopražský rejstřík zemřelých 1940–1949
+  (AHMP, svazek UP-IZ 17b Ja–Jem, snímky ~72–79, deník 170) – farnost není potřeba; chybí jen čitelné čtení levých (ženských)
+  stran u „Janoušková“ (viz poznámka v deníku). Další krok: číst ve větším rozlišení nebo to udělá Irena v Chromu. Malá Strana/Holešovice
+  zatím nezkoušeny (rejstřík je dělá zbytečnými, pokud je úmrtí v Praze). Starší shrnutí níže:
 - **Zita (13) – odloženo:** nenalezena úmrtí 1944–1949 (řk., čs., ev. Pečky po stránkách, Sadská, Zvěřínek), sňatek
   s Josefem (řk. K. L. a Sadská, čs. 1934–1940, civ. Poděbrady 7–8/1935; Poděbrady-oú 07 online není), narození
   v K. L. 1910–1914 (rejstřík). Irena: evangelíci, továrna ve Zvěřínku, Vlasta * 1939. Potřeba rodinné doklady
