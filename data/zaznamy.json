@@ -468,5 +468,35 @@
   "nazev": "Křest Václava Rabase",
   "shrnuti": "Šmidary čp. 82, Václav, narozen 9., pokřtěn 11. 7. 1868 (od velebn. p. Fr. Fialy, děkana), katolík, manželský. Otec Jan Rabas, čeledín ve dvoře Šmidarském, vlastní syn Jana Rabase, výměníka z Lis…ovic (?) čp. 15, a Františky roz. Lorencové ze Sobčic, okres i kraj Jičín. Matka Kateřina, manželská dcera Jana Kabelky, bednáře ze Žeretic čp. 41, a Kateřiny roz. Roubíkové (?) ze Žeretic čp. 41. Kmotři Františka Jelínková (?), manželka Václava Jelínka (?), sedláka čp. 38, a Anna Zvonínná (?), manželka Jana Svěceného (?), baráčníka čp. 31, obě ze Lhoty Šmidarské. Porodní bába Terezie Deylová ze Šmidar čp. 38. Okrajové poznámky: „Dle sdělení okr. správy pol. v Jičíně z 13/10 1921 č. 43485 odpadl k sektě československé“; nečitelná poznámka „… cand. 1892 27/12“. Rodiče odpovídají sňatku Václava Rabase s Františkou Kykalovou 1893 (Jan Rabas a Kateřina Kabelková ze Žeretic čp. 41); věk 25 let v zápisu o sňatku (24 let 6 měs. podle křtu). Nalezeno přes rejstřík narozených Šmidary 148-18 (sn. 63, rok 1868, str. 97). Výřez a rámeček zatím nejsou (chybí ImageMagick).",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/7013b8c6-d6ec-4bf7-9a0e-83c9063f75be/dao/7013b8c6-d6ec-4bf7-9a0e-83c9063f75be/file/dc434999-a3bd-4fd0-a496-7dd5b9c3f896"
+ },
+ {
+  "klic": "slatiny_krest_jan_komarek_1845",
+  "svazek": "248111f8",
+  "snimek": 134,
+  "druh": "N",
+  "datum": "12. 9. 1845",
+  "nazev": "Narození a křest Jana Komárka",
+  "shrnuti": "Žitětín (fara Slatiny), 12. 9. 1845: narozen, 14. 9. pokřtěn Jan, manželský syn Josefa Komárka, baráčníka ze Žitětína čp. 23 (čteno nejistě; v zápisu o sňatku 1873 čp. 12), syna † Jana Komárka, baráčníka ze Žitětína čp. 23, a Anny roz. (Lindnerové?) z Liběšic čp. 11; matka Barbora, dcera Jana Krejčího ze Slatin čp. 50 a Anny roz. (Havelkové?) ze Slatin čp. 50. Kmotři (nejisté čtení) Jan Havelka s manželkou Annou ze Žitětína čp. 17 a Jana (?) ze Žitětína čp. 5. Křtil kaplán (jméno nečteno). Rodiče se vzali 5. 2. 1837 ve Slatinách. Jan se oženil 18. 6. 1873 s Annou Rambouskovou. Nalezeno přes index 112A-3378 (Bapt. Žitětín, K, kniha III, s. 265).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/3100e9f7-1d6c-48f3-8377-82f844f10d83"
+ },
+ {
+  "klic": "slatiny_snatek_josef_komarek_1837",
+  "svazek": "09f64098",
+  "snimek": 26,
+  "druh": "O",
+  "datum": "5. 2. 1837",
+  "nazev": "Sňatek Josefa Komárka a Barbory Krejčí",
+  "shrnuti": "Slatiny (kniha oddaných 1787–1866, s. 35), 5. 2. 1837. Ženich Josef Komárek, 24 let, svobodný, katolík, baráčník ze Žitětína čp. 23, manželský syn † Jana Komárka, baráčníka ze Žitětína čp. 23, a Anny roz. (Lindnerové?) z Liběšic čp. 11. Nevěsta Barbora, 22 let, svobodná, katolička, manželská dcera Jana Krejčího ze Slatin čp. 50 (povolání nečitelné) a Anny roz. (Havelkové?) ze Slatin čp. 50; otec nevěsty se k sňatku podepsal (Jan Krejčí). Svědci (nejisté čtení): Jan Havelka ze Žitětína a Antonín Krejčí, familiant z (Mydlovar?) čp. 14. Po třech ohláškách (leden–únor 1837), oddal farář Jan Müller. Okrajová poznámka z roku 1859 je nečitelná. Rodiče Jana Komárka (* 1845). Nalezeno přes rejstřík oddaných 112A-3378 (Copul. Slatiny, K, kniha II, s. 35).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/09f64098-44ce-4496-ba67-9c3885ce21ce/dao/09f64098-44ce-4496-ba67-9c3885ce21ce/file/4517fb02-8e6a-452b-b397-a51d8e6968ee"
+ },
+ {
+  "klic": "slatiny_snatek_jan_komarek_1873",
+  "svazek": "9c88c622",
+  "snimek": 154,
+  "druh": "O",
+  "datum": "18. 6. 1873",
+  "nazev": "Sňatek Jana Komárka a Anny Rambouskové",
+  "shrnuti": "Žitětín (fara Slatiny), 18. 6. 1873, zápis č. 20. Ženich Jan Komárek, mistr kovářský v Žitětíně čp. 12, 27 let 9 měsíců, svobodný, manželský syn † Josefa Komárka, chalupníka v Žitětíně čp. 12, a Barbory roz. Krejčího ve Slatinách čp. 50. Nevěsta Anna Rambousková, 23 let 4 měsíce, svobodná, manželská dcera Jana Rambouska, půlláníka v Žitětíně čp. 20, a Františky roz. Kozákové ze Žitětína čp. 10; jako neplnoletá nevěsta měla souhlas otce (podepsán Jan Rambousek). Svědci: chalupník ze Slatin čp. 50 a Josef Pitrk (?), nájemník v Žitětíně čp. 20 (první jméno nečitelné). Po třech ohláškách (8., 12. a 15. června), oddal P. Josef Kifter (?), farář. Jan je synem Josefa Komárka a Barbory Krejčí (sňatek 5. 2. 1837, křest Jana 12. 9. 1845).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c88c622-9b94-45d0-a53d-6739fdaca6d3/dao/9c88c622-9b94-45d0-a53d-6739fdaca6d3/file/52b6c484-57a8-4cc1-b0fe-fd23f58189e6"
  }
 ]

@@ -178,11 +178,27 @@ SIDE = [
 # „Vyřešeno: …“ (na webu se skryje), „Hypotéza: …“ nebo „Otevřené: …“. Jde na web – nic citlivého.
 # ("Kdy se narodil Jan Novák?", "Otevřené: rodina říká 1850, v Holicích 1848–1852 nenalezen.")
 ISSUES = [
+    ("Patří Josef Komárek, otec Marie Komárkové (* 1929 Žitětín), ke Komárkům ze Žitětína čp. 23?",
+     "Hypotéza: ano, Marie se narodila v Žitětíně a Komárkové tam doloženě žili od roku 1837 (viz hypotéza u rodu Komárkových). Doklad ale chybí: křest Josefa je po roce 1855 a v ARONu není online (SOkA Jičín / matriční úřad)."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):
 # dict(rod=8, nadpis="Hypotéza: Novákové z Lhoty", text="…", polozky=[("Jan Novák", "kmotr 1681…")], zaznamy=["klic"])
 HYPOTEZY = [
+    dict(rod=9, nadpis="Hypotéza: Komárkové ze Žitětína čp. 23",
+         text="Marie Komárková (9) se narodila 1929 v Žitětíně, její otec Josef Komárek (18) je tedy zřejmě z tamní rodiny. "
+              "V matrikách farnosti Slatiny je doložena řada Komárků v Žitětíně od roku 1837. Že Josef (18) do ní patří, zatím "
+              "není doloženo: jeho křest (po roce 1855) není online a vazbu mezi ním a Janem Komárkem (* 1845) ukáže až rodný "
+              "zápis nebo list. Do doložené linie proto Komárky nezařazujeme.",
+         polozky=[
+             ("Jan Komárek († před 1837)", "baráčník ze Žitětína čp. 23; manželka Anna rozená (Lindnerová?) z Liběšic čp. 11"),
+             ("Josef Komárek (* asi 1812)", "baráčník ze Žitětína čp. 23, syn Jana; 5. 2. 1837 se ve Slatinách oženil s Barborou Krejčí"),
+             ("Barbora Krejčí (* asi 1815)", "dcera Jana Krejčího a Anny rozené (Havelkové?) ze Slatin čp. 50"),
+             ("Jan Komárek (* 12. 9. 1845)", "syn Josefa a Barbory, kovář v Žitětíně čp. 12; 18. 6. 1873 se oženil s Annou Rambouskovou"),
+             ("Anna Rambousková (* asi 1850)", "dcera Jana Rambouska, půlláníka v Žitětíně čp. 20, a Františky rozené Kozákové"),
+             ("Otevřené", "V rejstříku sňatků Slatin je 1847 zápis „Josef Komárek × Anna Lachmanová“ – možná druhý sňatek Josefa (* asi 1812), neověřeno."),
+         ],
+         zaznamy=["slatiny_snatek_josef_komarek_1837", "slatiny_krest_jan_komarek_1845", "slatiny_snatek_jan_komarek_1873"]),
 ]
 
 # Předek v rodokmenu vícekrát (příbuzní rodiče): {alias: hlavní číslo}, např. {350: 140}
