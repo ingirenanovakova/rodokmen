@@ -148,5 +148,17 @@
   ],
   "status": "ok",
   "note": "čteno ze zmenšeného snímku, jména svědků nečitelná"
+ },
+ "libice_krest_anna_karbanova_1873": {
+  "boxes": [
+   [
+    0.005,
+    0.885,
+    0.99,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
