@@ -250,5 +250,12 @@
   "lat": 50.1239,
   "lon": 15.2014,
   "osm": "Kanín, Opolany, okres Nymburk, Středočeský kraj, 289 07, Česko"
+ },
+ "Vykáň": {
+  "re": "Vykáni|Vykáně|Vykáň",
+  "dotaz": "Vykáň, okres Nymburk",
+  "lat": 50.1199,
+  "lon": 14.8167,
+  "osm": "Vykáň, okres Nymburk, Středočeský kraj, Česko"
  }
 }
