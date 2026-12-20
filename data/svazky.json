@@ -236,5 +236,21 @@
   "svazek": "Konárovice 12 – římskokatolická matrika narozených 1828–1845, obec Veletov (Weletau), okres Kolín",
   "popis": "54 snímků, jen matrika (strany 104–255 prázdné); německé předtištěné formuláře „N. II. Geburtsbuch, Ort Weletau“, česky psáno, barevné snímky. Sn. 28 = pag. 46–47 (1837), sn. 29 = pag. 50–51 (1837), sn. 30 = pag. 52–53 (1837–1838), sn. 32 = pag. 56–57 (1838–1839). Zápisy mají číslo domu, rodiče otce i matky (jména prarodičů) a kmotry. Nemá rejstřík.",
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6763"
+ },
+ "5dc7ce88": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 169-3391 (poř.č. 12082), 1872-1899",
+  "popis": "římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Kostelec (do 10.1899), Jičíněves (od 5.1872), Dolany (do 2.1899)",
+  "snimku": 168,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5dc7ce88-6f8d-44e6-9d44-480070fba28b"
+ },
+ "efec6f6a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 169-6248 (poř.č. 12091), 1842-1902",
+  "popis": "římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Kostelec (2.1842-1.1902), Jičíněves (2.1842-11.1902), Dolany (2.1842-8.1902)",
+  "snimku": 158,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/efec6f6a-b538-4642-b0dc-4d7b6a2b5714"
  }
 }
