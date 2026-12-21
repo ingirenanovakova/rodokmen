@@ -364,5 +364,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jicin_ccs_umrti_vladimir_komarek_1925": {
+  "boxes": [
+   [
+    0.18,
+    0.32,
+    0.54,
+    0.63
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
