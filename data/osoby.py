@@ -339,10 +339,10 @@ HYPOTEZY = [
              ("Josef Komárek (* asi 1812)", "baráčník ze Žitětína čp. 23, syn Jana; 5. 2. 1837 se ve Slatinách oženil s Barborou Krejčí"),
              ("Barbora Krejčí (* asi 1815)", "dcera Jana Krejčího a Anny rozené (Havelkové?) ze Slatin čp. 50"),
              ("Jan Komárek (* 12. 9. 1845)", "syn Josefa a Barbory, kovář v Žitětíně čp. 12; 18. 6. 1873 se oženil s Annou Rambouskovou"),
-             ("Anna Rambousková (* 17. 2. 1850)", "Žitětín čp. 20 (křest 1850, čteno nejistě); dcera Jana Rambouska, půlláníka v Žitětíně čp. 20 (syn Jana Rambouska), a Františky rozené Kozákové, dcery Václava (?) Kozáka ze Žitětína čp. 10; rodiče se vzali 17. 2. 1846 v Žitětíně (zápis čten, str. 200): Jan Rambousek, 22 let, syn Jana Rambouska a Anny roz. Havelkové z čp. 6, a Františka Kozáková, 20 let, dcera Václava Kozáka z čp. 10 a Anny (?) z čp. 21"),
+             ("Anna Rambousková (* 17. 2. 1850)", "Žitětín čp. 20 (křest 1850, čteno nejistě); dcera Jana Rambouska, půlláníka v Žitětíně čp. 20 (syn Jana Rambouska), a Františky rozené Kozákové, dcery Václava (?) Kozáka ze Žitětína čp. 10; rodiče se vzali 17. 2. 1846 v Žitětíně (zápis čten, str. 200): Jan Rambousek, 22 let (* 5. 10. 1823), syn Jana Rambouska a Anny roz. Havelkové z čp. 6 (jejich sňatek 13. 9. 1818 Žitětín, zápis čten: Jan Rambousek, půlláník čp. 20, a Anna, dcera Matěje Havelky), a Františka Kozáková, 20 let, dcera Václava Kozáka z čp. 10 a Anny (?) z čp. 21"),
              ("Otevřené", "V rejstříku sňatků Slatin je 1847 zápis „Josef Komárek × Anna Lachmanová“ – možná druhý sňatek Josefa (* asi 1812), neověřeno."),
          ],
-         zaznamy=["slatiny_snatek_josef_komarek_1837", "slatiny_krest_jan_komarek_1845", "slatiny_snatek_jan_komarek_1873", "slatiny_krest_anna_rambouskova_1850", "slatiny_snatek_jan_rambousek_frantiska_kozakova_1846"]),
+         zaznamy=["slatiny_snatek_josef_komarek_1837", "slatiny_krest_jan_komarek_1845", "slatiny_snatek_jan_komarek_1873", "slatiny_krest_anna_rambouskova_1850", "slatiny_snatek_jan_rambousek_frantiska_kozakova_1846", "slatiny_snatek_jan_rambousek_anna_havelkova_1818"]),
     dict(rod=10, nadpis="Hypotéza: Maryškové z Roškopova čp. 35",
          text="Karel Maryška (20, * 1892) a jeho otec Vojtěch (40) jsou podle rodiny z „Vicemilu“, jehož místo neznáme. V matrikách farnosti Stará Paka "
               "žili Maryškové v Roškopově čp. 35 už před 1857 – původem ze Smrčí u Semil. Že Karel (20) do této rodiny patří, zatím "
