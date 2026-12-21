@@ -760,5 +760,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jurinka_snatek_georg_kubej_1820": {
+  "boxes": [
+   [
+    0.0,
+    0.38,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Fotka dvoustrany od Ireny; zápis nahoře na straně 7 (č. 17)."
+ },
+ "jurinka_krest_maria_kubejova_1821": {
+  "boxes": [
+   [
+    0.0,
+    0.5,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Fotka dvoustrany od Ireny; strana 23, č. 12 (záhlaví sloupců nahoře)."
+ },
+ "jurinka_krest_anna_kubejova_1824": {
+  "boxes": [
+   [
+    0.0,
+    0.88,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Fotka dvoustrany od Ireny; strana 27, č. 10 (22. s Juni – podle řádků nad ním)."
  }
 }
