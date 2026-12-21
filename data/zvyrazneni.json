@@ -808,5 +808,17 @@
   ],
   "status": "ok",
   "note": "Fotka dvoustrany od Ireny; sn. 15, str. 28, č. domu 32."
+ },
+ "staremisto_krest_jan_pav_1763": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
