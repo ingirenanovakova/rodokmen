@@ -72,3 +72,11 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
   - Alois Neumann * 1. 6. 1899, † 1964 Sedličky 4 × Ludmila Misařová * 27. 6. 1899, † 20. 11. 1979 Jičín; Aloisovi rodiče Alois Neumann × Anna Čapková, Ludmiliny Josef Misař × Anna „Mišičková“.
   - Vlasta Neumannová * 17. 3. 1937 **Sedličky** (oddací list 1982: Jičín – rozpor), † 17. 9. 2018 Jičín. Vratislav Maryška * 20. 2. 1922 Úlibice, † 18. 5. 1997 Jičín.
   - Chyba v PDF: u Davida Nováka je „* 6. 1. 1922“ (nejspíš překlep, má být 2022) – nepřebráno.
+
+## Doplnění od Ireny (22. 12. 2026) – děti a bydliště
+**Citlivé: žijící osoby, jen pro interní práci – na web nepatří (na webu u žijících jen jméno a rok narození).**
+- **Tereza Nováková**, * 1. 7. 2018 Praha 8 – Bulovka; bydliště Janovského 1348/26, Praha 7.
+- **David Novák**, * 6. 1. 2022 Praha 4 – Podolí; bydliště tamtéž (Janovského, Praha 7).
+- Irena a Michal (rodiče) bydlí tamtéž: Janovského 1348/26, Praha 7 (od 2020).
+- **Dagmar Janoušková** bydlí U smaltovny 1335/20g (Praha 7), kde vyrůstala Irena. Po smrti své matky (Miroslava Fagošová, † 2009) se odstěhovala do jejího domu **Prokopa Holého 636, Velký Osek**, kde bydlela do roku 2020. V roce 2020 Irena s Michalem koupili Janovského a přestěhovali se tam; Dagmar nastěhovali do U smaltovny, kde předtím sami bydleli. Dům ve Velkém Oseku byl prodán.
+- Rodinný dokument od Lenky (PDF Rod Maryška) uvádí u Davida „* 6. 1. 1922“ – překlep, správně 2022.

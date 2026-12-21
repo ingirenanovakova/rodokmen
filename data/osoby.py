@@ -19,7 +19,7 @@
 # Neznámý otec nemanželského dítěte: dict(n="otec neuveden", st="unk", f=[], note="…")
 
 P = {
-    1: dict(n="Tereza Nováková", y="* 2018", st="fam", sex="F", f=[], note="Žijící – údaje jen základní."),
+    1: dict(n="Tereza Nováková", y="* 2018", st="fam", sex="F", f=[], s2=dict(n="David Novák", y="* 2022"), note="Žijící – údaje jen základní. Ve středu vějíře je i bratr David (s2)."),
     2: dict(n="Michal Novák", y="* 1983", st="fam", f=[], note="Žijící – údaje jen základní. Narozen v Jičíně (rodný list Terezy a oddací list 2018)."),
     3: dict(n="Irena Janoušková", y="* 1987", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Nováková, narozena v Praze 4 (rodný list Terezy a oddací list 2018)."),
     4: dict(n="Josef Novák", y="* 1958", st="fam", f=[], note="Žijící – údaje jen základní. Podle rodného listu (1973) narozen v Jičíně; rodiče 8 a 9."),

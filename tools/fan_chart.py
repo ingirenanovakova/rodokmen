@@ -126,7 +126,12 @@ for k in slots:
     g = gen(k)
     r0, r1 = RINGS[g]
     a0, a1 = (0, 360) if g == 0 else angles(k)
-    if g == 0:
+    if g == 0 and P[1].get("s2"):   # dvě děti ve středu: vlevo osoba 1, vpravo sourozenec (pole s2)
+        paths.append(f'<path d="M{CX},{CY - r1} A{r1},{r1} 0 0 0 {CX},{CY + r1} Z" fill="{fill(k)}"/>'
+                     f'<path d="M{CX},{CY - r1} A{r1},{r1} 0 0 1 {CX},{CY + r1} Z" fill="#7A6450"/>'
+                     f'<circle cx="{CX}" cy="{CY}" r="{r1}" fill="none" stroke="#fff" stroke-width="3"/>'
+                     f'<line x1="{CX}" y1="{CY - r1}" x2="{CX}" y2="{CY + r1}" stroke="#fff" stroke-width="3"/>')
+    elif g == 0:
         paths.append(f'<circle cx="{CX}" cy="{CY}" r="{r1}" fill="{fill(k)}" stroke="#fff" stroke-width="3"/>')
     else:
         paths.append(f'<path d="{sector(r0, r1, a0, a1)}" fill="{fill(k)}" stroke="#FBF8F2" stroke-width="{3 if g < 6 else 1.6}"/>')
@@ -135,10 +140,19 @@ for k in slots:
         continue
     name, yrs, st = p["n"], years(p.get("y")), p.get("st")
     if k in HREFS:
-        shape = (f'<circle cx="{CX}" cy="{CY}" r="{r1}"/>' if g == 0 else f'<path d="{sector(r0, r1, a0, a1)}"/>')
+        shape = (f'<path d="M{CX},{CY - r1} A{r1},{r1} 0 0 0 {CX},{CY + r1} Z"/>' if g == 0 and P[1].get("s2") else
+                 f'<circle cx="{CX}" cy="{CY}" r="{r1}"/>' if g == 0 else f'<path d="{sector(r0, r1, a0, a1)}"/>')
         links.append(f'<a href="{HREFS[k]}"><title>{html.escape(name)} {html.escape(yrs)}</title>{shape}</a>')
     unknown = st == "unk"
     style = 'font-style="italic" fill="#8A8278"' if unknown else ('font-style="italic" fill="#2B2620"' if st in ("prob", "mh") else 'fill="#1F1A15"')
+    if g == 0 and P[1].get("s2"):
+        d2 = P[1]["s2"]
+        for sx, nm, yy in ((CX - r1 / 2, name, yrs), (CX + r1 / 2, d2["n"], years(d2.get("y")))):
+            f1, f2 = nm.split(" ", 1) if " " in nm else (nm, "")
+            texts.append(f'<text x="{sx:.0f}" y="{CY - 22}" text-anchor="middle" font-size="40" font-weight="700" fill="#FFF8EE">{html.escape(f1)}</text>')
+            texts.append(f'<text x="{sx:.0f}" y="{CY + 24}" text-anchor="middle" font-size="40" font-weight="700" fill="#FFF8EE">{html.escape(f2)}</text>')
+            texts.append(f'<text x="{sx:.0f}" y="{CY + 70}" text-anchor="middle" font-size="32" fill="#F1E3CF">{html.escape(yy)}</text>')
+        continue
     if g == 0:
         texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="44" font-weight="700" fill="#FFF8EE">{html.escape(name)}</text>')
         texts.append(f'<text x="{CX}" y="{CY + 46}" text-anchor="middle" font-size="34" fill="#F1E3CF">{html.escape(yrs)}</text>')
@@ -243,7 +257,7 @@ legend.append(f'<rect x="{lx}" y="{sy - 34}" width="44" height="44" rx="6" fill=
               f'<text x="{lx + 584}" y="{sy}" font-size="36" font-style="italic" fill="#3B2E22">pravděpodobné</text>'
               f'<rect x="{lx + 1000}" y="{sy - 34}" width="44" height="44" rx="6" fill="{EMPTY}"/>'
               f'<text x="{lx + 1064}" y="{sy}" font-size="36" fill="#3B2E22">zatím neznámé</text>'
-              f'<text x="{lx + 1500}" y="{sy}" font-size="36" fill="#5E5245">uprostřed {html.escape(P[1]["n"].split()[0])}, každý prstenec = o generaci starší; vlevo otcova, vpravo matčina strana</text>')
+              f'<text x="{lx + 1500}" y="{sy}" font-size="36" fill="#5E5245">uprostřed {html.escape(P[1]["n"].split()[0])}{(" a " + html.escape(P[1]["s2"]["n"].split()[0])) if P[1].get("s2") else ""}, každý prstenec = o generaci starší; vlevo otcova, vpravo matčina strana</text>')
 footer = (f'<text x="{W / 2}" y="{H - 50}" text-anchor="middle" font-size="36" fill="#7A6B5B">'
           f'{html.escape(WEBCFG.get("zapati", ""))}</text>')
 
