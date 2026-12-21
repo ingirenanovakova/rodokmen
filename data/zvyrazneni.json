@@ -532,5 +532,17 @@
   ],
   "status": "ok",
   "note": "Františka Kozáková * 23. 4. 1826"
+ },
+ "slatiny_krest_josef_komarek_1813": {
+  "boxes": [
+   [
+    0.02,
+    0.35,
+    0.98,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": "Josef Komárek * 26. 1. 1813"
  }
 }
