@@ -520,5 +520,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_krest_frantiska_kozakova_1826": {
+  "boxes": [
+   [
+    0.02,
+    0.36,
+    0.98,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": "Františka Kozáková * 23. 4. 1826"
  }
 }
