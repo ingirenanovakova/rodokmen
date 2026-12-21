@@ -424,5 +424,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_krest_anna_rambouskova_1850": {
+  "boxes": [
+   [
+    0.02,
+    0.34,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": "Anna, dcera Jana Rambouska a Františky Kozákové, 17. 2. 1850"
+ },
+ "destna_krest_frantisek_maryska_1881": {
+  "boxes": [
+   [
+    0.32,
+    0.04,
+    0.47,
+    0.27
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
