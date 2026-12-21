@@ -616,5 +616,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_umrti_jan_komarek_1832": {
+  "boxes": [
+   [
+    0.02,
+    0.6,
+    0.98,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": "Jan Komárek † 8. 2. 1832, 52 let"
  }
 }
