@@ -338,6 +338,19 @@ HYPOTEZY = [
              ("Otevřené", "V rejstříku sňatků Slatin je 1847 zápis „Josef Komárek × Anna Lachmanová“ – možná druhý sňatek Josefa (* asi 1812), neověřeno."),
          ],
          zaznamy=["slatiny_snatek_josef_komarek_1837", "slatiny_krest_jan_komarek_1845", "slatiny_snatek_jan_komarek_1873"]),
+    dict(rod=10, nadpis="Hypotéza: Maryškové z Roškopova čp. 35",
+         text="Karel Maryška (20, * 1892) a jeho otec Vojtěch (40) jsou podle rodiny z „Vicemilu“, jehož místo neznáme. V matrikách farnosti Stará Paka "
+              "žili Maryškové v Roškopově čp. 35 už před 1857 – původem ze Smrčí u Semil. Že Karel (20) do této rodiny patří, zatím "
+              "není doloženo: je to jen shoda příjmení a okolí (Julie Ludvíková, 21, je také z Roškopova). Do doložené linie proto "
+              "Maryšky z Roškopova nezařazujeme.",
+         polozky=[
+             ("František Maryška", "baráčník ze Smrčí čp. 9 (okr. Semily); manželka Marie, dcera Františka Širocha(?) z Dlouhého čp. 50"),
+             ("Ignác Maryška", "baráčník v Roškopově čp. 35, syn Františka; manželka Kateřina Krejčí (dcera Ignáce Krejčího, Roškopov čp. 76); Kateřina † 4. 9. 1885 ve 70 letech"),
+             ("František Maryška (* 26. 11. 1857)", "syn Ignáce a Kateřiny, Roškopov čp. 35 (matrika narozených 113-3437, str. 27)"),
+             ("Josef Maryška (* 9. 4. 1859)", "Roškopov čp. 35, jen podle rejstříku narozených 113-3425 (kniha XV, str. 37), zápis nečten"),
+             ("Otevřené", "Vazba na Vojtěcha (40) a Karla (20) neznámá. V rejstříku narozených 1858–1877 (113-3425, sn. 100–108) žádný další Maryška není, Vojtěch se tedy v Roškopově ani Staré Pace v těch letech nenarodil. Pomohlo by místo narození Vojtěcha nebo Karla a místo svatby od Lenky nebo Vraty."),
+         ],
+         zaznamy=[]),
 ]
 
 # Předek v rodokmenu vícekrát (příbuzní rodiče): {alias: hlavní číslo}, např. {350: 140}
