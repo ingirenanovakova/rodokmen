@@ -544,5 +544,17 @@
   ],
   "status": "ok",
   "note": "Josef Komárek * 26. 1. 1813"
+ },
+ "velis_snatek_vaclav_hlavacek_anna_pavova_1810": {
+  "boxes": [
+   [
+    0.01,
+    0.81,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
