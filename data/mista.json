@@ -264,5 +264,12 @@
   "lat": 50.3598,
   "lon": 15.29,
   "osm": "Drahoraz, Kopidlno, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Šlikova Ves": {
+  "re": "Šlikova\\ Ves",
+  "dotaz": "Šlikova Ves, Česko",
+  "lat": 50.4136,
+  "lon": 15.3281,
+  "osm": "Šlikova Ves, Podhradí, okres Jičín, Královéhradecký kraj, 507 21, Česko"
  }
 }
