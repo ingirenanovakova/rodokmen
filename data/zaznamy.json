@@ -1069,9 +1069,9 @@
   "svazek": "4da9bcd9",
   "snimek": 15,
   "druh": "N",
-  "datum": "9. 2. 1812 (?)",
+  "datum": "únor 1812",
   "nazev": "Křest Václava Hlavačka (Veliš, 1812)",
-  "shrnuti": "Kniha narozených Veliše a okolí 1797–1826 (169-7), oddíl Veliš, únor 1812, č. 9 (den nejistý). Václav Hlavaček, manželský syn Václava Hlavačka, láníka z Veliše, a Anny, dcery Jana Pávy ze Starého Místa čp. 1. Kmotři (čtení nejisté): Václav Hájek, láník, Josef Kříž, láník, a Ludmila Filipová (?), vdova, všichni z Veliše. Porodní bába Dorothea Sokolářová, křtil kaplan Fr. Kotzian. Je to nejstarší známé dítě manželů Hlavačkových po sňatku 1810 a sourozenec Kateřiny (77); potvrzuje otce Anny Pávové jako Jana Pávu ze Starého Místa čp. 1.",
+  "shrnuti": "Kniha narozených Veliše a okolí 1797–1826 (169-7), oddíl Veliš, únor 1812 (den nečitelný), číslo domu 9. Václav Hlavaček, manželský syn Václava Hlavačka, láníka z Veliše, a Anny, dcery Jana Pávy ze Starého Místa čp. 1. Kmotři (čtení nejisté): Václav Hájek, láník, Josef Kříž, láník, a Ludmila Filipová (?), vdova, všichni z Veliše. Porodní bába Dorothea Sokolářová, křtil kaplan Fr. Kotzian. Je to nejstarší známé dítě manželů Hlavačkových po sňatku 1810 a sourozenec Kateřiny (77); potvrzuje otce Anny Pávové jako Jana Pávu ze Starého Místa čp. 1.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da9bcd9-681f-442a-88be-03438f434b4f/dao/4da9bcd9-681f-442a-88be-03438f434b4f/file/b6377e7b-e293-4fbd-990a-8bb4253ac897"
  },
  {
@@ -1081,7 +1081,17 @@
   "druh": "N",
   "datum": "13. 2. 1815 (?)",
   "nazev": "Křest Anny Hlavačkové (Veliš, 1815)",
-  "shrnuti": "Kniha narozených Veliše a okolí 1797–1826 (169-7), oddíl Veliš, 13. února 1815 (?), č. 9. Anna Hlavačková, manželská dcera Václava Hlavačka, láníka z Veliše, a Anny, dcery Jana Pávy (a Kateřiny?) ze Starého Místa čp. 1. Kmotři (čtení nejisté): Josef Hájek, láník, Anna Vaňhřídlová (?), Kateřina Růžová (?) a Ludmila Čejková (?), všechny láničky z Veliše. Bába Dorothea Sokolářová, křtil kaplan Dominicus Sokol (?). Druhé známé dítě manželů Hlavačkových, sestra Václava (* 1812) a starší sestra Kateřiny (* 1827).",
+  "shrnuti": "Kniha narozených Veliše a okolí 1797–1826 (169-7), oddíl Veliš, 13. února 1815 (?), číslo domu 9. Anna Hlavačková, manželská dcera Václava Hlavačka, láníka z Veliše, a Anny, dcery Jana Pávy (a Kateřiny?) ze Starého Místa čp. 1. Kmotři (čtení nejisté): Josef Hájek, láník, Anna Vaňhřídlová (?), Kateřina Růžová (?) a Ludmila Čejková (?), všechny láničky z Veliše. Bába Dorothea Sokolářová, křtil kaplan Dominicus Sokol (?). Druhé známé dítě manželů Hlavačkových, sestra Václava (* 1812) a starší sestra Kateřiny (* 1827).",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da9bcd9-681f-442a-88be-03438f434b4f/dao/4da9bcd9-681f-442a-88be-03438f434b4f/file/9b420700-fbbc-43fd-83e1-d3b5aec28d14"
+ },
+ {
+  "klic": "velis_krest_jan_hlavacek_1817",
+  "svazek": "4da9bcd9",
+  "snimek": 18,
+  "druh": "N",
+  "datum": "24. 1. 1817",
+  "nazev": "Křest Jana Hlavačka (Veliš, 1817)",
+  "shrnuti": "Kniha narozených Veliše a okolí 1797–1826 (169-7), oddíl Veliš, 24. ledna 1817, číslo domu 9. Jan Hlavaček, manželský syn Václava Hlavačka, láníka z Veliše, a Anny, dcery Jana Pávy ze Starého Místa čp. 1. Kmotři (nejisté čtení): Josef Víš (?), láník, a Josef Hájek, láník. Na okraji je poznámka, že opis křestního listu vydán 3. 3. 1846. Třetí známé dítě manželů Hlavačkových, bratr Václava (* 1812), Anny (* 1815) a Kateřiny (* 1827).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da9bcd9-681f-442a-88be-03438f434b4f/dao/4da9bcd9-681f-442a-88be-03438f434b4f/file/8520d892-770c-41a8-a2e7-b1b5378499b1"
  }
 ]
