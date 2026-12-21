@@ -628,5 +628,41 @@
   ],
   "status": "ok",
   "note": "Jan Komárek † 8. 2. 1832, 52 let"
+ },
+ "velis_krest_frantisek_hlavacek_1819": {
+  "boxes": [
+   [
+    0.01,
+    0.1,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_barbora_hlavackova_1820": {
+  "boxes": [
+   [
+    0.01,
+    0.06,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_anna_komarkova_1842": {
+  "boxes": [
+   [
+    0.02,
+    0.2,
+    0.98,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "Anna Komárková † 22. 11. 1842, 3 roky"
  }
 }
