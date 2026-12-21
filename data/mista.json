@@ -292,5 +292,12 @@
   "lat": 50.3539,
   "lon": 15.3306,
   "osm": "Žitětín, Jičíněves, okres Jičín, Královéhradecký kraj, 507 31, Česko"
+ },
+ "Slatiny": {
+  "re": "Slati",
+  "dotaz": "Slatiny, Česko",
+  "lat": 50.3668,
+  "lon": 15.3814,
+  "osm": "Slatiny, okres Jičín, Královéhradecký kraj, 507 01, Česko"
  }
 }
