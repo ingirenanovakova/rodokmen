@@ -14,7 +14,7 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 ## Novákové z Dolan u Jičíněvsi a Komárkovi ze Žitětína (od 20. 12. 2026)
 - **Křest Miloslava Nováka** (* 3. 1. 1920 Dolany čp. 31): řk. matrika Jičíněves po 1899 online (ARON) není. Narození starší 100 let (od 2020) je v archivu – **SOkA Jičín** (součást SOA Zámrsk), případně matriční úřad Jičíněves. Zápis uvede rodiče Václava Nováka a Růženu Rabasovou včetně jejich věku a místa narození a pravděpodobně i sňatek.
 - **Sňatek Václav Novák × Růžena Rabasová** (před 1920, řk. Jičíněves nebo okolí): knihy po 1902 online nejsou; hledat přes křest Miloslava nebo sourozenců.
-- **Narození Marie Komárkové * 14. 10. 1929 Žitětín** (fara Slatiny): mladší 100 let, jen matriční úřad (Irena jako vnučka v přímé linii; úřad Slatiny/Jičín podle obce).
+- **Narození Marie Komárkové * 14. 10. 1929 Žitětín** (fara Slatiny): mladší 100 let, jen matriční úřad (žádá nejlépe Josef Novák (syn Marie) nebo Michal Novák (vnuk), tedy příbuzný v přímé linii; Irena jen s jejich plnou mocí; úřad Slatiny/Jičín podle obce).
 - **Sňatek Miloslav Novák × Marie Komárková** (po 1951, před 1958): mladší 75 let nebo hraniční – matriční úřad podle místa sňatku; vydá se rodině.
 - Úmrtí Václava a Růženy (Dolany): civilní matrika zemřelých soudního okresu Jičín 1921–1945 (sign. 9733) a index 1896–1949 (9734) jsou v ARONu, ale bez roku úmrtí je to hledání naslepo. Zeptat se rodiny, kdy zemřeli.
 
@@ -42,3 +42,5 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 - **Sňatek Josefa a Zity** (asi 1936–38): nejspíš také ČCE Hořátev (O po 1868 online není).
 - **Sňatek rodičů Zity** je nalezen: 1898 Libice, evangelický chrám (Libice-ev 10, sn. 35, č. 9; deník 211). Zbývá **Zitino narození** (narodila-li se 1899–1908: Hořátev-ev 10, bez rejstříku, ~20 sn. na rok; později matriční úřad) a **křest Josefa Kadeřábka 10. 8. 1868** v Chotuticích čp. 70 u Kolína: farnost **Skramníky** (křestní list z roku 1898 je ze Skramník), kniha Skramníky 19 (eBadatelna, matrikaId 11913, 313 sn., N/O/Z v jednom svazku bez rejstříku) – místo křtů 1868 zatím nezjištěno (deník 212); jinak rejstřík Skramníky 17.
 - **Zdenek 1949 v Praze III (Malá Strana)**: farní zápis sv. Tomáš sv. 29 fol. 203 (podmíněný křest) – pražské matriky po 1925 online nejsou; Josef Janoušek (+ asi 1952) mohl zemřít v Praze: úmrtní zápis 1952 přes matriční úřad (Praha 1).
+
+- **Marie Komárková (* 14. 10. 1929 Žitětín) – rodiče a rodiště (shrnutí 21. 12. 2026):** online nic nepotvrdí. Nejrychlejší je **rodný list Marie z roku 1929** (matriční úřad Jičíněves/Slatiny; žádá Josef nebo Michal Novák) a **oddací list Miloslav Novák × Marie Komárková** (po 1951), kde jsou data narození obou rodičů. Rodina může mít také parte po Marii († 21. 2. 2013) a domovské/očkovací průkazy. Stopa: Marie Čapková * června 1903 Liběšice (sčítání 1921 Labouň čp. 27) – neověřeno.
