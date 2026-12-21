@@ -712,5 +712,29 @@
   ],
   "status": "ok",
   "note": "Anna Komárková, vdova † 16. 2. 1857, 76 let"
+ },
+ "velis_krest_vaclav_hlavacek_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.12,
+    0.99,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "bobnice_snatek_frantisek_grospic_1859": {
+  "boxes": [
+   [
+    0.11,
+    0.04,
+    0.43,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
