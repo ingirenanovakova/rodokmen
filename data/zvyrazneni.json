@@ -580,5 +580,17 @@
   ],
   "status": "ok",
   "note": "Jan Krejčí × Anna Havlíková, 5. 5. 1811"
+ },
+ "velis_krest_vaclav_hlavacek_1812": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
