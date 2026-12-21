@@ -748,5 +748,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "dirna_krest_frantiska_ondrej_1854": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
