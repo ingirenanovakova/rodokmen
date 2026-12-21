@@ -484,5 +484,17 @@
   ],
   "status": "ok",
   "note": "Jan Rambousek × Anna Havelková, 13. 9. 1818"
+ },
+ "slatiny_krest_jan_rambousek_1823": {
+  "boxes": [
+   [
+    0.02,
+    0.43,
+    0.98,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": "Jan Rambousek * 5. 10. 1823"
  }
 }
