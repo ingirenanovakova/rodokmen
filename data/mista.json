@@ -299,5 +299,12 @@
   "lat": 50.3668,
   "lon": 15.3814,
   "osm": "Slatiny, okres Jičín, Královéhradecký kraj, 507 01, Česko"
+ },
+ "Staré Místo": {
+  "re": "Staré\\ Místo",
+  "dotaz": "Staré Místo, Česko",
+  "lat": 50.4055,
+  "lon": 15.3424,
+  "osm": "Staré Místo, okres Jičín, Královéhradecký kraj, Česko"
  }
 }

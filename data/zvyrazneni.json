@@ -736,5 +736,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "staremisto_krest_anna_pavova_1792": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
