@@ -292,5 +292,41 @@
   ],
   "status": "ok",
   "note": "řádek č. 21: Úmyslovice čp. 20, Anna, dcera Václava Karbana, kováře, 28. července 1808, 1 rok"
+ },
+ "velis_krest_anna_capkova_1867": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.52,
+    0.18
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_capek_1860": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.5,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_ccs_snatek_komarek_capkova_1923": {
+  "boxes": [
+   [
+    0.02,
+    0.05,
+    0.97,
+    0.925
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 128, sňatek 11. 11. 1923: Josef Komárek × Marie Čapková"
  }
 }

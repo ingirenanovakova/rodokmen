@@ -271,5 +271,12 @@
   "lat": 50.4136,
   "lon": 15.3281,
   "osm": "Šlikova Ves, Podhradí, okres Jičín, Královéhradecký kraj, 507 21, Česko"
+ },
+ "Jičín": {
+  "re": "Jičín",
+  "dotaz": "Jičín, Česko",
+  "lat": 50.437,
+  "lon": 15.3517,
+  "osm": "Jičín, okres Jičín, Královéhradecký kraj, 506 42, Česko"
  }
 }
