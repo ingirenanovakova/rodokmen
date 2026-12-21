@@ -388,5 +388,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_snatek_jan_capek_marie_dedkova_1896": {
+  "boxes": [
+   [
+    0.1,
+    0.05,
+    0.99,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cs_snatek_vaclav_capek_volacikova_1936": {
+  "boxes": [
+   [
+    0.02,
+    0.26,
+    0.57,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

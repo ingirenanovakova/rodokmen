@@ -278,5 +278,19 @@
   "lat": 50.437,
   "lon": 15.3517,
   "osm": "Jičín, okres Jičín, Královéhradecký kraj, 506 42, Česko"
+ },
+ "Liběšice": {
+  "re": "Liběšic",
+  "dotaz": "Liběšice, okres Jičín",
+  "lat": 50.3497,
+  "lon": 15.3583,
+  "osm": "Liběšice, Češov, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Žitětín": {
+  "re": "Žitětín",
+  "dotaz": "Žitětín, okres Jičín",
+  "lat": 50.3539,
+  "lon": 15.3306,
+  "osm": "Žitětín, Jičíněves, okres Jičín, Královéhradecký kraj, 507 31, Česko"
  }
 }
