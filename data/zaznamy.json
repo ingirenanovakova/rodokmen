@@ -1181,7 +1181,7 @@
   "druh": "N",
   "datum": "29. 9. 1791",
   "nazev": "Křest Václava Hlavačka (Veliš, 1791)",
-  "shrnuti": "Kniha narozených Veliše a okolí 1788–1796 (169-6), oddíl Veliš, strana 6, 29. září 1791, dům čp. 10. Václav Hlavaček (před příjmením škrtnuté jméno Jiří), syn Jiřího Hlavačka (povolání nejisté) a Anny (rodné příjmení čtu nejistě jako Žurová). Kmotři (nejisté čtení): Jan Pižner (?), Josef Vomáčka a Josefa Gretnerová (?) z Veliše. Křtil P. Ferdinand Kontschitzky (?), kaplan; bába Dorota Hrudlová (?) z Veliše čp. 18. Věk 18 let při sňatku 22. 2. 1810 sedí (18 let a 5 měsíců). Je to otec dětí Hlavačkových z let 1812–1827. Kontrola v plném rozlišení: matka „Anna Zuſowá“ (Zusová/Zušová), dřívější odhad „Žurová“ neplatí.",
+  "shrnuti": "Kniha narozených Veliše a okolí 1788–1796 (169-6), oddíl Veliš, strana 6, 29. září 1791, dům čp. 10. Václav Hlaváček (před příjmením škrtnuté „Jiřík“), syn Jiříka Hlaváčka a Anny roz. Zachové. Věk 18 let při sňatku 22. 2. 1810 sedí. Je to otec dětí Hlavačkových z let 1812–1827. Příjmení matky potvrzuje křest sestry Doroty 1789; dřívější čtení „Žurová“ a „Zusová“ neplatí.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/a1b8b45c-195a-4b6c-984b-67cfbcdde943/dao/a1b8b45c-195a-4b6c-984b-67cfbcdde943/file/a9e5c5af-ea94-417b-b0e3-69a53d6a5248"
  },
  {
@@ -1732,5 +1732,25 @@
   "nazev": "Sňatek Václava Prejzy a Kateřiny Kovaříkové",
   "odkaz": "https://ebadatelna.soapraha.cz/d/11920/7",
   "shrnuti": "Chotutice čp. 40. Ženich Václav Prejza, 25 let, pozůstalý syn po † Janu Prejzovi, domkáři z Tatec. Nevěsta Kateřina, 23 let, dcera Jiřího Kovaříka, domkáře z Chotutic, a Kateřiny roz. Sochové z Chotutic. Svědci Jakub Košina, sedlák, a Jiří Prejza, domkář z Tatec."
+ },
+ {
+  "klic": "zamezi_krest_anna_pickova_1837",
+  "svazek": "7b5c02a9",
+  "snimek": 290,
+  "druh": "N",
+  "datum": "3. 1. 1837",
+  "nazev": "Křest Anny Píčkové, Horní Zámezí čp. 26",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/7b5c02a9-1c53-49b9-ba24-2793c7b7cabe/dao/7b5c02a9-1c53-49b9-ba24-2793c7b7cabe/file/1adaa2a1-aa76-4553-8d98-2dec873bba90",
+  "shrnuti": "Anna, dcera Václava Píčka, podruha(?), syna Václava Píčka, baráčníka z Horního Zámezí čp. 26, a Anny roz. Raimové z Dolního Zámezí čp. 2; matka Františka z Nemyčevsi čp. 18. Druhý doklad příjmení Raimová."
+ },
+ {
+  "klic": "velis_krest_dorota_hlavackova_1789",
+  "svazek": "a1b8b45c",
+  "snimek": 6,
+  "druh": "N",
+  "datum": "17. 10. 1789",
+  "nazev": "Křest Doroty Hlaváčkové, Veliš čp. 10",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/a1b8b45c-195a-4b6c-984b-67cfbcdde943/dao/a1b8b45c-195a-4b6c-984b-67cfbcdde943/file/115f0cd7-2cf3-4155-b4aa-00bbb204cf45",
+  "shrnuti": "Dorota, dcera Jiříka Hlaváčka, sedláka z Veliše čp. 10, a Anny roz. Zachové. Sestra Václava (154)."
  }
 ]

@@ -469,8 +469,8 @@
   "cs": "16. února 1857 zemřela a 18. února byla pochována Anna, pozůstalá vdova po Janu Komárkovi, baráčníku v Žitětíně čp. 23, rozená (v tomto zápise nečitelné, jinde Bydžovská) z Libiše, ve věku 76 let. Zemřela na dušnost, zaopatřena svátostmi; pochoval farář Antonín Novák. [Kurent 1857, čteno ze zvětšení; místa s (?) jsou nejistá.]"
  },
  "velis_krest_vaclav_hlavacek_1791": {
-  "orig": "[Rok 1791, str. 6] September 29. Dům 10. Wáclaw [Jiří – škrtnuto] Hlawáček. 1 „ 1 „ 1 „ (katolík, legitimní). Otec: Jiří Hlawáček, ort. (?) [povolání nejisté]. Matka: Anna Zusowa (?). Kmotři: Jan Pižner (?) [stav: …] z Welišě, Josef Womáček (?) dvořák z Welišě, Josefa Gretnerowá (?) vdowa ze […] z Welišě. Křtil: P. Ferd. Kontschitzky Capell. Obstetrix: Dorota Hrudlowá (?) z Welišě N° 18.",
-  "cs": "29. září 1791, dům čp. 10: Václav Hlavaček, manželský syn Jiřího Hlavačka a Anny (rodné příjmení nejisté, snad Zusová). Kmotři (nejisté čtení): Jan Pižner, Josef Vomáčka a Josefa Gretnerová z Veliše. Křtil kaplan P. Ferdinand Kontschitzky (?). Bába Dorota Hrudlová z Veliše čp. 18."
+  "orig": "[Rok 1791, str. 6] September 29. Dům 10. Wáclaw [Jiří – škrtnuto] Hlawáček. 1 „ 1 „ 1 „ (katolík, legitimní). Otec: Jiří Hlawáček, ort. (?) [povolání nejisté]. Matka: Anna Zachowa. Kmotři: Jan Pižner (?) [stav: …] z Welišě, Josef Womáček (?) dvořák z Welišě, Josefa Gretnerowá (?) vdowa ze […] z Welišě. Křtil: P. Ferd. Kontschitzky Capell. Obstetrix: Dorota Hrudlowá (?) z Welišě N° 18.",
+  "cs": "29. září 1791, dům čp. 10: Václav Hlavaček, manželský syn Jiřího Hlavačka a Anny (rodné příjmení Zachová). Kmotři (nejisté čtení): Jan Pižner, Josef Vomáčka a Josefa Gretnerová z Veliše. Křtil kaplan P. Ferdinand Kontschitzky (?). Bába Dorota Hrudlová z Veliše čp. 18."
  },
  "bobnice_snatek_frantisek_grospic_1859": {
   "orig": "Dne 15. února 1859 – č. domu 6 – František Grospitsch, rodem i domovem z Kovanska č. d. 6, podruh, mistr obuvnický, manželský syn Jiřího Grospitsche, nádenníka, katolíka z Kovanska č. d. 6 a manželky jeho Dorothei, katolíky, rodem Šrámkové z Bobnic č. d. 18, všichni okresu nymburgského, kraje boleslavského. Po prošlých trojích ohláškách v chrámě Páně Chlebském dne 30. ledna, pak 2. a 6. února 1859 v manželství oddal: Josef Sedláček, farář. [Nevěsta:] Maria, rodem i domovem z Bobnic č. d. 52, manželská dcera Václava Vojtíška, katolíka, baráníka (?) z Bobnic č. d. 52, a jeho † manželky Kateřiny, helvetky, rodem Pšenského z Košíka č. d. 42, všichni okresu nymburgského a kraje boleslavského. Acta copulationis adjacent Fasciculo VI anni 1859 sub litera a, b. No 1. Věk ženicha 27 6/12, nevěsty 24 7/12; oba svobodní. Svědci (čteno nejistě): Matěj Onlišk (?) z Bobnic č. 34, František Ornušek (?) z Bobnic č. 31.",
@@ -691,5 +691,13 @@
  "chotutice_snatek_vaclav_prejza_katerina_kovarikova_1822": {
   "orig": "18 (?) Novbr. [1822], [č. d.] 40. [Ženich] Jan [škrtnuto] Wáclaw, pozůstalý syn po † Janu Preyzzowi domkáři z Tattec panst. Radim. [25, svobodný]. [Nevěsta] Katerina, dcera Giřjho Kowařjka domkáře z Chottutic a matky Katerziny roz. Sochowy z Chottutic panstwj Radim. Nro 40. [23, svobodná]. Pod. k Radimi. [Svědkové] Jakub Košina, sedlák z Chottutic +++; Giřj Preyzza, domkář z Tatec +++. Oddawal gsem gá Filip Wolf kapl.",
   "cs": "18. (?) listopadu 1822, Chotutice čp. 40. Ženich: Václav Prejza (25, svobodný), syn zemřelého Jana Prejzy, domkáře z Tatec, panství Radim. Nevěsta: Kateřina (23, svobodná), dcera Jiřího Kovaříka, domkáře z Chotutic, a jeho ženy Kateřiny roz. Sochové z Chotutic. Poddaní panství Radim. Svědci Jakub Košina, sedlák z Chotutic, a Jiří Prejza, domkář z Tatec. Oddal kaplan Filip Wolf."
+ },
+ "zamezi_krest_anna_pickova_1837": {
+  "orig": "[Otec] Waclaw Pičk, Paduch (?) katolik, wlastny syn Waclawa Pička, baračnika z hořeny Zámeze z H 26, Panstwj Militschowes, a geho manželky Anny rozeny Raymowy ze Zameze dolnj H 2 k Panstwj Kumburg poddany. [Matka] Františka katoličká, wlastnj dcera Gjřjho Babaka (?) baračnika z Nemitschewsy H 18 a geho manželky Lidmily rozeny Sadkowy (?) z Hrobičan H 27.",
+  "cs": "Otec Václav Píček, katolík, syn Václava Píčka, baráčníka z Horního Zámezí čp. 26, panství Milíčeves, a jeho manželky Anny rozené Raimové z Dolního Zámezí čp. 2, panství Kumburk. Matka Františka, dcera Jiřího Babáka (?), baráčníka z Nemyčevsi čp. 18, a Lidmily roz. Sádkové (?) z Hrobičan čp. 27."
+ },
+ "velis_krest_dorota_hlavackova_1789": {
+  "orig": "[1789] October 17. [Dům] 10. Dorota Hlawaček. [Otec] Gjřjk Hlawaček, sedlák. [Matka] Anna Zachowa.",
+  "cs": "17. října 1789, dům čp. 10. Dorota Hlaváčková. Otec Jiřík Hlaváček, sedlák. Matka Anna Zachová."
  }
 }

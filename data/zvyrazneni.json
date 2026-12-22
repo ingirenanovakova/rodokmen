@@ -1378,5 +1378,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zamezi_krest_anna_pickova_1837": {
+  "boxes": [
+   [
+    0.5,
+    0.1,
+    0.66,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_dorota_hlavackova_1789": {
+  "boxes": [
+   [
+    0.55,
+    0.1,
+    0.69,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
