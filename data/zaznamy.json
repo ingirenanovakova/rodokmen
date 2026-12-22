@@ -911,7 +911,7 @@
   "druh": "O",
   "datum": "20. 5. 1896",
   "nazev": "Sňatek Jana Čapka a Marie Dědkové (Liběšice čp. 16)",
-  "shrnuti": "Kniha oddaných Slatin, Liběšic a Žitětína 1867–1937, strana 122, Liběšice, 20. 5. 1896, č. domu 16. Ženich Jan Čapek, truhlář (?), domkář z Liběšic čp. 16, vdovec po Anně roz. Neumannové z Liběšic (zemřela 4. 5. 1896, čtení nejisté), * 25. 5. 1860 ve Veliši (u věku je v zápisu chybně „26 let“), manželský syn † Josefa Čapka, půlláníka z Veliše čp. 10, a Kateřiny roz. Hlavačkové z Veliše čp. 9, katolík. Nevěsta Marie Dědková, 19 let, * 20. 8. 1876 v Liběšicích, svobodná, manželská dcera Antonína Dědka, domkáře z Liběšic čp. 16, a Anny roz. Šukové z Liběšic čp. 16, katoličky; nezletilá, souhlas otce potvrdil vlastnoručním podpisem „Anton Dědek“. Svědkové Václav Višek (?), tkadlec (?) z Liběšic, a František Hakeň (?), chalupník z Liběšic čp. 7.",
+  "shrnuti": "Kniha oddaných Slatin, Liběšic a Žitětína 1867–1937, strana 122, Liběšice, 20. 5. 1896, č. domu 16. Ženich Jan Čapek, truhlář (?), domkář z Liběšic čp. 16, vdovec po Anně roz. Neumannové z Liběšic (zemřela 4. 5. 1896, čtení nejisté), * 25. 5. 1860 ve Veliši (u věku je v zápisu chybně „26 let“), manželský syn † Josefa Čapka, půlláníka z Veliše čp. 10, a Kateřiny roz. Hlavačkové z Veliše čp. 9, katolík. Nevěsta Marie Dědková, 19 let, * 20. 8. 1876 v Liběšicích, svobodná, manželská dcera Antonína Dědka, domkáře z Liběšic čp. 16, a Anny roz. Sukové z Liběšic čp. 16, katoličky; nezletilá, souhlas otce potvrdil vlastnoručním podpisem „Anton Dědek“. Svědkové Václav Višek (?), tkadlec (?) z Liběšic, a František Hakeň (?), chalupník z Liběšic čp. 7.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c88c622-9b94-45d0-a53d-6739fdaca6d3/dao/9c88c622-9b94-45d0-a53d-6739fdaca6d3/file/409bfecb-8740-4804-b4b3-f8297ead62d8"
  },
  {
@@ -1662,5 +1662,25 @@
   "datum": "19. 10. 1817 (?)",
   "nazev": "Křest Mariny Juríkové, Veselá 1817",
   "shrnuti": "Veselá čp. 16, 19. (nejspíš října) 1817: křest Mariny, dcery Valentina Juríka, čtvrtláníka, a Anny, dcery Josefa Slabého, čtvrtláníka (nejspíš sestra Terezie Slabé). Kmotři Jiří Ševčík (?), sedlák, a Veronika. Psáno německy."
+ },
+ {
+  "svazek": "9c88c622",
+  "snimek": 111,
+  "druh": "O",
+  "datum": "3. 11. 1875",
+  "nazev": "Sňatek Antonína Dědka a Anny Sukové (Liběšice čp. 16)",
+  "shrnuti": "Kniha oddaných Slatin, Liběšic a Žitětína, str. 109. 3. 11. 1875 Liběšice čp. 16: Antonín Dědek, záložní voják a tesař z Jičíněvsi čp. 24, 23 let 4 měsíce, svobodný, syn Františka Dědka, výměnkáře v Jičíněvsi čp. 24, a Anny roz. Tiché z Opatovic (okres Pardubice). Anna Suková, 23 let 6 měsíců, vdova po Františku Tobiášovi, baráčníkovi z Liběšic čp. 16 († 9. 11. 1874), dcera † Josefa Suka, baráčníka z Liběšic čp. 16, a Marie roz. Lukšové ze Žitětína čp. 24.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c88c622-9b94-45d0-a53d-6739fdaca6d3/dao/9c88c622-9b94-45d0-a53d-6739fdaca6d3/file/29b1fc51-902d-4b27-8153-774e7967fa15",
+  "klic": "slatiny_snatek_antonin_dedek_anna_sukova_1875"
+ },
+ {
+  "klic": "zamezi_krest_antonie_novakova_1844",
+  "svazek": "0cd37983",
+  "snimek": 418,
+  "druh": "N",
+  "datum": "13. 6. 1844",
+  "nazev": "Křest Antonie Novákové",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/0cd37983-cea9-45d2-949e-1015d980af7c/dao/0cd37983-cea9-45d2-949e-1015d980af7c/file/e5d3c5b2-7cea-4111-acd4-4a183118b30c",
+  "shrnuti": "Antonie * 13. 6. 1844, pokřtěna 14. 6., čp. 7 (obec v záhlaví neuvedena, nejspíš Dolní Zámezí), manželská. Otec František Novák, tesařský tovaryš, syn † Jiřího Nováka, podruha z Popovic čp. 41, a Doroty roz. Fischerové. Matka Anna, dcera Václava Píčky, baráčníka z Horního Zámezí čp. 26, a Anny roz. Raimové (?) z Dolního Zámezí čp. 2."
  }
 ]

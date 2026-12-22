@@ -8,9 +8,6 @@ Nejbližší generace jsou nahoře. Sloupec „Kde začít“ je zápis, ve kter
 | 43 | Josefa Srnová | asi 1865 | Julie Ludvíková | [zápis 16. 10. 1921](https://aron.vychodoceskearchivy.cz/apu/bc69e400-e4b4-4e11-948b-3b134a478b0b/dao/bc69e400-e4b4-4e11-948b-3b134a478b0b/file/bbba6888-5995-4ce0-afbd-6faadf0a279c) |
 | 55 | Anna Hamplová | asi 1850 | Anna Karbanová | [zápis 26. 1. 1873](https://ebadatelna.soapraha.cz/d/9321/233) |
 | 58 | Jan Křížek | asi 1840 | Terezie Křížková | [zápis 22. 10. 1895](https://www.mza.cz/actapublica/matrika/detail/14882?image=216000010-00253-00000004277-000-000000000-000004277-00120.jp2) |
-| 65 | Antonie Nováková | asi 1840 | Josef Novák | [zápis 20. 4. 1866](https://aron.vychodoceskearchivy.cz/apu/0ba14b53-4a96-4011-875d-259b27ddad06/dao/0ba14b53-4a96-4011-875d-259b27ddad06/file/b2daee7d-54f1-4c71-ad42-90bfb4f2515e) |
-| 78 | Antonín Dědek | asi 1845 | Marie Dědková | [zápis 20. 5. 1896](https://aron.vychodoceskearchivy.cz/apu/9c88c622-9b94-45d0-a53d-6739fdaca6d3/dao/9c88c622-9b94-45d0-a53d-6739fdaca6d3/file/409bfecb-8740-4804-b4b3-f8297ead62d8) |
-| 79 | Anna Šuková | asi 1850 | Marie Dědková | [zápis 20. 5. 1896](https://aron.vychodoceskearchivy.cz/apu/9c88c622-9b94-45d0-a53d-6739fdaca6d3/dao/9c88c622-9b94-45d0-a53d-6739fdaca6d3/file/409bfecb-8740-4804-b4b3-f8297ead62d8) |
 | 92 | Jan Misař | asi 1845 | Josef Misař | [zápis 26. 10. 1873](https://ebadatelna.soapraha.cz/d/4642/73) |
 | 93 | Barbora Bohuslavická | asi 1850 | Josef Misař | [zápis 26. 10. 1873](https://ebadatelna.soapraha.cz/d/4642/73) |
 | 105 | Magdalena Kadeřábková | asi 1800 | Josef Kadeřábek (starší) | [zápis 31. 12. 1827](https://ebadatelna.soapraha.cz/d/8128/27) |
@@ -19,8 +16,8 @@ Nejbližší generace jsou nahoře. Sloupec „Kde začít“ je zápis, ve kter
 | 118 | Pavel Kolda | asi 1815 – před 1877 | Terezie Koldová | [zápis 28. 1. 1910](https://www.mza.cz/actapublica/matrika/detail/14854?image=216000010-00253-00000004273-000-000000000-000004273-00460.jp2) |
 | 119 | Anna Matiaštíková | asi 1820 | Terezie Koldová | [zápis 1. 1. 1877](https://www.mza.cz/actapublica/matrika/detail/4084 (snímek 83)) |
 | 121 | Marie Anna Kantůrková | asi 1840 | Jan Karban | [zápis 28. 8. 1864](https://ebadatelna.soapraha.cz/d/13483/35) |
-| 130 | František Novák | asi 1810 | Antonie Nováková | [zápis 31. 1. 1892](https://aron.vychodoceskearchivy.cz/apu/76948629-c376-4d70-9aed-e11425c4c238/dao/76948629-c376-4d70-9aed-e11425c4c238/file/dbb34319-81f1-43c1-8271-9e713f0ca13d) |
-| 131 | Anna Píčková | asi 1815 | Antonie Nováková | [zápis 31. 1. 1892](https://aron.vychodoceskearchivy.cz/apu/76948629-c376-4d70-9aed-e11425c4c238/dao/76948629-c376-4d70-9aed-e11425c4c238/file/dbb34319-81f1-43c1-8271-9e713f0ca13d) |
+| 130 | František Novák | asi 1810 | Antonie Nováková | [zápis 13. 6. 1844](https://aron.vychodoceskearchivy.cz/apu/0cd37983-cea9-45d2-949e-1015d980af7c/dao/0cd37983-cea9-45d2-949e-1015d980af7c/file/e5d3c5b2-7cea-4111-acd4-4a183118b30c) |
+| 131 | Anna Píčková | asi 1815 | Antonie Nováková | [zápis 13. 6. 1844](https://aron.vychodoceskearchivy.cz/apu/0cd37983-cea9-45d2-949e-1015d980af7c/dao/0cd37983-cea9-45d2-949e-1015d980af7c/file/e5d3c5b2-7cea-4111-acd4-4a183118b30c) |
 | 132 | Jan Stránský | asi 1800 | Štěpán Stránský | [zápis 19. 2. 1867](https://aron.vychodoceskearchivy.cz/apu/ac09fea5-af16-4318-a6f1-b47b8764eaa4/dao/ac09fea5-af16-4318-a6f1-b47b8764eaa4/file/274cd3c9-4518-4fe4-a61f-e1607adcdf1a) |
 | 133 | Anna Kordíková | asi 1805 | Štěpán Stránský | [zápis 19. 2. 1867](https://aron.vychodoceskearchivy.cz/apu/ac09fea5-af16-4318-a6f1-b47b8764eaa4/dao/ac09fea5-af16-4318-a6f1-b47b8764eaa4/file/274cd3c9-4518-4fe4-a61f-e1607adcdf1a) |
 | 134 | František Šimek | asi 1815 | Anna Šimková | [zápis 19. 2. 1867](https://aron.vychodoceskearchivy.cz/apu/ac09fea5-af16-4318-a6f1-b47b8764eaa4/dao/ac09fea5-af16-4318-a6f1-b47b8764eaa4/file/274cd3c9-4518-4fe4-a61f-e1607adcdf1a) |

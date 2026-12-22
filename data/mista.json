@@ -369,5 +369,12 @@
   "lat": 50.1448,
   "lon": 15.1889,
   "osm": "Odřepsy, okres Nymburk, Středočeský kraj, Česko"
+ },
+ "Opatovice nad Labem": {
+  "re": "Opatovice\\ nad\\ Labem",
+  "dotaz": "Opatovice nad Labem, Česko",
+  "lat": 50.1455,
+  "lon": 15.7904,
+  "osm": "Opatovice nad Labem, okres Pardubice, Pardubický kraj, Česko"
  }
 }

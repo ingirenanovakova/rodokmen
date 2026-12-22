@@ -1294,5 +1294,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_snatek_antonin_dedek_anna_sukova_1875": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zamezi_krest_antonie_novakova_1844": {
+  "boxes": [
+   [
+    0.008,
+    0.68,
+    0.992,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
