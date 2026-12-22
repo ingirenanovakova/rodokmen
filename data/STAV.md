@@ -119,3 +119,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   příkazy pracovni/pw/pp.sh, snímek eBadatelny pracovni/pw/snimek.sh <matrikaId> <snímek> (10 s pauza, ukládá do mezipaměti).
 - Fáze 2 – Janouškovi: řk. Kostelní Lhota O 11/1934–6/1940 a Z 1944–1945 bez Janouška/Zity (deník 2–5). Irena: rodina „asi z církve bratrské“; ev. Pečky O 1919–1944 rejstřík bez Janouška (deník 6). Další: knihy
   čs. církve Kostelní Lhota (O čs 03 = 16125, Z čs 04 = 16126); stopa: František Janoušek × Alžběta Sedláčková 1905 (index O).
+
+- **23. 12. 2026 – souhlas Dagmar Janouškové:** Irena potvrdila, že Dagmar souhlasí s uvedením svého data a místa narození (9. 12. 1948, Fiľakovo) v příběhu Fagošů. Rozvod Rudolfa uveden nebyl (v datech je jen „Rudolf rozvedený 4/1948“, nesrovnalost se sňatkem 22. 5. 1948 je nevyřešená – ověřit, než se rozvod zapíše).
