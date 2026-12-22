@@ -56,7 +56,7 @@
   "druh": "O",
   "datum": "25. 2. 1811",
   "nazev": "Sňatek Jana Fagoše a Marianny Juříčkové",
-  "shrnuti": "Jarcová (fara Valašské Meziříčí), 25. 2. 1811: Jan Fagoš (Fagosch), dům čp. 8, 27 let, svobodný, syn Martina Fagoše, [povolání nejisté]; a Marianna, dům čp. 34, 26 let, svobodná, dcera Martina Juříčka, tesaře (?). Svědci Matěj … (?) a Jan Javorek. Strana 8.",
+  "shrnuti": "Jarcová (fara Valašské Meziříčí), 25. 2. 1811: Jan Fagoš (Fagosch), dům čp. 8, 27 let, svobodný, syn Martina Fagoše, [povolání nejisté]; a Marianna, dům čp. 34, 26 let, svobodná, dcera Martina Juříčka, podruha. Svědci Matěj … (?) a Jan Javorek. Strana 8.",
   "odkaz": "https://digi.archives.cz/da/"
  },
  {
@@ -1221,7 +1221,7 @@
   "druh": "O",
   "datum": "2. 7. 1820",
   "nazev": "Sňatek Jiřího Kubeje a Anny Javorkové",
-  "shrnuti": "Juřinka (fara Valašské Meziříčí), 2. 7. 1820 (ve sloupci „Haus Nro“ 17): Georg Kubenj (Jiří Kubej), 35 let, syn Johanna Kubenje, domkaře; a Anna, 28 let, dcera Johanna Jawerka (Javorka), domkaře. Svědci Martin Dlabla, rychtář, a Johann Jawerk, sedlák (?); oddával kooperátor Joseph Rudenský (?). Strana 7; číslo snímku (4) odvozeno ze stránkování, neověřeno.",
+  "shrnuti": "Juřinka (fara Valašské Meziříčí), 2. 7. 1820 (ve sloupci „Haus Nro“ 17): Georg Kubyeg (Jiří Kubej), 35 let, syn Johanna Kubyega, domkaře; a Anna, 28 let, dcera Johanna Jawerka (Javorka), domkaře. Svědci Martin Dlabla, rychtář, a Johann Jawerk, sedlák (?); oddával kooperátor Joseph Rudenský (?). Strana 7; číslo snímku (4) odvozeno ze stránkování, neověřeno.",
   "odkaz": "https://digi.archives.cz/da/"
  },
  {
@@ -1632,5 +1632,35 @@
   "shrnuti": "Kniha zemřelých církve československé Jičín 1927–1939, č. 84/1930. Zemřel 16. 9. 1930, pohřben 18. 9. ve Slatinách: Jan Čapek, truhlář v Liběšicích čp. 45, narozený ve Veliši, ženatý. Stáří 70 let, 4 měsíce; datum narození čteno jako 16. 5. 1860 (?) – křest a sňatek mají 25. 5. 1860.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/926f3252-b7a1-4308-92a0-1fc733fa43b6/dao/926f3252-b7a1-4308-92a0-1fc733fa43b6/file/fd78b807-5bb9-43bf-83b0-5e1c4217a878",
   "klic": "jicin_ccs_umrti_jan_capek_1930"
+ },
+ {
+  "klic": "vesela_krest_franz_pekar_1816",
+  "svazek": "mza_hvozdna_4258",
+  "snimek": 28,
+  "druh": "N",
+  "datum": "18. 2. 1816",
+  "nazev": "Křest Františka Pekaře, Veselá 1816",
+  "shrnuti": "Veselá čp. 30, 18. února 1816: křest Františka, manželského syna Františka Pekaře, domkáře, a Terezie, dcery Josefa Slabého, domkáře (starší bratr Rosiny). Kmotři Jiří Ševčík (?), sedlák, a Veronika, jeho žena. Psáno německy.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4072"
+ },
+ {
+  "svazek": "mza_hvozdna_4258",
+  "snimek": 29,
+  "druh": "N",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4072",
+  "klic": "vesela_krest_johann_pekar_1817",
+  "datum": "5. 11. 1817",
+  "nazev": "Křest Jana Pekaře, Veselá 1817",
+  "shrnuti": "Veselá čp. 28, 5. listopadu 1817: křest Jana, manželského syna Františka Pekaře, podsedníka, a Terezie, dcery Josefa Slabého, čtvrtláníka (bratr Rosiny). Kmotr Jan Ševčík (?), sedlák. Psáno německy."
+ },
+ {
+  "svazek": "mza_hvozdna_4258",
+  "snimek": 29,
+  "druh": "N",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4072",
+  "klic": "vesela_krest_maryna_jurik_1817",
+  "datum": "19. 10. 1817 (?)",
+  "nazev": "Křest Mariny Juríkové, Veselá 1817",
+  "shrnuti": "Veselá čp. 16, 19. (nejspíš října) 1817: křest Mariny, dcery Valentina Juríka, čtvrtláníka, a Anny, dcery Josefa Slabého, čtvrtláníka (nejspíš sestra Terezie Slabé). Kmotři Jiří Ševčík (?), sedlák, a Veronika. Psáno německy."
  }
 ]
