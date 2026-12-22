@@ -1354,5 +1354,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jicineves_krest_antonin_dedek_1852": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "chotutice_snatek_vaclav_prejza_katerina_kovarikova_1822": {
+  "boxes": [
+   [
+    0.385,
+    0.08,
+    0.575,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

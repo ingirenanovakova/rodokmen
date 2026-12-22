@@ -371,10 +371,18 @@
   "osm": "Odřepsy, okres Nymburk, Středočeský kraj, Česko"
  },
  "Opatovice nad Labem": {
+  "pozn": "poloha nejistá – křest 1852 ukazuje na soudní okres Kolín",
   "re": "Opatovice\\ nad\\ Labem",
   "dotaz": "Opatovice nad Labem, Česko",
   "lat": 50.1455,
   "lon": 15.7904,
   "osm": "Opatovice nad Labem, okres Pardubice, Pardubický kraj, Česko"
+ },
+ "Želechy": {
+  "re": "Želec",
+  "dotaz": "Želechy, Česko",
+  "lat": 50.5523,
+  "lon": 15.3855,
+  "osm": "Želechy, Lomnice nad Popelkou, okres Semily, Liberecký kraj, 512 02, Česko"
  }
 }

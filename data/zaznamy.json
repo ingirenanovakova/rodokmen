@@ -626,7 +626,7 @@
   "druh": "N",
   "datum": "21. 8. 1835 (křest 22. 8.)",
   "nazev": "Křest Anny Prejzové, Chotutice čp. 55",
-  "shrnuti": "Škrámník (kniha narozených Chotutic), 1835, str. 79: Chotutice čp. 55, narozena 21. 8., pokřtěna 22. 8. Anna. Otec Václav Prejza, domkář, syn Jana Prejzy, domkáře z Ratboře (?) čp. 44, a Doroty roz. Bryškové (?) z Radimi. Matka Kateřina, dcera Jiřího Kovaříka, domkáře z Chotutic čp. 40, a Kateřiny roz. Vančové (?). Panství Radim. Kmotři Josef (příjmení nejisté), chalupník, a Anna Pokorná, selka, oba z Chotutic. Čteno z ostrých snímků (dříve chybně „František“ Prejza a „Josef“ Kovařík).",
+  "shrnuti": "Škrámník (kniha narozených Chotutic), 1835, str. 79: Chotutice čp. 55, narozena 21. 8., pokřtěna 22. 8. Anna. Otec Václav Prejza, domkář, syn Jana Prejzy, domkáře z Tatec čp. 44, a Doroty roz. Bryškové (?) z Radimi. Matka Kateřina, dcera Jiřího Kovaříka, domkáře z Chotutic čp. 40, a Kateřiny roz. Vančové (?). Panství Radim. Kmotři Josef (příjmení nejisté), chalupník, a Anna Pokorná, selka, oba z Chotutic. Čteno z ostrých snímků (dříve chybně „František“ Prejza a „Josef“ Kovařík).",
   "odkaz": "https://ebadatelna.soapraha.cz/d/11920/66"
  },
  {
@@ -1712,5 +1712,25 @@
   "shrnuti": "Kniha narozených Slatin, Liběšic a Žitětína 1787–1855, str. 504–505. Anna, narozena 22. 4. 1852 v Liběšicích čp. 16, pokřtěna 23. 4. Otec Josef Suk, baráčník, syn † Jiřího Suka, baráčníka z Liběšic čp. 16, a Kateřiny roz. Kardové (?). Matka Marie, dcera Jakuba Lukše, baráčníka ze Žitětína čp. 24, a Marie roz. Heřmanové z Češova. Na okraji: křestní list vydán kvůli sňatku 25. 10. 1875.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/3f95b1d3-296a-4bc8-bf2a-f59b213c917c",
   "klic": "slatiny_krest_anna_sukova_1852"
+ },
+ {
+  "svazek": "1fc8bce6",
+  "snimek": 54,
+  "druh": "N",
+  "datum": "10. 7. 1852",
+  "nazev": "Křest Antonína Dědka, Jičíněves čp. 24",
+  "shrnuti": "Kniha narozených Kostelce, Jičíněvsi a Dolan 1843–1871, str. 56. Antonín, narozen 10. 7. 1852 v Jičíněvsi čp. 24, pokřtěn 11. 7. v kapli sv. Antonína. Otec František Dědek, baráčník, syn Jana Dědka, baráčníka ze Želech čp. 1, a Doroty roz. Stránské ze Skuhrova (soudní okres Lomnice). Matka Anna, dcera Jana Tichého, výměnkáře na půllánu v Opatovicích čp. 11 (?), a Doroty roz. Konopkové z Dolního Lochova. Na okraji: list vydán 15. 10. 1875.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1fc8bce6-c10b-4721-b0fc-182887b31473/dao/1fc8bce6-c10b-4721-b0fc-182887b31473/file/9d073b21-85d4-4a2a-83b5-406f24c78948",
+  "klic": "jicineves_krest_antonin_dedek_1852"
+ },
+ {
+  "klic": "chotutice_snatek_vaclav_prejza_katerina_kovarikova_1822",
+  "svazek": "ebad_11920",
+  "snimek": 7,
+  "druh": "O",
+  "datum": "18. 11. 1822 (den čten nejistě)",
+  "nazev": "Sňatek Václava Prejzy a Kateřiny Kovaříkové",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11920/7",
+  "shrnuti": "Chotutice čp. 40. Ženich Václav Prejza, 25 let, pozůstalý syn po † Janu Prejzovi, domkáři z Tatec. Nevěsta Kateřina, 23 let, dcera Jiřího Kovaříka, domkáře z Chotutic, a Kateřiny roz. Sochové z Chotutic. Svědci Jakub Košina, sedlák, a Jiří Prejza, domkář z Tatec."
  }
 ]
