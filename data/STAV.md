@@ -77,7 +77,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   potvrdila, že je otec Zdenka). Doloženo: 24 František Janoušek * 5. 10. 1872 Naháč 15 (fara Vranov, okr. Benešov),
   nemanželský, otec neuveden, † 6. 6. 1953 K. Lhota 140 (deník 51); × 10. 10. 1905 (deník 48) 25 Alžběta Sedláčková
   * 27. 8. 1885 K. L. 91 (deník 50); 50 František Sedláček × 10. 2. 1873 51 Kateřina Žďárová (deník 53); rodiče
-  100 Václav Sedláček (K. L. 91) × 101 Marie Vobnarová (?) z Hořátve 15; 102 Jan Žďára (K. L. 72) × 103 Anna Marečková
+  100 Václav Sedláček (K. L. 91) × 101 Marie Voknerová (?) z Hořátve 15; 102 Jan Žďára (K. L. 72) × 103 Anna Marečková
   ze Škrámníku (dcera kováře Josefa M.); 49 Marie Janoušková, rodiče 98 Jan Janoušek (Naháč 18) × 99 Barbora Flamichová
   (?) z „Kocerad“ = nejspíš Chocerady. Pověst o císaři v zajímavostech; nemanželství schváleno na web.
   **Další kroky (knihy fary Kostelní Lhota mají id 7008–7020, seznam v deníku 53):** křest Františka Sedláčka asi 1843
