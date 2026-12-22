@@ -1421,7 +1421,7 @@
   "druh": "N",
   "datum": "13. 2. 1848",
   "nazev": "Křest: Anna Josefa Splítková (Jičín 1848)",
-  "shrnuti": "Narodila a pokřtěna 13. 2. 1848 v Jičíně na Starém Městě čp. 6. Otec Jan Splítek (Johann Splitek), krejčí a městský věžný, nemanželský syn Anny Splítkové (Szlitek), podruhyně v Lužanech čp. 16, dcery Josefa, nádeníka v Lužanech (panství Kumburk). Matka Marie roz. Flígrová (psáno německy Flieger), dcera † Josefa Flígra, měšťana na Starém Městě čp. 70, a Josefy, dcery Josefa Komínka (?), měšťana a pekařského mistra na Starém Městě čp. 8.",
+  "shrnuti": "Narodila a pokřtěna 13. 2. 1848 v Jičíně na Starém Městě čp. 6. Otec Jan Splítek (Johann Splitek), krejčí a městský věžný, nemanželský syn Anny Splítkové (Szlitek), podruhyně v Lužanech čp. 16, dcery Josefa, nádeníka v Lužanech (panství Kumburk). Matka Marie roz. Flígrová (psáno německy Flieger), dcera † Josefa Flígra, měšťana na Starém Městě čp. 70, a Josefy, dcery Josefa Konečného, měšťana a pekařského mistra na Starém Městě čp. 8.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/56e24371-a45e-4558-b04e-891ed3b790c4/dao/56e24371-a45e-4558-b04e-891ed3b790c4/file/4031ddad-ba16-43a5-bcba-495d40ebad87"
  },
  {
@@ -1431,7 +1431,37 @@
   "druh": "N",
   "datum": "2. 9. 1816",
   "nazev": "Křest: Marie Josefa Flígrová (Jičín 1816)",
-  "shrnuti": "Pokřtěna 2. 9. 1816 v Jičíně. Otec Josef Flieger (Flígr), městský důchodní pokladník (Rentkassier), matka Josefa, dcera Josefa Komínka (?), souseda jičínského. Pozdější manželka Jana Splítka.",
+  "shrnuti": "Pokřtěna 2. 9. 1816 v Jičíně. Otec Josef Flieger (Flígr), městský důchodní pokladník (Rentkassier), matka Josefa, dcera Josefa Konečného, souseda jičínského. Pozdější manželka Jana Splítka.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/bf784601-61ae-4e4e-b6a1-c24c143b165b/dao/bf784601-61ae-4e4e-b6a1-c24c143b165b/file/f4131acc-7e19-41c0-8d06-b3fa6c5b4443"
+ },
+ {
+  "klic": "jicin_snatek_josef_flieger_josefa_komay_1806",
+  "svazek": "09fb01c7",
+  "snimek": 33,
+  "druh": "O",
+  "datum": "28. 9. 1806",
+  "nazev": "Sňatek: Josef Flieger (Flígr) × Josefa Konečná (Jičín 1806)",
+  "shrnuti": "Oddáni 28. 9. 1806 v Jičíně. Ženich Joseph Flieger, šikovatel (Feldwebel) pěšího pluku Gemmingen, katolík, asi 26 let, svobodný. Nevěsta Josefa, dcera Josefa Konečného, pekaře a měšťana, 22 let, svobodná. Ženichovy rodiče zápis neuvádí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/09fb01c7-7fa4-4d71-be9d-393f5d58db31/dao/09fb01c7-7fa4-4d71-be9d-393f5d58db31/file/dd5beb30-961f-4fd8-a4f0-728f1e6fdf8c"
+ },
+ {
+  "klic": "jicin_snatek_josef_konecny_terezie_havelkova_1783",
+  "svazek": "f33e92c3",
+  "snimek": 132,
+  "druh": "O",
+  "datum": "18. 2. 1783",
+  "nazev": "Sňatek: Josef Konečný × Terezie Havelková (Jičín 1783)",
+  "shrnuti": "Oddáni v Jičíně, Nové Město. Ženich Josef Konečný, pekař (pistor). Nevěsta Terezie, dcera zemřelého Šimona Havelky. Oba katolíci. Svědkové: mlynář Jan Saal a Jiří Beran. Rok a měsíc vyplývají z nadpisů na předchozí straně (únor 1783).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f33e92c3-017b-4d09-becd-a71a35b7e0f3/dao/f33e92c3-017b-4d09-becd-a71a35b7e0f3/file/192e4e2e-c593-4936-b0ce-ad242e344d6e"
+ },
+ {
+  "klic": "jicin_krest_josefa_konecna_1787",
+  "svazek": "08ffd8bb",
+  "snimek": 27,
+  "druh": "N",
+  "datum": "23. 11. 1787",
+  "nazev": "Křest: Josefa Maria Kateřina Konečná (Jičín 1787)",
+  "shrnuti": "23. 11. 1787, Jičín čp. 8. Josefa Maria Kateřina, katolička, manželská dcera Josefa Konečného a Terezie Havelkové. Ztotožnění s Josefou provdanou 1806 za Josefa Fliegera je pravděpodobné: sedí rodiče a dům čp. 8, ale oddací zápis uvádí 22 let, podle křtu by jí bylo 18.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/08ffd8bb-35b6-4012-8304-48a8d350326b/dao/08ffd8bb-35b6-4012-8304-48a8d350326b/file/87e853c4-7cb6-4e7d-a88d-6a0ebfa1e3bd"
  }
 ]

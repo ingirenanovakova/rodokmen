@@ -1024,5 +1024,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jicin_snatek_josef_konecny_terezie_havelkova_1783": {
+  "boxes": [
+   [
+    0.005,
+    0.2,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_krest_josefa_konecna_1787": {
+  "boxes": [
+   [
+    0.005,
+    0.58,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

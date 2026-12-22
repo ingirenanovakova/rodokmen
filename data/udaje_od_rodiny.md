@@ -94,3 +94,9 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 
 ## Řečtí předkové? (dotaz 22. 12. 2026)
 - Ve větvi **Lenky** jsou „prý“ řečtí předkové (jen vyprávění; kdo to říkal, o koho jde a z které doby, zatím nevíme). V datech k tomu 22. 12. 2026 nic nebylo.
+
+- 22. 12. 2026: V rodině koluje zvěst, že někteří předkové jsou možná z Řecka (nejisté, větev neurčena). V Neumannově větvi zatím bez dokladu.
+- **Miroslava Karbanová (15)** měla sestru **Marii Horáčkovou** (Irena 22. 12. 2026, „myslím“ – nejisté). Rok narození neznáme; musí být mladší než Miroslava (rodiče se vzali až 21. 11. 1925, Miroslava * 3/1926). Pozor na shodu jmen: Anna Viktorinová (matka Miroslavy) měla sestru Marii Viktorinovou provdanou Horáčkovou (1924, Veletov) – jde zřejmě o jinou osobu, ale může být rodinná záměna (teta × sestra); ověřit.
+- **Miroslava Karbanová (15)** měla podle Ireny (22. 12. 2026, „myslím“) **jen jednu sestru, Marii**; další sourozence neměla. Nejisté, neověřeno z dokladu.
+- **Lenka (5)** má bratry **Vratislava (* 1960)** a **Petra (* 1965)** – potvrzeno (Irena 22. 12. 2026). **Petr byl z dvojčat**; druhé dítě se narodilo mrtvé, nebo zemřelo krátce po porodu (rodina neví které; pohlaví ani jméno neznáme). CITLIVÉ – jen do těchto poznámek, ne na web a ne do SIDE jako osoba (bez jména, bez dokladu). Rok 1965 je tedy i rokem tohoto druhého dítěte.
+- **Rozpor v pořadí (Irena 22. 12. 2026):** Josef Novák (4) měl **mladšího** bratra Miloslava, již zemřel. Dříve (19. 12. 2026) bylo řečeno **starší**. Rok narození Miloslava neznáme; rodiče se vzali 1951 nebo později, Josef * 22. 2. 1958 → starší by byl * 1952–1957, mladší po 1958. V datech vedeno bez určení pořadí, k potvrzení.

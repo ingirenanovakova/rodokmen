@@ -565,11 +565,23 @@
   "cs": "22. září 1844 byli oddáni Antonín Mišička (19 let), syn hospodského Jana Mišičky z Malčína čp. 19 a Marie rozené Svobodové z Jilmu, a Magdalena Beránková (17 let), dcera domkáře Jana Beránka z Pohledi čp. 30 a Anny rozené Škvařilové ze Štěpánova. Ženich byl nezletilý, proto je doložen písemný souhlas jeho otce."
  },
  "jicin_krest_anna_splitkova_1848": {
-  "orig": "1848 Februar. — 13 Februar geboren, 13 Februar getauft. — Altstadt [Nr.] 6. — Anna Josefa.\nVATER: Johann Splitek katholisch, Schneider und städtischer Thurmwärter von hier, unehelichen Sohn der Anna Szlitek Inwohnerin in Lužan Nro 16 ehelichen Tochter des Josef Szlitek Taglöhners in Lužan Herrschaft Kumburg.\nMUTTER: Maria Flieger (?) katholisch, eheliche Tochter nach dem verstorbenen Josef Flieger (?) Bürger aus der Altstadt Nro 70 und dessen Eheweibes Josefa Tochter des Josef Komínek (?) Bürgers und Bäckermeisters aus der Altstadt Nro 8.",
-  "cs": "1848, únor. — Narozena a pokřtěna 13. února. — Staré Město čp. 6. — Anna Josefa.\nOTEC: Jan Splítek, katolík, krejčí a městský věžný zdejší, nemanželský syn Anny Splítkové, podruhyně v Lužanech čp. 16, manželské dcery Josefa Splítka, nádeníka v Lužanech, panství Kumburk.\nMATKA: Marie Flígrová (?), katolička, manželská dcera zemřelého Josefa Flígra (?), měšťana ze Starého Města čp. 70, a jeho manželky Josefy, dcery Josefa Komínka (?), měšťana a pekařského mistra ze Starého Města čp. 8."
+  "orig": "1848 Februar. — 13 Februar geboren, 13 Februar getauft. — Altstadt [Nr.] 6. — Anna Josefa.\nVATER: Johann Splitek katholisch, Schneider und städtischer Thurmwärter von hier, unehelichen Sohn der Anna Szlitek Inwohnerin in Lužan Nro 16 ehelichen Tochter des Josef Szlitek Taglöhners in Lužan Herrschaft Kumburg.\nMUTTER: Maria Flieger (?) katholisch, eheliche Tochter nach dem verstorbenen Josef Flieger (?) Bürger aus der Altstadt Nro 70 und dessen Eheweibes Josefa Tochter des Josef Konetzny (?) Bürgers und Bäckermeisters aus der Altstadt Nro 8.",
+  "cs": "1848, únor. — Narozena a pokřtěna 13. února. — Staré Město čp. 6. — Anna Josefa.\nOTEC: Jan Splítek, katolík, krejčí a městský věžný zdejší, nemanželský syn Anny Splítkové, podruhyně v Lužanech čp. 16, manželské dcery Josefa Splítka, nádeníka v Lužanech, panství Kumburk.\nMATKA: Marie Flígrová (?), katolička, manželská dcera zemřelého Josefa Flígra (?), měšťana ze Starého Města čp. 70, a jeho manželky Josefy, dcery Josefa Konečného, měšťana a pekařského mistra ze Starého Města čp. 8."
  },
  "jicin_krest_marie_fligrova_1816": {
   "orig": "2. Septembris [1816]. — Josephus Schifner, cpls. — Maria Jozefa. — Otec: Jozef Flieger, Rentkassier. — Matka: Jozefa, dcera Jozefa Komynze (?), souseda zdejšího. — Bába: Dorothea Stoniczkowa (?). — Kmotři: Josepha Lazina (?), panna; Josephus Hlubetscher (?), Kaufmann.",
   "cs": "Křestní zápis, latinsko-český s německými tituly. „cpls“ = kaplan, „Rentkassier“ = důchodní pokladník, „soused“ = měšťan, „Kaufmann“ = kupec. Příjmení babičky je nejisté."
+ },
+ "jicin_snatek_josef_flieger_josefa_komay_1806": {
+  "orig": "Septemb[ris 1806] den 28. — Ubiger (?), Decanus. — [č.] 8. — Ženich: Flieger Joseph, Feldwebl von löbl. Reg. Gemmingen. — katol., 26 (?), svobodný. — Nevěsta: Josepha Tochter des Joseph Konetzny (?) Bäcker und Burger. — katol., 22, svobodná. — Svědkové: Math. Schuburth (?), Fourier von Gemmingen; Johann Tichy (?), Kaufmann.",
+  "cs": "Oddací zápis s německými údaji: „Feldwebel“ = šikovatel (vyšší poddůstojník), „Bäcker und Burger“ = pekař a měšťan, „Fourier“ = poddůstojník pro zásobování, „Kaufmann“ = kupec."
+ },
+ "jicin_snatek_josef_konecny_terezie_havelkova_1783": {
+  "orig": "[Februarius 1783] 18. Wallaschek Joan: Cap: — Konecžny Josephus pistor, & Theresia superstes filia post † Simonem Hawelka, honesti sponsi, promulgati ut antecedentes. — Testes: Joannes Saal molitor, & Georgius Beran obsonator. — Cat: — Civit: nova.",
+  "cs": "18. (února 1783), oddával kaplan Jan Valášek. Josef Konečný, pekař, a Terezie, pozůstalá dcera po zemřelém Šimonu Havelkovi, počestní snoubenci, ohlášeni jako předchozí. Svědkové: Jan Saal, mlynář, a Jiří Beran („obsonator“, nejspíš obchodník s potravinami). Katolíci. Nové Město."
+ },
+ "jicin_krest_josefa_konecna_1787": {
+  "orig": "A° 1787. d: 23. 9bris. Idem. — N. 8. — Jozefa Maria Kateryna Koneczna. — 1 (katol.), – , – , 1 (děvče), 1 (manž.). — Otec Jozef Koneczny, matka Theresia Hawelkowa. — Kmotři: Jozefa Helingerova (?), pančochář…; Jozefa K[…]",
+  "cs": "23. listopadu 1787, dům čp. 8: Josefa Maria Kateřina Konečná, katolička, z manželského lože; otec Josef Konečný, matka Terezie Havelková. Jména kmotrů čtena nejistě."
  }
 }
