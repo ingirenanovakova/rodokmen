@@ -1414,5 +1414,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_krest_anna_kozakova_1822": {
+  "boxes": [
+   [
+    0.46,
+    0.05,
+    0.65,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_krest_jan_kozak_1828": {
+  "boxes": [
+   [
+    0.46,
+    0.05,
+    0.65,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
