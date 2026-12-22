@@ -384,5 +384,12 @@
   "lat": 50.5523,
   "lon": 15.3855,
   "osm": "Želechy, Lomnice nad Popelkou, okres Semily, Liberecký kraj, 512 02, Česko"
+ },
+ "Cholenice": {
+  "re": "Chole",
+  "dotaz": "Cholenice, Česko",
+  "lat": 50.3195,
+  "lon": 15.2768,
+  "osm": "Cholenice, okres Jičín, Královéhradecký kraj, 507 32, Česko"
  }
 }

@@ -1709,7 +1709,7 @@
   "druh": "N",
   "datum": "22. 4. 1852",
   "nazev": "Křest Anny Sukové, Liběšice čp. 16",
-  "shrnuti": "Kniha narozených Slatin, Liběšic a Žitětína 1787–1855, str. 504–505. Anna, narozena 22. 4. 1852 v Liběšicích čp. 16, pokřtěna 23. 4. Otec Josef Suk, baráčník, syn † Jiřího Suka, baráčníka z Liběšic čp. 16, a Kateřiny roz. Kardové (?). Matka Marie, dcera Jakuba Lukše, baráčníka ze Žitětína čp. 24, a Marie roz. Heřmanové z Češova. Na okraji: křestní list vydán kvůli sňatku 25. 10. 1875.",
+  "shrnuti": "Kniha narozených Slatin, Liběšic a Žitětína 1787–1855, str. 504–505. Anna, narozena 22. 4. 1852 v Liběšicích čp. 16, pokřtěna 23. 4. Otec Josef Suk, baráčník, syn † Jiřího Suka, baráčníka z Liběšic čp. 16, a Kateřiny roz. Kardové. Matka Marie, dcera Jakuba Lukše, baráčníka ze Žitětína čp. 24, a Marie roz. Heřmanové z Češova. Na okraji: křestní list vydán kvůli sňatku 25. 10. 1875.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/3f95b1d3-296a-4bc8-bf2a-f59b213c917c",
   "klic": "slatiny_krest_anna_sukova_1852"
  },
@@ -1752,5 +1752,15 @@
   "nazev": "Křest Doroty Hlaváčkové, Veliš čp. 10",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/a1b8b45c-195a-4b6c-984b-67cfbcdde943/dao/a1b8b45c-195a-4b6c-984b-67cfbcdde943/file/115f0cd7-2cf3-4155-b4aa-00bbb204cf45",
   "shrnuti": "Dorota, dcera Jiříka Hlaváčka, sedláka z Veliše čp. 10, a Anny roz. Zachové. Sestra Václava (154)."
+ },
+ {
+  "klic": "slatiny_snatek_josef_suk_marie_luksova_1849",
+  "svazek": "09f64098",
+  "snimek": 115,
+  "druh": "O",
+  "datum": "18. 10. 1849",
+  "nazev": "Sňatek Josefa Suka a Marie Lukšové (Slatiny, 1849)",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/09f64098-44ce-4496-ba67-9c3885ce21ce/dao/09f64098-44ce-4496-ba67-9c3885ce21ce/file/7c0a3774-5072-4d3f-8933-d013683d3d87",
+  "shrnuti": "Str. 201. Josef Suk, 25 let, baráčník z Liběšic čp. 16, syn † Jiřího Suka, baráčníka z Liběšic, a Kateřiny roz. Cardové (Kardové) z Cholenic čp. 34, panství Kopidlno. Marie, 22 let, dcera Jakuba Lukše, baráčníka ze Žitětína čp. 24, a Kateřiny roz. Heřmanové z Češova. Sňatek po dispensaci."
  }
 ]
