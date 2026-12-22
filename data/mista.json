@@ -362,5 +362,12 @@
   "lat": 49.6589,
   "lon": 15.4524,
   "osm": "Pohleď, okres Havlíčkův Brod, Kraj Vysočina, Česko"
+ },
+ "Odřepsy": {
+  "re": "Odřep",
+  "dotaz": "Odřepsy, Česko",
+  "lat": 50.1448,
+  "lon": 15.1889,
+  "osm": "Odřepsy, okres Nymburk, Středočeský kraj, Česko"
  }
 }

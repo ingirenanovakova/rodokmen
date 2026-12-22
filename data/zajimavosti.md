@@ -11,7 +11,7 @@ František Janoušek se narodil 5. října 1872 v Naháči u Benešova jako nema
 *Od chalupníků z Velkého Oseku přes zámečníka a krejčího až k Miroslavě, která se vdala za Rudolfa Fagoše.*
 
 ### Chalupníci z Oseka (asi 1790–1827)
-[Jan Karban](/osoba/jan-karban/) byl chalupník ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (příjmení čtu nejistě jako Vrkotová). Jejich syn [Josef](/osoba/josef-karban/) se oženil s Alžbětou Šimonovou z Předhradí u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
+[Jan Karban](/osoba/jan-karban/) byl sedlák ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (rozená Vrkotová). Jejich syn [Josef](/osoba/josef-karban/) se oženil s Alžbětou Šimonovou z Předhradí u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
 
 ### Matěj, gruntovník z čísla 15 (1827 – ?)
 Josefův syn [Matěj Karban](/osoba/matej-karban-1827/) se narodil 4. dubna 1827 ve Velkém Oseku a byl pokřtěn týž den. Kmotry byli Jan Mrázek (?) a Anna, žena Jana Karbana. Později hospodařil jako gruntovník, tedy sedlák s celým hospodářstvím, v domě čp. 15. Ženou mu byla Marie Anna z Dolan u Kolína; podle zápisu byli její rodiče Matěj Kantůrek, sedlák z Dolan čp. 45, a Barbora rozená Benešová z Přítok.

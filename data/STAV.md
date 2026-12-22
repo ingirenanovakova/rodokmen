@@ -60,7 +60,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
   sňatek Miloslav × Marie po 1951; předci Václav Novák × Růžena Rabasová, Josef Komárek × Marie Čapková. Rodiče Vratislava a Vlasty zatím neznámí.
 - **20. 12. 2026 – Dagmar (č. 7), hloubka předků (vlákno „Dagmar“):** Karbanové: křest Matěje Karbana (120) nalezen – * 4. 4. 1827 Velký Osek
   (Veltruby 06 = 13488, sn. 54, deník D1–D2); rodiče 240 Josef Karban (syn Jana Karbana, chalupníka z Oseka čp. ?) × 241 Alžběta Šimonová
-  (dcera Václava Šimona (?) z Předhradí čp. 10; dříve čteno „Hradiště“, sňatek rodičů hledat i tam); nové osoby 480–483 (Jan Karban, Alžběta Vrkotová (?) z Ovčár, Václav Šimon (?), Dorota z Dobřejovic (?)).
+  (dcera Václava Šimona z Předhradí čp. 10; dříve čteno „Hradiště“, sňatek rodičů hledat i tam); nové osoby 480–483 (Jan Karban, Alžběta Vrkotová z Ovčár, Václav Šimon, Dorota Potměšilová z Odřepes).
   **Další krok:** sňatek Josef Karban × Alžběta Šimonová (před 5/1819, nejspíš 1810–1818; Veltruby 05 = 13489 sn. 64–68 Osek,
   Veltruby 07 = 13487 sn. 26–28 Hradišťko; už prošlé v D3–D4), pak křest Josefa (asi 1790–1795, N 1788–1812 v 13489, rejstřík 1784–1817 jiná kniha).
   Další hluboké větve Dagmar: Viktorin/Zmátlo/Beneš/Horáček (Veletov, kniha N Konárovice 6754–6756, hotovo jen orientačně, deník 123–124),
