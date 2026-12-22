@@ -1198,5 +1198,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "libun_krest_frantisek_kozak_1810": {
+  "boxes": [
+   [
+    0.0,
+    0.6,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
