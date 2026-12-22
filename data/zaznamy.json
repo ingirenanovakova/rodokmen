@@ -1540,7 +1540,7 @@
   "druh": "N",
   "datum": "3. 12. 1823",
   "nazev": "Křest Tomáše Maryšky (Světce čp. 9, farnost Deštná)",
-  "shrnuti": "Deštná, matrika narozených 1818–1832, snímek 104 (rok 1823 podle záhlaví strany): Tomáš Maryška, Světce čp. 9, mužské, manželský, zápis ze 3. prosince 1823 (v zápisu jediné datum). Otec Bartoloměj Maryška, podsedek (?), syn Pavla Maryšky, podsedka ze Světců čp. 8, a jeho manželky Marie Anny rozené Chvojkové (?) ze Světců čp. 32 (?). Matka Marie Anna, dcera Jakuba Klátila, podsedka ze Světců čp. 9, a jeho manželky Dorotky rozené Jirgové (?) z Horní Radouně (?). Kmotr Tomáš Maryška, podsedek (?) ze Světců čp. 5, a Anna, manželka jeho. Kaplan P. Ign. Vorlíček; porodní bába (jméno nejisté, Kačina Bylová?).",
+  "shrnuti": "Deštná, matrika narozených 1818–1832, snímek 104 (rok 1823 podle záhlaví strany): Tomáš Maryška, Světce čp. 9, mužské, manželský, zápis ze 3. prosince 1823 (v zápisu jediné datum). Otec Bartoloměj Maryška, podsedek (?), syn Pavla Maryšky, podsedka ze Světců čp. 8, a jeho manželky Marie Anny rozené Chvojkové (?; psáno asi „Čvonžíková“) ze Světců čp. 32. Matka Marie Anna, dcera Jakuba Klátila, podsedka ze Světců čp. 9, a jeho manželky Dorotky rozené Jirgové (?) z Horní Radouně (?). Kmotr Tomáš Maryška, podsedek (?) ze Světců čp. 5, a Anna, manželka jeho. Kaplan P. Ign. Vorlíček; porodní bába (jméno nejisté, Kačina Bylová?).",
   "odkaz": "https://digi.ceskearchivy.cz/3126/104"
  },
  {
@@ -1592,5 +1592,15 @@
   "nazev": "Křest: František Kozák (Libuň 1810)",
   "shrnuti": "6. 2. 1810, Libuň čp. 32. František, syn sedláka Václava Kozáka a Anny, dcery Václava Brunclíka z Knížnice a Anny, dcery Jiříka Hrachovce z Knížnice.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/ee5e8bf0-2c32-4c53-9e46-23bfc7412dce/dao/ee5e8bf0-2c32-4c53-9e46-23bfc7412dce/file/ba943607-aeaf-44fe-abe0-39863678c9b9"
+ },
+ {
+  "klic": "malcin_krest_katerina_misickova_1867",
+  "svazek": "a1f4c7d8",
+  "snimek": 97,
+  "druh": "N",
+  "datum": "15. 11. 1867",
+  "nazev": "Křest: Kateřina Mišičková (Malčín 1867)",
+  "shrnuti": "Narozena 15. 11. 1867 v Malčíně čp. 9, pokřtěna 16. 11. Dcera půlníka Antonína Mišičky a Magdaleny rozené Beránkové; sestra Josefa (* 1846). Babička Anna Beránková je tu zapsána rozená Skořepová.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/a1f4c7d8-2fa6-4165-a362-380ec4f78741/dao/a1f4c7d8-2fa6-4165-a362-380ec4f78741/file/ed083388-21e5-486b-ae02-381cb4f650a1"
  }
 ]
