@@ -1132,5 +1132,47 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "destna_krest_tomas_maryska_1823": {
+  "boxes": [
+   [
+    0.11,
+    0.03,
+    0.91,
+    0.45
+   ],
+   [
+    0.0,
+    0.5,
+    0.98,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis Tomáše Maryšky (levá strana: datum, dům, jméno, otec; pravá strana: matka, kmotr, kaplan)"
+ },
+ "jicin_umrti_anna_neumanova_bimova_1864": {
+  "boxes": [
+   [
+    0.0,
+    0.52,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_umrti_anna_neumanova_1849": {
+  "boxes": [
+   [
+    0.0,
+    0.4,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
