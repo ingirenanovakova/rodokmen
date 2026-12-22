@@ -783,3 +783,11 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Nevěsta Anna Kubejová (25), ehel. dcera † Georga (Jiřího) Kubeje, domkaře z Juřinky čp. 32 (u Georga čteno nejistě, zda je †).
 - Matka nevěsty: Anna, ehel. dcera Johanna Javorka z Juřinky. Čtení „Johann“ (dříve „Jan (?)“) potvrzeno na snímku; **to je důkaz, že Anna č. 115 je dcera Johanna Javorka (č. 230).** Stav matky nevěsty (vdova po Jiřím) se z čtení nepotvrdil; slovo „†“ u Jiřího je nejisté.
 - Záznam do osob zatím neupravován: čeká na vyřešení rozporu u Mariany Juříčkové.
+
+## Rozpor: otec Mariany Juříčkové (č. 113, matka č. 227) – zapsáno 2026-12-23
+- **Sňatek 25. 2. 1811** (VM I 35, sn. 5, str. 8, čp. 8 a 34): ženich Johann Fagoš, syn † Martina Fagoše, Häusler z Jarcové; nevěsta Marianna, ehel. dcera **† Martina Juříčka**, Zimmermann z Juřinky, 26 let. Čteno ve zvětšení, střední jistota (písmo malé, povolání nejisté).
+- **Sňatek 7. 3. 1848** (VM I 37, sn. 11, str. 20): ženich Martin Fagoš (33), syn † Johanna Fagoše, Häusler z Jarcové; matka ženicha: Marianna, ehel. dcera **† Josefa Juříčka**, Zimmermann z Juřinky. Čteno zřetelně.
+- Shoda: ženich 1811 Johann Fagoš = otec ženicha 1848 (†). Matka ženicha 1848 je tedy pravděpodobně nevěsta 1811, Marianna (asi 1785).
+- Rozpor: otec Mariany je v roce 1811 Martin, v roce 1848 Josef. Buď chyba písaře v jednom z roků, nebo dvě různé Juříčkovy dcery.
+- Kontrola: v letech 1784–1787 (VM I 5, listy 590–592, Juřinka) žádný otec Juříček nevystupuje, takže křest Mariany se zatím nedá použít k rozhodnutí.
+- Stav: **nerozhodnuto.** Záznam č. 113 a č. 227 v `osoby.py` beze změny. Rozhodne: křest Mariany (c. 1785, jiná kniha nebo jiná obec), nebo další zápis Juříčků z Juřinky s přesným otcem.
