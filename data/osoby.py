@@ -443,7 +443,7 @@ SIDE = [
     dict(k=6, n="Milena (?) Čompolyová roz. Janoušková", t="Sestra Zdenka (6). Narozena v Kostelní Lhotě, rok neznáme; křestní jméno nejisté (Irena 22. 12. 2026). Provdaná za Štefana Čompolyho († 1999). Žijící – údaje jen základní."),
     dict(k=6, n="Zita Šulcová", t="Neteř Zdenka (6), dcera Mileny (?) Čompolyové roz. Janouškové. Příjmení Šulcová podle Ireny (22. 12. 2026). Žijící – údaje jen základní."),
     dict(k=6, n="Renáta Kryžická", t="Neteř Zdenka (6), dcera Mileny (?) Čompolyové roz. Janouškové. Příjmení Kryžická podle Ireny (22. 12. 2026), zápis příjmení k ověření. Žijící – údaje jen základní."),
-    dict(k=7, n="Rudolf Fagoš (bratr Dagmar)", t="Bratr Dagmar (7), narozený 16. 1. 1950 v Bratislavě (od rodiny)."),
+    dict(k=7, n="Rudolf Fagoš (bratr Dagmar)", t="Bratr Dagmar (7), narozený 16. 1. 1950 v Bratislavě, † 13. 10. 2021 (od rodiny)."),
     dict(k=47, n="Josef Mišička (* 11. 1. 1871)", t="Bratr Anny (47): syn Josefa a Josefy, Malčín čp. 9 (rejstřík narozených).", r=["malcin_index_anna_misickova_1872"]),
     dict(k=47, n="Marie Mišičková (* 22. 10. 1874)", t="Sestra Anny (47): dcera Josefa a Josefy, Malčín čp. 9 (rejstřík narozených).", r=["malcin_index_anna_misickova_1872"]),
     dict(k=47, n="Marie Mišičková (* 30. 7. 1876)", t="Sestra Anny (47): dcera Josefa a Josefy, Malčín čp. 44 (?) (rejstřík narozených).", r=["malcin_index_anna_misickova_1872"]),

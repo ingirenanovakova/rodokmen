@@ -119,3 +119,5 @@ Text předaný do chatu; vyprávění rodiny, dokumenty zatím nepředloženy.
 - Zemřel stářím po asi měsíčním pobytu v kolínské nemocnici.
 
 - 22. 12. 2026: Terezie Fagošová, roz. Křížková (29), zemřela **8. 5. 1934** (údaj předaný do chatu; doklad nepředložen).
+
+- 22. 12. 2026: Oprava – Rudolf Fagoš mladší zemřel **13. 10. 2021** (v předaném textu byl překlep „1921“; potvrzeno v chatu).
