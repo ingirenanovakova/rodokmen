@@ -306,5 +306,26 @@
   "lat": 50.4055,
   "lon": 15.3424,
   "osm": "Staré Místo, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Čáslav": {
+  "re": "Čásla",
+  "dotaz": "Čáslav, Česko",
+  "lat": 49.9109,
+  "lon": 15.3913,
+  "osm": "Čáslav, okres Kutná Hora, Středočeský kraj, 286 01, Česko"
+ },
+ "Polička": {
+  "re": "Polič",
+  "dotaz": "Polička, Česko",
+  "lat": 49.7149,
+  "lon": 16.2654,
+  "osm": "Polička, okres Svitavy, Pardubický kraj, Česko"
+ },
+ "Malčín": {
+  "re": "Malčí",
+  "dotaz": "Malčín, Česko",
+  "lat": 49.6886,
+  "lon": 15.4652,
+  "osm": "Malčín, okres Havlíčkův Brod, Kraj Vysočina, Česko"
  }
 }

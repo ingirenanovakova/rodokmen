@@ -80,3 +80,14 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Irena a Michal (rodiče) bydlí tamtéž: Janovského 1348/26, Praha 7 (od 2020).
 - **Dagmar Janoušková** bydlí U smaltovny 1335/20g (Praha 7), kde vyrůstala Irena. Po smrti své matky (Miroslava Fagošová, † 2009) se odstěhovala do jejího domu **Prokopa Holého 636, Velký Osek**, kde bydlela do roku 2020. V roce 2020 Irena s Michalem koupili Janovského a přestěhovali se tam; Dagmar nastěhovali do U smaltovny, kde předtím sami bydleli. Dům ve Velkém Oseku byl prodán.
 - Rodinný dokument od Lenky (PDF Rod Maryška) uvádí u Davida „* 6. 1. 1922“ – překlep, správně 2022.
+
+## Sourozenci – doplnění 22. 12. 2026 (Irena)
+- **Michal Novák (2)** má bratra **Ondřeje**, * únor 1987 v Jičíně (žijící; na web jen jméno a rok).
+- **Irena Janoušková (3)** je jedináček.
+- **Vlasta Janoušková**, sestra Zdenka (6), * 27. 2. 1939 (Kostelní Lhota), vdaná za **Jiřího Cermana**, bezdětní. (Podle Ireny „byla vdaná“ – zda Vlasta žije, nezjištěno; na web jen jméno a rok.)
+- **Josef Novák (4)** měl bratra **Miloslava** (starší, jmenuje se stejně jako jejich otec), již zemřel; rok narození neznáme.
+- **Milena (?) Janoušková**, sestra Zdenka (6), narozená v Kostelní Lhotě (rok neznáme; jméno Irena zná jen nejistě). Po smrti maminky nevyrůstala s otcem, ale u své tety. Provdala se za **Štefana Čompoly** († 1999); Milena žije (Irena 22. 12. 2026). Citlivé – na web jen jméno.
+- **Milena** měla dcery **Zitu (Šulcová)** a **Renátu (Kryžická)** – tedy neteře Zdenka (Irena 22. 12. 2026). Příjmení jsou tak, jak je Irena řekla (zřejmě provdaná); roky narození neznáme, žijící.
+- **Zdenek (6)** už další sourozence neměl (Vlasta a Milena jsou jediné sestry; Irena 22. 12. 2026).
+- **Dagmar (7)** má sourozence: **bratra Rudolfa**, o rok mladšího než ona (rok narození přesně neznáme), a **sestru Irenu**, která byla postižená (autismus) a zemřela na rakovinu ve věku 11–12 let (rok nezjištěn). **Citlivé zdravotní údaje – nepatří na web**, tam jen jméno.
+- **Irena Fagošová** (sestra Dagmar) se narodila **14. února** (rok neznáme) a byla **nejmladší ze tří dětí** (Irena 22. 12. 2026). Z pořadí plyne: narozena nejdřív v únoru 1950 (po Rudolfovi, ten je o rok mladší než Dagmar * 12/1948), tedy úmrtí asi 1961–1963 (odhad, ne doklad).

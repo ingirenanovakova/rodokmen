@@ -46,3 +46,10 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - `tools/mapa_knihy.py` nejde bez ImageMagick (`magick`); stejně jako `vyrez.py` a `ramecek.py` by potřeboval Pillow náhradu. U ARON knih po vsích jsou horní pruhy stran tištěný formulář bez vsi a roku, mapa knihy z nich proto nepomůže – ves a rok je až v prvním zápisu.
 
 - Vějíř s více dětmi ve středu: uživatelka chtěla do středu obě děti. Řešeno volitelným polem `s2=dict(n=..., y=...)` u osoby 1 v `osoby.py` a úpravou `tools/fan_chart.py` (střed = dvě půlkruhy). Webový `vejir.astro` jen vkládá SVG, takže stačí `npm run data`. Stálo by za to mít to ve skillu jako standardní volbu.
+
+- `vyrez.py` bez ImageMagick nejde (počítač bez práv správce): náhradní cesta přes Pillow by pomohla. Sčítací arch dodaný jako obrázek (webp) nemá v `zapis.py`/datech druh ani postup pro zápis bez odkazu na archiv.
+
+- eBadatelna ve vestavěném prohlížeči Claude: menu a hledání nefungují (jQuery z http CDN blokován); návod by měl rovnou poradit, aby id knihy dodal uživatel.
+- aron_img.py umí stáhnout celý sken i bez ImageMagicku; vyrez.py ne – náhradní výřez přes Pillow (složit záhlaví a řádek zápisu, cizí záznamy se tím nezveřejní). Pillow by mohl být záložní cesta přímo ve vyrez.py.
+- `aron_img.py <apu> svazek` jednou na Windows spadl (OSError 22 při zápisu svazky.json), opakování prošlo.
+- aron_search.py: kniha, na kterou odkazuje rejstřík (číslo řady „XXX“ + rok), se nemusí dát najít podle obce; obce farnosti mívají samostatné knihy, „N farnosti 1857–1871“ může obsahovat jen město. Nejdřív číst rejstřík.

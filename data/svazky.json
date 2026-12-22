@@ -606,5 +606,60 @@
   "svazek": "Chleby 04 – římskokatolická matrika narozených 1806–1826 (farnost Chleby, řazeno po vsích)",
   "popis": "Křestní kniha (německo-české formuláře), 324 sn., bez rejstříku, po vsích a pak po letech 1806–1826: sn. 2–~80 Chleby ves (sn. 20 = 1811), ~sn. 77–82 jiná ves 1826, sn. 86 začátek Bobnic (1/1806), sn. 98 = Bobnice 1–2/1810, sn. 100 = Bobnice 8–10/1810, sn. 150 Kovansko 1806, sn. 164 Kovansko 7/1811.",
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5834"
+ },
+ "scitani1921_policka": {
+  "archiv": "neuvedeno (snímek dodala uživatelka)",
+  "portal": "od rodiny",
+  "svazek": "Sčítání lidu 1921, soudní okres Polička, obec Polička, Horní Předměstí čp. 36, byt 1 (sčítací arch Josefa Misaře)",
+  "popis": "sčítací arch ke dni 16. 2. 1921; odkaz na snímek a signaturu doplnit",
+  "url": ""
+ },
+ "a8446909": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2875 (poř.č. 6667), 1787-1881",
+  "popis": "římskokatolický index NAROZENÝCH, farnost (Dobrá Voda, Hejtice, Chlum, Janovec, Komárov, Lučice, Malčín, Olešnice, Valečov, Veselý Žďár)",
+  "snimku": 94,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/a8446909-f1b1-4c9e-83b9-811cadcf60c9"
+ },
+ "c59c2e4b": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 8609 (poř.č. 13852), 11.1929-1940",
+  "popis": "civilní matrika ODDANÝCH, (soudní okres Jičín) Batín, Brada, Březina, Čejkovice, Češov, Dílce, Dolany, Dřevěnice, Dvorce, Hlásná Lhota, Horní Lochov, Hradíšťko, Chyjice, Jičín, Jičíněves, Jinolice, Kacákova Lhota, Kamenice, Kbelnice, Konecchlumí, Kostelec, Kovač, Labouň, Lháň, Liběšice, Lužany, Milí",
+  "snimku": 391,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/c59c2e4b-4b0d-43d7-9c5e-515812d0a4d0"
+ },
+ "9c4ad511": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 8617 (poř.č. 13856), 1922-1937",
+  "popis": "civilní index ODDANÝCH, (soudní okres Jičín) Batín, Brada, Březina, Čejkovice, Češov, Dílce, Dolany, Dřevěnice, Dvorce, Hlásná Lhota, Horní Lochov, Hradíšťko, Chyjice, Jičín, Jičíněves, Jinolice, Kacákova Lhota, Kamenice, Kbelnice, Konecchlumí, Kostelec, Kovač, Labouň, Lháň, Liběšice, Lužany, Milíče",
+  "snimku": 80,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/9c4ad511-8626-4103-b7f7-6dfdeee1e371"
+ },
+ "da9fa418": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 70-6250 (poř.č. 4805), 3.1888-1904",
+  "popis": "římskokatolická matrika NAROZENÝCH, Jičín - Holínské Předměstí, Nové Město, Pražské Předměstí, Staré Město, Valdické Předměstí",
+  "snimku": 610,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/da9fa418-ec6b-45cb-95a3-72589d1daf12"
+ },
+ "6b29985a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 70-6251 (poř.č. 4823), 2.1881-6.1920",
+  "popis": "římskokatolická matrika ODDANÝCH, Jičín - Holínské Předměstí, Nové Město, Pražské Předměstí, Staré Město, Valdické Předměstí",
+  "snimku": 501,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6b29985a-3dc4-4532-a336-50fc9cb0dede"
+ },
+ "d2142c80": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 70-3358 (poř.č. 4838), 1835-1898",
+  "popis": "římskokatolický index NAROZENÝCH, farnost (Čejkovice, Dílce, Dvorce, Jičín - Holínské Předměstí, Jičín - Nové Město, Jičín - Pražské Předměstí, Jičín - Staré Město, Jičín - Valdické Předměstí, Kacákova Lhota, Kbelnice, Moravčice, Náchodsko, Obora, Robousy, Soudná, Valdice - Kartouzy, Zebín)",
+  "snimku": 276,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/d2142c80-db6b-468b-ae02-6cf43529b377"
  }
 }

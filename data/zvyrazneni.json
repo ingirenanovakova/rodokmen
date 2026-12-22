@@ -832,5 +832,101 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "policka_scitani_1921_josef_misar": {
+  "boxes": [
+   [
+    0.058,
+    0.497,
+    0.445,
+    0.566
+   ],
+   [
+    0.51,
+    0.497,
+    0.89,
+    0.566
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek 3: Ludmila"
+ },
+ "malcin_index_anna_misickova_1872": {
+  "boxes": [
+   [
+    0.02,
+    0.93,
+    0.49,
+    0.954
+   ],
+   [
+    0.02,
+    0.723,
+    0.49,
+    0.747
+   ],
+   [
+    0.51,
+    0.312,
+    0.995,
+    0.335
+   ],
+   [
+    0.51,
+    0.542,
+    0.995,
+    0.565
+   ]
+  ],
+  "status": "ok",
+  "note": "Anna (dole vlevo) a sourozenci"
+ },
+ "jicin_snatek_alois_neuman_ludmila_misarova_1936": {
+  "boxes": [
+   [
+    0.005,
+    0.375,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_krest_alois_neuman_1899": {
+  "boxes": [
+   [
+    0.005,
+    0.33,
+    0.995,
+    0.997
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_snatek_alois_neuman_anna_capkova_1896": {
+  "boxes": [
+   [
+    0.005,
+    0.31,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_index_alois_neuman_1865": {
+  "boxes": [
+   [
+    0.005,
+    0.73,
+    0.995,
+    0.875
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
