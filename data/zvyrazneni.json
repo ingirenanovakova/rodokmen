@@ -1318,5 +1318,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "roskopov_umrti_kristina_ludvikova_1897": {
+  "boxes": [
+   [
+    0.02,
+    0.796,
+    0.99,
+    0.954
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 87: Kristina, dcera Josefa a Josefy Ludvíkových, Roškopov č. 82"
+ },
+ "roskopov_umrti_jan_ludvik_1903": {
+  "boxes": [
+   [
+    0.02,
+    0.838,
+    0.99,
+    0.962
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 49: Jan Ludvík, dítko Josefa Ludvíka a Josefy rozené Srnové, Roškopov č. 75"
  }
 }
