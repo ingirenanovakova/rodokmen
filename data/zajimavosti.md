@@ -93,19 +93,19 @@ Chalupník [Josef Viktorin](/osoba/josef-viktorin/) z čp. 42 (asi 1810, před 1
 Jan se 13. září 1864 oženil s [Annou Benešovou](/osoba/anna-benesova-1837/) z čp. 7. Dostali se tak dohromady dva veletovské rody: Viktorinové z čp. 42 a Benešové z čp. 7.
 
 ### Zmátlové, domkáři čp. 29 (asi 1816–1896)
-[František Zmátlo](/osoba/frantisek-zmatlo/), domkář ve Veletově čp. 29, se narodil asi 1816. Byl dvakrát ženatý. Podruhé se 11. září 1860 oženil s vdovou [Alžbětou Horáčkovou](/osoba/alzbeta-horackova/) z Veletova čp. 22, která byla asi o dvacet let mladší. Z téhož rodu pochází i [Václav Zmátlo](/osoba/vaclav-zmatlo/) (asi 1785, domkář čp. 29), který se oženil s Barborou Žákovou z Čankovic.
+[František Zmátlo](/osoba/frantisek-zmatlo/), domkář ve Veletově čp. 29, se narodil asi 1816. Byl dvakrát ženatý. Podruhé se 11. září 1860 oženil s vdovou [Alžbětou Horáčkovou](/osoba/alzbeta-horackova/) z Veletova čp. 22, která byla asi o dvacet let mladší. V datech je u čp. 29 i [Václav Zmátlo](/osoba/vaclav-zmatlo/) (asi 1785, domkář), který se oženil s Barborou Žákovou z Čankovic. Jeho vztah k Františkovi zatím doložen není.
 
 ### Anna, která se provdala za Karbana
-Anna Zmátlová se narodila 18. září 1868 ve Veletově čp. 40. Dne 21. ledna 1896 se ve Veletově provdala za vdovce [Václava Viktorina](/osoba/vaclav-viktorin-1870/), dělníka z čp. 14. Václav byl synem Jana Viktorina z čp. 42 a jeho dcera [Anna Viktorinová](/osoba/anna-viktorinova-1905/) se narodila 27. ledna 1905 ve Veletově čp. 4. Ta se 21. listopadu 1925 provdala za krejčího [Jana Karbana](/osoba/jan-karban-1900/) a odešla do Velkého Oseku. Tím se Viktorinové a Zmátlové dostali do Karbanova příběhu.
+Anna Zmátlová se narodila 18. září 1868 ve Veletově čp. 40. Dne 21. ledna 1896 se ve Veletově provdala za vdovce [Václava Viktorina](/osoba/vaclav-viktorin-1870/), dělníka z čp. 14. Václav se narodil 18. října 1870 ve Veletově čp. 42. Jeho dcera [Anna Viktorinová](/osoba/anna-viktorinova-1905/) se narodila 27. ledna 1905 ve Veletově čp. 4; matka v datech zatím uvedena není. Ta se 21. listopadu 1925 provdala za krejčího [Jana Karbana](/osoba/jan-karban-1900/) a odešla do Velkého Oseku. Tím se Viktorinové a Zmátlové dostali do Karbanova příběhu.
 
 ## Příběh Kadeřábků z Vykáně a Kostelní Lhoty
 
 *Od domkářů z Vykáně u Nymburka přes Chotutice až do Kostelní Lhoty, kde se rod usadil.*
 
 ### Vykáň, domkáři čp. 47 (asi 1790–1827)
-Domkář [Václav Kadeřábek](/osoba/vaclav-kadeborabek/) hospodařil ve Vykáni čp. 47 a zemřel před rokem 1827. Jeho manželka [Ludmila Korotvičková](/osoba/ludmila-korotvickova/) je v rodokmenu jen odhadnuta (asi 1775). Dcera [Magdalena Kadeřábková](/osoba/magdalena-kadeřábková/) (asi 1800) měla syna [Josefa Kadeřábka staršího](/osoba/josef-kadeřábek-starší/), který se narodil 31. prosince 1827 ve Vykáni čp. 47 jako nemanželský syn. Otec se v zápise o křtu neuvádí.
+Domkář Václav Kadeřábek hospodařil ve Vykáni čp. 47 a zemřel před rokem 1827. Jeho manželka Ludmila Korotvičková je v rodokmenu jen odhadnuta (asi 1775). Dcera Magdalena Kadeřábková (asi 1800) měla syna Josefa Kadeřábka staršího, který se narodil 31. prosince 1827 ve Vykáni čp. 47 jako nemanželský syn. Otec se v zápise o křtu neuvádí.
 
 ### Chotutice a Kostelní Lhota (1868–1898)
-Josef Kadeřábek starší nebyl jediným, kdo odešel z Vykáně. Jeho vnuk [Josef Kadeřábek](/osoba/josef-kadeřábek/) se narodil 10. srpna 1868 v Chotuticích čp. 70. V roce 1898 je zapsán jako domkář v Kostelní Lhotě čp. 64. Kadeřábkové se tak usadili v Kostelní Lhotě, kde se později narodila i [Zita Kadeřábková](/osoba/zita-kadeřábková/) (asi 1914, zemřela 1945). Rodina tu žila mezi Janouškovými a Sedláčkovými, kteří mají svůj příběh výše.
+Další Kadeřábek, [Josef Kadeřábek](/osoba/josef-kaderabek/), se narodil 10. srpna 1868 v Chotuticích čp. 70. V roce 1898 je zapsán jako domkář v Kostelní Lhotě čp. 64. Jeho vztah k Josefu staršímu z Vykáně zatím doložen není. Později se v Kostelní Lhotě narodila [Zita Kadeřábková](/osoba/zita-kaderabkova/) (asi 1914, zemřela 1945).
 
 Na Kadeřábkových zůstává několik otevřených otázek. Otec Josefa Kadeřábka staršího není v zápisu uveden a pro další generaci nemáme doklad o jeho rodičích. Proto je rodokmen nechává zatím jako nejisté.
