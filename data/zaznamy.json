@@ -685,7 +685,7 @@
   "druh": "N",
   "datum": "14. 6. 1832 (křest 15. 6.)",
   "nazev": "Křest Marie Kovaříkové, Chotutice čp. 40",
-  "shrnuti": "Škrámník (kniha narozených obce Chotutice), 1832, snímek 62, pravá strana, 2. zápis shora: narozena 14., pokřtěna 15. června 1832 Marie, čp. 40. Otec Josef Kovařík (psáno „Kowářík“), domkář, syn Jiřího Kováříka, domkáře z Chotutic čp. 40, a matky Kateřiny (rodné příjmení nečtu). Matka dítěte Dorota (?), žena Josefa, dcera Antonína (?) …, chalupníka z …, čp. 17 (?), a matky … (nečitelné). Kmotři chalupníci z Chotutic, jména nečtu jistě. Dítě zemřelo 27. 12. 1833 (sn. 103). Zápis ukazuje, že v čp. 40 žil v roce 1832 Josef Kovařík, syn Jiřího z čp. 40; to potvrzuje čtení „Josef“ v křtu Anny 1835 (Kateřina Kovaříková, 107, dcera Josefa Kováříka z čp. 40) a dělá z Jiřího († asi 1824) dědečka Kateřiny, ne otce.",
+  "shrnuti": "Marie * 14. 6. 1832 Chotutice čp. 40. Otec Josef Kovařík, domkář, syn Jiřího Kovaříka z čp. 40 a Kateřiny (bez rodného příjmení). Matka Dorota, dcera Antonína Janovského (?) ze Žabonos čp. 17 a Kateřiny Růžičkové z Přebozů. Dítě zemřelo 27. 12. 1833. Josef byl bratr Kateřiny Kovaříkové (107), obě děti Jiřího z čp. 40.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/11920/62"
  },
  {
@@ -1702,5 +1702,15 @@
   "nazev": "Úmrtí Jana Ludvíka, Roškopov čp. 75",
   "shrnuti": "Kniha zemřelých farnosti Stará Paka 1878–1936, oddíl Roškopov, str. 302, 7. zápis na levé straně, úmrtní list z 28. 8. 1903 č. 49: zemřel 27., pohřben 30. srpna 1903 Jan Ludvík, manželské dítko Josefa Ludvíka, lomařského dělníka, a Josefy, rodem Srnové, v Roškopově čp. 75 narozený. Narozen 5. 5. 1903, věk 3 měsíce 22 dní, nemoc „gastroenteritis chron.“. Pohřbil Jaroslav Malý, expositus. Sloupec čísla domu čtu jako 85, ale text i rejstřík mají čp. 75 (písmo 7 a 8 je podobné). Josefa roz. Srnová odpovídá matce Julie Ludvíkové (21) ze zápisu o sňatku 1921 („Josefy roz. Srnové“); Josef Ludvík je tu lomařský dělník (lom), v zápise 1921 dělník v Pecce.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1ae2f9f1-c0d5-40a1-a61a-b1d742add33f/dao/1ae2f9f1-c0d5-40a1-a61a-b1d742add33f/file/2adfc932-f713-4570-a6b4-47805d47997b"
+ },
+ {
+  "svazek": "248111f8",
+  "snimek": 235,
+  "druh": "N",
+  "datum": "22. 4. 1852",
+  "nazev": "Křest Anny Sukové, Liběšice čp. 16",
+  "shrnuti": "Kniha narozených Slatin, Liběšic a Žitětína 1787–1855, str. 504–505. Anna, narozena 22. 4. 1852 v Liběšicích čp. 16, pokřtěna 23. 4. Otec Josef Suk, baráčník, syn † Jiřího Suka, baráčníka z Liběšic čp. 16, a Kateřiny roz. Kardové (?). Matka Marie, dcera Jakuba Lukše, baráčníka ze Žitětína čp. 24, a Marie roz. Heřmanové z Češova. Na okraji: křestní list vydán kvůli sňatku 25. 10. 1875.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/3f95b1d3-296a-4bc8-bf2a-f59b213c917c",
+  "klic": "slatiny_krest_anna_sukova_1852"
  }
 ]
