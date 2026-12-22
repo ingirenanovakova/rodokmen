@@ -53,3 +53,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - aron_img.py umí stáhnout celý sken i bez ImageMagicku; vyrez.py ne – náhradní výřez přes Pillow (složit záhlaví a řádek zápisu, cizí záznamy se tím nezveřejní). Pillow by mohl být záložní cesta přímo ve vyrez.py.
 - `aron_img.py <apu> svazek` jednou na Windows spadl (OSError 22 při zápisu svazky.json), opakování prošlo.
 - aron_search.py: kniha, na kterou odkazuje rejstřík (číslo řady „XXX“ + rok), se nemusí dát najít podle obce; obce farnosti mívají samostatné knihy, „N farnosti 1857–1871“ může obsahovat jen město. Nejdřív číst rejstřík.
+- 2026-12-22: mapa_knihy.py bez ImageMagick skončí chybou; náhrada Pillow (snímky přes aron_img.py, skládání pod sebe) stačí. vyrez.py totéž – nabídnout Pillow jako zálohu.
+- Vestavěný prohlížeč Claude desktop: snímek eBadatelny nejde uložit do souboru; výřez musí dodat uživatel. U knih jedné farnosti eBadatelny platí matrikaId = číslo knihy + posun (ověřit na stránce Popis knihy).

@@ -91,3 +91,6 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - **Zdenek (6)** už další sourozence neměl (Vlasta a Milena jsou jediné sestry; Irena 22. 12. 2026).
 - **Dagmar (7)** má sourozence: **bratra Rudolfa**, o rok mladšího než ona (rok narození přesně neznáme), a **sestru Irenu**, která byla postižená (autismus) a zemřela na rakovinu ve věku 11–12 let (rok nezjištěn). **Citlivé zdravotní údaje – nepatří na web**, tam jen jméno.
 - **Irena Fagošová** (sestra Dagmar) se narodila **14. února** (rok neznáme) a byla **nejmladší ze tří dětí** (Irena 22. 12. 2026). Z pořadí plyne: narozena nejdřív v únoru 1950 (po Rudolfovi, ten je o rok mladší než Dagmar * 12/1948), tedy úmrtí asi 1961–1963 (odhad, ne doklad).
+
+## Řečtí předkové? (dotaz 22. 12. 2026)
+- Ve větvi **Lenky** jsou „prý“ řečtí předkové (jen vyprávění; kdo to říkal, o koho jde a z které doby, zatím nevíme). V datech k tomu 22. 12. 2026 nic nebylo.

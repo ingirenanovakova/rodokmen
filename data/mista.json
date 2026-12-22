@@ -327,5 +327,40 @@
   "lat": 49.6886,
   "lon": 15.4652,
   "osm": "Malčín, okres Havlíčkův Brod, Kraj Vysočina, Česko"
+ },
+ "Frýdnava": {
+  "re": "Frýdn",
+  "dotaz": "Frýdnava, Česko",
+  "lat": 49.781,
+  "lon": 15.4858,
+  "osm": "Frýdnava, Habry, okres Havlíčkův Brod, Kraj Vysočina, 582 81, Česko"
+ },
+ "Jilem": {
+  "re": "Jilem",
+  "dotaz": "Jilem, Česko",
+  "lat": 49.7134,
+  "lon": 15.5834,
+  "osm": "Jilem, okres Havlíčkův Brod, Kraj Vysočina, Česko"
+ },
+ "Štěpánov": {
+  "re": "Štěpánov",
+  "dotaz": "Štěpánov, okres Havlíčkův Brod",
+  "lat": 49.7555,
+  "lon": 15.4137,
+  "osm": "Štěpánov, Leština u Světlé, okres Havlíčkův Brod, Kraj Vysočina, 582 86, Česko"
+ },
+ "Velká Losenice": {
+  "re": "Velká\\ Losenice",
+  "dotaz": "Velká Losenice, Česko",
+  "lat": 49.5809,
+  "lon": 15.8363,
+  "osm": "Velká Losenice, okres Žďár nad Sázavou, Kraj Vysočina, 592 11, Česko"
+ },
+ "Pohleď": {
+  "re": "Pohle",
+  "dotaz": "Pohleď, Česko",
+  "lat": 49.6589,
+  "lon": 15.4524,
+  "osm": "Pohleď, okres Havlíčkův Brod, Kraj Vysočina, Česko"
  }
 }

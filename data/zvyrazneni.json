@@ -928,5 +928,101 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "habry_snatek_josef_misicka_josefa_semeradova_1870": {
+  "boxes": [
+   [
+    0.01,
+    0.51,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "malcin_krest_josef_misicka_1846": {
+  "boxes": [
+   [
+    0.01,
+    0.47,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "habry_krest_josefa_semeradova_1846": {
+  "boxes": [
+   [
+    0.01,
+    0.45,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_snatek_ferdinand_capek_anna_splitkova_1865": {
+  "boxes": [
+   [
+    0.005,
+    0.385,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_krest_anna_splitkova_1848": {
+  "boxes": [
+   [
+    0.005,
+    0.32,
+    0.995,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "pohled_snatek_antonin_misicka_magdalena_berankova_1844": {
+  "boxes": [
+   [
+    0.01,
+    0.42,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_krest_marie_fligrova_1816": {
+  "boxes": [
+   [
+    0.5,
+    0.5,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_snatek_josef_flieger_josefa_komay_1806": {
+  "boxes": [
+   [
+    0.005,
+    0.36,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
