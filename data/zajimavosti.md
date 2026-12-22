@@ -11,10 +11,10 @@ František Janoušek se narodil 5. října 1872 v Naháči u Benešova jako nema
 *Od chalupníků z Velkého Oseku přes zámečníka a krejčího až k Miroslavě, která se vdala za Rudolfa Fagoše.*
 
 ### Chalupníci z Oseka (asi 1790–1827)
-[Jan Karban](/osoba/jan-karban/) byl chalupník ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (příjmení čtu nejistě jako Vrkotová). Jejich syn [Josef](/osoba/josef-karban/) se oženil s Alžbětou Šimonovou (?) z Hradiště u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
+[Jan Karban](/osoba/jan-karban/) byl chalupník ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (příjmení čtu nejistě jako Vrkotová). Jejich syn [Josef](/osoba/josef-karban/) se oženil s Alžbětou Šimonovou z Předhradí u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
 
 ### Matěj, gruntovník z čísla 15 (1827 – ?)
-Josefův syn [Matěj Karban](/osoba/matej-karban-1827/) se narodil 4. dubna 1827 ve Velkém Oseku a byl pokřtěn týž den. Kmotry byli Jan Mrázek (?) a Anna, žena Jana Karbana. Později hospodařil jako gruntovník, tedy sedlák s celým hospodářstvím, v domě čp. 15. Ženou mu byla Marie Anna z Dolan u Kolína; podle zápisu byl její otec gruntovník v Dolanech čp. 45 (příjmení čtu nejistě jako Kaučinka).
+Josefův syn [Matěj Karban](/osoba/matej-karban-1827/) se narodil 4. dubna 1827 ve Velkém Oseku a byl pokřtěn týž den. Kmotry byli Jan Mrázek (?) a Anna, žena Jana Karbana. Později hospodařil jako gruntovník, tedy sedlák s celým hospodářstvím, v domě čp. 15. Ženou mu byla Marie Anna z Dolan u Kolína; podle zápisu byli její rodiče Matěj Kantůrek, sedlák z Dolan čp. 45, a Barbora rozená Benešová z Přítok.
 
 ### Zámečník v domě tchána (1864–1947)
 Jejich syn [Jan Karban](/osoba/jan-karban-1864/) se narodil 28. srpna 1864 v Oseku čp. 15. Místo hospodaření se stal zámečníkem a žil v Bobnicích čp. 52, v domě rodiny [Kateřiny Grospičové](/osoba/katerina-grospicova-1868/) (* 1868). Její otec [František Grospič](/osoba/frantisek-grospic-1831/), obuvník a domkář, se narodil 20. srpna 1831 v Kovansku a v tom domě 26. září 1916 zemřel, v 85 letech („sešlost věkem“). V čp. 52 se 9. června 1900 narodil i Janův syn.
