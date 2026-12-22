@@ -15,7 +15,7 @@ Jiří nebyl v Jarcové jediný Fagoš: v letech 1753–1759 tam křtily děti j
 
 ## Jan a druhá Juříčková (1784 – před 1848)
 
-Syn [Jan Fagoš](/osoba/jan-fagos-1784/) se narodil 23. června 1784 v tomtéž domě čp. 8. V sedmadvaceti, 25. února 1811, si vzal [Mariannu](/osoba/marianna-jurickova-1785/) z čp. 34 – také Juříčkovou, stejně jako jeho matka. Byly snad příbuzné? Zatím nevíme. Jan byl domkařem v Jarcové a zemřel před rokem 1848.
+Syn [Jan Fagoš](/osoba/jan-fagos-1784/) se narodil 23. června 1784 v tomtéž domě čp. 8. V sedmadvaceti, 25. února 1811, si vzal [Mariannu](/osoba/marianna-jurickova-1785/) z čp. 34 – také Juříčkovou, stejně jako jeho matka. Podle zápisu z roku 1811 byla dcerou tesaře Martina Juříčka. Zápis z roku 1848, kde je ona uvedena jako matka ženicha, ale říká, že jejím otcem byl Josef Juříček. Který údaj je správný, zatím nevíme; obě čtení jsou zapsána v deníku. Jan byl domkařem v Jarcové a zemřel před rokem 1848.
 
 ## Martin, který se ženil v revolučním roce (asi 1815 – před 1895)
 
