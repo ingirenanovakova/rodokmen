@@ -100,3 +100,22 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - **Miroslava Karbanová (15)** měla podle Ireny (22. 12. 2026, „myslím“) **jen jednu sestru, Marii**; další sourozence neměla. Nejisté, neověřeno z dokladu.
 - **Lenka (5)** má bratry **Vratislava (* 1960)** a **Petra (* 1965)** – potvrzeno (Irena 22. 12. 2026). **Petr byl z dvojčat**; druhé dítě se narodilo mrtvé, nebo zemřelo krátce po porodu (rodina neví které; pohlaví ani jméno neznáme). CITLIVÉ – jen do těchto poznámek, ne na web a ne do SIDE jako osoba (bez jména, bez dokladu). Rok 1965 je tedy i rokem tohoto druhého dítěte.
 - **Rozpor v pořadí (Irena 22. 12. 2026):** Josef Novák (4) měl **mladšího** bratra Miloslava, již zemřel. Dříve (19. 12. 2026) bylo řečeno **starší**. Rok narození Miloslava neznáme; rodiče se vzali 1951 nebo později, Josef * 22. 2. 1958 → starší by byl * 1952–1957, mladší po 1958. V datech vedeno bez určení pořadí, k potvrzení.
+
+## Dagmar Janoušková o Rudolfu Fagošovi a Janu Karbanovi (zapsáno 22. 12. 2026)
+Text předaný do chatu; vyprávění rodiny, dokumenty zatím nepředloženy.
+
+**Rudolf Fagoš (14)**
+- Vyučil se ve Vizovicích truhlářem, pak byl nákupčím dřeva pro firmu Baťa ve Zlíně.
+- Pak ředitel dřevozpracující továrny HERA ve Velkém Oseku. Továrna patřila Dominiku Čiperovi, jedinému prokuristovi firmy Baťa, později ministru veřejných prací (1938–1942), který po r. 1948 emigroval do Kanady a dál spolupracoval s firmou Baťa. (Emigraci Čiperovy rodiny 1948 potvrzuje vzpomínka syna Jana Čipery na pametnaroda.cz; ostatní o Čiperovi neověřeno.)
+- S manželkou odešel do Fiľakova, kde byl ředitelem továrny. Tam se 9. 12. 1948 narodila Dagmar; zaměstnanci „pánu riaditelovi“ blahopřáli a dceři darovali stříbrnou řehtačku (dochované blahopřání).
+- 1950 ředitel závodu v Bratislavě, narodil se syn Rudolf: 16. 1. 1950 – „13. 10. 1921“ (rok úmrtí je zjevný překlep, snad 2021 – ověřit).
+- Třetí působiště Galanta: dcera Irena 14. 2. 1951 – 18. 12. 1962.
+- Asi 1953 návrat do Velkého Oseka (rodiště Miroslavy). Po politické změně už nesměl do vedoucích funkcí, v kolektivu ale býval předákem pro schopnosti, zručnost a oblíbenost. S komunisty si nezadal, rodina byla v Oseku vážená.
+
+**Jan Karban (30), 9. 6. 1900 – 28. 2. 1989**
+- Krejčí, majitel salonu „Jenda Karban“, dobře prosperoval: 2 dělníci a 2 tovaryši, každé ze 2 dcer koupil ve Velkém Oseku dům.
+- Po r. 1948 o firmu přišel; od 1953 (v 53 letech) pracoval u ČSD, až do pozdního věku.
+- Manželka jako „žena vykořisťovatele“ neměla nárok na důchod, až později dostávala 100 Kč. (K tomu připojen obecný výklad o plošném krácení důchodů: okresní národní výbory mohly důchody snížit až na sociální důchod 700 Kčs ve staré měně, po reformě 1953 140 Kčs.)
+- Zemřel stářím po asi měsíčním pobytu v kolínské nemocnici.
+
+- 22. 12. 2026: Terezie Fagošová, roz. Křížková (29), zemřela **8. 5. 1934** (údaj předaný do chatu; doklad nepředložen).
