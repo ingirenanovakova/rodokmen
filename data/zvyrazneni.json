@@ -1222,5 +1222,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jicin_ccs_umrti_josef_komarek_1939": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_ccs_umrti_anna_komarkova_1933": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jicin_ccs_umrti_jan_capek_1930": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
