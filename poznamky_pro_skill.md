@@ -55,3 +55,6 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - aron_search.py: kniha, na kterou odkazuje rejstřík (číslo řady „XXX“ + rok), se nemusí dát najít podle obce; obce farnosti mívají samostatné knihy, „N farnosti 1857–1871“ může obsahovat jen město. Nejdřív číst rejstřík.
 - 2026-12-22: mapa_knihy.py bez ImageMagick skončí chybou; náhrada Pillow (snímky přes aron_img.py, skládání pod sebe) stačí. vyrez.py totéž – nabídnout Pillow jako zálohu.
 - Vestavěný prohlížeč Claude desktop: snímek eBadatelny nejde uložit do souboru; výřez musí dodat uživatel. U knih jedné farnosti eBadatelny platí matrikaId = číslo knihy + posun (ověřit na stránce Popis knihy).
+
+- 2026-12-22: Windows bez ImageMagick – `mapa_knihy.py` a `vyrez.py` nejdou; náhrada přes Pillow (montáž snímků stažených `aron_img.py`, výřez `Image.crop`) funguje, nástroje by ji mohly použít samy.
+- 2026-12-22: Několik souběžných sezení zapisuje do téhož projektu (deník, osoby.py, JSON) – návod to neřeší; pomáhá měnit data jen po položkách.
