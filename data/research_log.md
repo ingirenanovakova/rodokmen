@@ -812,3 +812,7 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - **Otec ženicha v zápisu není** → František (392) a Kateřina (393) zůstávají prob (sedí věk 25 ≈ * 1787 a Naháč).
 - **Nově doloženo:** rodiče Anny (394 Jakub Kopjata, 395 Anna). Anna * asi 1794 (dosud odhad 1790).
 - Do `osoby.py` zatím nezapsáno (čeká na potvrzení).
+
+## 2026-12-23 – sňatek 1812: čtení z ostrých výřezů od rodiny
+- Svědek je **Jan Štika (?)**, ne Šejka. Číslo domu nevěsty nejasné („2“, nebo nevyplněno), 4 to není; čp. 4 uvádí sňatek syna Jana 1843.
+- Popis ženicha (mezi příjmením a „z Naháče“) se nepodařilo spolehlivě přečíst; jméno otce ani „syn“ jsem v něm nerozeznal.
