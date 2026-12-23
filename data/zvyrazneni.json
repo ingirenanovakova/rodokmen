@@ -2314,5 +2314,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "lany_krest_katerina_kopecka_1805": {
+  "boxes": [
+   [
+    0.005,
+    0.35,
+    0.995,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
