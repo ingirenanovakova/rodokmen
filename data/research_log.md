@@ -1056,3 +1056,32 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Kniha N Leština u Světlé 1771–1830 (028c1fd6, sign. 2545), sn. 193 (str. 382), Štěpánov čp. 10: Anna, otec Jan Vrána, chalupník; matka Anna, dcera † Jiřího Kohoutka, chalupníka ze Štěpánova.
 - Potvrzuje sňatek 1801 (382 × 383) a 766. Rejstřík knihy (sn. 234, písmeno W) řadí podle listů; scan ≈ list/2 + 2.
 - Cestou (sn. 193, str. 383, 1812–1813): další dítě Jana Vrány a Anny roz. Kohoutkové, Barbora (4. 12.), čp. 10 – jen orientačně.
+
+## 2026-12-23 – VM I 4: sn. 1–9 (ražená čísla; začátek svazku), plné rozlišení
+- **Žádný Fagosch** jako rodič ani viditelně jako kmotr; křest Jiřího tu není. Čteno po zápisech orientačně, sn. 2–4 jsou vybledlé a poškozené.
+- Sn. 1: dodatečně zapsané křty 1722–1723; souvislé křty začínají sn. 2 (1723). Dřívější předpoklad „od sn. 2 = 1712“ byl chybný.
+- Sn. 8: 2. 2. 1724 Meziříčí, otec Waclaw Hagny – potvrzuje, že kmotr na sn. 12 je spíš Hagný, ne Fagoš.
+- **Souhrn: sn. 1–100 (1722/23 – V 1738) prošlé, bez křtu s otcem Fagošem.** Narodil-li se Jiří před 1723, bude ve starší knize.
+
+## 2026-12-23 – VM I 4, oddaní: ražené strany 447–451 (asi V 1755 – I 1759), plné rozlišení
+- **NALEZENO** str. 448, 8.(?) 6. 1756: **vdovec** Jiří Fagoš × Kateřina, dcera Matěje Holiše, oba z Jarcové; svědci F. Mareček, kostelník, a Martin Kozák → 448, 449, 898.
+- **NALEZENO** str. 450, 10. 1. 1758: Jan, syn **Jiřího** Fagoše × Marina, dcera Pavla Vašici (?), Jarcová → SIDE k 448.
+- Str. 447, 449, 451: žádný Fagoš (orientačně).
+- Hypotéza: Jan (ženich 1758) je syn Jiřího z 1. manželství → Jiří by se narodil asi před 1720, tedy před začátkem křtů v této knize (1723).
+- Další: **první sňatek Jiřího Fagoše** (před 1756, odhadem 1730–1745) – mohl by uvést jeho otce („Georgius filius …“). Oddíl oddaných začíná rokem 1724 nebo dřív.
+
+## 2026-12-23 – VM I 4, oddaní: ražené strany 361–366 (II 1722 – IX 1726), plné rozlišení
+- **NALEZENO** str. 366, 12. 5. 1726: Matěj Holiš × Marina, dcera Jana Pečivy, Jarcová (svědek Martin Fagoš) → 898, 899.
+- Žádný ženich ani nevěsta Fagoš (orientačně). **Martin Fagoš** z Jarcové jako svědek: 1. 8. 1723 (str. 362), 29. 11. 1724 (str. 364), 23. 1. 1725 (str. 364), 12. 5. a 25. 6. 1726 (str. 366); na str. 363 8. 2. 1724 („Martin Fakoss“).
+- Další: str. 367 a dál (od IX 1726) – první sňatek Jiřího Fagoše.
+
+## 2026-12-23 – VM I 4, oddaní: ražené strany 367–371 (X 1726 – I 1729), plné rozlišení
+- **Žádný Fagoš jako ženich ani nevěsta** (orientačně; str. 368 a 369 zčásti vybledlé).
+- Martin Fagoš z Jarcové jako svědek: str. 368, 27. 5. 1727 (Josef Pečiva × Marina Zelenková); str. 369, XI 1727 (Jiří Kabeláč × Eva).
+- Další: str. 372 a dál (od I 1729).
+
+## 2026-12-23 – křest Anny Kohoutkové (383) 9. 9. 1783 nalezen, nová 767 Johanna
+- N Leština 1771–1830 (028c1fd6): oddíl 1771–1785 (str. 1–94, chronologicky, latinsky) má vlastní rejstřík na sn. 52–58 (K: sn. 54–55); strana 88 = sn. 48.
+- Sn. 48, str. 88: Anna, Georgius Kohautek med. rusticus + Johanna, Štěpánov čp. 10.
+- Sn. 184, str. 364: 3. 5. 1786 Marie, Jiří Kohoutek půlník + Helena (Budinová?), čp. 10 – nevlastní sestra, nezapsáno do dat.
+- K ověření dál: Jiří × Johanna (O 651e8ad8, asi 1771–1783).

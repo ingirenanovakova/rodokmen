@@ -1846,5 +1846,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_snatek_jiri_fagos_1756": {
+  "boxes": [
+   [
+    0.01,
+    0.857,
+    0.99,
+    0.941
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_snatek_jan_fagos_1758": {
+  "boxes": [
+   [
+    0.01,
+    0.919,
+    0.99,
+    0.983
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_snatek_matej_holis_1726": {
+  "boxes": [
+   [
+    0.01,
+    0.609,
+    0.99,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "stepanov_krest_anna_kohoutkova_1783": {
+  "boxes": [
+   [
+    0.02,
+    0.33,
+    0.99,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
