@@ -1822,5 +1822,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "stepanov_snatek_jan_vrana_anna_kohoutkova_1801": {
+  "boxes": [
+   [
+    0.01,
+    0.76,
+    0.97,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "stepanov_krest_anna_vranova_1810": {
+  "boxes": [
+   [
+    0.02,
+    0.8,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

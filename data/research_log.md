@@ -982,3 +982,77 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Juříček 4. 6. 1780 i Kubej 10. 7. 1780 (Juřinka čp. 10, otec „Rusticus“, matka Marina) čtení potvrzeno.
 - Křest Anny Kubejové 1824 (uložený výřez): číslo domu „10“ je čitelné. Křest Marie 1821 má č. 12. Stopa Johann Kubej × Marina = rodiče Jiřího (114) tím sílí, doklad to není (44 let odstup).
 - Další: sn. 69 a níž (před X 1779) – Georgius, rodiče Kubej Joannes a Marina, Juřinka čp. 10. Narodil-li se jim, musel by před podzimem 1779.
+
+## 2026-12-23 – VM I 5: sn. 60–69 (str. 116–135, asi IX 1778 – X 1779, celá farnost), snímky obrazovky od rodiny; čísla snímků určena podle raženého čísla
+- **Georgius Kubej tu není** (orientační čtení ze zmenšených stran). Celkem prošlé asi IX 1778 – 1793 bez nálezu. Narození před 1778 by neodpovídalo věku 35 let v roce 1820 → Jiří se nejspíš narodil jinde, nebo jsem ho ve zmenšeném čtení přehlédl. Stopa Johann × Marina tím slábne.
+- Žádné dítě Martina Juříčka ani křest Marianny.
+- Stopy: 3. 1. 1779 Jarcová, Rosina, Martin Kubieg × Marina (sn. 63); 3. 1. 1779 Jarcová, Elisabetha, Paulus Fagosch × Marina (sn. 63); 5. 2. 1779 Juřinka, Marina, Joan. Javorek casarius × Marina (sn. 64) – nejspíš další dítě Javorkových (230 × 231), totéž Barbara 7. 1. 1781 Juřinka čp. 4 (sn. 79).
+
+## 2026-12-23 – VM I 4: hledání křtu Jiřího Fagoše (448), snímek obrazovky od rodiny
+- Sn. 100 = duben–květen 1738 (latinsky, sloupec Patria). Na viditelné části žádný křest Jiřího Fagoše (zmenšený snímek, orientačně). Odhad: rok 1730 ≈ sn. 70, rok 1720 ≈ sn. 32 (od sn. 2 = 1712).
+- VM I 4, další body (zmenšené snímky, orientačně): sn. 86 – „Annus Salutis 1737“; sn. 50 – únor/březen bez letopočtu (odhad kolem 1730). Na sn. 50 ani 86 Fagoš nevidět.
+
+## 2026-12-23 – sňatek Jan Vrána × Anna Kohoutková 1801 (382 × 383), nový 766 Jiří Kohoutek (prob)
+- Kniha O Leština u Světlé 1771–1835 (651e8ad8, sign. 2548), oddíl Štěpánov: sn. 89 (str. 184–185) nalezeno; sn. 90 a 91 (1806–1827) bez dalšího Vrány (orientačně).
+- 17. 11. 1801, č. 17: Jan Vrána (čtení nejisté) 21 × Anna, dcera Jiřího Kohoutka, 17. Rodiče ženicha zápis neuvádí.
+- Ověřit: křest Anny Vránové asi 1810 (kniha N 2545, 028c1fd6, nebo 1bf46ae5), matka by měla být „dcera Jiřího Kohoutka“.
+
+## 2026-12-23 – VM I 4: sn. 57–60 (asi VIII 1732 – IV 1733; „Incipit Annus 1733“ na sn. 59), snímky obrazovky od rodiny ve větším rozlišení; čísla snímků = ražená čísla (odhad)
+- **Žádný rodič Fagosch**, tedy ani křest Jiřího (orientační čtení).
+- **Stopa:** 22. 9. 1732 Oznice, křest Martina Urbana; kmotr „Martinus Fagos“ a žena (příjmení čteno nejistě), Jarcová (sn. 57, str. vpravo, ve zvětšení). Nejstarší dosud viděný Fagoš v Jarcové – možný příbuzný Jiřího, vztah neznámý.
+- Další: sn. 61–85 (1733–1736) a sn. 30–56 (před VIII 1732).
+
+## 2026-12-23 – VM I 4: sn. 61–70 (ražená čísla; asi IV 1733 – XII 1734), snímky od rodiny v plném rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně (ne po jménech ve výřezech).
+- sn. 70, 10. 12. 1734 Jarcová: kmotr „Martinus Hagnj (?)“ – ve zvětšení začíná spíš H, za Fagoše ho nepočítám.
+- Oprava odhadu: cca 6–8 snímků na rok (sn. 57 = 1732, sn. 86 = 1737). Zbývá sn. 71–85 (1735–1736) a před sn. 57 (před VIII 1732).
+
+## 2026-12-23 – VM I 4: sn. 71–80 (ražená čísla; I 1735 – III 1736; „Annus 1735“ sn. 71, „1736“ sn. 79), snímky od rodiny v plném rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- **Stopa (ve zvětšení):** sn. 75, 23. 7. 1735 Oznice, křest Johanna Urbana (Martin × Alžběta); kmotr **Martinus Fagosch** s Annou Kozarčkou (?). Týž pár rodičů a kmotr Fagoš jako na sn. 57 (22. 9. 1732).
+- Jarcová, rodina **Hagný** (Mathias × Catharina, dcera Rosina 10. 3. 1735) – jiné příjmení, píše se s H.
+- Zbývá sn. 81–85 (1736), 86–100 (1737–1738, viděny jen 86 a 100) a před sn. 57.
+
+## 2026-12-23 – VM I 4: sn. 81–90 (ražená čísla; III 1736 – VI 1737), snímky od rodiny v plném rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- sn. 82, 30. 6. 1736 Jarcová: rodiče Martinus Hagnij × Rosina (jiné příjmení, s H).
+- Prošlé III 1732/33 – VI 1737 (sn. 57–90). Další: sn. 56 a níž (Jiří nar. před VIII 1732 – podle věku při sňatku nejpravděpodobnější), případně sn. 91–99.
+
+## 2026-12-23 – VM I 4: sn. 91–100 (ražená čísla; VI 1737 – V 1738; „1738“ sn. 96), snímky od rodiny v plném rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- Souhrn: sn. 57–100 (VIII 1732 – V 1738) bez křtu Jiřího; Fagoš jen jako kmotr (sn. 57, 75). Další: sn. 56 a níž.
+
+## 2026-12-23 – VM I 4: sn. 40–50 (ražená čísla; asi IV 1729 – III 1731; „Incipit Annus 1730“ sn. 43, „ab Anno 1731“ sn. 49), plné rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- **Stopa (ověřeno na výřezu):** sn. 44, 5. 3. 1730, Oznice, křest Marianny Urbanové (Martin × Alžběta), kmotr **Martinus Fakoss** (= Fagoš) a Anna Kozáková, oba z Jarcové. Potřetí kmotr u Urbanových (sn. 57, 75).
+- Vedlejší, neověřeno: sn. 45, 3. 5. 1730 Jarcová, nemanželský Joannes, matka Catharina, dcera Joannis Juržiczek; sn. 45, 1. 4. 1730 Jarcová, kmotra Catharina Javorkova.
+- Zbývá **sn. 51–56** (III 1731 – VIII 1732) a sn. 39 a níž.
+
+## 2026-12-23 – VM I 4: sn. 51–56 (ražená čísla; III 1731 – VIII 1732; „Incipit Annus 1732“ sn. 54), plné rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- Souhrn: sn. 40–100 (IV 1729 – V 1738) souvisle bez křtu Jiřího; Martin Fagoš jen jako kmotr (sn. 44, 57, 75).
+- Poznámka: sn. 56, 27. (VII 1732) „Jartzowa“ – zápis nedokončený (jen datum a obec).
+- Další: sn. 39 a níž (před IV 1729).
+
+## 2026-12-23 – VM I 4: sn. 30–39 (ražená čísla; asi VIII 1727 – IV 1729; „Annus 1728“ sn. 31, „Incipit annus 1729“ sn. 38), plné rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- **Stopa (ověřeno na výřezu):** sn. 30, 3. 10. 1727, Oznice, křest Wenceslava Urbana (Martin × Alžběta), kmotr **Martinus Fagosch** z Jarcové + Alžběta Kopřivka z Kamenné. Čtvrtý výskyt u Urbanových (sn. 30, 44, 57, 75).
+- Souhrn: sn. 30–100 (VIII 1727 – V 1738) bez křtu Jiřího i bez jiného dítěte Fagošů.
+- Další: sn. 29 a níž.
+
+## 2026-12-23 – VM I 4: sn. 20–29 (ražená čísla; asi X 1725 – VIII 1727; „Annus 1726“ sn. 20, „Incipit annus 1727“ sn. 25), plné rozlišení
+- **Žádný rodič Fagosch** ani kmotr Fagoš. Čteno po zápisech orientačně.
+- **Slabá stopa (ověřeno na výřezu):** sn. 22, 24. (V) 1726, Jarcová, **Georgius** z nemanželského lože, rodiče v zápise neuvedeni; kmotr Wenceslaus Požehnaný. S Jiřím Fagošem ho nic nespojuje kromě jména a obce.
+- Souhrn: sn. 20–100 (X 1725 – V 1738) bez křtu s otcem Fagošem.
+- Další: sn. 19 a níž (začátek knihy 1712).
+
+## 2026-12-23 – VM I 4: sn. 10–19 (ražená čísla; IV 1724 – X 1725), plné rozlišení
+- **Žádný rodič Fagosch**, křest Jiřího tu není. Čteno po zápisech orientačně.
+- Nejisté (ověřeno na výřezu `kmotr1724.jpg`): sn. 12, 3. (VIII) 1724, Oznice, křest Georgia Urbana (Martin × Alžběta), kmotr „Georgius Jagny(?)“ z Jarcové. Koncovka -ny nesedí na Fagosch; spíš jiný rod (Hagný?). Jako doklad Fagoše nepoužívat.
+- Souhrn: sn. 10–100 (IV 1724 – V 1738) bez křtu s otcem Fagošem.
+- Další: sn. 9 a níž (začátek knihy 1712).
+
+## 2026-12-23 – křest Anny Vránové (191) 27. 4. 1810 nalezen; 382, 383, 766 potvrzeni
+- Kniha N Leština u Světlé 1771–1830 (028c1fd6, sign. 2545), sn. 193 (str. 382), Štěpánov čp. 10: Anna, otec Jan Vrána, chalupník; matka Anna, dcera † Jiřího Kohoutka, chalupníka ze Štěpánova.
+- Potvrzuje sňatek 1801 (382 × 383) a 766. Rejstřík knihy (sn. 234, písmeno W) řadí podle listů; scan ≈ list/2 + 2.
+- Cestou (sn. 193, str. 383, 1812–1813): další dítě Jana Vrány a Anny roz. Kohoutkové, Barbora (4. 12.), čp. 10 – jen orientačně.
