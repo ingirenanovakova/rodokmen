@@ -1343,3 +1343,8 @@ Stopy Misař z indexu 615 (farnost Borová; ženich (otec) × nevěsta, bydlišt
 - **Klátil × Jirsová (před 1801):** rejstřík Deštná 9 pro K (sn. 62) sahá jen po fol. 23, Klátil tam není; svatba bude na listech asi 25–55 (snímky cca 26–55), bez rejstříku.
 - **Pozn.:** Deštná má podle popisu archivu matriky až od 1774 (starší shořely) – Maryšky výš už jen přes urbáře / soupisy poddaných / gruntovní knihy.
 - **Karbanovi:** dnes nehledáno (eBadatelna mívá noční odstávku).
+
+## 2026-12-23 (noc) – Klátil × Jirsová: svatby ze Světců 1788–1803 (Deštná 10)
+- **Nenalezeno (orientačně):** Jakub Klátil × Kateřina Jirsová v oddíle Světce knihy Deštná 10 (id 3133), sn. 96–102 (1788–1803). Sn. 96–98 a 102 zčásti ve zvětšení, sn. 99–101 jen zběžně; sn. 95 (1784–1788) a společné zápisy celé farnosti neprošly. Oddíl Světce je na sn. 95–102 (podle uživatelské poznámky u knihy). Deštná 9 (id 3132) má na konci jiné seznamy, svatby po roce asi 1784 jsou v knize 10.
+- **Stopy (nedoklad):** sn. 98 (asi 1793) Josef Klátil, chalupník; sn. 102 (3. 11. 1801) Franz Klátil, sedlák ze Světců čp. 9 (čtení čp. nejisté), vdovec 49 let × dcera domkáře ze Světců čp. 11.
+- **Další krok:** svatba nejspíš ve farnosti nevěsty – zjistit, kam patřila Horní Radouň (z přehledu na webu ani z vyhledávání v DigiArchivu to zatím nevyšlo), a projít tam oddané asi 1790–1801.
