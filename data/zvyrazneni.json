@@ -1618,5 +1618,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jestrabi_krest_josef_srna_1851": {
+  "boxes": [
+   [
+    0.03,
+    0.725,
+    0.97,
+    0.945
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jestrabi_krest_jan_srna_1852": {
+  "boxes": [
+   [
+    0.03,
+    0.775,
+    0.97,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jestrabi_krest_frantiska_srnova_1855": {
+  "boxes": [
+   [
+    0.03,
+    0.345,
+    0.97,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jestrabi_krest_anna_srnova_1857": {
+  "boxes": [
+   [
+    0.03,
+    0.33,
+    0.97,
+    0.53
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
