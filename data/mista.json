@@ -454,5 +454,19 @@
   "lat": 50.4125,
   "lon": 15.2945,
   "osm": "Bukvice, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Vesec u Jičína": {
+  "re": "Vesec\\ u\\ Jičína",
+  "dotaz": "Vesec u Jičína, Česko",
+  "lat": 50.396,
+  "lon": 15.3244,
+  "osm": "Vesec u Jičína, Veliš, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Střevač": {
+  "re": "Střev",
+  "dotaz": "Střevač, Česko",
+  "lat": 50.4132,
+  "lon": 15.2594,
+  "osm": "Střevač, okres Jičín, Královéhradecký kraj, 507 22, Česko"
  }
 }

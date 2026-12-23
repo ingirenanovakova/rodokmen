@@ -1521,3 +1521,14 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 - **Nalezeno:** id 3124 sn. 90, 2. 6. 1801: Anna Klátil, Světce čp. 9, otec Jakub Klátil, matka Kateřina dcera Matěje Jirsy. Buď sestra Marie, nebo sama Marie (v 1818 uvedeno 17 let, Anně by bylo 16) – nerozhodnuto, k osobě 161 nepřipojeno.
 - **Marie (jiný zápis Klátil):** prošel jsem sn. 84–86, 89, 90 (duben 1800 – červen 1801) a horní část sn. 87, 88, jen sloupce vlevo, orientačně – jiná dívka Klátilová jsem neviděl.
 - **Bartoloměj:** nenalezen. Sondy sn. 72 (latinské zápisy, rok neurčen), 74 (1784), 79 (1799, jen město Deštná). Zápisy vsí z let asi 1784–1799 jsou v knize zřejmě jinde (samostatný oddíl); příště nejdřív zmapovat oddíly knihy (náhledy po desítkách snímků), rok 1793–1794, Světce čp. 8.
+
+## 2026-12-24 – sňatky Čapek × Donátová a Janoušek × Horáčková (608–611, nově 1216, 1218, 1220, 1222), ARON
+- **Nalezeno (čteno na snímku):** 4. 4. 1758 Veliš: Josef Čapek (syn † Václava) × Dorota Donátová (dcera † Václava, Vesec), příbuzní 3. stupně, dispens (169-3 sn 226, str. 484). 12. 5. 1755 Slatiny: Jan „Janeuček“ (syn † Matěje, Ketř?) × Anna Horáčková (dcera Jana, Střevač) (169-2 sn 353, str. 695).
+- **Jak nalezeno:** rejstřík 169-17 má oddané po ženiších: C sn 214, J sn 228 (stránky knih souhlasí).
+- **Další krok:** křty Josefa (asi 1731) a Doroty ve 169-2; společní prarodiče (dispens); sňatek Václav Čapek × (1720 Kubišová?, rejstřík) – neověřeno, které Václavovo manželství to je.
+
+## Slušovice oddaní 1717–1808 (MZA id 4604), Veselá: 1785–9/1804 bez sňatku Josefa Křížka s Barborou Jurášovou
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 602 | 2026-12-24 | MZA id 4604 (nejspíš; snímky obrazovky od uživatelky `pracovni/mza4604/97–112`), nadpis „Dorff Wessela“ fol. 1 | 1785 – 9/1804 (orientačně) | sňatek Joseph Krischka × Barbara Juras (232 × 233) | **Nenalezen.** Pozor: 28. 1. 1799 Joseph, syn Johanna Krischky (čtení nejisté), domkaře, čp. 15, 24 let × Barbara, dcera Georga **Schwozaka** (?) – jiná nevěsta, ne naše (nebo první manželství – neověřeno). Zbývá 10/1804–1808. | https://www.mza.cz/actapublica/matrika/detail/4604 |

@@ -123,3 +123,5 @@ Na Kadeřábkových zůstává několik otevřených otázek. Otec Josefa Kadeř
 Antonín Ludvík byl roku 1776 sedlák s vlastním gruntem. Jeho syn František je v zápisech chalupníkem (menší hospodářství), vnuk Václav už podruhem, tedy nájemníkem bez vlastního domu, a pravnuk Josef dělníkem u dráhy.
 
 Na svatbě Jana Plecháče a Anny Štilcové roku 1769 byl družbou sedlák Antonín Ludvík (nevíme jistě, který ze dvou Antonínů). O 27 let později si syn mladšího Antonína, František, vzal jejich dceru Marii (pokud jde o tutéž dvojici – velmi pravděpodobně).
+
+- **Svatba příbuzných ve Veliši (1758):** Josef Čapek a Dorota Donátová byli z druhého kolena bratranec a sestřenice (mají společné praprarodiče dětí – tedy stejné pradědečky a prababičky). Před svatbou museli získat církevní dispens, vydaný v Hradci Králové 16. března 1758; farář to zapsal latinsky pod oddací zápis.
