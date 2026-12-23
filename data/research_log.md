@@ -791,3 +791,11 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Rozpor: otec Mariany je v roce 1811 Martin, v roce 1848 Josef. Buď chyba písaře v jednom z roků, nebo dvě různé Juříčkovy dcery.
 - Kontrola: v letech 1784–1787 (VM I 5, listy 590–592, Juřinka) žádný otec Juříček nevystupuje, takže křest Mariany se zatím nedá použít k rozhodnutí.
 - Stav: **nerozhodnuto.** Záznam č. 113 a č. 227 v `osoby.py` beze změny. Rozhodne: křest Mariany (c. 1785, jiná kniha nebo jiná obec), nebo další zápis Juříčků z Juřinky s přesným otcem.
+
+## 2026-12-23 – Vranov 01 (SOA Praha, matrikaId 7572, N 1785–1828), snímky 4 a 5 – Janouškové z Naháče
+- **sn. 4** (výřez od uživatelky, čteno ve zvětšení): 8. 1. 1785, Naháč čp. 17, **Magdalena**; otec **Franz Janauschek**, chalupník, panství Komorní Hrádek; matka Katharina (rodné příjmení nejisté, „Maschl…“).
+- **sn. 5** (zvětšený snímek obrazovky): 12. (měsíc nejistý, snad červenec) 1787, Naháč čp. 17, **dvojčata Josef a Václav**; tentýž otec Franz Janoušek, chalupník; matka Katharina roz. „Muschl…/Maschl…“ (nejisté).
+- **Pravděpodobné (prob):** tento Josef je náš Josef Janoušek (č. 196, domkář Naháč čp. 18 r. 1843) → rodiče František (392) a Kateřina (393). Přímý doklad chybí. Ověřit: sňatek Josef Janoušek × Anna Kopjatová (asi 1808–1814), že v Naháči není jiný Josef Janoušek, a úmrtí dvojčete Josefa v dětství.
+- Oprava: dřívější „Janoušek na sn. 4 není“ bylo chybné čtení.
+- Do `osoby.py` nezapsáno.
+| 521 | 2026-12-23 | ARON, **Čistá u Horek N 1853–1879 (31-5836, apu a5100b4f-6609-471d-97c9-257afa2bcbaa), sn. 5–22** (leden 1853 – leden 1854, fol. 2–19), sloupec otce a rodiče, montáže po 2 stranách | hledání Josefa Ludvíka (otec Julie) tam, kde se příjmení Ludvík vyskytuje (Čistá č. 200, 216) | **Orientačně (montáže při ~50 %, čteno sloupec otce):** jediný Ludvík je **Karel Ludvík, baráčník v Čisté č. 200**, otec dcery **Viktorie** (* 13. 2. 1853, sn. 7, fol. 3; syn † Ignáce Ludvíka, baráčníka z č. 200, a Anny, dcery Augustina Hrázeckého (?) z č. 75) – to je rodina Karla Ludvíka z Roztok (deník 396), ne Josef. **Josef Ludvík jako otec dítěte v tomto úseku není.** Úsek je ale jen 1 rok (Josef by se narodil spíš 1850–1870), takže zbývá sn. 23–215 (1854–1879). | pracovni/cista5836/o_5 … o_21.jpg |
