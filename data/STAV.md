@@ -38,6 +38,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno
+- **24. 12. 2026 – Maryškové:** nalezen křest Bartoloměje 13. 8. 1794 (Deštná 2 = id 3125, členěná po vsích, Světce sn. 173–203). **Další:** tamtéž starší křty Světců (Pavlovy další děti, Klátilovi před 1799); Marie/Anna Klátilová – rozhodnout úmrtím Anny nebo sňatkem sestry.
 - **24. 12. 2026 – Deštná 1:** nalezen křest Anny Klátilové 1801 (sn. 90). **Další:** zmapovat v knize oddíl vsí 1784–1799 a v něm křest Bartoloměje Maryšky (Světce čp. 8, asi 1793–94); případně i Marie Klátilové před dubnem 1800.
 - **24. 12. 2026 – předci Anny Mišičkové (47), deník 595–600:** nalezen sňatek Jan Mišička × Marie Svobodová (Jilem 1819) a křest Antonína (188) 1820; noví předci Jakub Svoboda (754, hajný z Jilmu) a Kateřina (755, `prob`). **Další:** křest Jana Mišičky (asi 1783; kniha d37511b0 Lučice 1779–1783) a Marie Svobodové (asi 1782, farnost Jilmu před 1788); sňatek Beránek × Škvařilová (378 × 379).
 - **24. 12. 2026 – Novákovi, předci Miloslava Nováka (8), Dolní Kalná (deník 588–594):** doloženy křty 67 (1845) a 66 (1831), sňatky 1797, 1812 a 1825; noví předci 264, 265, 267–269, 271, 528, 530, 534, 538, 542. **Další:** sňatek Josef Kordík × Anna Vaňková (v oddílu Kalná knihy 31-7, sn. 33–42, orientačně nenalezen), sňatek František Šimek × Anna Stejskalová (31-8, asi 1840–1844); potom ostatní otevřené konce pod osobou 8 (136/137 Rabas × Lorencová, 138/139 Kabelka × Roubíčková, 260–263, 274, 278–280).

@@ -1532,3 +1532,8 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 | # | datum | pramen | rozsah | cíl | výsledek | odkaz |
 |---|---|---|---|---|---|---|
 | 602 | 2026-12-24 | MZA id 4604 (nejspíš; snímky obrazovky od uživatelky `pracovni/mza4604/97–112`), nadpis „Dorff Wessela“ fol. 1 | 1785 – 9/1804 (orientačně) | sňatek Joseph Krischka × Barbara Juras (232 × 233) | **Nenalezen.** Pozor: 28. 1. 1799 Joseph, syn Johanna Krischky (čtení nejisté), domkaře, čp. 15, 24 let × Barbara, dcera Georga **Schwozaka** (?) – jiná nevěsta, ne naše (nebo první manželství – neověřeno). Zbývá 10/1804–1808. | https://www.mza.cz/actapublica/matrika/detail/4604 |
+
+## 2026-12-24 (noc) – Maryškové: křest Bartoloměje nalezen (Deštná 2)
+- **Nalezeno (čteno na snímku):** Deštná 2 (id 3125, N 1784–1805) sn. 188, 13. 8. 1794: Bartoloměj, Světce čp. 8, syn Pavla Maryšky a Marianny roz. Dvořákové. Kniha je členěná po vsích (uživatelská poznámka u knihy): Světce sn. 173–203.
+- **Stopy (sourozenec, příbuzní, nezapsáno do osob):** sn. 201, 12. 6. 1800 Anna Maryšková, čp. 8, otec Pavel, sedlák; sn. 188, 4. 9. 1794 Marie Anna, dcera Víta Dvořáka (čp. 33) a Marianny roz. Maryškové.
+- **Marie Klátilová:** v oddíle Světce sn. 199–202 (1. 1799 – 11. 1800) jsem žádné dítě Klátilových neviděl (orientačně, sloupec otce). Spolu s Deštnou 1 to mluví pro to, že nevěstou 1818 byla Anna * 2. 6. 1801, ale doloženo to není. Nezkontrolováno: sn. 173–198 pro dřívější Klátilovy, 203.

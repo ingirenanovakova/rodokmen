@@ -2770,5 +2770,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "destna_krest_bartolomej_maryska_1794": {
+  "boxes": [
+   [
+    0.02,
+    0.34,
+    0.99,
+    0.58
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
