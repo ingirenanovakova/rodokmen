@@ -61,7 +61,7 @@
  },
  {
   "svazek": "zao_N_VM_1770",
-  "snimek": 405,
+  "snimek": 484,
   "druh": "N",
   "datum": "23. 6. 1784",
   "nazev": "Narození Jana Fagoše",
@@ -1934,6 +1934,26 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/b9415257-1734-4129-bdb0-df46c5142a04/dao/b9415257-1734-4129-bdb0-df46c5142a04/file/4005ef0a-b156-48e6-b195-4aedad1af4f9"
  },
  {
+  "klic": "jarcova_krest_anna_fagosova_1781",
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "5. 2. 1781",
+  "nazev": "Křest Anny, nemanželské dcery Anny Fagošové",
+  "shrnuti": "Jarcová čp. 8, 5. 2. 1781: pokřtěna Anna, nemanželská dcera Anny, dcery podruha Jiřího Fagoše. Kmotři titíž jako u předchozího zápisu (Jan Havránek, kostelník, a Mariana, žena Jana Weigertha z Meziříčí). Kniha VM I 5, snímek 590, oddíl „Matrica Illegitimorum“, strana 549.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 590
+ },
+ {
+  "klic": "habry_krest_katerina_semeradova_1810",
+  "svazek": "9b3105b7",
+  "snimek": 137,
+  "druh": "N",
+  "datum": "5. 6. 1810",
+  "nazev": "Křest Kateřiny Semerádové (Frýdnava čp. 2, 1810)",
+  "shrnuti": "Oddíl Frýdnava, str. 13, čp. 2: Kateřina, narozená 5. a pokřtěná 6. 6. 1810. Otec Jan Semerád, sedlák. Matka Kateřina, dcera po † Janu Paulíkovi z Jiříkova. Kmotři Kateřina Hlavatá (?) z Bačkova a Matěj Bartoloměj (?), bába Magdalena Semerádová, křtil farář Leopold Fischer. Sestra Jana Semeráda (190).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9b3105b7-e39c-4d69-8a3e-08e00592c3b1/dao/9b3105b7-e39c-4d69-8a3e-08e00592c3b1/file/7edd9aba-33ec-4f06-8848-88c30ec3a57e"
+ },
+ {
   "klic": "jestrabi_krest_josef_srna_1851",
   "svazek": "b9415257",
   "snimek": 62,
@@ -1972,5 +1992,115 @@
   "nazev": "Křest Anny, nemanželské dcery Františky Srnové (sestry Josefa Srny)",
   "shrnuti": "Narozena 16. 1. 1857 v Jestřabí čp. 101. Matka Františka Srnová, dcera Michala Srny, zedníka z Víchové čp. 102. Otec nezapsán. Zápis ukazuje, že Michal a Alžběta Srnovi tehdy bydleli ve Víchové.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/b9415257-1734-4129-bdb0-df46c5142a04/dao/b9415257-1734-4129-bdb0-df46c5142a04/file/6ea56e8a-b132-4840-b772-968258538bdb"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "25. 5. 1786",
+  "nazev": "Křest Augustina Javorka",
+  "shrnuti": "Juřinka, dům č. 1 (?), 25. 5. 1786: pokřtěn Augustin, manželský syn kováře Jana Javorka a Mariny rozené Hinkové. VM I 5, snímek 577.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 577,
+  "klic": "jurinka_krest_augustin_javorek_1786"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "24. 7. 1788",
+  "nazev": "Křest Anny Javorkové",
+  "shrnuti": "Juřinka čp. 1, 24. 7. 1788: pokřtěna Anna, manželská dcera kováře Jana Javorka a Mariny rozené Hinkové. VM I 5, snímek 578.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 578,
+  "klic": "jurinka_krest_anna_javorkova_1788"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "29. 4. 1791",
+  "nazev": "Křest Barbory Javorkové",
+  "shrnuti": "Juřinka, 29. 4. 1791: narozena a pokřtěna Barbora, manželská dcera podruha Jana Javorka a Mariny rozené Hinkové. VM I 5, snímek 581.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 581,
+  "klic": "jurinka_krest_barbara_javorkova_1791"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "14. 1. 1787",
+  "nazev": "Křest Mariny Fagošové",
+  "shrnuti": "Jarcová čp. 8, 14. 1. 1787: pokřtěna Marina, dcera Martina Fagoše, zahradníka (Gärtler), a Mariny, rozené „Adamin“. VM I 5, snímek 488.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 488,
+  "klic": "jarcova_krest_marina_fagosova_1787"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "25. 1. 1789",
+  "nazev": "Křest Rosiny Fagošové",
+  "shrnuti": "Jarcová čp. 8, 25. 1. 1789: pokřtěna Rosina, dcera Martina Fagoše, zahradníka (Gärtler), a Mariny, rozené „Adamin“. VM I 5, snímek 490.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 490,
+  "klic": "jarcova_krest_rosina_fagosova_1789"
+ },
+ {
+  "klic": "habry_krest_katerina_pavlikova_1775",
+  "svazek": "7d7383be",
+  "snimek": 93,
+  "druh": "N",
+  "datum": "4. 8. 1775",
+  "nazev": "Křest Kateřiny Paulíkové (Jiříkov čp. 12, 1775)",
+  "shrnuti": "List 175, latinsky: Catharina, pokřtěná 4. srpna 1775 v Jiříkově čp. 12. Otec Joannes Paulik, sedlák (rusticus), matka Josepha, oba poddaní panství Habry. Kmotra Ludmila, žena Františka (?), šenkýře z Habrů, svědkyně Dorota (příjmení nejisté). V rejstříku (sign. 587) 'Pawlik Jann – Katerzina, Girzikow, 1775, list 175'.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/7d7383be-7487-4d61-b3eb-041f73201dfc/dao/7d7383be-7487-4d61-b3eb-041f73201dfc/file/e0289888-ca10-4cd2-bd8c-019a4de86837"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "27. 1. 1782",
+  "nazev": "Křest Anny, dcery Martina Fagoše",
+  "shrnuti": "Jarcová čp. 8, 27. 1. 1782: pokřtěna Anna, dcera Martina Fagoše a Mariny. VM I 5, snímek 90, str. 176. Rok podle nadpisu „Annus 1782“ na snímku 89.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 90,
+  "klic": "jarcova_krest_anna_fagosova_1782"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "31. 3. 1783",
+  "nazev": "Křest Jana Javorka mladšího",
+  "shrnuti": "Juřinka čp. 1, 31. 3. 1783: pokřtěn Jan, syn Jana Javorka a Mariny. VM I 5, snímek 100, str. 197.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 100,
+  "klic": "jurinka_krest_jan_javorek_1783"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "19. 1. 1784",
+  "nazev": "Křest Mariny, dcery Martina Juříčka",
+  "shrnuti": "Jarcová čp. 29, 19. 1. 1784: pokřtěna Marina, dcera chalupníka Martina Juříčka a Barbory. VM I 5, snímek 106, str. 208.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 106,
+  "klic": "jarcova_krest_marina_juricek_1784"
+ },
+ {
+  "klic": "habry_krest_jan_semerad_1773",
+  "svazek": "7d7383be",
+  "snimek": 85,
+  "druh": "N",
+  "datum": "2. 12. 1773",
+  "nazev": "Křest Jana Semeráda (Frýdnava čp. 2, 1773)",
+  "shrnuti": "Latinsky: Joannes Nepomucenus, pokřtěný 2. prosince 1773 ve Frýdnavě čp. 2. Otec Thomas Semrad, sedlák (rusticus) frýdnavský, matka Magdalena, poddaní panství Ženíkov (Jeniczov). Kmotr Jan Hlavatý, šenkýř z Tisu (?), svědci Martin Drahozal (?), pekař, a Magdalena, žena Filipa Fialy, oba z Habrů.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/7d7383be-7487-4d61-b3eb-041f73201dfc/dao/7d7383be-7487-4d61-b3eb-041f73201dfc/file/e3a9c460-1e49-41b9-8a41-3fee821f4720"
+ },
+ {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "4. 6. 1780",
+  "nazev": "Křest Martina, syna Martina Juříčka",
+  "shrnuti": "Jarcová, 4. 6. 1780: pokřtěn Martin, syn chalupníka Martina Juříčka a Barbory; kmotra Marina, manželka podruha Jana Fagoše. VM I 5, snímek 75, str. 146 (číslo domu neuvedeno).",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 75,
+  "klic": "jarcova_krest_martin_juricek_1780"
  }
 ]

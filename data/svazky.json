@@ -45,7 +45,7 @@
   "archiv": "Zemský archiv v Opavě",
   "portal": "Digitální badatelna (digi.archives.cz)",
   "svazek": "Valašské Meziříčí, sign. VM I 5 (inv. č. 2168) – matrika narozených (N, I-N) 1770–1799: Bynina, Hrachovec, Jarcová, Jasenice, Juřinka, Krásno nad Bečvou, Krhová, Křivé, Mštěnovice, Oznice, Poličná, Valašské Meziříčí",
-  "popis": "NAD 165 Sbírka matrik Severomoravského kraje I; římskokatolická farnost Valašské Meziříčí. Do 4/1784 latinsky chronologicky, od 5/1784 německy po obcích (Jarcová cca sn. 405–415).",
+  "popis": "NAD 165 Sbírka matrik Severomoravského kraje I; římskokatolická farnost Valašské Meziříčí. Do 4/1784 latinsky chronologicky, od 5/1784 německy po obcích. Orientace podle čísla „Nro:“ vlevo nahoře (ražené číslo vpravo je o cca 113 vyšší): Krhová 322–328, Jarcová od 405 (ražené 519), děti vojáků kolem 449, Poličná 491–519, nemanželské děti kolem 548. Juřinka 1784–1793: snímky 575–583 (Nro 530–538).",
   "url": "https://digi.archives.cz/da/"
  },
  "zao_2169": {
@@ -918,5 +918,21 @@
   "popis": "římskokatolická matrika NAROZENÝCH, Jestřabí v Krkonoších",
   "snimku": 196,
   "url": "https://aron.vychodoceskearchivy.cz/apu/b9415257-1734-4129-bdb0-df46c5142a04"
+ },
+ "9b3105b7": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 575 (poř.č. 2330), 1793-1811",
+  "popis": "římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Habry + Kysibl (do 4.1810), Chrtníč + Radinov (od 1796), Frýdnava (9.1798-8.1811), Jiříkov (1800-8.1811), Kámen (4.1795-1.1811), Kněž + Lesní Dvůr + Nový Dvůr (od 11.1799), Miřátky (od 2.1802), Proseč (1800-4.1811), Tis",
+  "snimku": 287,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/9b3105b7-e39c-4d69-8a3e-08e00592c3b1"
+ },
+ "7d7383be": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 573 (poř.č. 2328), 6.1758-9.1784",
+  "popis": "římskokatolická matrika NAROZENÝCH, farnost Habry (Frýdnava, Habry, Chrtníč, Jiříkov, Kámen, Kněž, Kysibl, Miřátky, Nový Dvůr, Proseč, Radinov, Radostín - do 1761, Tis) + filiální obvod Lučice do 1761 (Dobrá Voda, Chlum, Janovec, Komárov, Lučice, Malčín, Olešnice, Valečov, Veselý Žďár)",
+  "snimku": 173,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/7d7383be-7487-4d61-b3eb-041f73201dfc"
  }
 }

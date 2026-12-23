@@ -1619,6 +1619,30 @@
   "status": "ok",
   "note": ""
  },
+ "jarcova_krest_anna_fagosova_1781": {
+  "boxes": [
+   [
+    0.02,
+    0.8,
+    0.97,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "habry_krest_katerina_semeradova_1810": {
+  "boxes": [
+   [
+    0.01,
+    0.8,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "jestrabi_krest_josef_srna_1851": {
   "boxes": [
    [
@@ -1662,6 +1686,138 @@
     0.33,
     0.97,
     0.53
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_augustin_javorek_1786": {
+  "boxes": [
+   [
+    0.01,
+    0.795,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_anna_javorkova_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.909,
+    0.99,
+    0.994
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_barbara_javorkova_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.835,
+    0.99,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_krest_marina_fagosova_1787": {
+  "boxes": [
+   [
+    0.01,
+    0.674,
+    0.99,
+    0.978
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_krest_rosina_fagosova_1789": {
+  "boxes": [
+   [
+    0.01,
+    0.893,
+    0.99,
+    0.992
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "habry_krest_katerina_pavlikova_1775": {
+  "boxes": [
+   [
+    0.01,
+    0.75,
+    0.96,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_krest_anna_fagosova_1782": {
+  "boxes": [
+   [
+    0.01,
+    0.5,
+    0.99,
+    0.775
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_jan_javorek_1783": {
+  "boxes": [
+   [
+    0.01,
+    0.908,
+    0.99,
+    0.976
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_krest_marina_juricek_1784": {
+  "boxes": [
+   [
+    0.01,
+    0.425,
+    0.99,
+    0.731
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "habry_krest_jan_semerad_1773": {
+  "boxes": [
+   [
+    0.01,
+    0.84,
+    0.97,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_krest_martin_juricek_1780": {
+  "boxes": [
+   [
+    0.01,
+    0.433,
+    0.99,
+    0.947
    ]
   ],
   "status": "ok",

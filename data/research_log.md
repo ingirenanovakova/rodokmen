@@ -871,3 +871,114 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 | 542 | 2026-12-23 | N Jestřabí 5092, sn. 60–164 (VIII/1850–I/1863) | sourozenci Josefy Srnové | Josef * 11. 1. 1851 (sn 62), Jan * 22. 10. 1852 (sn 81), Františka * 12. 6. 1855 (sn 102); od VII/1855 do I/1863 další dítě Josefa Srny nenalezeno; sn 113 Anna * 1857, nemanž. dcera Františky Srnové, Michal Srna tehdy zedník ve Víchové čp. 102 | zápisy s dokladem; ostatní snímky čteny jen po sloupcích otců ze zmenšenin (orientačně) |
 | 543 | 2026-12-23 | N Víchová 5763, sn. 25, 31 (str. 21, 27) a rejstřík S (sn. 305) | křest Josefy Srnové, * 2. 3. 1861 | nenalezena: mezi 3. 2. a 22. 3. 1861 žádné dítě, v rejstříku 1857–1895 žádná Josefa Srnová; jen Marie Srna * 1860, dcera Anny Srnové ze Sytové (Josef Srna, tesař, jiná rodina?) | rejstřík čten z jedné strany písmene S |
 | 544 | 2026-12-23 | N Poniklá 5090 (apu 2de3ee90-666f-45f5-a76b-e23f4d2bb04d), sn. 92–93 (str. 89–90, I–III/1861) | křest Josefy Srnové, * 2. 3. 1861 | nenalezena: str. 89 končí 19. 2. (Anna, čp. 175), str. 90 má 23. 2. (Matěj), 3. 3. (Josef Jón, čp. 70), 15. 3., 16. 3., 19. 3. | s dokladem, oba listy celé; 1860 a 1862 v Poniklé neprohledány |
+
+## 2026-12-23 – VM I 5, sn. 518 (snímek od rodiny)
+- Str. „Nro. 449“, ražené číslo 563: **narozené děti vojáků, 8–12/1787**. Ne oddíl Juřinka; z našich rodů tu nikdo (čteno jen jména, orientačně).
+- Rozdíl ražené číslo − snímek je tu 45 (na sn. 590 je 72), takže není stálý. Ražené číslo 590 bude někde mezi sn. 518 a 545.
+
+## 2026-12-23 – VM I 5, obec Poličná 1791 (snímek od rodiny, asi sn. 545)
+- Nadpis „Gebohrene in dem Dorf Policzna“, duben–říjen 1791, ražené číslo 605. Není to Juřinka; čteno orientačně, z našich rodů nikdo (Kubin je jiné jméno než Kubej).
+- Pevné body z deníku 21: Jarcová od sn. 405 (sn. 405–411 = Jarcová 1784+, tehdy čteno jen na Fagoše), na sn. 456 začíná od 1784 další obec s tehdy nejistě čteným názvem – kandidát na Juřinku, ověřit nadpis.
+
+## 2026-12-23 – VM I 5, sn. 405–411: obec Krhová 1789–1791 (snímky od rodiny)
+- Str. „Nro“ 322–328, ražená čísla 434–440. **Není to Jarcová** (chybný údaj z deníku 21 o sn. 405). Čteny jen nadpisy a orientačně jména; manželky 227, 229, 231 tu nehledány.
+- Orientovat se podle „Nro“: Jarcová od 519 (deník 21). Ražené číslo ≈ Nro + 113.
+- Juřinka: „listy 590–592“ (ražená) ≈ Nro 477, asi sn. 535 – odhad, ověřit nadpis.
+- Číslo snímku 405 u křtu Jana Fagoše 1784 (`jarcova_krest_jan_fagos_1784`) je tím nejisté; opravit, až bude stránka znovu otevřená.
+
+## 2026-12-23 – VM I 5, „Nro“ 513 a 519: Poličná až do 1799 (snímky od rodiny)
+- Str. Nro 519 (ražené 633) je Poličná 1799, ne Jarcová; manželky 227, 229, 231 tu nehledány.
+- **Oprava dřívějších dnešních záznamů:** v deníku 21 „sn. 405–411 (str. 519–525)“ sedí na **Nro 405–411 = ražené 519–525**. Jarcová od 1784 tedy začíná na Nro 405. „Sn.“ tam neznamenalo číslo snímku; totéž pole `snimek` 405 u `jarcova_krest_jan_fagos_1784`.
+
+## 2026-12-23 – VM I 5: Juřinka nalezena na sn. 578 (snímek obrazovky od rodiny)
+- Sn. 578, nadpis „Gebohrene auf dem Dorf Jurzinka, A: 1787 und 1788“. Číslo snímku je z prohlížeče badatelny (jisté). Obsah zápisů zatím nečten.
+- Další: od začátku oddílu (1784) po rok 1795 kvůli ženám Javorka a Kubeje (příp. Juříčka).
+
+## 2026-12-23 – VM I 5: Jarcová nalezena na sn. 485 (snímek obrazovky od rodiny)
+- Sn. 485 = „Nro: 406“, nadpis „Gebohrne in dem Dorff Jartzowa Anno 1784“. Nro 405 (křest Jana Fagoše) bude nejspíš sn. 484 – ověřit a opravit `snimek` u `jarcova_krest_jan_fagos_1784`.
+- Pro křest Marianny Juříčkové projít od sn. 484 roky 1784–1787. Juřinka od sn. 578 (i zpět k 1784).
+
+## 2026-12-23 – svatba Jana Semeráda (380) × Kateřiny Pavlíkové (381): NENALEZENA (orientačně)
+- Prošlé: 9bf9b7bd (sign. 581) sn. 14–16 (Frýdnava do 2/1801), 20–21 (Jiříkov 1795–1801); 9aebe839 (sign. 582) sn. 63–65 (Frýdnava 1802–1813), 87 (Jiříkov 1805–1810). Nečteny ostatní oddíly a snímky.
+- Stopa (nezapsáno): 581 sn. 20, 11. 5. 1800, Josef Fanta × Marie Magdalena (20), dcera † Jana Paulíka, sedláka z Jiříkova, a matky Josefy. Možná sestra 381 a tedy 763 = Josefa; v Jiříkově ale žilo víc Janů Paulíků (1799 Jan Paulík svědek) → ověřit křtem Kateřiny (asi 1780–1792, kniha N 1784–1801, 020a6ca3, oddíl Jiříkov).
+- Stopa: 581 sn. 14, 28. 10. 1794, Jan Semerád (24) × Magdalena (?) Klubsová – nevíme, zda je to náš Jan (380) v prvním manželství.
+
+## 2026-12-23 – VM I 5: oddíl Juřinka 1784–1793 (sn. 575–583, Nro 530–538), snímky obrazovky od rodiny
+- Přečteny celé strany (jména dětí a rodičů). Sn. 575 (V 1784 – VII 1785), 576 (VII–IX 1785), 577 (1786–VIII 1787), 578 (VIII 1787–IX 1788), 579 (1789–I 1790), 580 (V–XI 1790), 581–583 (1791, 1792, 1793).
+- **Javorek × Marina Hinková:** Augustin 25. 5. 1786 (sn. 577), Anna 24. 7. 1788 čp. 1 (sn. 578), Barbora 29. 4. 1791 (sn. 581). Jiná Anna Javorková v oddíle není → žena Jana Javorka (231) = Marina Hinková (prob).
+- **Jiří Kubej: v těchto letech se v Juřince nenarodil** (V 1784 – konec 1793, čtena jména dětí; orientační čtení ze zmenšených stran). Otců Johann Kubej je víc: rychtář × Katharina Blabla, sedlák × Marina, domkář × Marina Blabla. Další krok: zápisy před V 1784 (společné za celou farnost, asi sn. 90–107) kvůli narození Jiřího.
+- Otec Juříček v Juřince 1784–1793 není; Marianna Juříčková → Jarcová od sn. 484.
+
+## 2026-12-23 – VM I 5: Jarcová 1784 – konec 1786 (sn. 484–487, Nro 405–408), snímky obrazovky od rodiny
+- **Křest Marianny Juříčkové tu není** (čtena jména dětí a rodičů, orientačně ze zmenšených celých stran). Juříčkové: jen Johann × Rosina – synové Joseph (II 1786) a Stephan (XII 1786). Martin Juříček žádný.
+- Sn. 484 = Nro 405: křest Jana Fagoše 23. 6. 1784 čp. 8 → `snimek` opraven z 405 na 484.
+- Stopy k Fagošům: 13. 1. 1786 čp. 8 Marina, dcera podruha Johanna Ritzka a Anny Fagošové (sedí s Annou, sestrou Martina, provdanou 1781); 1785 nemanželská Katharina (Katharina Fagošová × voják Ondrašek); 15. 12. 1786 Johann Newad, matka Marina Fagošová.
+- Dál: Jarcová od sn. 488 (1787+) a zápisy před V 1784.
+
+## 2026-12-23 – VM I 5: Jarcová 1787–1790 (sn. 488–492, Nro 409–413), snímky obrazovky od rodiny
+- **Žádné dítě Martina Juříčka** (čtena jména rodičů, orientačně ze zmenšených celých stran). Juříček jen Johann × Rosina Konvičná (syn Joseph 1790). Spolu se sn. 484–487: Jarcová V 1784 – 1790 bez Marianny.
+- **Martin Fagoš × „Marina Adamin“:** Marina 14. 1. 1787 (sn. 488), Rosina 25. 1. 1789 (sn. 490), obě čp. 8. Rozpor se sňatkem 1780 (Juříčková) → ISSUES.
+- Dál: zápisy před V 1784 (Marianna Juříčková, Jiří Kubej, křty Fagošů 1781–1783).
+
+## 2026-12-23 – křest Kateřiny Pavlíkové (381) nalezen
+- Rejstřík N 1758–1801 (2835a135, sign. 587) sn. 48–51, písmeno P: „Pawlik Jann – Katerzina, Girzikow, 1775, list 175“ (téhož otce Anna 1773, Magdalena 1777, Josef 1779, Jan 1783).
+- Křest 4. 8. 1775, Jiříkov čp. 12, rodiče Jan Paulík (sedlák) a Josefa – kniha 7d7383be (sign. 573) sn. 93. Čp. 12 sedí s křtem 1846. 763 = Josefa zapsána jako `prob`.
+- Kandidátka z 4. 4. 1793 (čp. 7, matka Kateřina Pížková) méně pravděpodobná (17 let v 1810, jiný dům).
+
+## 2026-12-23 – VM I 5: sn. 90 (str. 176–177, latinsky, celá farnost), snímek obrazovky od rodiny
+- Str. 176, 1. zápis: **27. (ledna) – Anna**, rodiče Fagosch Martinus (gazarius) a Marina, Jarczova čp. 8; kmotři Joannes Urban a Rosina, žena Joannise Tolty (?). Křtil Josephus Morzkovsky. Rodné příjmení matky se nezapisovalo. **Rok na straně není** (nejspíš 1782 nebo 1783, ověřit) → po zjištění roku zapsat do dat jako sestru Jana.
+- Zbytek stran (27. 1. – 28. 2.): žádný Juříček ani Kubej.
+
+## 2026-12-23 – Anna Fagošová zapsána (27. 1. 1782, VM I 5 sn. 90)
+- Rok 1782 sdělila rodina z prohlížeče (napsáno „1982“, míněno 1782); na poslané straně letopočet není.
+- Zapsány do SIDE i sestry Marina (1787) a Rosina (1789).
+- Dál: sn. 91+ (II 1782 – IV 1784): Marianna Juříčková, Georgius Kubej, další děti Martina Fagoše.
+- Rok 1782 u sn. 90 rodina potvrdila.
+
+## 2026-12-23 – VM I 5: sn. 91–95 (str. 178–187, III – IX 1782, celá farnost), snímky obrazovky od rodiny
+- **Ani Marianna Juříčková, ani Georgius Kubej, ani další dítě Martina Fagoše** (orientační čtení ze zmenšených stran). Juříček jen Joannes × Rosina, dcera Rosalia 14. 5. 1782, Jarcová 6.
+- Dál: sn. 96+ (od IX 1782 do IV 1784).
+
+## 2026-12-23 – VM I 5: sn. 96–100 (str. 188–197, IX 1782 – 2. 4. 1783, celá farnost), snímky obrazovky od rodiny
+- **Marianna Juříčková ani Georgius Kubej ani dítě Martina Fagoše tu nejsou** (orientační čtení ze zmenšených stran). Zápisy bez rodičů (např. Marianna 24. 2. 1783) mají rodiče nejspíš v „Matrica Illegitimorum“.
+- **Jan Javorek ml.** 31. 3. 1783, Juřinka čp. 1 (sn. 100) – zapsán.
+- Stopa: 31. 1. 1783 Jarcová čp. 8, Marina, otec Joannes Rzizek (vysloužilý voják), matka Anna → Anna Fagošová provdaná 1781.
+- Dál: sn. 101 – cca 107 (IV 1783 – IV 1784).
+
+## 2026-12-23 – VM I 5: sn. 101–107 (str. 198–211, IV 1783 – IV 1784, celá farnost), snímky obrazovky od rodiny
+- **Martin Juříček × Barbora:** Marina 19. 1. 1784, Jarcová čp. 29 (sn. 106, str. 208) – zapsáno; Barbora vedena jako 227 (prob).
+- **Georgius Kubej ani křest Marianny Juříčkové tu nejsou** (orientační čtení ze zmenšených stran). Tím prošlé: I 1782 – IV 1784 celá farnost (sn. 90–107), Jarcová V 1784 – 1790, Juřinka V 1784 – 1793.
+- Stopa: 2. 4. 1784 Jarcová čp. 2, Anna, rodiče Fagosch Paulus a Marianna (sn. 107).
+- Dál: sn. 89 a zpět (1781 a dříve): Jiří Kubej, Marianna Juříčková.
+
+## 2026-12-23 – VM I 5: sn. 87–89 (str. 170–175, X 1781 – I 1782, celá farnost), snímky obrazovky od rodiny
+- Sn. 89 (str. 174) má nadpis „Annus 1782“ → rok u sn. 90 (Anna Fagošová 27. 1.) potvrzen z knihy.
+- **Georgius Kubej, Marianna Juříčková ani Fagoš tu nejsou** (orientační čtení ze zmenšených stran).
+- Jiří Kubej: prošlé X 1781 – 1793 bez nálezu. Může být starší, nebo se narodil jinde než v Juřince.
+
+## 2026-12-23 – VM I 5: sn. 84–86 (str. 164–169, V – X 1781, celá farnost), snímky obrazovky od rodiny
+- **Georgius Kubej ani křest Marianny Juříčkové tu nejsou**, ani Fagoš jako rodič (orientační čtení ze zmenšených stran). Rok 1781 odvozen z polohy před sn. 89.
+- Stopa: 27. 7. 1781 Jarcová čp. 32, Josephus, rodiče „Kubei (?) Martinus, inquilinus, Marina“ (sn. 85, str. 167).
+- Jiří Kubej: prošlé V 1781 – 1793 bez nálezu.
+
+## 2026-12-23 – VM I 5: sn. 80–83 (str. 156–163, I – V 1781, celá farnost), snímky obrazovky od rodiny
+- **Georgius Kubej, Marianna Juříčková ani Fagoš tu nejsou** (orientační čtení ze zmenšených stran). Rok 1781 odvozen z polohy před sn. 89.
+- Jiří Kubej: prošlé I 1781 – 1793 bez nálezu. Zbývá 1778–1780 (odhadem sn. 50–79; cca 10 snímků na rok).
+
+## 2026-12-23 – křest Jana Semeráda (380) 1773, rodiče Tomáš a Magdalena (760, 761, prob)
+- Rejstřík 2835a135 sn. 60–61: Janové Semerádové z Frýdnavy 1773, 1778, 1781 a po 1784.
+- Ověřeno v matrikách (čp.): 7d7383be sn. 85 (1773, čp. 2, Tomáš × Magdalena), sn. 108 (1778, čp. 11), sn. 132 (1781, čp. 15); 020a6ca3 sn. 29 (1785, čp. 4 a 15), sn. 31 (1787, čp. 8), sn. 34 (1789, čp. 22). V čp. 2 jen 1773.
+- Neověřeno: rejstříkový „Václav – Jan 1791“ (na str. 34 = sn. 37 není) a narození před rokem 1771.
+- 020a6ca3 sn. 30: 22. 11. 1785 čp. 2 Josef, otec Tomáš Semerád, matka Marie Magdalena Suchomelová (?) – k ověření (rodné jméno 761).
+- Stopa k 381/380: sňatek 1794 Jan Semerád (24) × Klubsová – věk by ukazoval na narození asi 1770; není jasné, o kterého Jana jde.
+
+## 2026-12-23 – VM I 5: sn. 70–79 (str. 136–155, X 1779 – I 1781, celá farnost), snímky obrazovky od rodiny
+- **Martin Juříček × Barbora:** syn Martin 4. 6. 1780, Jarcová (sn. 75, str. 146) – zapsáno. Kmotra „Marina uxor Joannis Fagosch inquil.“, Jarcová – stopa na dalšího Fagoše (Jan × Marina).
+- **Stopa Kubej:** 10. 7. 1780 Juřinka čp. 10, Joannes, syn „Kubey Joannes rusticus et Marina“ (sn. 76, str. 148), ve zvětšení čitelné. Čp. 10 má i křest Anny Kubejové 1824 (čtení č. domu nejisté) → Johann × Marina jsou kandidáti na rodiče Jiřího; není to doklad (1820 je otec „Häusler“, zde sedlák). Do dat nezapsáno.
+- Stopa: 7. 3. 1780 Jarcová, Catharina, rodiče Fagosch Paulus a Marianna (sn. 73, str. 143).
+- **Georgius Kubej tu není** (orientační čtení ze zmenšených stran). Prošlé X 1779 – 1793. Rok 1780 má nadpis na sn. 72, rok 1781 na sn. 79.
+
+## 2026-12-23 – ověření: zápisy Juříček 1780 a Kubej 1780 (ostré výřezy od rodiny), křest Anny Kubejové 1824
+- Juříček 4. 6. 1780 i Kubej 10. 7. 1780 (Juřinka čp. 10, otec „Rusticus“, matka Marina) čtení potvrzeno.
+- Křest Anny Kubejové 1824 (uložený výřez): číslo domu „10“ je čitelné. Křest Marie 1821 má č. 12. Stopa Johann Kubej × Marina = rodiče Jiřího (114) tím sílí, doklad to není (44 let odstup).
+- Další: sn. 69 a níž (před X 1779) – Georgius, rodiče Kubej Joannes a Marina, Juřinka čp. 10. Narodil-li se jim, musel by před podzimem 1779.
