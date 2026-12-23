@@ -1546,5 +1546,41 @@
   ],
   "status": "ok",
   "note": "Druhý zápis: Michal Srna, 4. 7. 1807, Jestřabí č. 1"
+ },
+ "jestrabi_krest_josef_srna_1827": {
+  "boxes": [
+   [
+    0.04,
+    0.745,
+    0.99,
+    0.955
+   ]
+  ],
+  "status": "ok",
+  "note": "Josef Srna, 18. 10. 1827, Jestřabí č. 101"
+ },
+ "jestrabi_krest_jan_holec_1835": {
+  "boxes": [
+   [
+    0.015,
+    0.635,
+    0.985,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": "Třetí zápis: Jan, syn Anny Hájkové a Jana Holce, 8. 3. 1835, č. 94"
+ },
+ "jestrabi_snatek_jan_hajek_marie_vitkova_1801": {
+  "boxes": [
+   [
+    0.02,
+    0.655,
+    0.985,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": "Jan Hájek × Marie Vítková, 4. 11. 1801"
  }
 }
