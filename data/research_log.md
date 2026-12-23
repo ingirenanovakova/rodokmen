@@ -1335,3 +1335,11 @@ Stopy Misař z indexu 615 (farnost Borová; ženich (otec) × nevěsta, bydlišt
 - Prošlé sloupce rodičů str. 210–252 (orientačně, zmenšeně); jiný Jan s otcem Martinem Javorkem v nich neviděn. Str. 170–209 a 1–140 kvůli Javorkům nečteny, 141–159 nemáme.
 
 | 570 | 2026-12-23 | ARON Horní Branná 4878 (apu 9de41f6a) sn. 255–259; náhledy: Dolní Branná 4890 (apu 61602a85) sn. 130, 150, 170, 190; Pecka 124-14 (apu caecc21f) sn. 110, 214 | sňatek Antonín Ludvík (672) × Dorota (673) v sousedních farnostech | **Nenalezen.** Horní Branná 9/1743 – 11/1747: mezi ženichy Ludvík není (**orientačně**, celé strany). Dolní Branná a Pecka: oddíl sňatků 1740–1746 nečten (rejstřík u Pecky jen písmena J, K). Neprošly ani Studenec a další farnosti | – |
+
+## 2026-12-23 (noc) – Maryškové: svatby 1818 a 1783 (Deštná)
+- **Nalezeno (čteno na snímku):** 11. 5. 1818 Bartoloměj Maryška (24, Světce čp. 8, syn Pavla a Marianny roz. Dvořákové) × Marie (17, čp. 9, dcera Jakuba Klátila a Kateřiny roz. Jirsové). Deštná 11 (id 3134) sn. 11, přes rejstřík sn. 192.
+- **Nalezeno:** 28. 1. 1783 Pavel, syn Pavla Maryšky × Marie Anna, dcera Tomáše Dvořáka, Světce čp. 8. Deštná 9 (id 3132) sn. 24, přes rejstřík sn. 63. Nové osoby 640, 642.
+- **Nenalezeno (orientačně):** Vojtěch Čarhoun × Kateřina Vondrušková v rejstříku Deštná 11, sloupec C (sn. 191), čteno po částech, ne každý řádek jistě. Zkusit farnost ženicha/nevěsty před 1831 v jiných knihách nebo křty jejich dětí. Stopa: „Čarhoun (?) Frz“ fol. 78.
+- **Klátil × Jirsová (před 1801):** rejstřík Deštná 9 pro K (sn. 62) sahá jen po fol. 23, Klátil tam není; svatba bude na listech asi 25–55 (snímky cca 26–55), bez rejstříku.
+- **Pozn.:** Deštná má podle popisu archivu matriky až od 1774 (starší shořely) – Maryšky výš už jen přes urbáře / soupisy poddaných / gruntovní knihy.
+- **Karbanovi:** dnes nehledáno (eBadatelna mívá noční odstávku).

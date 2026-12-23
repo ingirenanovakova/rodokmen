@@ -64,3 +64,6 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - DigiArchiv ve vestavěném prohlížeči: snímky obrazovky se ukládají do složky tool-results, odtud je lze zkopírovat do `pracovni/`, složit levou a pravou stranu (Pillow) a dát `vyrez.py`.
 - `mista.py pridej` bere jen jednu obec; víc názvů za sebou zapíše jako výraz a dotaz (tiše špatný bod).
 - SOA Třeboň ve vestavěném prohlížeči Claude Code funguje: `Z.Viewport.zoomAndPanToView(x, y, zoom)` v rámci `ram_obsah` (souřadnice snímku), po přiblížení počkat ~6 s. Snímek okna se uloží jako soubor, ze dvou pohledů se dá složit výřez přes Pillow. Abecední rejstřík oddaných farnosti (18.–19. stol.) najde sňatek o mnoho rychleji než listování knihou po vsích.
+
+- (23. 12., Windows) `magick` není v PATH; výřez z více snímků obrazovky jsem složil přes Pillow. Vestavěný prohlížeč ukládá snímky obrazovky do souboru – dají se použít přímo pro výřez.
+- (23. 12.) Třeboň: úryvek pro přiblížení bere souřadnice z aktuálního pohledu, po přiblížení je potřeba je přepočítat (nebo znovu načíst snímek). Rejstříky ženichů na konci knih Deštné šetří desítky snímků.
