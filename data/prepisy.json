@@ -482,7 +482,7 @@
  },
  "dirna_krest_frantiska_ondrej_1854": {
   "orig": "[1854, snímek 148] 30. Dubna, 1. Května 1854. Střebějic č. 3. Františka Ondřej. Katol., ženské, manželské. [Otec] Franc Ondřej, sedlák ze Střebějic č. 3, syn Wawřince Ondřeje, sedláka tam, a z Marie rozené Malik (?) sedláka z Dírné č. 22. [Matka] Anna, dcera Jakuba Pawlik sedláka dcery ze Zawsy č. 13 a Anny rozené Žák sedláka dcery ze Střebějic č. 25. [Kmotři] Bartolomej Pawljk, sedlak Zawsý; Františka Pawljk jeho manželka. [Křtil] Josef Fikr (?), farar. [Bába] Anna Baránek ze Střebějic.",
-  "cs": "Narozena 30. dubna a pokřtěna 1. května 1854 ve Střebějicích čp. 3: Františka, dcera Františka Ondřeje, sedláka ze Střebějic čp. 3 (syna Vavřince Ondřeje, sedláka tamtéž, a Marie rozené Malíkové (?) z Dírné čp. 22), a Anny, dcery Jakuba Pavlíka, sedláka ze Závsí čp. 13, a Anny rozené Žákové ze Střebějic čp. 25. Kmotři Bartoloměj Pavlík, sedlák ze Závsí, a jeho manželka Františka Pavlíková; křtil farář Josef Fikr (?); bába Anna Baránek."
+  "cs": "Narozena 30. dubna a pokřtěna 1. května 1854 ve Střebějicích čp. 3: Františka, dcera Františka Ondřeje, sedláka ze Střebějic čp. 3 (syna Vavřince Ondřeje, sedláka tamtéž, a Marie rozené Molíkové z Dírné čp. 22), a Anny, dcery Jakuba Pavlíka, sedláka ze Závsí čp. 13, a Anny rozené Žákové ze Střebějic čp. 25. Kmotři Bartoloměj Pavlík, sedlák ze Závsí, a jeho manželka Františka Pavlíková; křtil farář Josef Fikr (?); bába Anna Baránek."
  },
  "jurinka_snatek_georg_kubej_1820": {
   "orig": "[Jahr, Monat, Tag der Trauung] 1820 July 2 · [Haus Nro] 17\n[Bräutigam] Georg Kubyeg, Sohn nach dem Johann Kubyeg, Häusler. [katholisch, Alter, ledig] 1 – 35 – 1\n[Braut] Anna, Tochter nach dem Johann Jaworek, Häusler. [katholisch, Alter, ledig] 1 – 28 – 1\n[Beistände – Namen, Stand] Martin Dlabla, Richter; Johann Jaworek (?), Bauer\n[Hat getraut] Joseph Rudenský (?), Coop.\n[pod zápisem] Hos ritu catholico copulatos esse, testor. Antecessoris nomine: Klatil (?) Parochus",
@@ -884,6 +884,22 @@
   "orig": "1801 d. 15 Februarii. Strzebirgitz Nro 24. Anna. katholisch, weiblich, ehelich. [Vater] Georg Zak Sohn des Jakob Zak Bauers von Strzebirgitz und der Mariana Karasin (?). [Mutter] Theresia Tochter des Andreas Petzin (?) Bauers von Wischenau und der Anna Czarhautin (?) von Wischenau.",
   "cs": "15. února 1801, Střebějice čp. 24: Anna, katolička, manželská. Otec Jiří Žák, syn Jakuba Žáka, sedláka ze Střebějic, a Mariany Kárasové (?). Matka Terezie, dcera Ondřeje Peciny (?), sedláka z Višňové, a Anny Čarhoutové (?) z Višňové."
  },
+ "dirna_snatek_vavrinec_ondrej_1819": {
+  "orig": "[1819] den 9 November. Strzibiegicz Nro 3. Laurenz Sohn des Bartholomäi Ondřeg Bauers aus Strzibiegicz Nro 3, und der Katharina Jirů aus Zalschy Nro [–]. [Alter] 30. [katholisch, ledig]. Dirna Nro 22. Maria Anna Tochter des Thomas Molik Bauers aus Dirna Nro 22 und der Ludmilla Zima aus Dirna. [Alter] 23. [katholisch, ledig]. Franz Schebek Vormund bewilligt +++. [Beistände] Wentzl Jelinek richtář dirnenský; Jozef Bafka (?) richtář aus Strzebiegicz. [Copulans] Ignaz […] Pfarrer. Ohne Dispens.",
+  "cs": "9. listopadu 1819. Střebějice čp. 3: Vavřinec, syn Bartoloměje Ondřeje, sedláka ze Střebějic čp. 3, a Kateřiny Jirů ze Zálší, 30 let. Do Dírné čp. 22: Marie Anna, dcera Tomáše Molíka, sedláka z Dírné čp. 22, a Ludmily Zimové z Dírné, 23 let. Poručník Franz Schebek svoluje +++. Svědci Václav Jelínek, rychtář dírenský, a Josef Bafka (?), rychtář ze Střebějic. Bez dispenze."
+ },
+ "dirna_krest_vavrinec_ondrej_1788": {
+  "orig": "Annus 1788. Regstřík narození, wes Střzebiegitz. [1788] 9. Augusti. Nro domu 3. Wawřinecz. [katolického, mužského, z lože manželského]. Otecz: Bartolomieg Ondržeg sedlak. Mateř: Katerzina manželka. Kmotři: Martin Nowak ze Střzebiegicz, sedlak; Ssebestian […] z Doležalů, mlinarž; Marianna Nowa[k] ze Střzebiegicz […]. Josephus Křížek curatus.",
+  "cs": "Rok 1788, ves Střebějice. 9. srpna, čp. 3: Vavřinec, katolík, chlapec, manželský. Otec Bartoloměj Ondřej, sedlák; matka Kateřina, jeho manželka. Kmotři Martin Novák ze Střebějic, sedlák; Šebestián […] z Doležalů, mlynář; Marianna Nováková (?) ze Střebějic. Kurát Josef Křížek."
+ },
+ "dirna_krest_marie_molikova_1796": {
+  "orig": "Regstřík narození roku 1796, wes Dirna. 5. Magi narozeno a tehož okřtěno od Jozefa Křížka faráře. Nro 22. Maria Anna [katol., ženské, manželské]. Otec: Tomass Molik neb Gima (?) […] gmenowatý. Matěr: Lidmilla wlastní dcera Wawřince (?) […] panství dírnenského Nro 22. Kmotři: Dorota Hikartka z Dirnýho, pekařka; Katerzina Wegwarka (?) z Dirnýho, selka; Jozef Hikart z Dirnýho, pekař. Baba Katerzina Stegskalowa (?), selka z Dirnýho.",
+  "cs": "Rok 1796, ves Dírná. 5. května narozena a týž den pokřtěna farářem Josefem Křížkem, čp. 22: Marie Anna. Otec Tomáš Molík neboli (nejspíš) Zima. Matka Ludmila, vlastní dcera Vavřince […] z dírenského panství. Kmotři Dorota Hikartová, pekařka, Kateřina Vegvarová (?), selka, Josef Hikart, pekař. Porodní bába Kateřina Stejskalová (?), selka z Dírné. Jména po rodném příjmení matky čtu nejistě; Zimová je doložena sňatky 1786 a 1819."
+ },
+ "dirna_snatek_tomas_molik_1786": {
+  "orig": "Registřík oddawagicych ze wssi Dirna na rok 1786. 20. Junii. Nro 22. Tomass syn Jana Molika sedlaka z Klenowicz panství Soběslawskeho z N. 11. [katol.], 20 [let], swobodny. Lidmilla wlastni dcerra Wawržinze Zimy kowarže dirnenskeho. 18. Swědkowe: Wit Tomass z Dirnýho, richtarž; Wogtěch Stegskal z Dirnýho, sedlak. Copulavit Pr. Josephus Křížek capellanus. / 20. Junii. Nro 22. Waczlaw syn Jana Molika sedlaka z Klenowicz panství Soběslawskeho z Nro 11. 18. Anna wlastni dcerra Wawržinze Zimy kowarže dirnenskeho. 20. Swědkowe titíž. Copulavit Pr. Josephus Křížek capellanus.",
+  "cs": "Oddaní ze vsi Dírná, rok 1786. 20. června, čp. 22: Tomáš, syn Jana Molíka, sedláka z Klenovic (panství Soběslav) čp. 11, 20 let; Ludmila, vlastní dcera Vavřince Zimy, kováře dírenského, 18 let. Svědci Vít Tomáš, rychtář, a Vojtěch Stejskal, sedlák, oba z Dírné. Týž den: Václav, syn téhož Jana Molíka, 18 let, a Anna, dcera téhož Vavřince Zimy, 20 let."
+ },
  "dirna_snatek_vaclav_zak_1731": {
   "orig": "[…] 1731. Potvrzen jest v stavu sv. manželstva Václav Žiak vlastní syn Žiaka Stržebeckýho z dievečkau Rozynau pozůstalau dcerau po neb. Václavovi Dvořákovi […] Strzebegicz. Testes Matauss Kubka starýho, Kateřina Brodtowa (?). Poddaný Dirnenses.",
   "cs": "1731. Do stavu manželského potvrzen Václav Žák, vlastní syn Žáka ze Střebějic, s dívkou Rosinou, pozůstalou dcerou po nebožtíku Václavu Dvořákovi ze Střebějic. Svědkové Matouš Kubka starší a Kateřina (příjmení nejisté). Poddaní dírenští."
@@ -904,25 +920,17 @@
   "orig": "19. Magii [1795]. 25. Girzik Žak poctiwy wdowecz a sedlak ze Strzebiegicz panstwi Dirnskeho. [22]. Terezie poctiwa wlastni dczera Ondřegowa Peziny sedlaka z Wissnowa Nro 15 panstwi Dirnskeho. [18]. Swědkowé: […] sedlak ze Strzebiegicz, Frantissek Charchut (?) z Wissnowa sedlak. Copulirowal Apollinar Plottner.",
   "cs": "19. května 1795. Jiří Žák, poctivý vdovec a sedlák ze Střebějic, 22 let. Terezie, poctivá vlastní dcera sedláka Ondřeje Peciny z Višňové čp. 15, 18 let. Svědkové sedláci ze Střebějic a z Višňové. Oddával Apolinář Plottner."
  },
+ "zalsi_snatek_bartolomej_ondrej_1786": {
+  "orig": "1786. 24. [Januarii] Zalssy [et] Střybiřgic. Nro 3. Bartolomiey Ondržeg sedlak z Střybiřgic. Katol. 1, 18 [let], swobodny 1. Katržina Girowa z Zalssy. Katol. 1, 16 [let], swobodna 1. Swědkowé: Matieg Holecz(?) † z Střybiřgic sedlak; Waczlaw Janiczek(?) sedlak z Zalssy neb Wawrausſ. Copulavit Joannes Fritsch Curatus.",
+  "cs": "Rok 1786, 24. ledna, Zálší a Střebějice, číslo domu 3. Ženich Bartoloměj Ondřej, sedlák ze Střebějic, katolík, 18 let, svobodný. Nevěsta Kateřina Jírová ze Zálší, katolička, 16 let, svobodná. Svědkové: Matěj Holec(?), sedlák ze Střebějic; Václav Janeček(?) neboli Vavrouš, sedlák ze Zálší. Oddal farář Joannes Fritsch."
+ },
  "dirna_krest_jiri_zak_1773": {
   "orig": "In Mense Aprili. 5. Josephus Křeček Capellanus. Georgius. Zak Jacobus Rusticus ex pago Trzebiegitz filius Wenceslai Zak. Uxor ejus Maria Anna filia defuncti Martini Karas Rustici ex pago eodem. Subditi Dominio Dirnensi. [Patrini] Georgius Klimesch Rusticus Dirnensis. Testes: Paulus Stephan caupo Trzebiegicensis et Wenceslaus Stephan judex Dirnensis. Cathol. Trzebiegitz.",
   "cs": "Duben. 5., kaplan Josef Křeček. Jiří. Jakub Žák, sedlák ze vsi Třebějice, syn Václava Žáka; jeho žena Marie Anna, dcera zemřelého Martina Karase, sedláka z téže vsi. Poddaní dírenského panství. Kmotr Jiří Klimeš, sedlák z Dírné; svědkové Pavel Štěpán, hostinský z Třebějic, a Václav Štěpán, dírenský rychtář."
  },
- "recice_krest_terezie_pecinova_1775": {
-  "orig": "In Mense Octobri [1775]. 10. R. P. Jacobus Horny Capellanus. Theresia. Andreas Pezina rusticus subditus […], uxor sua Anna. [Patrini] Dorothea uxor Georgii Bartosch rustici et judicis, et ille idem, Wenceslaus Schimek rusticus, Mariana uxor sua, omnes ex eodem pago. Cathol. Wischnow.",
-  "cs": "10. října 1775, kaplan Jakub Horný. Terezie. Otec Ondřej Pecina, sedlák, poddaný, jeho žena Anna. Kmotři: Dorota, žena sedláka a rychtáře Jiřího Bartoše, sám Jiří Bartoš, sedlák Václav Šimek a jeho žena Mariana, všichni z téže vsi. Katolička, Višňová."
- },
- "recice_snatek_ondrej_pecina_1762": {
-  "orig": "Wissnow. D. 14 Novembris po wygiti třech předchazegicych prohlasskach při Službach Božich, prwni d. 31 Octobr:, druhe d. 7, třeti d. 14 Novem: w Staw Swateho Manželstwa potwrzen gest per verba de praesenti w farnim Chramu Panie Kardassrziczickym odemne Knieze Matiege Miechury, tehož Chramu Panie Faraře, Ondřeg pozustaly wlastni Syn po Nebž: Frantisskowi Peczynowi, Sedlaku ze wsy Wissnowyho, s Annau, wlastni Dcerau Matausse Czarhauna též Sedlaka ze wsy Wissnowyho, poddanny k Panstwj Direnskemu; Swiedkowe přitomni byly Girj Konopiczky(?), Wogtiech Sassek(?), Jakub Ssimek, Sedlacy z Wissnowyho.",
-  "cs": "Višňová. 14. listopadu 1762 po třech předchozích ohláškách při bohoslužbách (31. října, 7. a 14. listopadu) byl do svatého stavu manželského ve farním chrámu v Kardašově Řečici mnou, farářem Matějem Měchurou, oddán Ondřej, pozůstalý vlastní syn po nebožtíku Františkovi Pecinovi, sedláku z Višňové, s Annou, vlastní dcerou Matouše Čarhouna, také sedláka z Višňové, poddaní panství dírenského. Svědkové: Jiří Konopický(?), Vojtěch Sašek(?) a Jakub Šimek, sedláci z Višňové."
- },
- "recice_krest_ondrej_pecina_1737": {
-  "orig": "Z Wissnowiho. 27. Novembris [1737]. Pokřtěno dítě gmenem Ondřeg, poddaneg k Direnskemu. Otecz: František Peczyn, sausěd Wissnowsky. Matrix: Weronika. Levans: Jan Konopiczkeg, sausěd Wissnowsky. Adstantes: Matěg(?) Ssassek, sausěd Wyssnowsky, Worssila(?) Konopiczka a Dorota Ssasskowa, sausedy Wissnowsky. Baptizavi ego idem.",
-  "cs": "Z Višňové. 27. listopadu 1737 pokřtěno dítě jménem Ondřej, poddaný dírenského panství. Otec František Pecina, soused z Višňové. Matka Veronika. Kmotr Jan Konopický, soused z Višňové. Svědci Matěj(?) Šašek, Voršila(?) Konopická a Dorota Šašková, sousedé z Višňové. Pokřtil jsem já, týž (kněz)."
- },
- "recice_krest_anna_carhounova_1745": {
-  "orig": "Z Wyssniowsko(?). 28. hujus [Maji 1745]. Pokřtiwo ditie Anna, poddany k Sspitalu Hradeczkemu. O[tec]: Matauss Czarhaun. M[atka]: Warbara(?). Levans Dorota Bartossowa. Adstantes Jiřj […] Jakub Ssy[…], a Katržina […]. B[aptizavi] ego idem.",
-  "cs": "Z Višňové. 28. téhož měsíce (května 1745) pokřtěno dítě Anna, poddaná hradeckého špitálu(?). Otec Matouš Čarhoun. Matka Barbora(?). Kmotra Dorota Bartošová. Svědci Jiří […], Jakub […] a Kateřina […]. Pokřtil jsem já, týž (kněz)."
+ "zalsi_krest_katerina_jirova_1768": {
+  "orig": "Annus 1768. p. 41. Zalschiō. 1. May. Anno 1768 die 1. May. In Ecclesia Parochiali Horno-Bukowskensi Sti Stephani Proto-Martyris a me Josepho Kržeczek(?) ejusdem Ecclesiæ Parocho baptisata fuit Catharina filia legitima Joannis Gira Rustici, et Uxoris ejus Catharinæ Parentum subditorum Boni Zalschensis. Levans fuit Magdalena Smolikyn Rustica Zalschiō. Testes: Catharina Zaczkyn(?) Casaria, Wenceslaus Podhradsky Casarius uterq. Mažitiō.",
+  "cs": "Rok 1768, str. 41. Zálší. 1. května 1768 byla ve farním kostele sv. Štěpána Prvomučedníka v Horním Bukovsku mnou, Josefem Křečkem(?), farářem téhož kostela, pokřtěna Kateřina, manželská dcera Jana Jíry, sedláka, a jeho ženy Kateřiny, poddaných statku Zálší. Kmotra: Magdalena Smolíková, selka ze Zálší. Svědkové: Kateřina Žáčková(?), chalupnice, a Václav Podhradský, chalupník, oba z Mažic."
  },
  "cista_snatek_vaclav_ludvik_katerina_stuchlikova_1843": {
   "orig": "Listopad. Dne 28 Listopadu 1843. [N.] 62. Wáclaw Ludwik podruh w Cžisty Nro. 125 manželský syn po Františkowi Ludwik, chalupnjku w Čisty Nro. 125 z manželky Marye, dcery po Janu Plechač sedláku w Cžisty Nro. 114. Wssickni z Cžistnickeho statku. [katol., svobodný, 27 6/12]\nKaterina Stuchlik manželská dcera Františka Stuchlik ssenkýře w Cžisty Nro. 62, statek Čista, z manželky Kateřiny, dcery Jozefa Kopecky, mlinaři na Ugezdě swatoganském Nro. 1 panstwj Belohrad. [katol., svobodná, 19 6/12] Otec neplnoleté newěsty ... swé powolenj dal Franc Stuchljk.\n[Svědkové] Matěg Dobrawsky, chalupnjk w Čisty Nro 135. Franz Mládek, sedlak w Čisty Nro. 17.\nPo trogjm wyřegnem ohlássenj dne 12. 19 a 26 Listopadu 1843 tolikéž w Kalny drženem oddal ge Františsek Kaplan, Farář.",
@@ -940,6 +948,10 @@
   "orig": "[Januario 1776] 21. R. D. Franciscus Bicziste Capell. Ludvik Antonius honestus Juvenis, Rusticus Czistensis, filius + Ludvik Antonij, cum Sponsa sua honesta Virgine Elisabetha filia Plechacz Wenceslai Rustici Czistensis. [Testes] Klazar Franciscus Textor. Junek Joannes gazarius. Ambo Czistenses. Cathol. Czista 93.",
   "cs": "21. ledna 1776: počestný mládenec Antonín Ludvík, sedlák z Čisté, syn zemřelého Antonína Ludvíka, si vzal počestnou pannu Alžbětu, dceru Václava Plecháče, sedláka z Čisté. Svědkové František Klazar, tkadlec, a Jan Junek, chalupník, oba z Čisté. Čp. 93. Oddal kaplan František Bičiště (?)."
  },
+ "recice_krest_terezie_pecinova_1775": {
+  "orig": "In Mense Octobri [1775]. 10. R. P. Jacobus Horny Capellanus. Theresia. Andreas Pezina rusticus subditus […], uxor sua Anna. [Patrini] Dorothea uxor Georgii Bartosch rustici et judicis, et ille idem, Wenceslaus Schimek rusticus, Mariana uxor sua, omnes ex eodem pago. Cathol. Wischnow.",
+  "cs": "10. října 1775, kaplan Jakub Horný. Terezie. Otec Ondřej Pecina, sedlák, poddaný, jeho žena Anna. Kmotři: Dorota, žena sedláka a rychtáře Jiřího Bartoše, sám Jiří Bartoš, sedlák Václav Šimek a jeho žena Mariana, všichni z téže vsi. Katolička, Višňová."
+ },
  "cista_krest_frantisek_ludvik_1778": {
   "orig": "[1778, Mense Aprili] 1. R. D. Franciscus Bicziste Capell. Franciscus. [Parentes] Ludvik Antonius Rusticus Czistensis. Elisabetha. Lev: Tichi Ferdinandus operarius Bukovinensis. Testes: Junek Joannes casarius Czistensis. Elisabetha filia Leydar Nicolai casarij Czistensis. Cathol. Czista 93.",
   "cs": "Duben 1778, dne 1.: kaplan František Bičiště pokřtil Františka. Rodiče: Antonín Ludvík, sedlák z Čisté, a Alžběta. Kmotr Ferdinand Tichý, nádeník z Bukoviny. Svědkové Jan Junek, chalupník z Čisté, a Alžběta, dcera chalupníka Mikuláše Leydara. Katolík, Čistá čp. 93."
@@ -952,6 +964,18 @@
   "orig": "[Ao 1769, November] Die 12 Czista. Praevia Trina Promulgatione copulatus est honestus Sponsus Joannes filius defuncti Joannis Plechatsch gazarij cum honesta Sponsa sua Anna filia Joannis Stilletz Rustici. Par[anymphus]: Antonius Ludvik Rusticus. Testes: Joannes filius Joannis Daubrawski Textoris. Anna filia Joannis Kubat gazarij. Copulavit Idem.",
   "cs": "12. listopadu 1769, Čistá: po trojích ohláškách oddán počestný ženich Jan, syn zemřelého Jana Plecháče, chalupníka, s počestnou nevěstou Annou, dcerou Jana Štilce, sedláka. Družba Antonín Ludvík, sedlák. Svědkové Jan, syn tkalce Jana Daubravského, a Anna, dcera chalupníka Jana Kubáta. Oddal týž kněz."
  },
+ "recice_snatek_ondrej_pecina_1762": {
+  "orig": "Wissnow. D. 14 Novembris po wygiti třech předchazegicych prohlasskach při Službach Božich, prwni d. 31 Octobr:, druhe d. 7, třeti d. 14 Novem: w Staw Swateho Manželstwa potwrzen gest per verba de praesenti w farnim Chramu Panie Kardassrziczickym odemne Knieze Matiege Miechury, tehož Chramu Panie Faraře, Ondřeg pozustaly wlastni Syn po Nebž: Frantisskowi Peczynowi, Sedlaku ze wsy Wissnowyho, s Annau, wlastni Dcerau Matausse Czarhauna též Sedlaka ze wsy Wissnowyho, poddanny k Panstwj Direnskemu; Swiedkowe přitomni byly Girj Konopiczky(?), Wogtiech Sassek(?), Jakub Ssimek, Sedlacy z Wissnowyho.",
+  "cs": "Višňová. 14. listopadu 1762 po třech předchozích ohláškách při bohoslužbách (31. října, 7. a 14. listopadu) byl do svatého stavu manželského ve farním chrámu v Kardašově Řečici mnou, farářem Matějem Měchurou, oddán Ondřej, pozůstalý vlastní syn po nebožtíku Františkovi Pecinovi, sedláku z Višňové, s Annou, vlastní dcerou Matouše Čarhouna, také sedláka z Višňové, poddaní panství dírenského. Svědkové: Jiří Konopický(?), Vojtěch Sašek(?) a Jakub Šimek, sedláci z Višňové."
+ },
+ "recice_krest_ondrej_pecina_1737": {
+  "orig": "Z Wissnowiho. 27. Novembris [1737]. Pokřtěno dítě gmenem Ondřeg, poddaneg k Direnskemu. Otecz: František Peczyn, sausěd Wissnowsky. Matrix: Weronika. Levans: Jan Konopiczkeg, sausěd Wissnowsky. Adstantes: Matěg(?) Ssassek, sausěd Wyssnowsky, Worssila(?) Konopiczka a Dorota Ssasskowa, sausedy Wissnowsky. Baptizavi ego idem.",
+  "cs": "Z Višňové. 27. listopadu 1737 pokřtěno dítě jménem Ondřej, poddaný dírenského panství. Otec František Pecina, soused z Višňové. Matka Veronika. Kmotr Jan Konopický, soused z Višňové. Svědci Matěj(?) Šašek, Voršila(?) Konopická a Dorota Šašková, sousedé z Višňové. Pokřtil jsem já, týž (kněz)."
+ },
+ "recice_krest_anna_carhounova_1745": {
+  "orig": "Z Wyssniowsko(?). 28. hujus [Maji 1745]. Pokřtiwo ditie Anna, poddany k Sspitalu Hradeczkemu. O[tec]: Matauss Czarhaun. M[atka]: Warbara(?). Levans Dorota Bartossowa. Adstantes Jiřj […] Jakub Ssy[…], a Katržina […]. B[aptizavi] ego idem.",
+  "cs": "Z Višňové. 28. téhož měsíce (května 1745) pokřtěno dítě Anna, poddaná hradeckého špitálu(?). Otec Matouš Čarhoun. Matka Barbora(?). Kmotra Dorota Bartošová. Svědci Jiří […], Jakub […] a Kateřina […]. Pokřtil jsem já, týž (kněz)."
+ },
  "cista_krest_antonin_ludvik_1752": {
   "orig": "[September 1752] Die 5ta (?) Czista. Bapt: e[st] Antonius Nicolaus Filius Antonij Ludvik. Matris Dorotheae. Levans Nicolaus filius post def[unc]tum Nicolaum Girziczka. Testes Jeremias Linek (?), Anna uxor Joannis Groff, omnes Czista. Bapt: R[everendus] Capel[lanus].",
   "cs": "Září 1752, 5. (?) den, Čistá: pokřtěn Antonín Mikuláš, syn Antonína Ludvíka, matka Dorota. Kmotr Mikuláš, syn zemřelého Mikuláše Jiřičky. Svědkové Jeremiáš Link a Anna, manželka Jana Grofa, všichni z Čisté. Křtil kaplan."
@@ -963,5 +987,13 @@
  "recice_snatek_frantisek_pecina_1749": {
   "orig": "Z Wissnowiho. 23. 7bris [1749]. Po wikonani wssech potřebnych a ustanowenych wieczy w staw Sweho Manzelstwa potwrzen gest Frantz Peczin, wdowecz, s Marianau po Neboss[tikowi] Bernardowi Pekaři, sausedu, poddani k Dirnskemu. W přitomnosti Andresa Prokyssky a Jakuba Ssimka, obauch sausediw. Copul. ego idem.",
   "cs": "Z Višňové. 23. září 1749. Po vykonání všech potřebných a ustanovených věcí byl do stavu svatého manželství potvrzen František Pecina, vdovec, s Marianou po nebožtíku Bernardovi Pekařovi, sousedovi, poddaní dírenští. V přítomnosti Ondřeje Prokýšky a Jakuba Šimka, obou sousedů. Oddal jsem já, týž."
+ },
+ "jurinka_snatek_jan_javorek_1775": {
+  "orig": "[Augustus] 10 · [Copulans] Idem · [Sponsi] Honestus Juvenis Joannes post d[efunc]tum Martinum Javorek filius Jartzova cum honesta puella Marina Mathiae Hinek fabri filia Jurzinca.\n[Testes] Joannes Hinek casarius Oznica (?), Martinus Ho[…] textor […]\n[Religio] Cat. · [Locus] Jurzinica · [Nrus] 4 (?)",
+  "cs": "10. srpna 1775: počestný mládenec Jan, syn zemřelého Martina Javorka, z Jarcové, s počestnou pannou Marinou, dcerou Matěje Hinka, kováře, z Juřinky. Svědci: Jan Hinek, domkař (z Oznice?), a Martin Ho… (?), tkadlec."
+ },
+ "jarcova_krest_jan_javorek_1753": {
+  "orig": "In Julio. 2 · Idem · Jarczova · Joannes · [Parentes] Martinus Javorek et Catharina · [Patrini] Martinus Svab Oznic. (?), Rosina ux[or] Joannis Svab",
+  "cs": "Červenec 1753, 2. den, Jarcová: Jan; rodiče Martin Javorek a Kateřina. Kmotři: Martin Šváb (z Oznice?) a Rosina, manželka Jana Švába."
  }
 }

@@ -433,5 +433,12 @@
   "lat": 49.2179,
   "lon": 14.5992,
   "osm": "Zálší, okres Tábor, Jihočeský kraj, Česko"
+ },
+ "Klenovice": {
+  "re": "Klenovic",
+  "dotaz": "Klenovice, okres Tábor",
+  "lat": 49.2788,
+  "lon": 14.7157,
+  "osm": "Klenovice, okres Tábor, Jihočeský kraj, Česko"
  }
 }

@@ -1955,6 +1955,54 @@
   "status": "ok",
   "note": ""
  },
+ "dirna_snatek_vavrinec_ondrej_1819": {
+  "boxes": [
+   [
+    0.0,
+    0.46,
+    0.75,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_krest_vavrinec_ondrej_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.48,
+    0.99,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_krest_marie_molikova_1796": {
+  "boxes": [
+   [
+    0.04,
+    0.42,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_snatek_tomas_molik_1786": {
+  "boxes": [
+   [
+    0.01,
+    0.45,
+    0.96,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "dirna_snatek_vaclav_zak_1731": {
   "boxes": [
    [
@@ -2015,61 +2063,13 @@
   "status": "ok",
   "note": ""
  },
- "dirna_krest_jiri_zak_1773": {
+ "zalsi_snatek_bartolomej_ondrej_1786": {
   "boxes": [
    [
     0.01,
-    0.01,
+    0.61,
     0.99,
-    0.69
-   ]
-  ],
-  "status": "ok",
-  "note": ""
- },
- "recice_krest_terezie_pecinova_1775": {
-  "boxes": [
-   [
-    0.08,
-    0.04,
-    0.99,
-    0.86
-   ]
-  ],
-  "status": "ok",
-  "note": ""
- },
- "recice_snatek_ondrej_pecina_1762": {
-  "boxes": [
-   [
-    0.02,
-    0.13,
-    0.93,
-    0.95
-   ]
-  ],
-  "status": "ok",
-  "note": ""
- },
- "recice_krest_ondrej_pecina_1737": {
-  "boxes": [
-   [
-    0.005,
-    0.04,
-    0.9,
-    0.96
-   ]
-  ],
-  "status": "ok",
-  "note": ""
- },
- "recice_krest_anna_carhounova_1745": {
-  "boxes": [
-   [
-    0.005,
-    0.08,
-    0.89,
-    0.7
+    0.93
    ]
   ],
   "status": "ok",
@@ -2123,6 +2123,30 @@
   "status": "ok",
   "note": ""
  },
+ "dirna_krest_jiri_zak_1773": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zalsi_krest_katerina_jirova_1768": {
+  "boxes": [
+   [
+    0.0,
+    0.36,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "cista_krest_frantisek_ludvik_1778": {
   "boxes": [
    [
@@ -2130,6 +2154,18 @@
     0.05,
     0.95,
     0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_krest_terezie_pecinova_1775": {
+  "boxes": [
+   [
+    0.08,
+    0.04,
+    0.99,
+    0.86
    ]
   ],
   "status": "ok",
@@ -2154,6 +2190,42 @@
     0.03,
     0.99,
     0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_snatek_ondrej_pecina_1762": {
+  "boxes": [
+   [
+    0.02,
+    0.13,
+    0.93,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_krest_ondrej_pecina_1737": {
+  "boxes": [
+   [
+    0.005,
+    0.04,
+    0.9,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_krest_anna_carhounova_1745": {
+  "boxes": [
+   [
+    0.005,
+    0.08,
+    0.89,
+    0.7
    ]
   ],
   "status": "ok",
@@ -2190,6 +2262,30 @@
     0.05,
     0.99,
     0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_snatek_jan_javorek_1775": {
+  "boxes": [
+   [
+    0.01,
+    0.42,
+    0.99,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_krest_jan_javorek_1753": {
+  "boxes": [
+   [
+    0.01,
+    0.68,
+    0.99,
+    0.94
    ]
   ],
   "status": "ok",

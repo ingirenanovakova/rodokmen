@@ -59,6 +59,8 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - 2026-12-22: Windows bez ImageMagick – `mapa_knihy.py` a `vyrez.py` nejdou; náhrada přes Pillow (montáž snímků stažených `aron_img.py`, výřez `Image.crop`) funguje, nástroje by ji mohly použít samy.
 - 2026-12-22: Několik souběžných sezení zapisuje do téhož projektu (deník, osoby.py, JSON) – návod to neřeší; pomáhá měnit data jen po položkách.
 - ARON: matrika obce může být vedená pod signaturou sousední farnosti (jiná číselná řada, např. 123- místo 70-). Při hledání svazku obce nefiltrovat podle signatury; číslo knihy z farního rejstříku („1788 XXX“) porovnat s rokem začátku svazku.
+
 - DigiArchiv Třeboň: u knihy záložka Popis → Poznámky uživatelů často uvádí rozsahy snímků po vsích – ušetří desítky načtení (adresa `DA?menu=4&one=1&menu3=4&id=<kniha>`).
 - DigiArchiv ve vestavěném prohlížeči: snímky obrazovky se ukládají do složky tool-results, odtud je lze zkopírovat do `pracovni/`, složit levou a pravou stranu (Pillow) a dát `vyrez.py`.
 - `mista.py pridej` bere jen jednu obec; víc názvů za sebou zapíše jako výraz a dotaz (tiše špatný bod).
+- SOA Třeboň ve vestavěném prohlížeči Claude Code funguje: `Z.Viewport.zoomAndPanToView(x, y, zoom)` v rámci `ram_obsah` (souřadnice snímku), po přiblížení počkat ~6 s. Snímek okna se uloží jako soubor, ze dvou pohledů se dá složit výřez přes Pillow. Abecední rejstřík oddaných farnosti (18.–19. stol.) najde sňatek o mnoho rychleji než listování knihou po vsích.

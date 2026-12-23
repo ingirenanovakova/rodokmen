@@ -972,26 +972,12 @@
   "popis": "Farnost Dírná. Podle poznámek uživatelů portálu: od sn. 1 narození, od sn. 138 oddaní, od sn. 200 nemanželští, od sn. 213 zemřelí. Odkaz otevře 1. snímek.",
   "url": "https://digi.ceskearchivy.cz/3151/1"
  },
- "trebon_recice_noz_1770": {
+ "trebon_zalsi_o_1764": {
   "archiv": "SOA Třeboň",
   "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
-  "svazek": "Kardašova Řečice, matrika NOZ 1770–1778 (kniha 7)",
-  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Podle poznámky uživatele portálu: sn. 2–66 křty, 67–96 rejstřík křtů (abecedně), 101–107 nemanželští, 108–127 oddaní, 128–178 zemřelí. Odkaz otevře 1. snímek.",
-  "url": "https://digi.ceskearchivy.cz/4725/1"
- },
- "trebon_recice_noz_1750": {
-  "archiv": "SOA Třeboň",
-  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
-  "svazek": "Kardašova Řečice, matrika NOZ 1750–1769 (kniha 6)",
-  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Oddaní roku 1762 na sn. 216–218, psáni česky, ves na okraji. Abecední rejstřík farnosti 1660–1814 je kniha 27. Odkaz otevře 1. snímek.",
-  "url": "https://digi.ceskearchivy.cz/4724/1"
- },
- "trebon_recice_n_1692": {
-  "archiv": "SOA Třeboň",
-  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
-  "svazek": "Kardašova Řečice, matrika narozených 1692–1749 (kniha 2)",
-  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Čeští zápisy, ves na okraji. Číslo listu nahoře vpravo odpovídá zhruba číslu snímku a číslům v rejstříku (kniha 27). Rok 1737 sn. 421–431. Odkaz otevře 1. snímek.",
-  "url": "https://digi.ceskearchivy.cz/4720/1"
+  "svazek": "Zálší, matrika oddaných (O) 1764–1786 (Zálší 5)",
+  "popis": "Farnost Zálší (Hartmanice, Horní Bukovsko, Klečaty, Kundratice, Mažice, Sviny, Zálší). Česky a latinsky, 41 snímků; rok 1786 od snímku 40. Jmenný rejstřík na portálu pár Ondřej × Jírová neuvádí. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/8726/1"
  },
  "88f6c69d": {
   "archiv": "Státní oblastní archiv v Hradci Králové",
@@ -1017,6 +1003,13 @@
   "snimku": 113,
   "url": "https://aron.vychodoceskearchivy.cz/apu/95f622ed-92e8-4aee-9b08-0a0d36b631b0"
  },
+ "trebon_zalsi_n_1764": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Zálší, matrika narozených (N) 1764–1786 (Zálší 4)",
+  "popis": "Farnost Zálší (Hartmanice, Horní Bukovsko, Klečaty, Kundratice, Mažice, Sviny, Zálší), latinsky. Zápisy sn. 3–125, rejstřík příjmení sn. 126–139 (Jíra pod G) odkazuje na stránky knihy; p. 41 = sn. 23. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/8725/1"
+ },
  "0a15558b": {
   "archiv": "Státní oblastní archiv v Hradci Králové",
   "portal": "ARON",
@@ -1024,6 +1017,27 @@
   "popis": "římskokatolická matrika NAROZENÝCH, farnost Dolní Kalná (Kalná, Klášterská Lhota, Slemeno, Zadní Ždírnice) do 7.1784, Kalná (8.1784-9.1817), Karlov (2.1787-6.1817), Nedaříž (10.1786-6.1817), Vidochov (9.1784-9.1817), Přední Ždírnice (1.1785-11.1817), Čistá u Horek (9.1784-7.1815), filiální obvod Čis",
   "snimku": 372,
   "url": "https://aron.vychodoceskearchivy.cz/apu/0a15558b-f20c-4e8f-9479-2c02a8b41d16"
+ },
+ "trebon_recice_noz_1770": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Kardašova Řečice, matrika NOZ 1770–1778 (kniha 7)",
+  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Podle poznámky uživatele portálu: sn. 2–66 křty, 67–96 rejstřík křtů (abecedně), 101–107 nemanželští, 108–127 oddaní, 128–178 zemřelí. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/4725/1"
+ },
+ "trebon_recice_noz_1750": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Kardašova Řečice, matrika NOZ 1750–1769 (kniha 6)",
+  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Oddaní roku 1762 na sn. 216–218, psáni česky, ves na okraji. Abecední rejstřík farnosti 1660–1814 je kniha 27. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/4724/1"
+ },
+ "trebon_recice_n_1692": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Kardašova Řečice, matrika narozených 1692–1749 (kniha 2)",
+  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Čeští zápisy, ves na okraji. Číslo listu nahoře vpravo odpovídá zhruba číslu snímku a číslům v rejstříku (kniha 27). Rok 1737 sn. 421–431. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/4720/1"
  },
  "9ce51667": {
   "archiv": "Státní oblastní archiv v Hradci Králové",

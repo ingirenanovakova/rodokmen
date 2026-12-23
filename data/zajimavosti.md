@@ -110,6 +110,14 @@ Další Kadeřábek, [Josef Kadeřábek](/osoba/josef-kaderabek-1868/), se narod
 
 Na Kadeřábkových zůstává několik otevřených otázek. Otec Josefa Kadeřábka staršího není v zápisu uveden a pro další generaci nemáme doklad o jeho rodičích. Proto je rodokmen nechává zatím jako nejisté.
 
+### Dva bratři, dvě sestry (Dírná 1786)
+
+20. června 1786 se v Dírné ženili hned dva bratři Molíkovi z Klenovic: Tomáš (20 let) si vzal Ludmilu a Václav (18 let) její sestru Annu. Nevěsty byly dcery dírenského kováře Vavřince Zimy. Oba zápisy stojí v matrice hned pod sebou a mají stejné svědky – rychtáře a sedláka z Dírné. Vnučkou kováře Zimy byla Marie Anna Molíková, která se v roce 1819 vdala za Vavřince Ondřeje ze Střebějic.
+
+### Sedlák v osmnácti, nevěsta v šestnácti (Zálší 1786)
+
+24. ledna 1786 se v Zálší ženil Bartoloměj Ondřej, sedlák ze Střebějic, a brával si Kateřinu Jírovou ze Zálší. Jemu bylo podle zápisu 18 let, jí 16. O dva a půl roku později se jim ve Střebějicích čp. 3 narodil syn Vavřinec.
+
 ### Ze sedláka podruhem (Ludvíkovi, Čistá u Horek)
 
 Antonín Ludvík byl roku 1776 sedlák s vlastním gruntem. Jeho syn František je v zápisech chalupníkem (menší hospodářství), vnuk Václav už podruhem, tedy nájemníkem bez vlastního domu, a pravnuk Josef dělníkem u dráhy.

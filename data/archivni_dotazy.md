@@ -53,5 +53,13 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 
 - **Grospičové z Kovanska: sňatek Jiřího Grospiče 18. 6. 1830 Kovansko a křty Jiřího a Doroty Šrámkové z Bobnic čp. 18 (21. 12. 2026):** v rejstříku oddaných Chleby 16 (SOA Praha, 5846 sn. 10) je „Grospitsch Jiří, 18. června 1830, Kovansko, B – 64“ (rok čten jednoznačně, odkaz na stranu je přeškrtnutý a v online knize Chleby 09 (5839, jen 18 snímků) neodpovídá žádnému zápisu). Zápis o sňatku (věk obou, rodiče) tedy online nenašel; je potřeba **originální matrika oddaných Chleby 1829–1836 ve SOA Praha** (studovna nebo dotaz archivu, signatura Chleby „B“). Křty Jiřího a Doroty (asi 1795–1812) by šly najít v Chleby 04 (5834, N 1806–1826, Kovansko od sn. 150, Bobnice) po snímcích, nebo až se zjistí věk ze sňatku.
 
+## Rodiče Jana Misaře a Kateřiny Havlíčkové (Velká Losenice) – snímky z MZA Brno (23. 12. 2026)
+Knihy jsou online, ale jen v prohlížeči archivu (ne v tom vestavěném v Claude, skripty MZA zakazuje). Stačí snímky obrazovky.
+Denně nejvýš 10–15 snímků.
+- **1. Sňatek Jan Misař × Kateřina Havlíčková** (asi 1835–1850, jen odhad): kniha 7224, oddaní Velká Losenice 1784–1857,
+  66 snímků – https://www.mza.cz/actapublica/matrika/detail/7224 . Zápis dá rodiče, čísla domů a věk obou.
+- 2. Křest Jana Misaře mladšího (asi 1835–1853): kniha 7201 (narození 1784–1843, 123 snímků) a 7202 (1843–1866, 146 snímků).
+- 3. Později křty Jana st. a Kateřiny (asi 1800–1830): kniha 7201, Kateřina případně v čp. 18.
+
 ## Alois Neumann * 19. 6. 1865 Čejkovice – křestní zápis
 **Vyřešeno 22. 12. 2026, dotaz není potřeba:** kniha „1788 XXX“ je 123-3351 (N 1788–1902, O 1796–1902, Čejkovice), na ARONu pod ostruženskou signaturou. Křest z 19. 6. 1865 je zapsán (`cejkovice_krest_alois_neuman_1865`).

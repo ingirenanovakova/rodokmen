@@ -1117,6 +1117,21 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Křty v čp. 10 s matkou Helenou: František 1773 (N sn. 18, str. 28), Václav 1780 (sn. 37, str. 66), Marie 1786 (sn. 184).
 - Oprava: 767 byla zapsána jako Johanna (doc) jen podle křtu Anny 1783; nově Helena (prob), „Johanna“ nejspíš chyba písaře.
 
+## 2026-12-23 – Čapek × Salačová (180/181): nalezen odkaz na křest syna Ferdinanda; archiv vrátil 503
+- Mělník 39 (rejstříky 1831–1883, SOA Praha matrikaId 8459), sn. 15, písmeno Č, rok 1840: „Čapek Ferdinand“, folio A 87 (čteno v prohlížeči, při zmenšení). Vedle 1843 Joseph A 114, 1845 Paulina A 137, 1846 Karl A 156(?) – zřejmě jeho sourozenci.
+- Mělník 17 (N 1834–1853, matrikaId 8437): folio 42 = sn. 46, folio 87 čekám kolem sn. 91 – stránka se nenačetla (503 na skript stránky). Zastaveno přes slusne.py, dnes na eBadatelně nepokračovat.
+- Sloupce Vater/Mutter v té knize jmenují i rodiče otce a matky → křest 1840 by dal rodiče Josefa Čapka i matku Anny Salačové.
+
+## 2026-12-23 – Bohuslavický × Hovorková (186 × 187): příprava, matriky zatím nečteny
+- Prohledána data: doloženi jen ze zápisů Čáslav 1873, 1898, 1899; jejich rodiče ani křty se dosud nehledaly.
+- Zápis 1873 (podle shrnutí v datech): František kolář v Újezdě čp. 4; svědkyně Anna, dcera Františka Bohuslavického, domkáře v Oujezdci čp. 12 → opraveno v SIDE (sestra Barbory).
+- eBadatelna (vestavěný prohlížeč, úvodní stránka, večer): **HTTP 503**, nic nečteno; zapsáno do slusne.py, dnes nepokračovat.
+- Web mimo archivy (orientačně): Újezdec je část obce Petrovice I (okr. Kutná Hora) – kandidát na bydliště; farnost nezjištěna. Historie obce (modry-petr.cz, PDF nad 10 MB) nepřečtena. ARON „Újezd“: jen východní Čechy, pro Čáslavsko nepoužitelné.
+
+## 2026-12-23 – VM I 4, křty: ražená strana 190 (hledání křtu Martina Juříčka, 226)
+- Červen–srpen, rok na stránce není (odhad kolem 1747). Žádné dítě Juříčků (jen kmotr Josephus Juraczek z Meziříčí). Orientačně.
+- Další: dopředu do cca 1760 (Martinus, Juřiček/Juržiczek, Jarcová).
+
 ## 2026-12-23 – Pavlíkovi a Žákovi (166, 167): sňatek, oba křty, tři generace nahoru
 Zdroj: DigiArchiv SOA Třeboň ve vestavěném prohlížeči (jen čtení a snímky obrazovky, bez stahování). Farnost Dírná.
 - **NALEZENO (doc):** sňatek 13. 9. 1819, O 3158 sn. 79: Jakub Pavlík (19), syn Ondřeje, rychtáře v Závsí čp. 13 × Anna Žáková (18), dcera Jiřího ze Střebějic čp. 25.
@@ -1128,6 +1143,71 @@ Zdroj: DigiArchiv SOA Třeboň ve vestavěném prohlížeči (jen čtení a sní
 - Stavba knih (poznámky uživatelů portálu): N 3152 sn. 1–71 chronologicky 1769–1786, 168–235 Třebějice, 296–331 Závsí; O 3158 od sn. 16 Dírná, 66 Třebějice, 133 Záříčí.
 - Další: sňatky Ondřej Pavlík a Jiří Žák (asi 1780–1800); křty Ondřeje, Jiřího, Terezie (Višňová – podle poznámky viz i farnost Kardašova Řečice).
 
+## 2026-12-23 – VM I 4, křty: ražené strany 208–220 (XI 1749 – X 1751), hledání křtu Martina Juříčka (226)
+- „Annus 1750“ začíná na str. 208; str. 215 přechází do 1751.
+- **Křest Martina Juříčka tu není** (orientační čtení celých stran).
+- **Stopa (ověřeno ve výřezu):** str. 212, 1. 8. 1750, Jarcová – Mariana, rodiče **Joannes Juřiček × Eva**; kmotři Joannes Hlavka, Mariana Schvabová. Možní rodiče Martina – nedoloženo.
+- Jinde: kmotr Wenc. Juřiček × Mariana z Křivého (str. 214, 215).
+- Další: str. 221 a dál (od XI 1751) do cca 1760; a před str. 208 (1745–1749) – děti Joannese a Evy.
+
+## 2026-12-23 – VM I 4, křty: ražené strany 221–230 (X 1751 – I 1753), hledání křtu Martina Juříčka (226)
+- Navazuje na str. 220; rok 1752 od str. 222, rok 1753 od str. 230.
+- **Žádné dítě s otcem Juříčkem** (orientační čtení celých stran). Jen kmotr Wencesl. Juřiček (Křivé).
+- **Stopa (ověřeno ve výřezu):** str. 226, 4. 6. 1752, Jarcová – **Anna, matka Catharina Holischova, otec neznámý**; kmotři Martin Staniek, Susanna. Může jít o Kateřinu Holišovou (449, × Jiří Fagoš 1756) – totožnost nedoložena.
+- Další: str. 231 a dál (od I 1753) do cca 1760; před str. 208 (1745–1749).
+
+## 2026-12-23 – VM I 4, křty: ražené strany 200–207 (XI 1748 – XI 1749), hledání křtu Martina Juříčka (226)
+- „Annus 1749“ začíná na str. 200.
+- **Žádné dítě s otcem Juříčkem** (orientační čtení celých stran). Juřičkové jen jako kmotři (Georg, Wenceslaus) z Křivého.
+- Prošlé souvisle: str. 200–230 (XI 1748 – I 1753). Další: str. 231 a dál do cca 1760; starší než str. 200 až potom.
+
+## 2026-12-23 – předci Jana Misaře (184) a Kateřiny Havlíčkové (185)
+
+| # | Datum | Pramen | Rozsah | Koho | Výsledek | Odkaz |
+|---|---|---|---|---|---|---|
+| 545 | 2026-12-23 | MZA Brno, hledání knih (skript přes brzdu) | obec Losenice, str. 1 výsledků | knihy Velké Losenice | **Nalezeny:** N 7201 (1784–1843, 123 sn.), N 7202 (1843–1866), O 7224 (1784–1857, 66 sn.), Z 7239 (1784–1864), starší 7199, 7200, 7221, 7236. Snímky nečteny (jen v prohlížeči). | https://www.mza.cz/actapublica/matrika/detail/7224 |
+| 546 | 2026-12-23 | ARON, index oddaných Havlíčkova Borová 615 (1668–1800; Velká Losenice jen do 1721) | sn. 21–22, písmeno M, celé | Misař | **Jen stopy**, žádný z Losenice (tabulka níže). Vazbu na Jana Misaře (184) to nedokládá. | https://aron.vychodoceskearchivy.cz/apu/6e2867df-496a-4c22-b8e5-0d835725011b/dao/6e2867df-496a-4c22-b8e5-0d835725011b/file/82a2f100-17cb-4bbb-b025-ccaead84557f |
+| 547 | 2026-12-23 | tamtéž | sn. 13 (první strana písmene H), jen jména ženichů, orientačně | Havlíček (strana rodu nevěsty) | Na této straně nevidím. Sn. 14–18 nečteny. | https://aron.vychodoceskearchivy.cz/apu/6e2867df-496a-4c22-b8e5-0d835725011b/dao/6e2867df-496a-4c22-b8e5-0d835725011b/file/f53a9232-b29c-47ee-8c2b-5bbfd81b534d |
+
+Stopy Misař z indexu 615 (farnost Borová; ženich (otec) × nevěsta, bydliště ženicha, datum, kniha/strana):
+- Antonín (Jan) × Majdalena Kafka ze Slavětína, bydliště „dtto“ (?), 14. 11. 1734, II/199 (sn. 21)
+- Lukáš (Matěj) × Alžběta Krejčí z Oudoleně, Sobíňov, 26. 6. 1737, II/208 (sn. 22)
+- Jan (neuveden) × Žofie Teytz (?) z Nových Dvorů, Slavětín, 18. 7. 1745, II/230
+- Václav (Matěj) × Kateřina Kafka ze Slavětína, Ždírec, 12. 2. 1760, III/20
+- Václav (Matěj) × Majdalena Souček ze Střížova, Ždírec, 30. 10. 1764, III/48
+- Josef (Antonín) × Majdalena Waněk z Oudoleně, Slavětín 24, 12. 7. 1778, III/99
+- Jan (Jiří) × Anna Pospíchal z Jitkova, Jitkov 27, 24. 11. 1797, D/5
+
+## 2026-12-23 – VM I 4, křty: ražené strany 231–240 (I 1753 – XII 1754), hledání křtu Martina Juříčka (226)
+- „Anno 1754“ začíná na str. 236.
+- **Žádné dítě s otcem Juříčkem** (orientační čtení celých stran). Jurzicza / Jurecza z Poličné a Bininy jsou jiná příjmení (nebo nejisté varianty), ne z Jarcové.
+- Stopa Fagoš: **Andreas Fagosch(?) × Marina**, Jarcová (podruzi) – dcera Rosina 22. 2. 1753 (str. 231), dcera Marina 19. 1. 1754 (str. 236). Ověřeno na výřezu; první písmeno lze číst i jako J. Vztah k Jiřímu Fagošovi neznámý.
+- Prošlé souvisle: str. 200–240 (XI 1748 – XII 1754). Další: str. 241 a dál do cca 1760.
+| 548 | 2026-12-23 | MZA O 7224 (Velká Losenice), snímek obrazovky od uživatelky | sn. 50 (str. 49, rok 1851), jen orientačně – malé rozlišení | sňatek 184 × 185 | Jan Misař × Kateřina tu podle všeho není; hledat v dřívějších letech (zkusit sn. 40). | https://www.mza.cz/actapublica/matrika/detail/7224 |
+- Upřesnění (ostré zvětšení od uživatele, str. 231 a 236): první písmeno je **F** (liší se od J v „Jarczowa“ a „Joes“) – Andreas Fagosch × Marina, Jarcová. Na str. 236 prostřední písmena méně jasná (g/k).
+
+| 549 | 2026-12-23 | Třeboň, Dírná 9 (O 3158), sn. 22, 30, 32, 33, ve zvětšení (vestavěný prohlížeč) | sňatek Vavřinec Ondřej × Marie Malík(ová) (164 × 165) | **NALEZENO sn. 33: 9. 11. 1819**, Vavřinec (30), syn Bartoloměje Ondřeje (Střebějice čp. 3) a Kateřiny Jirů ze Zálší × Marie Anna (23), dcera Tomáše **Molíka** (Dírná čp. 22) a Ludmily Zimové. Na téže straně dole sňatek sestry Anny Molíkové (19 let, I/1821, jen zběžně). | https://digi.ceskearchivy.cz/3158/33 |
+| 550 | 2026-12-23 | Třeboň, Dírná 3 (N 3152), oddíl Střebějice sn. 173–176 (rok 1788–1790) | křest Vavřince (164) | **NALEZEN sn. 173 (fol. 131): 9. 8. 1788, čp. 3.** V roce 1789 (sn. 175) ani 1790 (sn. 176, čteno jen zběžně) žádný Vavřinec. | https://digi.ceskearchivy.cz/3152/173 |
+| 551 | 2026-12-23 | Třeboň, N 3152, oddíl Dírná sn. 87–89, 91, 96 | křest Marie Anny Molíkové (165) | **NALEZEN sn. 87: 5. 5. 1796, čp. 22.** Molík doložen ve dvou nezávislých zápisech → jméno „Malíková“ z rodiny opraveno na Molíkovou. | https://digi.ceskearchivy.cz/3152/87 |
+| 552 | 2026-12-23 | Třeboň, rejstřík oddaných 9707 (sn. 2, 17, 27, 28, 32, 33) a O 3158 sn. 10–15 | sňatky rodičů (328×329, 330×331) | **Tomáš Molík × Ludmila Zimová NALEZEN: sn. 11, 20. 6. 1786** (týž den Václav Molík × Anna Zimová). **Bartoloměj Ondřej × Kateřina Jirů v rejstříku O není** (písmeno O, 18. století: jen Pavel 1740, Jiří 1755, Martin 1778, Jakub 1790) → ženili se nejspíš ve farnosti nevěsty (Zálší). | https://digi.ceskearchivy.cz/9707/27 |
+| 553 | 2026-12-23 | Třeboň, O 3158 sn. 66–67 (oddíl Třebějice 1786–1788) | sňatek Bartoloměje Ondřeje | Nenalezen (orientačně). | https://digi.ceskearchivy.cz/3158/66 |
+| 549 | 2026-12-23 | MZA O 7224, snímek obrazovky od uživatelky | sn. 40 (str. 39, zápisy 1844–1846), jen orientačně – malé rozlišení | sňatek 184 × 185 | Ženicha Misaře tu nevidím (nejisté). Zkusit sn. ~33 (asi 1840). | https://www.mza.cz/actapublica/matrika/detail/7224 |
+
+## 2026-12-23 – VM I 4, křty: ražené strany 241–250 (I 1755 – VIII 1756), hledání křtu Martina Juříčka (226)
+- „Anno 1755“ na str. 241, „Annus 1756“ na str. 247.
+- **Žádné dítě s otcem Juříčkem z Jarcové** (orientační čtení celých stran; Jurečkové v Poličné, Juřiček jen kmotr z Křivého).
+- Stopa Fagoš: **str. 249, 24. 3. 1756, Jarcová: Josephus, rodiče Andreas Fagosch a Marina** (ověřeno na výřezu) – třetí dítě páru po Rosině 1753 a Marině 1754.
+- Prošlé souvisle: str. 200–250 (XI 1748 – VIII 1756). Další: str. 251 a dál do cca 1760.
+| 550 | 2026-12-23 | MZA O 7224, snímek obrazovky od uživatelky | sn. 33 (str. 32, zápisy 1839–1840), jen orientačně – malé rozlišení | sňatek 184 × 185 | Ženicha Misaře tu nevidím (nejisté). Dále sn. ~28; nečtené zůstávají i sn. 41–49 (1846–1851). | https://www.mza.cz/actapublica/matrika/detail/7224 |
+| 551 | 2026-12-23 | MZA O 7224, snímek obrazovky od uživatelky | sn. 28 (str. 27, zápisy 1835–1836), 840x639 px, jména prakticky nečitelná | sňatek 184 × 185 | Misaře nevidím, ale nejde o doklad. Sn. 28, 33, 40, 50 NEPOVAŽOVAT za prošlé; chce to snímky v plném rozlišení. | https://www.mza.cz/actapublica/matrika/detail/7224 |
+
+## 2026-12-23 – VM I 4, křty: ražené strany 251–260 (VIII 1756 – IX 1758), hledání křtu Martina Juříčka (226)
+- **Žádné dítě s otcem Juříčkem z Jarcové** (orientační čtení celých stran).
+- Str. 258, 21. 3. 1758: Marina, **Georgius Juřenka (čteno „Juřzenka“) a Elisabeth**, Jarcová – dřívější kandidát na křest Mariny Juříčkové (225), teď přečten na výřezu; příjmení se liší od Juříček i Jurečka, totožnost nedoložena.
+- Str. 253, 6. 3. 1757: dvojčata Jiřího Fagoše a Kateřiny (už v datech).
+- Prošlé souvisle: str. 200–260 (XI 1748 – IX 1758). Další: před str. 200 (starší než 1748) – Martinovi se syn narodil už 1780.
+| 552 | 2026-12-23 | MZA O 7224, dva snímky obrazovky od uživatelky | sn. 30 (str. 29, X 1836 – 1837), celá dvoustrana, dobře čitelné | sňatek 184 × 185 | **Není tu** (5 svateb, ženiši Sedlák, Strnad (?), Mužl (?), Sedlák, Stodola (?); žádný Misař ani nevěsta Havlíčková). Dál sn. 31, 32. | https://www.mza.cz/actapublica/matrika/detail/7224 |
+
 ## 2026-12-23 – Pavlíkovi a Žákovi: rejstřík oddaných a pět sňatků 1731–1795
 - **Nalezeno (čteno na snímku):** Václav Žák × Rosina Dvořáková 1731 (NOZ 3151 sn. 147); Martin Karas × Rosina Lukešová 28. 4. 1739 (sn. 156); Jakub Žák × Marie Anna Karasová 20. 2. 1759 (sn. 171); Ondřej Pavlík × Mariana Pikažová (?) 9. 2. 1779 (O 3158 sn. 4); Jiří Žák (vdovec) × Terezie Pecinová 19. 5. 1795 (O 3158 sn. 69).
 - **Cesta:** rejstřík oddaných Dírné (id 9707, abecedně podle ženicha): P sn. 35–36, Ž sn. 54.
@@ -1136,11 +1216,56 @@ Zdroj: DigiArchiv SOA Třeboň ve vestavěném prohlížeči (jen čtení a sní
 - **Jen v rejstříku, zápis nečten:** Jiří Žák × Kateřina Jakubcová 1792 (první manželství).
 - **Dál:** křty Jiřího Žáka (~1773) a Terezie Pecinové (~1777) v N 3152 sn. 1–71; Jakuba Žáka a Marie Anny Karasové v NOZ 3151 (asi 1732–1742); Ondřeje Pavlíka (~1757) v NOZ 3151; Mariany Novotné.
 
+## 2026-12-23 – MZA O 7224, sn. 31 (str. 30, 1837–1838): STOPA Jan Misař 1838
+
+| # | Datum | Pramen | Rozsah | Koho | Výsledek | Odkaz |
+|---|---|---|---|---|---|---|
+| 553 | 2026-12-23 | MZA O 7224, dva snímky obrazovky od uživatelky (pracovni/mza7224_s31a, s31b.webp) | sn. 31, celá dvoustrana | sňatek 184 × 185 | **Stopa, ne doklad:** 11. 6. 1838 Jan Misař (42) × Kateřina (dcera Haizlmana (?), matka roz. Havlíčková). Nevěsta se nejmenuje Havlíčková. | https://www.mza.cz/actapublica/matrika/detail/7224 |
+
+Čtení zápisu (nejistá místa „(?)“):
+- Ženich: Jan Misař, propuštěný voják od c. k. pěšího pluku prince Reusse (?), nádeník, nájemník ve Velké Losenici (č. 17 ve sloupci), 42 let,
+  syn Josefa Misaře, chalupníka v obci Kobyl…tově (?) čp. 21, a Terezie roz. Sýkorové (?) z téže obce čp. 9, panství Polná.
+- Nevěsta: Kateřina, dcera zemřelého Tomáše Haizlmana (?), sedláka ve Velké Losenici čp. 20, a Kateřiny roz. Havlíčkové
+  z Velké Losenice čp. 4 (?); věk 42 (?).
+- Proč to nejspíš není pár 184 × 185: v křtu 1873 je matka „Kateřina roz. Havlíčková z Losenice čp. 18“ a nevěstě z 1838 bylo už přes 40.
+  Hypotéza k ověření: tento Jan ovdověl a podruhé si vzal Kateřinu Havlíčkovou (pak hledat sňatek vdovce po 1838).
+- Na téže dvoustraně 26. 2. 1838 sňatek krejčího Havlíčka (jméno ženicha Matěj/Vojtěch (?)), syna zemřelého Havlíčka z čp. 45 (?) – stopa Havlíčků.
+- Upřesnění str. 258, 21. 3. 1758 (ostré zvětšení od uživatele): příjmení otce je „Juřzenka“ (= Juřenka), ne Juříček ani Jurečka. Kandidát na křest Mariny Juříčkové (225) tím slábne, zůstává nedoložený.
+| 554 | 2026-12-23 | MZA O 7224, dva snímky obrazovky od uživatelky | sn. 32 (str. 31, X 1838 – IV 1839), celá dvoustrana, čitelné (ženiši a nevěsty, bez přesného čtení všech jmen) | sňatek Jana Misaře (vdovce) s Kateřinou Havlíčkovou | **Není tu** (žádný ženich Misař). Dál sn. 33 znovu v dobrém rozlišení, pak 34 a dál. | https://www.mza.cz/actapublica/matrika/detail/7224 |
+
+## 2026-12-23 – VM I 4, křty: ražené strany 190–199 (VI 1747 – XI 1748), hledání křtu Martina Juříčka (226)
+- „Annus 1748“ na str. 193.
+- **Žádné dítě s otcem Juříčkem** (orientační čtení celých stran).
+- Prošlé souvisle: str. 190–260 (VI 1747 – IX 1758). Zbývá: str. 141–189 (cca 1742–1747). Str. 1–140 jsou uložené, ale čtené jen kvůli Fagošům a Holišům, ne kvůli Juříčkům.
+| 555 | 2026-12-23 | Třeboň (vestavěný prohlížeč): jmenný rejstřík Zálší (písmena O, J), Zálší NOZ 1787–1799 (id 8728, sn. 14), Zálší O 1764–1786 (id 8726, sn. 39–40) | sňatek Bartoloměj Ondřej × Kateřina Jirů (328 × 329) | **NALEZENO sn. 40: 24. 1. 1786**, Bartoloměj Ondřej (18) ze Střebějic × Kateřina Jírová (16) ze Zálší; svědci Matěj Holec(?) a Václav Janeček(?) neb Vavrouš; rodiče neuvedeni. Výřez složen ze snímků obrazovky (hlavička + zápis). V rejstříku pár není; v knize 1787–1799 sn. 14 žádný Ondřej. Stopa: v rejstříku narozených Jíra František 1766, Jan 1769 (Zálší). |
+| 555 | 2026-12-23 | MZA O 7224, dva snímky obrazovky od uživatelky | sn. 33 (str. 32, V 1839 – II 1840), celá dvoustrana, dobře čitelné | sňatek Jana Misaře (vdovce) s Kateřinou Havlíčkovou | **Není tu** (5 svateb, žádný ženich Misař). Nahrazuje nejisté čtení z řádku 550. Dál sn. 34 a dál. | https://www.mza.cz/actapublica/matrika/detail/7224 |
+| 556 | 2026-12-23 | MZA O 7224, dva snímky obrazovky od uživatelky | sn. 34 (str. 33, II–XI 1840), celá dvoustrana, čitelné | sňatek Jana Misaře (vdovce) s Kateřinou Havlíčkovou | **Není tu** (6 svateb, žádný ženich Misař). Stopa Havlíčků: X 1840 nevěsta Marie, dcera Antonína Havlíčka (čp. 24 (?)), ženich Petr Laštovička, mlynář. Dál sn. 35. | https://www.mza.cz/actapublica/matrika/detail/7224 |
+
 ## 2026-12-23 – Žákovi: křest Jiřího 1773, křest Terezie Pecinové zatím ne
 - **Nalezeno (čteno na snímku):** křest Jiřího Žáka 5. 4. 1773, Třebějice (N 3152 sn. 22). Potvrzuje rodiče Jakuba a Marii Annu i jejich otce Václava Žáka a Martina Karase.
 - **Nenalezeno (jen orientačně, jména dětí v přehledovém zvětšení):** Terezie Pecinová z Višňové na N 3152 sn. 33–42 (1776 – VI 1778).
 - **Cestou:** sn. 39, IX 1777 – dítě Matouš s otcem Jakubem Žákem (nejspíš Jiřího bratr, nečteno zvětšené).
 - **Dál:** Terezie: sn. 33–42 znovu se zvětšením sloupce rodičů, pak sn. 25–32 (1773–1775) a 43+; Višňová může mít zápisy i ve farnosti Kardašova Řečice (poznámka uživatele portálu). Orientační polohy: sn. 18 = 1771, 22 = IV 1773, 33 = 1776, 36 = XII 1776/I 1777, 41 = 1778.
+
+## 2026-12-23 – VM I 4, křty: ražené strany 180–189 (asi IV 1746 – III 1747), hledání křtu Martina Juříčka (226)
+- „Annus 747“ na str. 186.
+- **Stopa: str. 180, 8. VI (1746, rok odvozen z polohy), Jarcová: Joannes, rodiče Joannes Juřiček a Eva**, kmotr Joannes Schwab z Jarcové (ověřeno na výřezu `juricek1746.jpg`). Stejný pár jako u Mariany 1. 8. 1750 (str. 212). Do osob nezapsáno – vztah k Martinovi nedoložen.
+- **Martinus Juřiček na těchto stranách není** (orientační čtení).
+- Prošlé souvisle: str. 180–260 (1746 – IX 1758). Dál: str. 179 a níž (Martin jako starší dítě Jana a Evy, nebo jejich sňatek v oddílu oddaných před 1746).
+| 557 | 2026-12-23 | MZA O 7224, dva snímky obrazovky od uživatelky | sn. 35 (str. 34, XI 1840 – II 1842), celá dvoustrana, čitelné | sňatek Jana Misaře (vdovce) s Kateřinou Havlíčkovou | **Není tu** (žádný ženich Misař). Dál sn. 36 (zítra, denní limit MZA). | https://www.mza.cz/actapublica/matrika/detail/7224 |
+| 558 | 2026-12-23 | Třeboň (vestavěný prohlížeč): Zálší N 1764–1786 (id 8725), rejstřík sn. 128–129 (celé písmeno G), sn. 23 (str. 41); nahlédnuto sn. 25, 54 kvůli stránkování | křest Kateřiny Jírové (329) | **NALEZENO sn. 23: 1. 5. 1768**, dcera Jana Jíry, sedláka, a Kateřiny, Zálší. V rejstříku jediná Catharina Gira. Přiřazení prob (věk při sňatku 1786 udán 16, vychází 17). Jíra v rejstříku dále: Elisabetha (str. 1, 22; v druhé části 21), Franciscus 27, Ludmilla 47, M. Anna 145, Anna 167, Franc. Seraf. 193 (příbuzenství neověřeno). |
+
+## 2026-12-23 – VM I 4, křty: ražené strany 170–179 (asi II 1745 – IV 1746), hledání křtu Martina Juříčka (226)
+- „Annus 1746“ na str. 177 – potvrzuje rok 1746 u křtu Joannese (rodiče Joannes Juřiček × Eva, str. 180, 8. VI).
+- **Žádné dítě Juříčků z Jarcové** (orientační čtení). Jiní: str. 174 Křivá, Susanna, Wenceslaus Juřiczek × Mariana; str. 176 Poličná, Stephanus Juřicza × Dorothea; str. 173 Poličná, Georgius Jurečzka × Catharina.
+- Prošlé souvisle: str. 170–260 (1745 – IX 1758). Zbývá: str. 169 a níž. Str. 1–140 jsou uložené, pro Juříčky zatím nečtené.
+
+## 2026-12-23 – VM I 4, křty: ražené strany 160–169 (asi III 1744 – II 1745), hledání křtu Martina Juříčka (226)
+- „Annus 1745“ na str. 167.
+- **Žádné dítě Juříčků z Jarcové** (orientační čtení). Jen Poličná, str. 162: Anna, Georgius Juřicza × Marina.
+- Prošlé souvisle: str. 160–260 (1744 – IX 1758). První známé dítě páru Joannes × Eva Juřiček v Jarcové je Joannes 1746 → sňatek nejspíš krátce předtím (domněnka).
+- Další: str. 261 a dál (od IX 1758, Martin jako mladší dítě) – nadějnější než jít hlouběji do minulosti. Sňatek Jan × Eva: oddíl oddaných kolem 1745 (zatím máme jen 1722–1733).
+| 559 | 2026-12-23 | Třeboň (vestavěný prohlížeč): rejstřík portálu Zálší (G), Zálší NOZ 1740–1763 (id 8724) sn. 100–114, Zálší O 1764–1786 sn. 3 | sňatek Jan Jíra × Kateřina (658 × 659) | **Nenalezeno, jen orientačně** (celé dvoustrany v menším zvětšení, levý okraj levých stran zakrytý panelem): žádný ženich Jíra/Gira v zahlédnutých zápisech asi 1752–1764. Nepovažovat za vyloučené. Zbývá Zálší 3 sn. 86–99 a případně farnost nevěsty. |
 
 ## 2026-12-23 – Terezie Pecinová: křest nalezen v Kardašově Řečici
 - **Nalezeno (čteno na snímku):** Theresia, 10. 10. 1775, Višňová; otec Andreas Pezina, sedlák, matka Anna (Kardašova Řečice NOZ id 4725, sn. 52, str. 50; rejstřík P sn. 87–88, dům 15).
@@ -1165,9 +1290,6 @@ Zdroj: DigiArchiv SOA Třeboň ve vestavěném prohlížeči (jen čtení a sní
 - **Prošlé bez nálezu:** sn. 425–426, 430 (verso), 435–436, 507 (zápisy 27. a 28. 6. patří jiným: Jakub a Anna Václava Čarhouna z Drahova?).
 - **Pozn.:** v rejstříku je i Anna Čarhounová kolem 1741 (ves čtena jako Řečice) – naší Anně z Višňové odpovídá rok 1745 a otec Matouš.
 
-| 567 | 2026-12-23 | ARON 31-11 (rejstřík narozených 1709–asi 1753) sn. 11–12, oddíl Čistá, L, P, Š; 31-2 sn. 122 | křest Antonína Ludvíka (336) | **Nalezeno:** Antonín Mikuláš, 5. (?) 9. 1752, rodiče Antonín Ludvík a Dorota. Sourozenci: Kateřina (31-2 sn. 109, říjen 1746), Jan Prokop (sn. 112, únor 1748), Josef Prokop (sn. 128, únor 1755). | cista_krest_antonin_ludvik_1752 |
-| 568 | 2026-12-23 | ARON 31-2 sn. 98, 103, 104, 109, 110 (nečten), 112–114, 123–131 | křty Alžběty Plecháčové, Jana Plecháče, Anny Štilcové | **Alžběta pravděpodobně:** 29. (?) 3. 1755, rodiče Václav a Anna (sn. 129). Jan a Anna neurčeni (víc kandidátů): Jan syn Jana Plecháče 8. 12. 1746 (matka Veronika, sn. 109), 1748 (matka Zuzana, sn. 112); Anna dcera Jana Štilce září 1752 (matka Veronika, sn. 122), únor 1753 (matka Kateřina, sn. 123). Čteno po stranách v menším zvětšení, mimo nalezené zápisy jen orientačně; křty 1756–1763 neprošly. | cista_krest_alzbeta_plechacova_1755 |
-
 ## 2026-12-23 – Sňatky rodičů Ondřeje Peciny a Anny Čarhounové: v rejstříku nenalezeny
 - **Prošlé (rejstřík farnosti, kniha 27, id 4745, čteno na snímcích):** svatby P sn. 278 pravá strana (1709–1732) a sn. 279 levá (1733–1752); svatby C sn. 242 pravá (hlavně 1690–1721) a sn. 243 levá (od 1726).
 - **Nenalezeno:** František Pecina × Veronika před 1737; Matouš Čarhoun × Barbora před 1745. Matrika sama (kniha 3, id 4721) neprocházena.
@@ -1178,3 +1300,38 @@ Zdroj: DigiArchiv SOA Třeboň ve vestavěném prohlížeči (jen čtení a sní
 ## 2026-12-23 – Druhá svatba Františka Peciny (1749)
 - **Nalezeno (čteno na snímku):** 23. 9. 1749, Višňová: František Pecina, vdovec × Mariana po † Bernardovi Pekařovi (Kardašova Řečice OZ id 4721, sn. 152 vlevo; rok z rejstříku). Veronika tedy zemřela před tímto dnem.
 - **Další možnost:** úmrtí Veroniky (stejná kniha, oddíl zemřelých, před 9/1749).
+
+| 569 | 2026-12-23 | ARON 31-2 sn. 183–187 (oddaní Čisté 1741–1747); 31-15 sn. 25–27 (rejstřík oddaných 1709–1763, L); 31-1 sn. 40 (jen křty Kalné) | sňatek Antonín Ludvík (672) × Dorota (673) | **Nenalezen** (orientačně: celé strany, ve zmenšení). V oddílu Čisté v rejstříku ženich Antonín Ludvík do 1763 není, snad se ženil jinde (farnost nevěsty?). **Oprava řádku 566:** „Ludvík Antonín – Ludvík Václav“ patří do kalenské části a je to sňatek z 6. 5. 1762, ne předek. **Stopa (ne doklad):** 1742 a 9/1743 je mezi svědky „mládenec Antonín, syn Jiříka Ludvíka“ (31-2 sn. 183, 184) – možný Antonín starší | 31-2 sn. 184 |
+
+## 2026-12-23 – VM I 4, křty: ražené strany 261–280 (X 1758 – III 1762), scany pracovni/fagos_vm_i_4
+- Křest Martina Juříčka ani jiné Juříčkovo dítě z Jarcové nenalezeno (orientačně, celé strany).
+- Str. 262, 18. 2. 1759, Jarcová: Marina, rodiče Joannes Fagosch (psáno „Jagosch“) × Marina – nejspíš dcera Jana (syn Jiřího) a Mariny Vašicové (sňatek 10. 1. 1758). Ověřeno na výřezu.
+- Str. 266, 6. 12. 1759: Martin, Georgius × Catharina – už v datech (jarcova_krest_martin_fagos_1759).
+- Str. 275, 9. (VII) 1761, Jarcová: Catharina, matka Marina, vdova po **Andreasovi** Fagošovi – Ondřej tedy zemřel před VII 1761. Ověřeno jen částečně (horní řádek zápisu na výřezu uříznut).
+- Str. 275, 10. (VII) 1761, Jarcová: Rosina, rodiče **Georgius Fagosch × Elisabeth** (ověřeno na výřezu). Manželka našeho Jiřího (448) je Kateřina – buď druhý Jiří Fagoš v Jarcové, nebo chyba písaře ve jméně. **Nerozhodnuto**, hlídat při dalším čtení.
+- Str. 277, (X) 1761: Martinus, Georgius Juřzenka × Elisabeth, Jarcová – Juřenka, ne Juříček.
+- Prošlé souvisle: str. 160–280 (1744 – III 1762). Další: str. 281 a dál, nebo sňatek Jan Juříček × Eva (cca 1745).
+
+## 2026-12-23 – VM I 6 (oddaní): str. 25 (III–VIII, rok na straně není, nejspíš 1780) – sňatek Martina Juříčka × Barbory
+- Žádný Juříček jako ženich ani nevěsta (orientačně, celá strana). Jen svědek Mathaeus Juržiček, zahradník z Krhové (27. 6.).
+- Další: str. 24 a níž (1779 a starší).
+
+## 2026-12-23 – VM I 6 (oddaní): str. 20–24 (X 1778 – II 1780) – sňatek Martina Juříčka × Barbory
+- Žádný Juříček jako ženich ani nevěsta (orientačně, celé strany). Str. 24: svědek Joannes Juřiček, domkař, Jarcová (12. 1. 1780).
+- Str. 20 má nadpis „Annus 1779“, str. 24 „Annus 1780“.
+- Další: str. 19 a níž (1778 a starší, až k 1770).
+
+## 2026-12-23 – VM I 6 (oddaní): str. 2–19 (I 1770 – IX 1778), scany pracovni/juricek_vm_i_6
+- Sňatek Martina Juříčka × Barbory nenalezen (orientačně, celé strany). Str. 2–25 (1770–1780) tím prošlé.
+- **Str. 12, 10. 8. 1775: Jan, syn † Martina Javorka z Jarcové × Marina, dcera Matěje Hinka, kováře, z Juřinky** (ověřeno na výřezu) → jurinka_snatek_jan_javorek_1775; nově 460, 462.
+- Str. 6, XII 1771: vdovec Martin Javorek × Kateřina, vdova po Joannesu Fagošovi („Jagosch“), Jarcová. Str. 6, VII 1772: Pavel, syn Martina Javorka × Kateřina Vašicová. Vztah k 460 neověřen.
+- Str. 18, 1778: Joannes Nesad, mlynář × Marina, dcera Joannese Fagoše, Jarcová.
+- Juříčkové (děti domkaře Joannese Juříčka z Jarcové): str. 9, 23. (X) 1773 Matthaeus × Marina Stolařová (ověřeno na výřezu, není to Martin); 1774 Marina × Jiří Pečiva; 1775 Joannes × dcera Martina Konvičného. Str. 17, 27. 10. 1777 vdovec Joannes Juříček × Rosina Kosíková (z celé strany).
+- Další: křest Jana Javorka (cca 1745–1755, otec Martin) v uložených stranách VM I 4 160–280; sňatek Martina Juříčka mimo farnost nebo před 1770 (VM I 4).
+
+## 2026-12-23 – VM I 4: křest Jana Javorka (230) v uložených stranách
+- Str. 233, VII 1753 (den čten „2“), Jarcová: Joannes, rodiče Martinus Javorek × Catharina (ověřeno ve zvětšení). Zapsáno jako jarcova_krest_jan_javorek_1753; ztotožnění s 230 pravděpodobné, matka = 461.
+- Str. 261: 12. XI 1758 Josephus, Martinus Jaworek × Catharina, Jarcová – nejspíš mladší bratr (orientačně).
+- Prošlé sloupce rodičů str. 210–252 (orientačně, zmenšeně); jiný Jan s otcem Martinem Javorkem v nich neviděn. Str. 170–209 a 1–140 kvůli Javorkům nečteny, 141–159 nemáme.
+
+| 570 | 2026-12-23 | ARON Horní Branná 4878 (apu 9de41f6a) sn. 255–259; náhledy: Dolní Branná 4890 (apu 61602a85) sn. 130, 150, 170, 190; Pecka 124-14 (apu caecc21f) sn. 110, 214 | sňatek Antonín Ludvík (672) × Dorota (673) v sousedních farnostech | **Nenalezen.** Horní Branná 9/1743 – 11/1747: mezi ženichy Ludvík není (**orientačně**, celé strany). Dolní Branná a Pecka: oddíl sňatků 1740–1746 nečten (rejstřík u Pecky jen písmena J, K). Neprošly ani Studenec a další farnosti | – |
