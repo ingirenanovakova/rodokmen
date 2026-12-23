@@ -1587,7 +1587,7 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 |---|---|---|---|---|---|---|
 | 608 | 2026-12-24 | 31-8 (apu 88f6c69d), O, oddíl Kalná | sn. 21–45 (IX 1837 – I 1845), sloupec ženichů ze zmenšených snímků – **orientačně** | sňatek F. Šimek × A. Stejskalová | **Nenalezen** (žádný ženich Šimek). | |
 | 609 | 2026-12-24 | Studenec, rejstřík oddaných 5637 (apu 9ed42e87), 1840–1880 | písmeno S, sn. 14–16 (orientačně) | tamtéž | **Nenalezen**: mezi ženichy 1840–1852 žádný František Šimek (Schimek). | |
-| 610 | 2026-12-24 | Studenec, rejstřík 5636 (apu 0069c7b8), 1819–1840 | jen namátkou sn. 18, 36, 56–58 | totéž a Stejskalovi | Oddíl oddaných za 1839 **nenalezen / neprošlý**. **Stopa:** písmeno S (zřejmě rejstřík narozených): Steiskal Anna 1821 čp. 75 (fol. 379), 1831 čp. 49 (fol. 403); v čp. 201 se Stejskalům rodily děti 1827–1833 (Josef, Vinzenz, Josefa). Která Anna je naše, neověřeno. | |
+| 610 | 2026-12-24 | Studenec, rejstřík 5636 (apu 0069c7b8), 1819–1840 | jen namátkou sn. 18, 36, 56–58 | totéž a Stejskalovi | Oddíl oddaných za 1839 **nenalezen / neprošlý**. Oprava (viz 615): sn. 56–57 jsou rejstřík **zemřelých**, ne narozených – zápisy Stejskalů tam (Anna 1821 čp. 75 aj.) jsou úmrtí. | |
 
 - **Další krok:** křest Anny Stejskalové v matrice Studence 5243 (apu 613916b5, 1777–1840; fol. 379, rok 1821) – dá ověřit Vincence a Josefu a případné poznámky; sňatek pak hledat ve Studenci za 1839 – I 1840 (kniha 5243), v Martinicích, nebo jinde.
 
@@ -1596,3 +1596,23 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 | # | datum | pramen | rozsah | cíl | výsledek | odkaz |
 |---|---|---|---|---|---|---|
 | 611 | 2026-12-24 | MZA id 4601, Veselá; snímky obrazovky od uživatelky `pracovni/mza4601/165–184` | 5/1803 – 31. 12. 1808, oddíl uzavřen (orientačně) | další děti Josepha Krischky a jméno matky | **Nález:** 9. 2. 1805, čp. 16, Thomas (†), otec Joseph Krischka, matka Barbara **Schwozak**, kmotři Bobalovi jako 1803 a 1817. Jiné dítě Josepha 1804–1808 nenalezeno. Tím sedí sňatek 28. 1. 1799 (Joseph, syn Johanna Krischky × Barbara, dcera Georga Schwozaka) = první manželství 232 (pravděpodobně); dřívější čtení „Schefczak“ opraveno. Otec ženicha → nová osoba 464 (prob). Matka Antonína 1817 znovu ověřena: Juras, ne Schwozak. | https://www.mza.cz/actapublica/matrika/detail/4601 |
+
+
+## 24. 12. 2026 – předci Anny Mišičkové (47), pokračování
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 612 | 2026-12-24 | d37511b0 (sign. 2392, NOZ Lučice 1779–1783) | narození sn. 15–18 (10/1782–11/1783), svatby sn. 20–23; čteny sloupce jmen rodičů a snoubenců – **orientačně** (sn. 3–14, 19 a zemřelí neprohlíženi podrobně) | křest Jana Mišičky (376, asi 1783), stopy rodiny | **Nenalezen**, příjmení Mišička v čtených úsecích není. |  |
+| 613 | 2026-12-24 | ARON hledání svazků | Jilem, Chotěboř, Rankov a okolí | farnost Jilmu před 10/1788 | Starší matriky Chotěboře než 10/1788 ani jiný svazek uvádějící Jilem na ARONu nenalezeny. Jestli se starší knihy dochovaly jinde, nevíme. |  |
+| 614 | 2026-12-24 | 4ceea380 (sign. 682, N Čachotín) | oddíl Jilem sn. 69, 76–79 (1788–1789, 1796–1801) – **orientačně**; spolu se sn. 70–75 z dřívějška | další děti Jakuba Svobody (rodné příjmení Kateřiny, 755), křest Marie | **Nenalezeno**: žádné dítě Jakuba Svobody. |  |
+
+- **Další krok (slabé stopy):** Jan Mišička – pátrat po prvním sňatku a první ženě (Rozálie ?) mimo Malčín, např. farnost Habry; Jakub Svoboda a Kateřina – zápisy o úmrtí v Z Čachotín (132ca4e1, od 1788) dají věk.
+
+## 2026-12-24 – Novákovi: křest Anny Stejskalové (135), ARON
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 615 | 2026-12-24 | Studenec, rejstřík 5636 (apu 0069c7b8) a matrika 5243 (apu 613916b5) | rejstřík narozených S sn. 34; kniha sn. 130 (fol. 128) | křest Anny Stejskalové | **Nalezen:** * 27. 9. 1825 Studenec čp. 201; otec Vincenc Stejskal podkovář, matka Josefa, dcera Ondřeje Otta (Martinice čp. 2) a Barbory roz. Mazz (?) z Vysokého; nová osoba 543. | `studenec_krest_anna_stejskalova_1825` |
+
+- **Orientace:** v 5243 narození fol. ≈ sn. − 2; v rejstříku 5636 narození odkazují na folia do asi 236, zemřelí na 377–435. Sourozenci podle rejstříku v čp. 201: Josef (1827, 1829), Josefa (1831), František (1836) – nezapsáni.
+- **Další krok:** sňatek Vincenc Stejskal × Josefa Ottová (před 1825, fara nevěsty – Martinice patří asi k jiné farnosti, ověřit; případně 5243 oddaní 1820–1825). Sňatek Šimek × Stejskalová dál nenalezen.

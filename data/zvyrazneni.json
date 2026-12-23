@@ -2866,5 +2866,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "studenec_krest_anna_stejskalova_1825": {
+  "boxes": [
+   [
+    0.01,
+    0.79,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
