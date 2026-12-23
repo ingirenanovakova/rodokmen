@@ -398,5 +398,40 @@
   "lat": 49.8225,
   "lon": 14.9016,
   "osm": "Drahňovice, okres Benešov, Středočeský kraj, Česko"
+ },
+ "Závsí": {
+  "re": "Závsí",
+  "dotaz": "Závsí, Dírná",
+  "lat": 49.2394,
+  "lon": 14.8198,
+  "osm": "Závsí, Záříčí, Dírná, okres Tábor, Jihočeský kraj, 391 27, Česko"
+ },
+ "Střebějice": {
+  "re": "Střebějic|Třebějic",
+  "dotaz": "Třebějice, okres Tábor",
+  "lat": 49.2444,
+  "lon": 14.8192,
+  "osm": "Třebějice, okres Tábor, Jihočeský kraj, Česko"
+ },
+ "Dírná": {
+  "re": "Dírné|Dírná",
+  "dotaz": "Dírná, okres Tábor",
+  "lat": 49.2425,
+  "lon": 14.8448,
+  "osm": "Dírná, okres Tábor, Jihočeský kraj, 391 27, Česko"
+ },
+ "Višňová": {
+  "re": "Višňov",
+  "dotaz": "Višňová, okres Jindřichův Hradec",
+  "lat": 49.2191,
+  "lon": 14.8413,
+  "osm": "Višňová, okres Jindřichův Hradec, Jihočeský kraj, Česko"
+ },
+ "Zálší": {
+  "re": "Zálší",
+  "dotaz": "Zálší, okres Tábor",
+  "lat": 49.2179,
+  "lon": 14.5992,
+  "osm": "Zálší, okres Tábor, Jihočeský kraj, Česko"
  }
 }

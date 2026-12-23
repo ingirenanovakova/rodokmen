@@ -1918,5 +1918,161 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "dirna_snatek_jakub_pavlik_1819": {
+  "boxes": [
+   [
+    0.005,
+    0.38,
+    0.985,
+    0.65
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_krest_jakub_pavlik_1800": {
+  "boxes": [
+   [
+    0.002,
+    0.33,
+    0.975,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_krest_anna_zakova_1801": {
+  "boxes": [
+   [
+    0.002,
+    0.05,
+    0.99,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_snatek_vaclav_zak_1731": {
+  "boxes": [
+   [
+    0.14,
+    0.04,
+    0.93,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_snatek_martin_karas_1739": {
+  "boxes": [
+   [
+    0.01,
+    0.36,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_snatek_jakub_zak_1759": {
+  "boxes": [
+   [
+    0.04,
+    0.17,
+    0.96,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_snatek_ondrej_pavlik_1779": {
+  "boxes": [
+   [
+    0.02,
+    0.43,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_snatek_jiri_zak_1795": {
+  "boxes": [
+   [
+    0.01,
+    0.27,
+    0.98,
+    0.76
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dirna_krest_jiri_zak_1773": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_krest_terezie_pecinova_1775": {
+  "boxes": [
+   [
+    0.08,
+    0.04,
+    0.99,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_snatek_ondrej_pecina_1762": {
+  "boxes": [
+   [
+    0.02,
+    0.13,
+    0.93,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_krest_ondrej_pecina_1737": {
+  "boxes": [
+   [
+    0.005,
+    0.04,
+    0.9,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "recice_krest_anna_carhounova_1745": {
+  "boxes": [
+   [
+    0.005,
+    0.08,
+    0.89,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

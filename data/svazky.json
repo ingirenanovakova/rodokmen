@@ -950,5 +950,47 @@
   "popis": "římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, farnost (Bačkov, Dobrnice, Hora, Hroznětín, Chraňbož, Leština u Světlé, Lubno, Ovesná Lhota, Sázavka, Štěpánov, Vrbice, Zboží) + lokality z okolí (Nová Ves u Leštiny, Vlkaneč) 1771-11.1784, Sázavka (11.1784-3.1805), Vrbice (3.1785",
   "snimku": 236,
   "url": "https://aron.vychodoceskearchivy.cz/apu/028c1fd6-b16a-47e0-8e86-21ae31390a85"
+ },
+ "trebon_dirna_o_1778": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Dírná, matrika oddaných (O) 1778–1892 (Dírná 9)",
+  "popis": "Farnost Dírná. Podle poznámek uživatelů portálu: sn. 1–15 chronologicky, od 16 Dírná (od 1796), od 66 Třebějice (od 1786), od 133 Záříčí (od 1784). Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/3158/1"
+ },
+ "trebon_dirna_n_1769": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Dírná, matrika narozených (N) 1769–1830 (Dírná 3)",
+  "popis": "Farnost Dírná. Podle poznámky uživatele portálu: sn. 1–71 chronologicky (1769–1786), 72–167 Dírná, 168–235 Třebějice (1784–1830), 236–292 Záříčí, 293–295 nemanželští, 296–331 Závsí (1784–1830). Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/3152/1"
+ },
+ "trebon_dirna_noz_1721": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Dírná, matrika NOZ 1721–1778 (Dírná 2)",
+  "popis": "Farnost Dírná. Podle poznámek uživatelů portálu: od sn. 1 narození, od sn. 138 oddaní, od sn. 200 nemanželští, od sn. 213 zemřelí. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/3151/1"
+ },
+ "trebon_recice_noz_1770": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Kardašova Řečice, matrika NOZ 1770–1778 (kniha 7)",
+  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Podle poznámky uživatele portálu: sn. 2–66 křty, 67–96 rejstřík křtů (abecedně), 101–107 nemanželští, 108–127 oddaní, 128–178 zemřelí. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/4725/1"
+ },
+ "trebon_recice_noz_1750": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Kardašova Řečice, matrika NOZ 1750–1769 (kniha 6)",
+  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Oddaní roku 1762 na sn. 216–218, psáni česky, ves na okraji. Abecední rejstřík farnosti 1660–1814 je kniha 27. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/4724/1"
+ },
+ "trebon_recice_n_1692": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Kardašova Řečice, matrika narozených 1692–1749 (kniha 2)",
+  "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Čeští zápisy, ves na okraji. Číslo listu nahoře vpravo odpovídá zhruba číslu snímku a číslům v rejstříku (kniha 27). Rok 1737 sn. 421–431. Odkaz otevře 1. snímek.",
+  "url": "https://digi.ceskearchivy.cz/4720/1"
  }
 }

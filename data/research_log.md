@@ -1116,3 +1116,51 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - O Leština 1771–1835 (651e8ad8), sn. 4, 11. 7. 1771: Kohautek Georgius juvenis z Mrzatce × Helena vdova po Václavu Krajíčkovi, Štěpánov čp. 10. Prošlé sn. 4–15 (1771–1784, orientačně), jiný sňatek Jiřího tam nevidím.
 - Křty v čp. 10 s matkou Helenou: František 1773 (N sn. 18, str. 28), Václav 1780 (sn. 37, str. 66), Marie 1786 (sn. 184).
 - Oprava: 767 byla zapsána jako Johanna (doc) jen podle křtu Anny 1783; nově Helena (prob), „Johanna“ nejspíš chyba písaře.
+
+## 2026-12-23 – Pavlíkovi a Žákovi (166, 167): sňatek, oba křty, tři generace nahoru
+Zdroj: DigiArchiv SOA Třeboň ve vestavěném prohlížeči (jen čtení a snímky obrazovky, bez stahování). Farnost Dírná.
+- **NALEZENO (doc):** sňatek 13. 9. 1819, O 3158 sn. 79: Jakub Pavlík (19), syn Ondřeje, rychtáře v Závsí čp. 13 × Anna Žáková (18), dcera Jiřího ze Střebějic čp. 25.
+- **NALEZENO (doc):** křest Jakuba 30. 5. 1800, N 3152 sn. 309 (Závsí čp. 13); křest Anny 15. 2. 1801, sn. 191 (Střebějice čp. 24).
+- Nové osoby 332–335 a 664–671. Nejistá příjmení: matka Jakuba Novotná (1800) × „Chmelarzin“ (1819); Pecina (?), Kárasová (?), Čarhoutová (?).
+- Pavlíkové (Pawlik/Paulik) ze Závsí: s Paulíky z Jiříkova u Habrů (762) žádná doložená souvislost, jiný kraj – nespojovat.
+- Cestou (nezapsáno): sn. 79, 9. 11. 1819 Šimon, syn Víta Pavlíka, domkáře ze Závsí čp. 10 – možný příbuzný.
+- Sňatek Ondřej Pavlík × Marie Anna: v O 3158 sn. 16–17 (oddíl Dírná 1796–1799) NENÍ (orientačně). Zbývá sn. 1–15 (1778–1795, chronologicky).
+- Stavba knih (poznámky uživatelů portálu): N 3152 sn. 1–71 chronologicky 1769–1786, 168–235 Třebějice, 296–331 Závsí; O 3158 od sn. 16 Dírná, 66 Třebějice, 133 Záříčí.
+- Další: sňatky Ondřej Pavlík a Jiří Žák (asi 1780–1800); křty Ondřeje, Jiřího, Terezie (Višňová – podle poznámky viz i farnost Kardašova Řečice).
+
+## 2026-12-23 – Pavlíkovi a Žákovi: rejstřík oddaných a pět sňatků 1731–1795
+- **Nalezeno (čteno na snímku):** Václav Žák × Rosina Dvořáková 1731 (NOZ 3151 sn. 147); Martin Karas × Rosina Lukešová 28. 4. 1739 (sn. 156); Jakub Žák × Marie Anna Karasová 20. 2. 1759 (sn. 171); Ondřej Pavlík × Mariana Pikažová (?) 9. 2. 1779 (O 3158 sn. 4); Jiří Žák (vdovec) × Terezie Pecinová 19. 5. 1795 (O 3158 sn. 69).
+- **Cesta:** rejstřík oddaných Dírné (id 9707, abecedně podle ženicha): P sn. 35–36, Ž sn. 54.
+- **Oprava:** matka Jakuba Pavlíka (333) je Mariana Novotná; sňatek 1779 je první manželství jejího muže. Vavřinec Novotný byl chalupník.
+- **Nenalezeno (jen orientačně, z rejstříku 9707 sn. 35–36):** druhý sňatek Ondřeje Pavlíka s Marianou Novotnou mezi 1779 a 1800.
+- **Jen v rejstříku, zápis nečten:** Jiří Žák × Kateřina Jakubcová 1792 (první manželství).
+- **Dál:** křty Jiřího Žáka (~1773) a Terezie Pecinové (~1777) v N 3152 sn. 1–71; Jakuba Žáka a Marie Anny Karasové v NOZ 3151 (asi 1732–1742); Ondřeje Pavlíka (~1757) v NOZ 3151; Mariany Novotné.
+
+## 2026-12-23 – Žákovi: křest Jiřího 1773, křest Terezie Pecinové zatím ne
+- **Nalezeno (čteno na snímku):** křest Jiřího Žáka 5. 4. 1773, Třebějice (N 3152 sn. 22). Potvrzuje rodiče Jakuba a Marii Annu i jejich otce Václava Žáka a Martina Karase.
+- **Nenalezeno (jen orientačně, jména dětí v přehledovém zvětšení):** Terezie Pecinová z Višňové na N 3152 sn. 33–42 (1776 – VI 1778).
+- **Cestou:** sn. 39, IX 1777 – dítě Matouš s otcem Jakubem Žákem (nejspíš Jiřího bratr, nečteno zvětšené).
+- **Dál:** Terezie: sn. 33–42 znovu se zvětšením sloupce rodičů, pak sn. 25–32 (1773–1775) a 43+; Višňová může mít zápisy i ve farnosti Kardašova Řečice (poznámka uživatele portálu). Orientační polohy: sn. 18 = 1771, 22 = IV 1773, 33 = 1776, 36 = XII 1776/I 1777, 41 = 1778.
+
+## 2026-12-23 – Terezie Pecinová: křest nalezen v Kardašově Řečici
+- **Nalezeno (čteno na snímku):** Theresia, 10. 10. 1775, Višňová; otec Andreas Pezina, sedlák, matka Anna (Kardašova Řečice NOZ id 4725, sn. 52, str. 50; rejstřík P sn. 87–88, dům 15).
+- **Proč nebyla v Dírné:** Višňová patřila do farnosti Kardašova Řečice (seznam knih na portálu). N 3152 sn. 33–42 znovu hledat netřeba.
+- **Tip:** kniha má abecední rejstřík křtů (sn. 67–96); farnost má i souhrnný rejstřík NOZ 1660–1814 (kniha 27).
+| 560 | 2026-12-23 | Třeboň (vestavěný prohlížeč): Zálší NOZ 1740–1763 (id 8724) sn. 86–96 a 97–99, svatby 1740–1751 | sňatek Jan Jíra × Kateřina (658 × 659) | **Nenalezeno, orientačně** (menší zvětšení, levé okraje částečně zakryté). Stopy: sn. 92 nahoře 27. 1. 1744 Joannes Gyra × Elisabetha, dcera Thomae Nowy(?) ze Zálší; sn. 86 (1740) Vitus, syn +Wenceslava Gira × Catharina Slipka(?) – obojí bez doložené vazby na 658. |
+| 561 | 2026-12-23 | ARON Dolní Kalná, rejstříky oddaných 31-18 (1831–1851, L sn. 18), 31-17 (1806–1830, sn. 15–16), 31-16 (1764–1805, sn. 9 a 11) | sňatky v linii Ludvík | Nalezeny odkazy na sňatky 1843, 1796 a 1776 (orientačně, čteny jen oddíly L). V 31-18 také František Ludvík, Čistá čp. 125, 1844 fol. 181 (nečten, asi bratr Václava). | – |
+| 562 | 2026-12-23 | ARON 31-8 sn. 156; 31-5 sn. 6 | rodiče Václava Ludvíka (84) | **Nalezeno:** sňatek 28. 11. 1843 a křest 25. 10. 1816: rodiče František Ludvík a Marie, dcera Jana Plecháče a Anny Štilcové. | cista_snatek_vaclav_ludvik_…_1843, cista_krest_vaclav_ludvik_1816 |
+| 563 | 2026-12-23 | ARON 31-7 sn. 85 a 73 | rodiče Františka a Marie | **Nalezeno:** sňatek 19. 10. 1796 (František syn Antonína, Marie dcera Jana Plecháče) a 21. 1. 1776 (Antonín Ludvík × Alžběta Plecháčová, čp. 93). | cista_snatek_frantisek_…_1796, cista_snatek_antonin_…_1776 |
+| 564 | 2026-12-23 | ARON 31-12 (rejstřík narozených 1764–1809, L sn. 15, P sn. 19); 31-13 sn. 22; 31-3 sn. 271 a 274 | křty Františka a Marie | **Nalezeno:** František pokřtěn 1. 4. 1778 čp. 93 (Antonín a Alžběta), Marie Anna 5. 1. 1779 čp. 86 (Jan a Anna). Oběma bylo při sňatku méně, než uvádí zápis 1796 (19 let). Dům Plecháčových: čp. 86 (1779, 1796) × čp. 114 (1816, 1843, 1858). | cista_krest_frantisek_ludvik_1778, cista_krest_marie_plechacova_1779 |
+| 565 | 2026-12-23 | ARON 31-7 sn. 64 a 65 | sňatek Jan Plecháč × Anna Štilcová | **Nalezeno:** 12. 11. 1769 (velmi pravděpodobně rodiče Marie). Stopa (sn. 64): 21. 8. 1768 vdovec Antonín Ludvík × Anna, dcera † Jana Kluse – snad druhý sňatek Antonína staršího, nedoloženo. | cista_snatek_jan_plechac_…_1769 |
+| 566 | 2026-12-23 | ARON 31-15 (rejstřík oddaných 1709–1763) sn. 25–33 | starší generace Ludvík, Plecháč, Štilec | Sňatek rodičů neurčen (orientačně; L začíná sn. 25, P a Š neprošly, sn. 28–33 je písmeno M). Stopy, datum nečteno: sn. 25 „Ludvík Antonín – Ludvík Václav, Čistá“ (ženich a jeho otec, možná Antonín starší, 672); ve sn. 26 vpravo „Plecháč Jan syn po Jiříkovi, 1741“ (škrtnuto) a „Štilec Jan syn po Adamovi, 1751“ (možná 676/678). | pracovni/lud/o09_*.jpg |
+
+## 2026-12-23 – Sňatek Ondřeje Peciny a Anny Čarhounové (Kardašova Řečice)
+- **Nalezeno (čteno na snímku):** 14. 11. 1762, Višňová: Ondřej, syn † Františka Peciny, sedláka, a Anna, dcera Matouše Čarhouna, sedláka (NOZ 1750–1769, id 4724, sn. 217 vpravo dole).
+- **Cesta:** abecední rejstřík farnosti 1660–1814 (kniha 27, id 4745) sn. 279: „Pecin Ondřej, Čarhoun Anna“, 1762, Višňová. Pak v knize 6 svatby 1762 (sn. 216–218).
+- **Pozor:** zápis 23. 11. 1762 (sn. 218, Višňová) patří jinému páru (Matěj … × dcera Václava Kopala).
+
+## 2026-12-23 – Křty Ondřeje Peciny 1737 a Anny Čarhounové 1745 (Kardašova Řečice)
+- **Nalezeno (čteno na snímku):** Ondřej 27. 11. 1737, Višňová, rodiče František Pecina a Veronika (N id 4720, sn. 431). Anna 28. 5. 1745, Višňová, rodiče Matouš Čarhoun a Barbora(?) (sn. 506; rok podle rejstříku).
+- **Cesta:** rejstřík farnosti (kniha 27, id 4745) křty: C sn. 22–24, P sn. 151. Číslo v rejstříku = číslo listu v knize, ±1.
+- **Prošlé bez nálezu:** sn. 425–426, 430 (verso), 435–436, 507 (zápisy 27. a 28. 6. patří jiným: Jakub a Anna Václava Čarhouna z Drahova?).
+- **Pozn.:** v rejstříku je i Anna Čarhounová kolem 1741 (ves čtena jako Řečice) – naší Anně z Višňové odpovídá rok 1745 a otec Matouš.
