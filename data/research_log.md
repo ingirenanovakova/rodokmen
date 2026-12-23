@@ -1516,3 +1516,8 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 | # | datum | pramen | rozsah | cíl | výsledek | odkaz |
 |---|---|---|---|---|---|---|
 | 601 | 2026-12-24 | MZA id 4602 (kniha 4650), narození, oddíl Veselá; snímky obrazovky od uživatelky `pracovni/mza4602/85–96` | 1814 – 1818 (orientačně; z 1816 chybí 3–7) | křest Antonína Křížka (116) | **Nalezen: * 18. 11. 1817, čp. 16**, otec Joseph **Krischka** (Křižka) sedlák, matka Barbara, dcera † Georga **Jurase**. Jméno otce je tedy v německých zápisech Krischka – při dalším hledání brát v úvahu. V uložených svatbách Hvozdné 1785–1809 sňatek Joseph Krischka × Barbara nevidím. | https://www.mza.cz/actapublica/matrika/detail/4602 |
+
+## 2026-12-24 (noc) – Klátilovi: křest Anny 1801; křty Marie a Bartoloměje zatím nenalezeny (Deštná 1)
+- **Nalezeno:** id 3124 sn. 90, 2. 6. 1801: Anna Klátil, Světce čp. 9, otec Jakub Klátil, matka Kateřina dcera Matěje Jirsy. Buď sestra Marie, nebo sama Marie (v 1818 uvedeno 17 let, Anně by bylo 16) – nerozhodnuto, k osobě 161 nepřipojeno.
+- **Marie (jiný zápis Klátil):** prošel jsem sn. 84–86, 89, 90 (duben 1800 – červen 1801) a horní část sn. 87, 88, jen sloupce vlevo, orientačně – jiná dívka Klátilová jsem neviděl.
+- **Bartoloměj:** nenalezen. Sondy sn. 72 (latinské zápisy, rok neurčen), 74 (1784), 79 (1799, jen město Deštná). Zápisy vsí z let asi 1784–1799 jsou v knize zřejmě jinde (samostatný oddíl); příště nejdřív zmapovat oddíly knihy (náhledy po desítkách snímků), rok 1793–1794, Světce čp. 8.
