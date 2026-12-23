@@ -850,3 +850,21 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Dál: sňatek Jana Semeráda (380) × Kateřiny Pavlíkové hledat asi 1800–1811 (oddíly Frýdnava a Jiříkov; kniha 1784–1801 je 9bf9b7bd).
 | 539 | 2026-12-23 | ARON, Vítkovice N 5768 (apu 3423f37e-e505-4671-870d-42ad781fd106), sn. 244–245 (fol. 240–241), všechny zápisy | křest Josefy Srnové (43), * 2. 3. 1861 | **Ve Vítkovicích v březnu 1861 není, s dokladem.** Sn. 244: 24. 2. Franz Stöhr, 2. 3. Johann Hollmann, 3. 3. Magdalena Schier, 6. 3. Francisca Friedrich, 13. 3. Franziska Lauer; sn. 245: 23. 3. Maria Anna Schier, 28. 3. Johann Hönig, 30. 3. Johann Antosch, 17. 4. Julius (Schier), 24. 4. Julius Mewald. Čteno ve zmenšení (úroveň 1), jména dětí a data čitelná. | pracovni/krty/vitN. Možné vysvětlení: jiná farnost, nebo chybné datum v zápisu 1887 |
 | 540 | 2026-12-23 | ARON, Jestřabí N 5092 (apu b9415257-1734-4129-bdb0-df46c5142a04), sn. 142–143 (31. 1. – 29. 3. 1860) a 158–160 (12/1861 – 30. 4. 1862), všechny zápisy | křest Josefy Srnové (43) s chybou v roce | **V březnu 1860 ani 1862 v Jestřabí není, s dokladem** (1860: 4. 3. Anna Holubec, 8. 3. Jan Kristan, 8. 3. Josefka Jindřišková, 24. 3. Jan Vrástil, 29. 3. Antonie Holubec; 1862: 9. 3. Františka Nedomlelová, 14. 3. Josefka Erlebachová, 22. 3. Josef Nosál, 22. 3. Jiří Hník, 22. 3. František Nedomlel, 25. 3. Josef Holec). Vedlejší nález sn. 160: křest Josefa, syna Josefa Holce (bratr Anny Holcové) a Františky Kaprasové, čp. 108; Anna Hájková = dcera Jana Hájka, chalupníka z Horní Dušnice čp. 30; Jan Holec není označen jako zemřelý. | jestrabi_krest_josef_holec_1862 |
+
+## 2026-12-23 – křest nemanželské dcery Anny Fagošové 1781 (snímek od rodiny)
+- „Matrica Illegitimorum Anni 1781“, str. 549 (ražené číslo 662), čtena tato jedna strana (leden – 7. duben 1781). Signatura a číslo snímku neověřeny (předpoklad VM I 5, `zao_N_VM_1770`).
+- **5. 2. 1781, Jarcová čp. 8:** Anna, dcera Anny, dcery Jiřího Fagoše, podruha. Kmotři Jan Havránek, kostelník, a Mariana Weigerthová z Meziříčí.
+- Anna Fagošová st. = nejspíš sestra Martina (224) a nevěsta z 24. 7. 1781 (deník 25). Zapsána do `SIDE` (k=224). Manželky Juříčka, Kubeje a Javorka tato strana neřeší.
+
+## 2026-12-23 – VM I 5, sn. 591–592 (str. 550–553), nemanželské děti (snímky od rodiny)
+- Signatura potvrzena snímkem obrazovky z badatelny: VM I 5, inv. č. 2168. Zápis 5. 2. 1781 je na sn. 590.
+- Přečteno ve zvětšení: str. 550–552 celé (4/1781 – 12/1783), str. 553 (1784) po začátek dubna.
+- **Fagoš, Kubej ani jejich manželky tu nejsou.** Manželky 227, 229, 231 nenalezeny (tento oddíl jsou jen nemanželské děti).
+- Stopy, nedoloženo: 4. 6. 1783 kmotři Mathias Javorek, podruh, a Anna, Jarcová; 17. 2. 1783 Jurečka Apolonie (dcera † Antonína), Jasenice; 2. 5. 1783 Jurečka Alžběta (dcera Josefa), Polička.
+- Červené ražené číslo listu = číslo snímku + 72 (sn. 590 = 662). Dřívější „listy 590–592, Juřinka“ tak nejspíš znamenají ražená čísla, tedy asi sn. 518–520 (neověřeno).
+
+## 2026-12-23 – křest Jana Semeráda (190), ARON Habry N 1793–1811 (sign. 575, 9b3105b7), oddíl Frýdnava
+- Prošlé orientačně: sn. 135–139 (asi 12/1807 – 8/1811). Křest Jana Semeráda (syna Jana a Kateřiny) jsem v nich nenašel; dál kniha 576 (Frýdnava od 1812, ab4035f0).
+- **Nalezeno:** sn. 137, 5./6. 6. 1810, čp. 2: Kateřina, dcera Jana Semeráda a Kateřiny, dcery † Jana Paulíka z Jiříkova → nový předek **762 Jan Pavlík (Paulík)**.
+- Sňatek Josef Semerád × Kateřina, dcera Tomáše Paulíka (1807), se našich 380 × 381 netýká (jiné jméno otce nevěsty).
+| 541 | 2026-12-23 | ARON, Vítkovice N 5768 (apu 3423f37e-e505-4671-870d-42ad781fd106), sn. 226–227 (1860), 256–257 (1862), všechny zápisy | křest Josefy Srnové (43) s chybou v roce | **Ve Vítkovicích v březnu 1860 ani 1862 není, s dokladem** (1860: 20. 2. Josef Kraus, 3. 3. Franz Ignaz Schier, 12. 3. Francisca Schier, 23. 3. Josef Bien; 1862: 21. 2. Johanna Havel a Franz Müller, 7. 3. Antonia Hollmann, 10. 3. Johann Feistauer, 22. 3. Maria Fischer, 26. 3. Franz Bien). Čteno ve zmenšení. Zbývá: jiná farnost; dohledat sourozence a tím bydliště Josefa Srny kolem 1861. | pracovni/krty/vitN |
