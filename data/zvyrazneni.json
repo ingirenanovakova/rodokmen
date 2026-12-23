@@ -1534,5 +1534,17 @@
   ],
   "status": "ok",
   "note": "Poslední zápis: Michal Srna × Alžběta Novotná, 5. 6. 1825, Jestřabí č. 101"
+ },
+ "jestrabi_krest_michal_srna_1807": {
+  "boxes": [
+   [
+    0.03,
+    0.385,
+    0.985,
+    0.655
+   ]
+  ],
+  "status": "ok",
+  "note": "Druhý zápis: Michal Srna, 4. 7. 1807, Jestřabí č. 1"
  }
 }
