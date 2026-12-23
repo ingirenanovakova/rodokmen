@@ -1085,3 +1085,34 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Sn. 48, str. 88: Anna, Georgius Kohautek med. rusticus + Johanna, Štěpánov čp. 10.
 - Sn. 184, str. 364: 3. 5. 1786 Marie, Jiří Kohoutek půlník + Helena (Budinová?), čp. 10 – nevlastní sestra, nezapsáno do dat.
 - K ověření dál: Jiří × Johanna (O 651e8ad8, asi 1771–1783).
+
+## 2026-12-23 – VM I 4, oddaní: ražené strany 372–381 (I 1729 – I 1733), plné rozlišení
+- **Nález, str. 372: 15. 2. 1729 Jiří, syn Martina Fagoše (Jarcová) × Anna, dcera † Matěje Hiegara (?) z Hoštašovic (?).** Zapsáno (jarcova_snatek_jiri_fagos_1729) do SIDE ke 448.
+- Proč ne do stromu: totožnost s 448 stojí jen na jménu a obci; v křtech sn. 30-100 (VIII 1727 – V 1738, orientačně) žádné dítě Fagošů.
+- Martin Fagosch z Jarcové svědkem na str. 372 (13. 2. 1729). Jinak na str. 373-381 žádný Fagoš (orientačně).
+- Další: křty dětí Jiřího a Anny od sn. 101 (od V 1738) do cca 1755; případně úmrtí Anny před VI 1756.
+
+## 2026-12-23 – VM I 4, křty: ražené strany 101–110 (VI 1738 – V 1739), plné rozlišení
+- **Žádné dítě Fagošů** (hledáni rodiče Georgius a Anna; orientačně, po zápisech bez přiblížení).
+- Str. 108, II 1739: Jarcová, Martinus Hagny (anebo Kozák) × Rosina – potvrzuje příjmení Hagný, neplést s Fagošem.
+- Další: str. 111 a dál (od V 1739) do cca 1755.
+
+## 2026-12-23 – VM I 4, křty: ražené strany 111–120 (V 1739 – II 1740), plné rozlišení
+- **Žádné dítě Fagošů** (orientačně, po zápisech bez přiblížení).
+- Od IV 1729 (sn. 40) do II 1740 tedy žádné dítě páru Jiří Fagoš × Anna – stopa ze svatby 1729 slábne.
+- Další: str. 121 a dál; stačí sledovat sloupec Patria „Jarczowa“.
+
+## 2026-12-23 – VM I 4, křty: ražené strany 121–140 (III 1740 – III 1742), plné rozlišení
+- **Žádné dítě Fagošů** (orientačně, po zápisech bez přiblížení). Od IV 1729 do III 1742 žádné dítě páru Jiří Fagoš × Anna – svatbu 1729 nepovažovat za doklad k 448.
+- Str. 127: 18. X 1740 Jarcová, křest Martina, rodiče Mathias Holisch × Marianna – nejspíš manželé ze sňatku 1726 (898 × 899), pak sourozenec Kateřiny.
+- Další možnost: křest Kateřiny Holišové (asi 1727–1740) v už uložených stranách 30–140.
+
+## 2026-12-23 – VM I 4: hledání křtu Kateřiny Holišové (449), uložené strany 24–140
+- **Křest Kateřiny nenalezen** (orientačně: strany 24–122 jen ze zmenšených sloupců, 121–140 po zápisech bez přiblížení).
+- Děti Matěje Holiše a Mariny/Marianny z Jarcové (ověřeno ve výřezu): Marianna 1727 (str. 28), Rosina 1728 (36), Anna 1730 (46), Susanna a Ondřej 1732 (58), Václav 1734 (68), Jiří 1737 (89); Martin 1740 (127).
+- Mezery, kam by se Kateřina vešla: asi 1735–1736 (str. 71–85) a 1739 (str. 105–120). Může jít i o dceru jiného Matěje Holiše, proto 898/899 jako rodiče Kateřiny zůstávají jen „pravděpodobné“.
+
+## 2026-12-23 – sňatek Jiří Kohoutek × vdova Helena 1771; OPRAVA 767
+- O Leština 1771–1835 (651e8ad8), sn. 4, 11. 7. 1771: Kohautek Georgius juvenis z Mrzatce × Helena vdova po Václavu Krajíčkovi, Štěpánov čp. 10. Prošlé sn. 4–15 (1771–1784, orientačně), jiný sňatek Jiřího tam nevidím.
+- Křty v čp. 10 s matkou Helenou: František 1773 (N sn. 18, str. 28), Václav 1780 (sn. 37, str. 66), Marie 1786 (sn. 184).
+- Oprava: 767 byla zapsána jako Johanna (doc) jen podle křtu Anny 1783; nově Helena (prob), „Johanna“ nejspíš chyba písaře.

@@ -1894,5 +1894,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_snatek_jiri_fagos_1729": {
+  "boxes": [
+   [
+    0.01,
+    0.705,
+    0.99,
+    0.955
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "stepanov_snatek_jiri_kohoutek_helena_1771": {
+  "boxes": [
+   [
+    0.02,
+    0.6,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
