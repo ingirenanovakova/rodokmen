@@ -143,6 +143,10 @@ for k in slots:
         shape = (f'<path d="M{CX},{CY - r1} A{r1},{r1} 0 0 0 {CX},{CY + r1} Z"/>' if g == 0 and P[1].get("s2") else
                  f'<circle cx="{CX}" cy="{CY}" r="{r1}"/>' if g == 0 else f'<path d="{sector(r0, r1, a0, a1)}"/>')
         links.append(f'<a href="{HREFS[k]}"><title>{html.escape(name)} {html.escape(yrs)}</title>{shape}</a>')
+        if g == 0 and P[1].get("s2"):   # pravá polovina středu (sourozenec z pole s2) – klikací ke stejné osobě
+            d2 = P[1]["s2"]
+            links.append(f'<a href="{HREFS[k]}"><title>{html.escape(d2["n"])} {html.escape(years(d2.get("y")))}</title>'
+                         f'<path d="M{CX},{CY - r1} A{r1},{r1} 0 0 1 {CX},{CY + r1} Z"/></a>')
     unknown = st == "unk"
     style = 'font-style="italic" fill="#8A8278"' if unknown else ('font-style="italic" fill="#2B2620"' if st in ("prob", "mh") else 'fill="#1F1A15"')
     if g == 0 and P[1].get("s2"):
