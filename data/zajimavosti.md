@@ -67,7 +67,7 @@ Z Františka a Alžběty se narodil Josef (1912) a Alžběta Zita (1915). Josef�
 *Od domkářů z Veselé přes sedláky z Lutoniny k Terezii, která se vdala za tesaře z Jarcové.*
 
 ### Pekař a Slabá (1810)
-V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu jako František Pekař) s dvaadvacetiletou [Terezií Slabou](/osoba/terezie-slaba-1787/), dcerou domkáře Josefa Slabého. Jejich dcerou je pravděpodobně [Rosina](/osoba/rosina-pekarova-1819/). Pozor: křestní zápis Rosiny z listopadu 1819 uvádí rodiče Josefa a Alžbětu. Tento rozpor jsem nevyřešil, takže původ Rosiny je zatím jen pravděpodobný.
+V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu jako František Pekař) s dvaadvacetiletou [Terezií Slabou](/osoba/terezie-slaba-1787/), dcerou domkáře Josefa Slabého. Jejich dcerou byla [Rosina](/osoba/rosina-pekarova-1819/): oba rodiče jmenuje zápis o její svatbě v lednu 1841, kdy už otec František nežil. Její křest zatím nemáme. Rosina pokřtěná ve Veselé v listopadu 1819 měla rodiče Josefa a Alžbětu, je to tedy jiná dívka.
 
 ### Antonín a Rosina (1841)
 [Antonín Křížek](/osoba/antonin-krizek-1816/), narozený asi 10. prosince 1816 ve Veselé, se tam 26. ledna 1841 oženil s Rosinou. Rosina zemřela před rokem 1869. Syn [Jan](/osoba/jan-krizek-1840/) byl při svatbě roku 1869 ještě nezletilý a otec mu dal písemné svolení.
@@ -78,7 +78,7 @@ V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu ja
 ### Terezie a tesař (1895)
 [Terezie Křížková](/osoba/terezie-krizkova-1871/) se narodila 6. prosince 1871. Při svatbě s [Josefem Fagošem](/osoba/josef-fagos-1866/) 22. října 1895 už matka nežila a otec jí dal svolení. Žili v Lutonině; jejich syn Rudolf se narodil roku 1910 (viz [Příběh Fagošů](/pribeh/)).
 
-*Nejisté: příjmení s (?), původ Rosiny Pekařové, rok narození Jana Křížka; Veselou zatím neumíme potvrdit jako Veselou u Zlína.*
+*Nejisté: příjmení s (?), datum narození Rosiny Pekařové, rok narození Jana Křížka; Veselou zatím neumíme potvrdit jako Veselou u Zlína.*
 
 ## Příběh Viktorinů, Zmátlů a Benešů z Veletova
 
