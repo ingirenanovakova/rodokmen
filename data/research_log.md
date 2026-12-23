@@ -1566,3 +1566,15 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 - **Nalezeno (čteno na snímku):** křest 28. 3. 1733 Josef (169-2 sn 7, str. 6); křest 18. 10. 1732 Dorota, Vesec (169-2 sn 120, str. 230); sňatek 10. 6. 1726 Václav Donát ml. × Kateřina Mladějovská (169-2 sn 272, str. 532); sňatek 14. 7. 1720 Václav Čapek z Kostelce × Kateřina Kubištová (169-1 sn 208, str. 431). Nové osoby 1217, 1219, 2432, 2434, 2436, 2438.
 - **Snímky:** 169-2 narození ≈ strana/2+4–5, oddaní ≈ strana/2+6; 169-1 str. 431 = sn 208.
 - **Nevyřešeno:** společní prarodiče Josefa a Doroty (dispens 1758, z druhého kolena) – z nalezených jmen zatím nevyplývají; hledat mezi rodiči 2432/2434/2436/2438 a jejich manželkami (křty před 1700 v 169-1).
+
+## Slušovice narození, Veselá 1800–5/1803: křest Josefa, syna Josefa Krischky (3. 3. 1803)
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 607 | 2026-12-24 | MZA id 4601 (kniha 4649), Veselá; snímky obrazovky od uživatelky `pracovni/mza4601/157–164` | 4/1800 – 5/1803 (orientačně) | křty Barbary Juras / dětí Josepha Krischky | **Nález:** 3. 3. 1803, čp. 12, Joseph, syn Josepha Krischky (sedlák) a Barbary **Schefczak (?)** – záznam `vesela_krest_josef_krizek_1803`. Kmotři Joseph a Rosina Bobal jako u Antonína 1817. Barbora Juráš mezi dětmi nenalezena. Dál křty 5/1803–1808 a 1809–1817 (id 4602): kdy se mění jméno matky. | https://www.mza.cz/actapublica/matrika/detail/4601 |
+
+## Slušovice narození, Veselá 5/1803–1808: dvě manželství Josefa Křížka, nový předek Johann Křížek (464)
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 611 | 2026-12-24 | MZA id 4601, Veselá; snímky obrazovky od uživatelky `pracovni/mza4601/165–184` | 5/1803 – 31. 12. 1808, oddíl uzavřen (orientačně) | další děti Josepha Krischky a jméno matky | **Nález:** 9. 2. 1805, čp. 16, Thomas (†), otec Joseph Krischka, matka Barbara **Schwozak**, kmotři Bobalovi jako 1803 a 1817. Jiné dítě Josepha 1804–1808 nenalezeno. Tím sedí sňatek 28. 1. 1799 (Joseph, syn Johanna Krischky × Barbara, dcera Georga Schwozaka) = první manželství 232 (pravděpodobně); dřívější čtení „Schefczak“ opraveno. Otec ženicha → nová osoba 464 (prob). Matka Antonína 1817 znovu ověřena: Juras, ne Schwozak. | https://www.mza.cz/actapublica/matrika/detail/4601 |

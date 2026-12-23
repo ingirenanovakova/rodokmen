@@ -71,3 +71,6 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - Tip do matriky.md: než se listuje knihou, hledat farní rejstříky po písmenech (sloupce folií křtů, sňatků a úmrtí zvlášť); jeden snímek rejstříku nahradí desítky snímků knihy a z folia jde snímek dopočítat.
 
 - SOA Třeboň: u řady knih je v prohlížeči v panelu „Index | Poznámky uživatelů“ (prvek `poznamky_b` v rámci `ram_obsah`) rozpis oddílů po vsích se snímky. Číst ho jako první, než se začne listovat. Matriky 1784–1805 bývají vedené po vsích ve zvláštním svazku vedle souhrnného.
+
+- MZA, moravské matriky kolem 1780–1850: kniha farnosti je často dělená na oddíly po obcích (titulní list „Trauungs Buch des Dorfes …“, listuje se od folia 1). Návod by měl radit najít nejdřív oddíl obce (skoky po 10 snímcích), ne listovat po letech celou knihou.
+- V německých zápisech se české příjmení píše foneticky (např. Křížek / Křižka jako „Krischka“); před prohlášením „není“ hledat i tyto tvary.

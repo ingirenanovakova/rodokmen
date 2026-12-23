@@ -105,3 +105,17 @@ id 4605 oddíl Veselá (ověřila uživatelka): 1810–1820 bez Křížka. Dál:
 id 4605 Veselá: 1809 bez sňatků, celé 1809–1820 bez Křížka. Dál křest Antonína (id 4602, oddíl Veselá, 1814–1818).
 
 Nalezen křest Antonína (1817, čp. 16): otec psán Krischka, matka Barbora Jurášová. Dál: sňatek Joseph Krischka × Barbara před 1809 (Slušovice oddaní id 4604, Veselá); křest Barbory Juráš (Veselá před 1800, také Slušovice id 4601).
+
+id 4604 Veselá: 1785–9/1804 bez Krischka × Juras (28. 1. 1799 Joseph Krischka × Barbara Schwozak je jiná nevěsta). Dál 10/1804–1808.
+
+id 4604 Veselá 1785–1808 bez sňatku Krischka × Juras. Další krok: narozené Slušovic id 4601, oddíl Veselá, asi 1785–1800 (Barbara Juras; Joseph Krischka).
+
+id 4601 Veselá 1785–1792: bez Barbary Juras a Josepha Krischky. Stopa: 2/1791 kmotři Georg Juras (sedlák) a Anna. Dál 1793–1800, pak případně před 1785.
+
+id 4601 Veselá 1793–1795: bez nálezu. Dál 1796–1800.
+
+id 4601 Veselá 1785–4/1800 bez nálezu (kromě 4–6/1798 neviděno). Dál: nejdřív úmrtí Barbory / Josefa Krischky po 1817 (věk → rok narození), matrika zemřelých Slušovic; teprve pak starší část id 4601 (před 1785, obce dohromady).
+
+id 4601: 3. 3. 1803 křest Josefa (otec Joseph Krischka, matka Barbara Schefczak?). Ověřit, zda jde o 232 (první manželství?): křty jeho dětí 1804–1817 a úmrtí Barbory.
+
+id 4601 Veselá 1803–1808: Joseph Krischka × Barbara Schwozak (Thomas 1805). Dál: úmrtí Barbory Schwozak (1805–1817) a sňatek Krischka × Juras tamtéž/po 1809; křest Josefa Křížka kolem 1775 (starší část id 4601, čp. 15) a sňatek Johanna Křížka.

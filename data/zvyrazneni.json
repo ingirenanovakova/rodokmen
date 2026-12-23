@@ -2830,5 +2830,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vesela_krest_josef_krizek_1803": {
+  "boxes": [
+   [
+    0.01,
+    0.18,
+    0.99,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_snatek_josef_krizek_1799": {
+  "boxes": [
+   [
+    0.01,
+    0.62,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_tomas_krizek_1805": {
+  "boxes": [
+   [
+    0.01,
+    0.3,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
