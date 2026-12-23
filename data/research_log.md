@@ -1573,6 +1573,24 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 |---|---|---|---|---|---|---|
 | 607 | 2026-12-24 | MZA id 4601 (kniha 4649), Veselá; snímky obrazovky od uživatelky `pracovni/mza4601/157–164` | 4/1800 – 5/1803 (orientačně) | křty Barbary Juras / dětí Josepha Krischky | **Nález:** 3. 3. 1803, čp. 12, Joseph, syn Josepha Krischky (sedlák) a Barbary **Schefczak (?)** – záznam `vesela_krest_josef_krizek_1803`. Kmotři Joseph a Rosina Bobal jako u Antonína 1817. Barbora Juráš mezi dětmi nenalezena. Dál křty 5/1803–1808 a 1809–1817 (id 4602): kdy se mění jméno matky. | https://www.mza.cz/actapublica/matrika/detail/4601 |
 
+## 2026-12-23/24 – Neumannova větev (předci Aloise, od osoby 354–357 výš): žádný nový předek
+
+- **Libuň O 4968 (apu 4f5526da), sňatek Václav Kozák (356) × Anna Brunclíková (357):** nenalezen. Prošlé: obec Libuň sn. 141–147 (1796–1811), Knížnice sn. 99–111 (1784–po 1810). Orientačně (hlavně přehledové zmenšeniny; celé strany jen sn. 100, 110, 146).
+- **Tamtéž, sňatek Václav Brunclík (714) × Anna Hrachovcová (715):** nenalezen. Sn. 9–33 (1771 – začátek 1784) čtené po sloupci ženichů; sn. 4–8 (1770–71, souvislý latinský text) a sn. 34 jen orientačně; Knížnice sn. 99–104 také. Sňatek před 1770 by byl ve svazku 4962 (1680–1769) – neprošel jsem.
+- **Stopy (ne doklad), tentýž svazek:** 6/1779 (sn. 23) Václav Kozák z Jivan × Anna, dcera Matěje Kozáka z Libuně (možná rodiče Václava 356); 10/1772 (sn. 10) Jan Jiránek × Anna, dcera Václava Brunclíka z Knížnice; 1806 (sn. 110) Martin Brunclík, sedlák z Knížnice čp. 24, 36 let. Václav Kozák v Knížnici 1807 (sn. 110, 24 let, ženil se s vdovou) je jiný.
+- **Libuň Z 4972 (apu cb5ccfdd), úmrtí Václava Kozáka:** rejstřík na konci (sn. ~219 = K) začíná až rokem 1838, Václav zemřel před 1837 – hledat v zápisech Libuně po stránkách.
+- **Křest Anny Bímové (355), asi 1782:** Jičín 70-10 (apu f33e92c3) rejstřík narozených města, písmeno B (sn. 206–207, 1771–1784): Bíma tam není (s dokladem). Jičín 70-39 (apu cb6ede59) rejstřík narozených 1784 – asi 1810, B sn. 6–7: Anna Bímová neviděna (orientačně; sn. 8–9 nečteny). **Stopa:** Bímovi tam jsou v Robousích a Lhotě – zkusit rejstřík vsí 70-20 (apu 24439a6a, 1771–1784).
+
+## 2026-12-24 – Novákovi: sňatek František Šimek × Anna Stejskalová (134 × 135), ARON
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 608 | 2026-12-24 | 31-8 (apu 88f6c69d), O, oddíl Kalná | sn. 21–45 (IX 1837 – I 1845), sloupec ženichů ze zmenšených snímků – **orientačně** | sňatek F. Šimek × A. Stejskalová | **Nenalezen** (žádný ženich Šimek). | |
+| 609 | 2026-12-24 | Studenec, rejstřík oddaných 5637 (apu 9ed42e87), 1840–1880 | písmeno S, sn. 14–16 (orientačně) | tamtéž | **Nenalezen**: mezi ženichy 1840–1852 žádný František Šimek (Schimek). | |
+| 610 | 2026-12-24 | Studenec, rejstřík 5636 (apu 0069c7b8), 1819–1840 | jen namátkou sn. 18, 36, 56–58 | totéž a Stejskalovi | Oddíl oddaných za 1839 **nenalezen / neprošlý**. **Stopa:** písmeno S (zřejmě rejstřík narozených): Steiskal Anna 1821 čp. 75 (fol. 379), 1831 čp. 49 (fol. 403); v čp. 201 se Stejskalům rodily děti 1827–1833 (Josef, Vinzenz, Josefa). Která Anna je naše, neověřeno. | |
+
+- **Další krok:** křest Anny Stejskalové v matrice Studence 5243 (apu 613916b5, 1777–1840; fol. 379, rok 1821) – dá ověřit Vincence a Josefu a případné poznámky; sňatek pak hledat ve Studenci za 1839 – I 1840 (kniha 5243), v Martinicích, nebo jinde.
+
 ## Slušovice narození, Veselá 5/1803–1808: dvě manželství Josefa Křížka, nový předek Johann Křížek (464)
 
 | # | datum | pramen | rozsah | cíl | výsledek | odkaz |
