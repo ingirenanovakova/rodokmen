@@ -1355,3 +1355,8 @@ Stopy Misař z indexu 615 (farnost Borová; ženich (otec) × nevěsta, bydlišt
 - **Nalezeno (čteno na snímku):** 23. 6. 1816 Předhradí: Josef Karban, sedlák z Oseka, 28 let, vdovec × Alžběta, dcera Václava Šimona, sedláka z Předhradí, 19 let. Předhradí 07 (matrikaId 10020) sn. 3, fol. 1. Dřívější hledání ve Veltrubech bylo ve špatné farnosti – Předhradí mělo vlastní.
 - **Kde dál:** Předhradí 06 (10019, oddaní 1785–1815, 66 sn.) → Václav Šimon × Dorota Potměšilová; Předhradí 02 (10015, narození 1785–1815) → křest Alžběty asi 1797. Snímek 10019/3 vrátil **HTTP 503**, nic nečteno; web zastaven přes slusne.py, 24. 12. už nepokračovat.
 | 586 | 2026-12-24 | ARON 58-6 (matrika oddaných Chotěborek 1767–1831, apu ade08885), oddíl Lužany, sn. 91 | sňatek Josefa Kopeckého a Anny Pilařové (342, 343) | **NALEZENO:** 23. 7. 1799, č. 65, Josef z Lán (19) × Anna z Lužan (15), bydlí v Lánech; rodiče neuvedeni | chotebor_snatek_josef_kopecky_anna_pilarova_1799 |
+
+## 2026-12-24 (noc) – Maryškové: rodiče Kateřiny Jirsové přes křest jejího syna (Deštná 1)
+- **Nalezeno (čteno na snímku):** Deštná 1 (id 3124) sn. 115, 29. 11. 1805: Franz, syn Jakuba Klátila (Světce čp. 9 (?)) a Kateřiny, dcery Matěje Jirsy, sedláka z Horní Radouně. Nová osoba 646 Matěj Jirsa. Datum: ročník v hlavičce 1805, den 29 pod listopadem (9bris).
+- **Rejstřík** (C sn. 282, M sn. 288–289) končí u M kolem listu 357 – křest Bartoloměje Maryšky (asi 1794, odhadem kolem sn. 80) v něm není; zbývá číst po stranách. Křest Marie Klátilové asi 1801 kolem sn. 105. Orientace: sn. 53 = 1777, sn. 115 = 1805, sn. 160 = asi 1810 (čísla stran se v knize vracejí, neodhadovat podle nich).
+- **Stopa:** tamtéž 18. 11. 1805 Tomáš, syn Franze Klátila, sedláka, také Světce čp. 9, a Roziny, dcery Jakuba Bušty.
