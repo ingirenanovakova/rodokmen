@@ -1462,5 +1462,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "divisov_snatek_josef_janousek_1812": {
+  "boxes": [
+   [
+    0.02,
+    0.05,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vranov_krest_josef_janousek_1787": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    0.45,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

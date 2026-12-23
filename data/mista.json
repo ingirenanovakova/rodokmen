@@ -391,5 +391,12 @@
   "lat": 50.3195,
   "lon": 15.2768,
   "osm": "Cholenice, okres Jičín, Královéhradecký kraj, 507 32, Česko"
+ },
+ "Drahňovice": {
+  "re": "Drahň",
+  "dotaz": "Drahňovice, Česko",
+  "lat": 49.8225,
+  "lon": 14.9016,
+  "osm": "Drahňovice, okres Benešov, Středočeský kraj, Česko"
  }
 }

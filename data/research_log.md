@@ -799,3 +799,16 @@ Potvrzeno uživatelkou: snímky 109.webp (ženich) a 110.png (nevěsta) jsou z t
 - Oprava: dřívější „Janoušek na sn. 4 není“ bylo chybné čtení.
 - Do `osoby.py` nezapsáno.
 | 521 | 2026-12-23 | ARON, **Čistá u Horek N 1853–1879 (31-5836, apu a5100b4f-6609-471d-97c9-257afa2bcbaa), sn. 5–22** (leden 1853 – leden 1854, fol. 2–19), sloupec otce a rodiče, montáže po 2 stranách | hledání Josefa Ludvíka (otec Julie) tam, kde se příjmení Ludvík vyskytuje (Čistá č. 200, 216) | **Orientačně (montáže při ~50 %, čteno sloupec otce):** jediný Ludvík je **Karel Ludvík, baráčník v Čisté č. 200**, otec dcery **Viktorie** (* 13. 2. 1853, sn. 7, fol. 3; syn † Ignáce Ludvíka, baráčníka z č. 200, a Anny, dcery Augustina Hrázeckého (?) z č. 75) – to je rodina Karla Ludvíka z Roztok (deník 396), ne Josef. **Josef Ludvík jako otec dítěte v tomto úseku není.** Úsek je ale jen 1 rok (Josef by se narodil spíš 1850–1870), takže zbývá sn. 23–215 (1854–1879). | pracovni/cista5836/o_5 … o_21.jpg |
+
+## 2026-12-23 – Vranov 04 (SOA Praha, matrikaId 7575, O 1786–1843 + rejstřík, 86 snímků) – sňatek Josef Janoušek × Anna Kopjatová
+- Oddíl „Vranov a Naháč“: sn. 5 (1792–1802, jen přehledně), sn. 6 (1803–1811), sn. 7 (1811–1817), čteno zvětšené snímky obrazovky (30 %).
+- Sňatek Josefa Janouška mezi nimi nevidím – **jen orientačně**, rejstřík ani další oddíly neprošly.
+- Další krok: farnost nevěsty (ves Anny, čtená jako „Dranowzic“, snad Drahňovice – zjistit, kam farně patřila), případně rejstřík této knihy.
+
+## 2026-12-23 – NALEZEN sňatek Josef Janoušek × Anna Kopjatová (Drahňovice patřily k faře Divišov)
+- Rejstřík oddaných **Divišov 27** (SOA Praha, matrikaId 4938), sn. 7, písmeno J: „Janauschek Josephus ex Dranovitz, fol. 101, 1812, 4. 2.“
+- Zápis **Divišov 05** (matrikaId 4916), sn. 26, pag. 101, 2. zápis: https://ebadatelna.soapraha.cz/d/4916/26
+- **4. 2. 1812:** Josef Janoušek, 25 let, bytem z Naháče (popis stavu nečten jistě) × Anna, 18 let, dcera **Jakuba a Anny Kopjatových** (psáno „Koppata/Kopjata“ (?)) z Drahňovic čp. 2 (?), panství Šternberk. Svědci Matěj Maršinek (?), kovář z Drahňovic, a Jan Šejka (?) ze Lhoty.
+- **Otec ženicha v zápisu není** → František (392) a Kateřina (393) zůstávají prob (sedí věk 25 ≈ * 1787 a Naháč).
+- **Nově doloženo:** rodiče Anny (394 Jakub Kopjata, 395 Anna). Anna * asi 1794 (dosud odhad 1790).
+- Do `osoby.py` zatím nezapsáno (čeká na potvrzení).
