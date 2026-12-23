@@ -2782,5 +2782,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "velis_krest_josef_capek_1733": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_dorota_donatova_1732": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_vaclav_donat_katerina_mladejovska_1726": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_vaclav_capek_katerina_kubistova_1720": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

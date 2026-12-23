@@ -1533,7 +1533,36 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 |---|---|---|---|---|---|---|
 | 602 | 2026-12-24 | MZA id 4604 (nejspíš; snímky obrazovky od uživatelky `pracovni/mza4604/97–112`), nadpis „Dorff Wessela“ fol. 1 | 1785 – 9/1804 (orientačně) | sňatek Joseph Krischka × Barbara Juras (232 × 233) | **Nenalezen.** Pozor: 28. 1. 1799 Joseph, syn Johanna Krischky (čtení nejisté), domkaře, čp. 15, 24 let × Barbara, dcera Georga **Schwozaka** (?) – jiná nevěsta, ne naše (nebo první manželství – neověřeno). Zbývá 10/1804–1808. | https://www.mza.cz/actapublica/matrika/detail/4604 |
 
+## Slušovice oddaní (MZA id 4604), Veselá 9/1804–1808: sňatek Krischka × Juráš nenalezen
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 603 | 2026-12-24 | MZA id 4604, Veselá; snímky obrazovky od uživatelky `pracovni/mza4604/113–117` | 1805 – 31. 12. 1808, oddíl uzavřen (orientačně) | sňatek Joseph Krischka × Barbara Juras | **Nenalezen.** Veselský oddíl Slušovic 1785–1820 prošlý bez tohoto sňatku (1809–1820 id 4605). Brali se zřejmě jinde. Barbora „dcera Jiřího Juráše, sedláka tamtéž“ → křest hledat v narozených Slušovic před 1809 (id 4601), oddíl Veselá; v knize Hvozdné 4257 nebyla. | https://www.mza.cz/actapublica/matrika/detail/4604 |
+
 ## 2026-12-24 (noc) – Maryškové: křest Bartoloměje nalezen (Deštná 2)
 - **Nalezeno (čteno na snímku):** Deštná 2 (id 3125, N 1784–1805) sn. 188, 13. 8. 1794: Bartoloměj, Světce čp. 8, syn Pavla Maryšky a Marianny roz. Dvořákové. Kniha je členěná po vsích (uživatelská poznámka u knihy): Světce sn. 173–203.
 - **Stopy (sourozenec, příbuzní, nezapsáno do osob):** sn. 201, 12. 6. 1800 Anna Maryšková, čp. 8, otec Pavel, sedlák; sn. 188, 4. 9. 1794 Marie Anna, dcera Víta Dvořáka (čp. 33) a Marianny roz. Maryškové.
 - **Marie Klátilová:** v oddíle Světce sn. 199–202 (1. 1799 – 11. 1800) jsem žádné dítě Klátilových neviděl (orientačně, sloupec otce). Spolu s Deštnou 1 to mluví pro to, že nevěstou 1818 byla Anna * 2. 6. 1801, ale doloženo to není. Nezkontrolováno: sn. 173–198 pro dřívější Klátilovy, 203.
+
+## Slušovice narození, Veselá 1785–1792: Barbara Juráš ani Joseph Krischka nenalezeni
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 604 | 2026-12-24 | MZA, nejspíš id 4601, oddíl „Dorff Wessela“ (fol. 1–7); snímky obrazovky od uživatelky `pracovni/mza4601/118–137` | narození 1785 – podzim 1792 (orientačně, čteno z celých výřezů) | křest Barbary Juras (233) a Josepha Krischky (232) | **Nenalezeni.** Stopa: 15. 2. 1791 kmotr Josepha Schwaidy je **Georg Juras, sedlák, s manželkou Annou** (`juras1791.png`) – nejspíš Barbořin otec (466); jméno manželky je jen stopa na Barbořinu matku, neověřeno. Dál 1793–1800. | https://www.mza.cz/actapublica/matrika/detail/4601 |
+
+## Slušovice narození, Veselá 1793–1795: Barbara Juráš ani Joseph Krischka nenalezeni
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 605 | 2026-12-24 | MZA id 4601 (potvrzeno adresou snímku), oddíl Veselá; snímky obrazovky od uživatelky `pracovni/mza4601/138–145` | narození 1/1793 – konec 1795 (orientačně) | křest Barbary Juras (233) a Josepha Krischky (232) | **Nenalezeni**, žádné dítě Juráše. Dál 1796–1800, pak před 1785. | https://www.mza.cz/actapublica/matrika/detail/4601 |
+
+## Slušovice narození, Veselá 1796–4/1800: Barbara Juráš ani Joseph Krischka nenalezeni
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 606 | 2026-12-24 | MZA id 4601, oddíl Veselá; snímky obrazovky od uživatelky `pracovni/mza4601/146–156` | narození 1796 – 4/1800 (orientačně; mezi 3/1798 a 7/1798 nejspíš chybí výřez) | křest Barbary Juras (233) a Josepha Krischky (232) | **Nenalezeni**, žádné dítě Juráše. Veselský oddíl 1785–4/1800 tím prošlý; Barbora se nejspíš narodila před 1785 nebo jinde. | https://www.mza.cz/actapublica/matrika/detail/4601 |
+
+## 2026-12-24 – křty Josefa Čapka (608) a Doroty (609), sňatky jejich rodičů 1720 a 1726, ARON
+- **Nalezeno (čteno na snímku):** křest 28. 3. 1733 Josef (169-2 sn 7, str. 6); křest 18. 10. 1732 Dorota, Vesec (169-2 sn 120, str. 230); sňatek 10. 6. 1726 Václav Donát ml. × Kateřina Mladějovská (169-2 sn 272, str. 532); sňatek 14. 7. 1720 Václav Čapek z Kostelce × Kateřina Kubištová (169-1 sn 208, str. 431). Nové osoby 1217, 1219, 2432, 2434, 2436, 2438.
+- **Snímky:** 169-2 narození ≈ strana/2+4–5, oddaní ≈ strana/2+6; 169-1 str. 431 = sn 208.
+- **Nevyřešeno:** společní prarodiče Josefa a Doroty (dispens 1758, z druhého kolena) – z nalezených jmen zatím nevyplývají; hledat mezi rodiči 2432/2434/2436/2438 a jejich manželkami (křty před 1700 v 169-1).
