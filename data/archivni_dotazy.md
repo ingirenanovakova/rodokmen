@@ -63,3 +63,45 @@ Denně nejvýš 10–15 snímků.
 
 ## Alois Neumann * 19. 6. 1865 Čejkovice – křestní zápis
 **Vyřešeno 22. 12. 2026, dotaz není potřeba:** kniha „1788 XXX“ je 123-3351 (N 1788–1902, O 1796–1902, Čejkovice), na ARONu pod ostruženskou signaturou. Křest z 19. 6. 1865 je zapsán (`cejkovice_krest_alois_neuman_1865`).
+
+## Křížkovi, Koldovi, Matiaštíkovi (Veselá, Lutonina, Jasenná) – další snímky z MZA Brno (23. 12. 2026)
+Adresa knihy: https://www.mza.cz/actapublica/matrika/detail/<id>. Stačí snímky obrazovky; denně nejvýš 10–15 snímků (společně s ostatními větvemi). Pořadí:
+1. **Veselá 1784–1809** (kniha 4257, id **4071**, jen 30 snímků): narození Terezie Slabé (asi 1788), Františka Pekaře (asi 1792) a Barbory Zurasové (asi 1790), sňatek Josefa Slabého, případně Josefa Křížka × Barbory. Nejlevnější cesta k další generaci.
+2. **Slušovice, narození 1809–1851** (kniha 4650, id **4602**): křest Antonína Křížka (asi 1816) v té části Veselé, která patřila ke Slušovicím.
+3. **Jasenná 1831–1883** (kniha 4268, id **4080**), oddaní asi 1840–1846: Pavel Kolda × Anna Matiaštíková (nevěsta z Jasenné). Když tam nebude, oddaní v knize 4272 (id 4084).
+4. **Lutonina 1785–1839** (kniha 4271, id **4082**): křest Pavla Koldy ml. (asi 1815) a sňatek Pavel Kolda × Alžběta (asi 1805–1815).
+5. **Bratřejov, narození 1785–1849** (kniha 4004, id **3756**): Alžběta Turčinová (nebo Jurčinová), asi 1790.
+
+Online není: Jasenná 1785–1830 (kniha 4267, v katalogu 0 snímků) – tam by byly křty Anny Matiaštíkové (asi 1820) a jejích rodičů; zeptat se MZA Brno.
+
+**Doplnění – Veselá 4257:** oddaní 1785–1788 a 1791–1801 prošlí (bez nálezu). Teď jsou nejdůležitější **narození asi 1787–1792** v téže knize (Terezie Slabá, František Pekař, Barbora – dcera Jiřího Zurase (?), může jít i o Stropu); potom oddaní 1789–1790 a 1802–1809.
+
+Stav po s6–s10: oddaní 1785–1809 prošlí (chybí jen 1789–1790); narození prošlá po 5/1785, pokračovat rokem 1786 a dál (cíl 1787–1792). Sňatek Křížek × Barbora v této knize (mimo 1789–1790) není a v knize 4258 (oddaní 1810 a 1813, deník 165) se neukázal – hledat v oddacích knihách Slušovic (id 4605, 1809–1857; starší id 4604).
+
+Nalezeno (snímky n11–n16): Terezie Slabá * 12. 3. 1786 (rodiče Josef Slabý × Alžběta Stopová (?)). Zbývají narození 1790–1795: Barbora (nejspíš dcera Georga Stozy/Stopy a Veroniky Oškerové) a František Pekař.
+
+Nalezeno (snímky m17–m22): František Pekař * 8. 10. 1792 (Johann Pekař × Anna Oškerová). Zbývá Barbora: narození 1794–1800 v téže knize.
+
+Snímky p23–p28 (1794–1797): Barbora nenalezena. Zbývá 1796, 1798–1809 v knize 4257; pak narození před 1784 ve Slušovicích (kniha 4649, id 4601, 1753–1808).
+
+Snímky q29–q34 (1797–4/1799): Barbora nenalezena. Nejdřív doplnit rok 1796 (snímek před tím, který začíná únorem 1797); narození po 1800 už nejsou pravděpodobná (Antonín * asi 1816).
+
+Snímky r35–r40 (1799–1802): Barbora nenalezena. Z knihy 4257 zbývá jen rok 1796 (a 5/1785–3/1786); potom Slušovice, narození před 1784 (kniha 4649, id 4601).
+
+Kniha 4257: 23.–24. 12. 2026 skončeno na snímku 14 (křty začátek 1805). Zbývá jen rok 1796 na dřívějším snímku, pak Slušovice před 1784 (kniha 4649, id 4601).
+
+Rok 1796 prošlý (t49): Barbora není. Zbývá 5/1785–3/1786 (začátek knihy 4257), pak Slušovice před 1784.
+
+Snímky u50–u52: narození Veselé 8/1784–1805 v knize 4257 prošlá, Barbora není. Dál jiný den: nejdřív sňatek Josef Křížek × Barbora ve Slušovicích (oddaní id 4604 / 4605), ten může uvést její věk, dům a rodiče; potom narození před 1784 (id 4601).
+
+Slušovice oddaní id 4605: oddíl Slušovice 1810–7/1816 bez Křížka (orientačně). Hledat oddíl Veselá (nadpis Wessela), roky 1809–1818.
+
+Slušovice oddaní id 4605, oddíl Slušovice: prošlé i 11/1816 – konec 1817 (snímky 70–72, orientačně), Křížek není. V oddílu Slušovice už dál nehledat do roku 1817; hledat oddíl Veselá.
+
+id 4605: oddíl začínající před pag. 2 (1810): 1810–1820 bez Křížka; zjistit název obce a rok 1809 (o snímek zpět).
+
+id 4605 oddíl Veselá (ověřila uživatelka): 1810–1820 bez Křížka. Dál: pag. 1 (1809); křest Antonína asi 1816 ve Slušovicích (id 4602, oddíl Veselá); starší oddaní id 4604.
+
+id 4605 Veselá: 1809 bez sňatků, celé 1809–1820 bez Křížka. Dál křest Antonína (id 4602, oddíl Veselá, 1814–1818).
+
+Nalezen křest Antonína (1817, čp. 16): otec psán Krischka, matka Barbora Jurášová. Dál: sňatek Joseph Krischka × Barbara před 1809 (Slušovice oddaní id 4604, Veselá); křest Barbory Juráš (Veselá před 1800, také Slušovice id 4601).

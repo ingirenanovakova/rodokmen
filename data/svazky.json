@@ -1068,6 +1068,21 @@
   "popis": "Římskokatolická farnost Deštná. Latinské zápisy; jmenný rejstřík ženichů na konci knihy (M na sn. 63), sahá jen po list asi 25 (do roku 1783). Starší matriky shořely při požáru města.",
   "odkaz": "https://digi.ceskearchivy.cz/3132/1"
  },
+ "ee769b0b": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 689 (poř.č. 887), 1788-1848",
+  "popis": "římskokatolická matrika ODDANÝCH, Čachotín (1789-1.1847), Hutě + Jilem (11.1788-11.1848), Rankov (5.1791-1.1847)",
+  "snimku": 86,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ee769b0b-7e4c-490d-9763-89e19260124f"
+ },
+ "mza_hvozdna_4257": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "Hvozdná, kniha 4257 – matrika N (1784–1809), O (1785–1809), Z, Veselá",
+  "popis": "Římskokatolická farnost Hvozdná (okres Zlín), ves Veselá; 30 snímků. Snímky obrazovky od rodiny.",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
  "f5060110": {
   "archiv": "Státní oblastní archiv v Hradci Králové",
   "portal": "ARON",
@@ -1075,6 +1090,38 @@
   "popis": "římskokatolická matrika NAROZENÝCH, Lázně Bělohrad, Brtev (do 11.1810), Černín (do 8.1810), Dolní Nová Ves, Horní Nová Ves, Lány, Lukavec u Hořic (do 11.1810), Nový Dvůr (od 8.1796), Svatojánský Újezd (do 11.1810), Přibyslav (8.1795-8.1810), Okrouhle (od 3.1795), Vřesník (do 11.1810)",
   "snimku": 154,
   "url": "https://aron.vychodoceskearchivy.cz/apu/f5060110-681d-49de-8208-a2c4f7b416b8"
+ },
+ "18c1a784": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 87-15 (poř.č. 6097), 1793-1851",
+  "popis": "římskokatolická matrika ODDANÝCH, Bystřice (do 10.1851), Doly + Važice (do 11.1850), Údrnice (do 11.1851), Únětice (do 11.1849), Údrnická Lhota (do 10.1850)",
+  "snimku": 73,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/18c1a784-3ae3-4722-b775-316636b64386"
+ },
+ "38a05158": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 169-11 (poř.č. 12086), 1784-1788",
+  "popis": "římskokatolická matrika ODDANÝCH, Veliš (5.1784-5.1788), Batín (1786-8.1788), Bukvice (1786-2.1787), Chyjice (5.1784-5.1788), Dolany (5.1784-1.1788), Jičíněves (5.1784-1.1788), Kostelec (1786-2.1787), Křelina (6.1785-1.1786), Hlásná Lhota (5.1784-10.1787), Nadslav (1785-1.1788), Podhradí (5.1784-5.1",
+  "snimku": 30,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/38a05158-ecc0-4573-8b43-03c95db685b1"
+ },
+ "845e50a5": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 169-16 (poř.č. 12095), 1797-1850",
+  "popis": "římskokatolická matrika ZEMŘELÝCH, Veliš (do 8.1850), Vokšice (4.1797-11.1850), Bukvice (od 5.1797), Podhradí (do 11.1850), Šlikova Ves (2.1797-9.1850), Křelina (6.1797-10.1850), Vesec (od 9.1797), Hlásná Lhota (od 4.1797), Kostelec (do 5.1850), Jičíněves (od 3.1797), Dolany (4.1797-11.1850), Chyjic",
+  "snimku": 234,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/845e50a5-ebab-463b-9f78-ad5323913885"
+ },
+ "da4e4520": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 31-4 (poř.č. 1927), 1817-1852",
+  "popis": "římskokatolická matrika NAROZENÝCH, Kalná (9.1817-6.1851), Slemeno (9.1817-10.1845), Klášterská Lhota (od 2.1818), Zadní Ždírnice (10.1817-10.1847), Přední Ždírnice (11.1817-11.1845)",
+  "snimku": 400,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/da4e4520-51f8-4a78-acf6-1bdf2efe00bf"
  },
  "ebad_predhradi_07": {
   "archiv": "SOA Praha",
@@ -1091,11 +1138,34 @@
   "snimku": 145,
   "url": "https://aron.vychodoceskearchivy.cz/apu/ade08885-23fb-4cc8-8f31-cb1ad5ed4598"
  },
+ "5a2c3df3": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 169-3 (poř.č. 12070), 1753-1776",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, pouze N - Veliš (3.1756-8.1776), Vokšice (1756-7.1776), Podhradí (1756-8.1776), Bukvice (1756-6.1776), Hlásná Lhota (1756-8.1776), Křelina (6.1756-7.1776), Vesec (1756-3.1776), Nadslav (1756-3.1776), Střevač (1756-7.1776), Štidla (1756-9.1776)",
+  "snimku": 454,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/5a2c3df3-cff6-42a2-8c96-2993506e3800"
+ },
  "trebon_destna_n_1774": {
   "archiv": "SOA Třeboň",
   "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
   "svazek": "Deštná, matrika narozených (N) 1774–1818 (Deštná 1)",
   "popis": "Římskokatolická farnost Deštná. Zápisy chronologicky za celou farnost; na konci rejstřík (C sn. 282, M sn. 288), který ale u M končí kolem listu 357. Ročník 1805 kolem sn. 115.",
   "odkaz": "https://digi.ceskearchivy.cz/3124/1"
+ },
+ "38664082": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 2394 (poř.č. 6650), 1812-1840",
+  "popis": "římskokatolická matrika NAROZENÝCH, Chlum + Lučice, Dobrá Voda (do 10.1837), Janovec (do 9.1836), Hejtice + Komárov + Malčín (6.1812-2.1838), Olešnice + Valečov, Veselý Žďár (2.1812-1839)",
+  "snimku": 203,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/38664082-e22d-4f16-8751-982173c390cf"
+ },
+ "mza_slusovice_4650": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "Slušovice, kniha 4650 – matrika N (1809–1851), Veselá a další obce",
+  "popis": "Římskokatolická farnost Slušovice (okres Zlín); každá obec má vlastní oddíl. Snímky obrazovky od rodiny.",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/4602"
  }
 }

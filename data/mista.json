@@ -440,5 +440,19 @@
   "lat": 49.2788,
   "lon": 14.7157,
   "osm": "Klenovice, okres Tábor, Jihočeský kraj, Česko"
+ },
+ "Údrnice": {
+  "re": "Údrni",
+  "dotaz": "Údrnice, Česko",
+  "lat": 50.3745,
+  "lon": 15.2615,
+  "osm": "Údrnice, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Bukvice": {
+  "re": "Bukvi",
+  "dotaz": "Bukvice, Česko",
+  "lat": 50.4125,
+  "lon": 15.2945,
+  "osm": "Bukvice, okres Jičín, Královéhradecký kraj, Česko"
  }
 }

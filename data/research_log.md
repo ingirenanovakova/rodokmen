@@ -1336,6 +1336,33 @@ Stopy Misař z indexu 615 (farnost Borová; ženich (otec) × nevěsta, bydlišt
 
 | 570 | 2026-12-23 | ARON Horní Branná 4878 (apu 9de41f6a) sn. 255–259; náhledy: Dolní Branná 4890 (apu 61602a85) sn. 130, 150, 170, 190; Pecka 124-14 (apu caecc21f) sn. 110, 214 | sňatek Antonín Ludvík (672) × Dorota (673) v sousedních farnostech | **Nenalezen.** Horní Branná 9/1743 – 11/1747: mezi ženichy Ludvík není (**orientačně**, celé strany). Dolní Branná a Pecka: oddíl sňatků 1740–1746 nečten (rejstřík u Pecky jen písmena J, K). Neprošly ani Studenec a další farnosti | – |
 
+## 2026-12-23 – Janouškovi (předci osoby 12): příprava dalšího čtení, matriky dnes nečteny
+- eBadatelna SOA Praha dnes večer dvakrát vrátila HTTP 503 (záznamy výše), proto neotevřena. Všechny otevřené konce této větve leží v SOA Praha. Projity jen uložené údaje a výřezy: žádný nový předek.
+- Pořadí pro příště (SOA Praha, v prohlížeči, až bude volno):
+  1. Anna Potměšilová (201), * asi 1788, Kostelní Lhota čp. 33: rejstřík Kostelní Lhota 08 (7011), P = sn. 40 → křest v Kostelní Lhotě 01 (7004). Očekávaný přínos: rodné příjmení Magdaleny (403), případně rodiče obou. Zatím nehledáno.
+  2. Marie (101), * 7. 3. 1820 Hořátev čp. 15: Kovanice 04 (7144) sn. 123, spodní půlky stran (dříve čteny jen horní, orientačně). Rozhodne příjmení Vokner a Millerová (202, 203).
+  3. František Janoušek × Kateřina (392/393), před 7/1787: rejstřík v knize Vranov 04 (7575, O 1786–1843). Byl-li sňatek dřív, je potřeba starší kniha.
+  4. Anna Kopjatová (197), * asi 1794 Drahňovice: křest ve faře Divišov (číslo knihy zjistit) → rodné příjmení matky (395).
+  5. Jan Žďára (204) × Anna Vedralová (asi 1805–1813): křest Jana asi 1785 v Skramníkách 14 (11917); sňatek nejspíš ve faře Lipan.
+- Při čtení doplnit i chybějící výřezy starších zápisů Janoušků (vypíše je `tools/kontrola.py`, např. sňatek 1905, křty 1872 a 1885).
+
+## 2026-12-23 – Kadeřábkovi (předci osoby 26): jen uložené snímky, archiv dnes neotevřen
+- SOA Praha dnes neotevřena (503, pokyn na dnešek). Všechny otevřené konce větve (104–107, 210–215 a výš) leží v ní.
+- Prošlé z disku: sňatek Prejza × Kovaříková 18. 11. 1822 (`zdroje/`, celý zápis) a výřezy křtu 1835 (`pracovni/m1835.jpg`, `s1835.jpg`, `pr1822*.jpg`). **Žádný nový předek.** Příjmení matky Kateřiny Kovaříkové v křtu 1835 zůstává nejisté (rozpor se Sochovou trvá).
+- Stopa (ne doklad): svědkem sňatku 1822 je Jiří Prejza, domkář z Tatec – nejspíš příbuzný ženicha (bratr nebo strýc).
+- Pořadí pro příště (SOA Praha, v prohlížeči):
+  1. Křest Václava Prejzy (106), Tatce, asi 1795–1798: rejstřík Skramníky 17 (11931), písmeno P → kniha Skramníky 11 (11920). Očekávaný přínos: ověření matky Doroty (213, teď „prob“) a jejích rodičů. V deníku jsem to hledání nenašel.
+  2. Křest Kateřiny Kovaříkové (107), Chotutice čp. 40 nebo 3, asi 1799: tentýž rejstřík, písmeno K 1795–1807 (v knize samé nenalezena jen orientačně).
+  3. Úmrtí Magdaleny Kadeřábkové (105), po 8/1839: rejstřík zemřelých Vyšehořovice 26 (8153) a kniha 22 (8148). Věk při úmrtí zúží rok narození a tím hledání křtu.
+  4. Křest Ludmily Korotvičkové (211) v Přistoupimi čp. 26, asi 1765–1775 (farnost a knihu zjistit).
+
+## 2026-12-23 – Křížkovi, Koldovi, Matiaštíkovi (předci osoby 29): katalog MZA, snímky dnes neotevřeny
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 571 | 2026-12-23 | uložené přepisy (1810, 1841, 1846, 1869) a obrázky `pracovni/hvozdna_s28_1816`, `s29_johann`, `s29_jurik` | jen tyto | nové údaje o předcích 232–239, 466–470 | **Žádný nový předek.** Výřezy zápisů z Lutoniny (1846, 1869, 1877, 1879) uložené nejsou. Snímky MZA dnes neotevřeny: denní limit vyčerpán čtením v Losenici (ř. 557). | – |
+| 572 | 2026-12-23 | MZA, hledání knih (skript přes brzdu): Lutonina, Veselá, Jasenná, Vizovice, Bratřejov, Hvozdná (vždy 1. strana výsledků) | jen katalog | dosud neprošlé knihy | **Nalezeny** (číslo knihy / id): **4257 / 4071 Veselá N, O, Z 1784–1809, jen 30 sn.**; 4650 / 4602 Slušovice, narození 1809–1851 (**část Veselé patří do Slušovic** – tam mohl být pokřtěn Antonín Křížek, * asi 1816); 4649 / 4601 Slušovice 1753–1808; 4268 / 4080 Jasenná 1831–1883 (206 sn.); 4271 / 4082 Lutonina 1785–1839 (133 sn.); 4004 / 3756 Bratřejov, narození 1785–1849; 4910 / 4789 Vizovice 1768–1784. **4267 Jasenná 1785–1830 má v katalogu 0 snímků** (online není). | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
 ## 2026-12-23 (noc) – Maryškové: svatby 1818 a 1783 (Deštná)
 - **Nalezeno (čteno na snímku):** 11. 5. 1818 Bartoloměj Maryška (24, Světce čp. 8, syn Pavla a Marianny roz. Dvořákové) × Marie (17, čp. 9, dcera Jakuba Klátila a Kateřiny roz. Jirsové). Deštná 11 (id 3134) sn. 11, přes rejstřík sn. 192.
 - **Nalezeno:** 28. 1. 1783 Pavel, syn Pavla Maryšky × Marie Anna, dcera Tomáše Dvořáka, Světce čp. 8. Deštná 9 (id 3132) sn. 24, přes rejstřík sn. 63. Nové osoby 640, 642.
@@ -1344,19 +1371,148 @@ Stopy Misař z indexu 615 (farnost Borová; ženich (otec) × nevěsta, bydlišt
 - **Pozn.:** Deštná má podle popisu archivu matriky až od 1774 (starší shořely) – Maryšky výš už jen přes urbáře / soupisy poddaných / gruntovní knihy.
 - **Karbanovi:** dnes nehledáno (eBadatelna mívá noční odstávku).
 
+## 2026-12-23/24 – Veselá 1784–1809 (MZA 4257): oddaní, pět snímků obrazovky od uživatelky
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 573 | 2026-12-23 | MZA 4257 (id 4071), oddaní Veselé; `pracovni/mza4257/o1–o5` | 11/1785–10/1788 a 2/1791–6/1801 (orientačně; zápis 10/1786 vybledlý, nepřečten). **Chybí 1789–1790** (asi str. 1 před str. 2) a případně 1802–1809 | sňatek Josefa Slabého (470), Johanna Pekaře (468), Josefa Křížka × Barbory (232 × 233) | **Žádný ze tří sňatků tu není.** Stopy (vztah nedoložen): 14. 11. 1785 čp. 27 Martin Slabaj (20) × Veronika (příjmení nejisté; snad svědek Martin Slabý 1810); 8/1792 čp. 33 Johann Slabaj (54) × Marina (…); 1793 čp. 13 nebo 15 Franz Krischka/Křižka (?) (18) × Veronika Šublová (?) (18); 1801 čp. 28 a 31 svatby v rodině Stropů. Častý svědek **Georg Stropa, sedlák z Veselé** – u Barbořina otce (1841 čteno „Georg Zuras (?)“) hledat při křtu obě podoby. | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Veselá 1784–1809 (MZA 4257): dalších pět snímků obrazovky od uživatelky
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 574 | 2026-12-23 | MZA 4257 (id 4071); `pracovni/mza4257/s6–s10` | oddaní 1804–1809; narození 8/1784–5/1785 (orientačně) | Josef Křížek × Barbora (232 × 233); křty 1787–1792 | **Sňatek Křížek × Barbora v oddacích zápisech 1804–1809 není** (s předchozími snímky prošlí oddaní 1785–1809 kromě 1789–1790). Narození 1784–1785: žádný z hledaných (Sabla/Šubla, Mikulík, Plšek, Šejda, Schwotz, Mechalíček). Křest 1785 na s10 je poslední zápis roku, dál následuje 1786. | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Veselá 1784–1809 (MZA 4257): křty 1786–1789 – NALEZENA Terezie Slabá
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 575 | 2026-12-23 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/n11–n16` | 3/1786 – 11/1789 (šest snímků) | křty 235 (Terezie Slabá), 234 (František Pekař), 233 (Barbora) | **Nalezena Terezie, * 12. 3. 1786, Josef Slabý × Alžběta Stopová (?)** → nová 471 (prob). Bratr František * 2. 4. 1789 (SIDE). František Pekař ani Barbora v těchto letech nejsou. Stopa k Barboře: * 4/1789 čp. 32 Veronika, dcera **Georga Stozy/Stopy** a Veroniky Oškerové – možná sestra; otec Barbory čten 1841 „Georg Zuras (?)“. | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
 ## 2026-12-23 (noc) – Klátil × Jirsová: svatby ze Světců 1788–1803 (Deštná 10)
 - **Nenalezeno (orientačně):** Jakub Klátil × Kateřina Jirsová v oddíle Světce knihy Deštná 10 (id 3133), sn. 96–102 (1788–1803). Sn. 96–98 a 102 zčásti ve zvětšení, sn. 99–101 jen zběžně; sn. 95 (1784–1788) a společné zápisy celé farnosti neprošly. Oddíl Světce je na sn. 95–102 (podle uživatelské poznámky u knihy). Deštná 9 (id 3132) má na konci jiné seznamy, svatby po roce asi 1784 jsou v knize 10.
 - **Stopy (nedoklad):** sn. 98 (asi 1793) Josef Klátil, chalupník; sn. 102 (3. 11. 1801) Franz Klátil, sedlák ze Světců čp. 9 (čtení čp. nejisté), vdovec 49 let × dcera domkáře ze Světců čp. 11.
 - **Další krok:** svatba nejspíš ve farnosti nevěsty – zjistit, kam patřila Horní Radouň (z přehledu na webu ani z vyhledávání v DigiArchivu to zatím nevyšlo), a projít tam oddané asi 1790–1801.
+
+## Veselá 1784–1809 (MZA 4257): křty 1790–1793 – NALEZEN František Pekař
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 576 | 2026-12-23 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/m17–m22` | 1/1790 – 10/1793 (orientačně; mezi 20. 1. a 8. 10. 1792 možná chybí část) | křty 234 (František Pekař), 233 (Barbora) | **Nalezen František Pekař * 8. 10. 1792 čp. 28, Johann Pekař × Anna Oškerová** → 468 doloženo, nová 469. Alžběta Slabá * 8. 10. 1791 (sestra Terezie, SIDE). **Barbora v 1790–1793 není.** Georg Stoza/Stopa × Veronika Oškerová: syn Martin * 29. 10. 1790 (s Veronikou 4/1789 → Barbora, je-li jejich, asi před 1784 nebo po 1793). | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Veselá 1784–1809 (MZA 4257): křty 1794–1797 – Barbora nenalezena
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 577 | 2026-12-23 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/p23–p28` | 1/1794 – 7/1795, 2–4/1797 a jeden další snímek s křty březen(?) a 5. ?. po roce 1797 (orientačně; **1796 a část roku 1795 po červenci neviděny**) | křest Barbory (233) | **Barbora není.** Sestry: Anna Slabá * 5/1794, Anna Pekařová * 19. 7. 1795 (SIDE). Georg Stopa (Stoza): vedle páru s Veronikou (kmotři 1797) i Georg × Francisca Pappak (?), dcera Francisca. „Barbara Schwozin“ u křtů 1797 je nejspíš porodní bába. | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+
 | 578 | 2026-12-23 | ARON 31-17 (rejstřík oddaných 1806–1830) sn. 23–26 (S); 31-13 sn. 27, 33 (rejstřík narozených 1822–1828); Lázně Bělohrad 85-12 (apu e80c9044) sn. 119–120 (ženichové S od 1817) | sňatek Stuchlík × Kopecká, křest Kateřiny Stuchlíkové (asi 1824) | **Nenalezeno** (orientačně, celé strany zmenšené). Stuchlíkové se do Čisté nejspíš přistěhovali později. Neprošly: Bělohrad 1811–1816, rejstříky narozených Bělohradu pod S, 31-18 | – |
 | 579 | 2026-12-23 | ARON 85-19 (rejstřík narozených Lázně Bělohrad 1771–1830, apu 6a75239a) sn. 40, 42–45 (K); 85-7 (apu f5060110) sn. 96 | křest Kateřiny Kopecké (171) | **NALEZENO (přiřazení prob):** * 15. 7. 1805 Lány, rodiče mlynář Josef Kopecký a Anna Pilařová, děd Jan Pilař z Lužan. V Lánech další děti: Josef 1800, Anna 1803, František 1807, Barbora 1809 (jen z rejstříku) | lany_krest_katerina_kopecka_1805 |
+
+## Veselá 1784–1809 (MZA 4257): křty 1797–4/1799 – Barbora nenalezena
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 580 | 2026-12-23 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/q29–q34` | 6/1797 – 4/1799 (orientačně) | křest Barbory (233) | **Barbora není.** Sestry: Marina Pekařová * 12/1798, Veronika Slabá * 3. 2. 1799 (SIDE). Stopa: * 14. 10. 1798 Francisca, dcera **Franze Krischky (Křižky?)**, čtvrtláníka, a Anny roz. Huschin (?), kmotři Georg a Veronika Stopovi. **V knize 4257 dosud neviděné: rok 1796 (mezi 7/1795 a 2/1797), 5/1785–3/1786 a od 5/1799.** | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Veselá 1784–1809 (MZA 4257): křty 12/1799 – 1802 – Barbora nenalezena
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 581 | 2026-12-24 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/r35–r40` | 12/1799 – začátek 1802 (orientačně) | křest Barbory (233) | **Barbora není.** Sestry: Kateřina Pekařová * 1801, Františka Slabá * 1802 (SIDE). Rok 1796 stále neviděn. Po roce 1800 už Barbora být nemůže (Antonín * asi 1816). | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Veselá 1784–1809 (MZA 4257): křty 1802 – 1/1805 – Barbora nenalezena, konec listování u snímku 14
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 582 | 2026-12-24 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/s2_41–s2_47` | 1802 – 15. 1. 1805 (orientačně) | křest Barbory (233) | **Barbora není.** Sestra Františka Pekaře: Terezie * 31. 10. 1804 (SIDE). **Uživatel skončil na snímku 14 knihy.** Zbývá rok 1796 (snímek mezi 7/1795 a 2/1797, tedy před snímkem 14). | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## 2026-12-24 – Čapkovi a Hanušovi (osoby 76, 152, 153 → nově 304–306), ARON
+- Rejstřík farnosti Veliš 137-11 (apu 075c24d7, 1790–1838), písmeno Č sn. 14–16: u roku 1826 „Čapek Josef, Veliš, křest str. 36“. Sňatek Josefa staršího v rejstříku Veliše není (nevěsta z Údrnice).
+- **Křest Josefa Čapka (76) NALEZEN:** 19. 3. 1826, čp. 10 (169-7 sn. 22); matka Anna, dcera Jana Hanuše z Údrnic čp. 4.
+- **Sňatek Josef Čapek × Anna Hanušová NALEZEN:** listopad 1817, Údrnice (87-15, sn. 42, str. 8).
+- **Křest Josefa * 17. 1. 1794** (169-6 sn. 12, čp. 11, otec Václav); **sňatek Václav Čapek × Anna Janoušková 22. 10. 1786** (169-11 sn. 5); **úmrtí** Anny 1842, Josefa 1843 (169-16 sn. 16), Václava 1847 (sn. 17); rejstřík 169-18 (1839–1850) písm. Č sn. 6.
+- Nezapsaná stopa: † 6. 6. 1796 Josef Čapek čp. 11, asi 65 let (169-15 sn. 10, str. 7) – možná Václavův otec.
+- **Neúspěšně (orientačně):** křest Anny Hanušové (asi 1798–99) v 87-8 (apu bbfcb97c), oddíl Údrnice sn. 65–69 (1796–1801) – žádná Anna Jana Hanuše z čp. 4. Sňatky Veliš 169-12 sn. 4–5 (1788–6/1790) Václava Čapka nemají (ten byl 1786).
+- Další: křest Václava Čapka (asi 1766–67) a Anny Janouškové (asi 1760–64, Bukvice) – starší matriky Veliše (169-4 1776–1784, 169-3 1756–1776, rejstřík 169-17); křest Anny Hanušové a sňatek Jana Hanuše (rejstřík Libáně 87-19 / 87-20).
+
+## Veselá 1784–1809 (MZA 4257): křty 1796 – Barbora nenalezena
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 583 | 2026-12-24 | MZA 4257 (id 4071), narození; snímek obrazovky od uživatelky `pracovni/mza4257/t49.png` | rok 1796 (dva zápisy mezi nadpisy 1796 a 1797) | křest Barbory (233) | **Barbora není** (jen Antonia Mikulová 27. 5. a Johann 31. 12.). V narozených zbývá neviděné 5/1785–3/1786. | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Veselá 1784–1809 (MZA 4257): křty 1785–1787 – Barbora nenalezena, narození 1784–1805 uzavřena
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 584 | 2026-12-24 | MZA 4257 (id 4071), narození; snímky obrazovky od uživatelky `pracovni/mza4257/u50–u52` | 1/1785 – 5/1785 (zakončeno podpisem kněze), 3/1786 – 10/1787 (orientačně) | křest Barbory (233) | **Barbora není.** Po 10. 5. 1785 následuje zakončení a další oddíl začíná až 1786, takže mezera 5/1785–3/1786 je nejspíš prázdná. **Závěr: ve Veselé 8/1784–1805 Barbora pokřtěna nenalezena** (orientačně, snímky obrazovky). Dál: sňatek Křížek × Barbora (Slušovice oddaní, id 4604/4605) nebo narození před 1784 (Slušovice kniha 4649, id 4601). | https://www.mza.cz/actapublica/matrika/detail/4071 |
+
+## Slušovice oddaní 1809–1857 (MZA id 4605): sňatek Josef Křížek × Barbora – zatím nenalezen
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 585 | 2026-12-24 | MZA id 4605, oddíl nejspíš pro Slušovice (čp. do 144); snímky obrazovky od uživatelky `pracovni/mza4605/53–69` | 1810 – 7/1816 (orientačně, výřezy; ne všechny strany) + několik zápisů bez viditelného roku | sňatek Josef Křížek × Barbora (233) | **Nenalezen**, v poslaných výřezech není žádný Křížek ani nevěsta Barbora. Dál hledat oddíl **Veselá** v téže knize (nadpis Wessela). | https://www.mza.cz/actapublica/matrika/detail/4605 |
+
+Doplnění (2026-12-24): sňatek Křížek × Barbora – MZA id 4605, oddíl Slušovice, také 11/1816–1817 bez Křížka (pracovni/mza4605/70–72, orientačně).
 
 ## 2026-12-24 (noc) – Karbanovi: sňatek Josefa Karbana a Alžběty Šimonové NALEZEN
 - **Nalezeno (čteno na snímku):** 23. 6. 1816 Předhradí: Josef Karban, sedlák z Oseka, 28 let, vdovec × Alžběta, dcera Václava Šimona, sedláka z Předhradí, 19 let. Předhradí 07 (matrikaId 10020) sn. 3, fol. 1. Dřívější hledání ve Veltrubech bylo ve špatné farnosti – Předhradí mělo vlastní.
 - **Kde dál:** Předhradí 06 (10019, oddaní 1785–1815, 66 sn.) → Václav Šimon × Dorota Potměšilová; Předhradí 02 (10015, narození 1785–1815) → křest Alžběty asi 1797. Snímek 10019/3 vrátil **HTTP 503**, nic nečteno; web zastaven přes slusne.py, 24. 12. už nepokračovat.
 | 586 | 2026-12-24 | ARON 58-6 (matrika oddaných Chotěborek 1767–1831, apu ade08885), oddíl Lužany, sn. 91 | sňatek Josefa Kopeckého a Anny Pilařové (342, 343) | **NALEZENO:** 23. 7. 1799, č. 65, Josef z Lán (19) × Anna z Lužan (15), bydlí v Lánech; rodiče neuvedeni | chotebor_snatek_josef_kopecky_anna_pilarova_1799 |
 
+## Slušovice oddaní (MZA id 4605): další oddíl obce (titul zatím neviděn) – bez Křížka 1810–1820
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 587 | 2026-12-24 | MZA id 4605; snímky obrazovky od uživatelky `pracovni/mza4605/74–83`; před ním titul oddílu Trnava (1809) | oddíl od pag. 2 (1810) do 1834, pro nás důležité 1810–1820 (orientačně) | sňatek Josef Křížek × Barbora (233) | **Nenalezen** (žádný Křížek ani nevěsta Barbora). Příjmení Slabaj, Oškera, Dwilek, Krischka, Stopa – možná oddíl Veselé, ale 1834 ženich „von Wesela“, takže **neověřeno**. Potřeba titulní strana oddílu s rokem 1809 (o snímek zpět). | https://www.mza.cz/actapublica/matrika/detail/4605 |
+
+## 2026-12-24 – Čapkovi a Janouškovi z Bukvice (osoby 304, 305 → nově 608–611), ARON
+- **Nalezeno (čteno na snímku):** 10. 10. 1767 Veliš křest Václava, otec Josef Čapek, matka Dorota (169-3 sn 10, str. 15). 2. 4. 1762 Bukvice křest Anny, otec Jan „Ganauček“ (Janoušek?), matka Anna (169-3 sn 43, str. 89) – ztotožnění s nevěstou 1786 jen pravděpodobné.
+- **Rejstřík 169-17 (orientačně, čteno zmenšené):** narození písm. Č sn 21–22, J sn 69–71. Děti Josefa a Doroty Čapkových ve Veliši: * 1759 Dorota, * 13. 7. 1763 Václav (III 10, asi zemřel; neověřeno), * 10. 10. 1767 Václav, v čp. 11 další do 1777. V J5 (1754–1773) není z Bukvice žádná Janoušková, Anna jen „Janečková“ 1762.
+- **Další krok:** sňatek Josefa Čapka × Doroty (asi 1757–58, 169-3 oddaní) → jméno Josefova otce; sňatek Jana Janouška × Anny (169-3 / 169-2); † 1796 Josef Čapek čp. 11.
+
+Doplnění (2026-12-24): oddíl na snímcích `pracovni/mza4605/76–83` je podle uživatelky **Veselá** (dívala se na titul). Závěr: ve veselském oddílu id 4605 sňatek Křížek × Barbora v letech 1810–1820 není (orientačně); rok 1809 (pag. 1) neviděn.
+
+Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809“ (`pracovni/mza4605/84`), v roce 1809 žádný sňatek. Veselský oddíl id 4605 je tak 1809–1820 bez Křížka.
+
 ## 2026-12-24 (noc) – Maryškové: rodiče Kateřiny Jirsové přes křest jejího syna (Deštná 1)
 - **Nalezeno (čteno na snímku):** Deštná 1 (id 3124) sn. 115, 29. 11. 1805: Franz, syn Jakuba Klátila (Světce čp. 9 (?)) a Kateřiny, dcery Matěje Jirsy, sedláka z Horní Radouně. Nová osoba 646 Matěj Jirsa. Datum: ročník v hlavičce 1805, den 29 pod listopadem (9bris).
 - **Rejstřík** (C sn. 282, M sn. 288–289) končí u M kolem listu 357 – křest Bartoloměje Maryšky (asi 1794, odhadem kolem sn. 80) v něm není; zbývá číst po stranách. Křest Marie Klátilové asi 1801 kolem sn. 105. Orientace: sn. 53 = 1777, sn. 115 = 1805, sn. 160 = asi 1810 (čísla stran se v knize vracejí, neodhadovat podle nich).
 - **Stopa:** tamtéž 18. 11. 1805 Tomáš, syn Franze Klátila, sedláka, také Světce čp. 9, a Roziny, dcery Jakuba Bušty.
+
+## 2026-12-24 (noc) – Novákovi: předci Miloslava Nováka (8), farnost Dolní Kalná (ARON)
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 588 | 2026-12-24 | 31-14 (rejstřík N 1831–1851) a 31-4 (apu da4e4520) | rejstřík S sn. 37–42; kniha sn. 169 | křest Anny Šimkové (67) | **Nalezen:** * 19. 5. 1845 Dolní Kalná čp. 189; rodiče 134, 135 a jejich rodiče (268–271, 538, 542). | `dolni_kalna_krest_anna_simkova_1845` |
+| 589 | 2026-12-24 | tamtéž | rejstřík sn. 37; kniha sn. 384 | křest Štěpána Stránského (66) | **Nalezen:** 26. 12. 1831 Přední Ždírnice čp. 10; rodiče 132, 133. | `predni_zdirnice_krest_stepan_stransky_1831` |
+| 590 | 2026-12-24 | 31-8 (apu 88f6c69d), O 1821–1852 | oddíl Přední Ždírnice od sn. 97 | sňatek Jan Stránský × Anna Kordíková | **Nalezen:** 6. 2. 1825; rodiče 264–267. | `predni_zdirnice_snatek_jan_stransky_anna_kordikova_1825` |
+| 591 | 2026-12-24 | 31-7 (apu 95f622ed), O 1764–1821 | oddíl Přední Ždírnice sn. 110–112 (orientačně) | sňatek Jan Stránský × Anna Štefanová | **Nalezen:** 26. 2. 1797 (sn. 111); nový předek Antonín Stránský (528). | `predni_zdirnice_snatek_jan_stransky_anna_stefanova_1797` |
+| 592 | 2026-12-24 | tamtéž | oddíl Kalná, sn. 42 | sňatek Jan Šimek × Marie Nosková | **Nalezen:** 20. 4. 1812 (35 a 30 let); rodiče ženicha neuvedeni. | `dolni_kalna_snatek_jan_simek_marie_noskova_1812` |
+| 593 | 2026-12-24 | tamtéž | oddíl Kalná, sn. 33–42 (asi 1792–1815), čteny zmenšené sloupce jmen – **orientačně** | sňatek Josef Kordík × Anna Vaňková | **Nenalezen.** Stopy: sn. 34 „Waclaw … × Marie, dcera Kordíka, čp. 68“ (asi 1796) a „Josef, syn Josefa Waňka z Huttendorfu × Marie Mašková“ (1795, možná bratr Anny). | |
+| 594 | 2026-12-24 | zápis sňatku Štěpána Stránského 1867 (už v datech) | znovu čteno na snímku | řemeslo Vincence Stejskala | Čte se „kováře“ (dříve „bováře“), opraveno v přepisu i u osoby 270. Přidán výřez a rámeček. | `dolni_kalna_snatek_stepan_stransky_1867` |
+
+- **Orientace v knihách:** 31-8 je po vsích (Kalná asi sn. 3–60, Přední Ždírnice od sn. 97); 31-7 má do 1784 celou farnost, pak vsi (Kalná sn. 32–43, Přední Ždírnice sn. 110–112).
+- **Další krok:** Kordík × Vaňková (31-7, i jiné oddíly nebo farnost nevěsty Huttendorf); František Šimek × Anna Stejskalová (31-8, oddíl Kalná, asi sn. 30–50, **zatím nehledáno**).
+
+
+## 24. 12. 2026 – předci Anny Mišičkové (47)
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 595 | 2026-12-24 | ee769b0b (sign. 689, O 1788–1848) | oddíl Jilem sn. 40, 42–45 (orientačně mimo zápis 1819) | sňatek Jan Mišička × Svobodová | **Nalezen:** 9. 11. 1819 (sn. 44): Jan, šenkýř z Malčína, 36 let, vdovec × Marie, dcera Jakuba Svobody z Jilmu, 37 let. Nový předek Jakub Svoboda (754). | `jilem_snatek_jan_misicka_marie_svobodova_1819` |
+| 596 | 2026-12-24 | 38664082 (sign. 2394, N 1812–1840) | rejstřík narozených a oddíl Malčín, str. 167 | křest Antonína Mišičky (188) | **Nalezen:** * 25. 9. 1820 Malčín čp. 19 (sn. 88); matka Marie, dcera Jakuba Svobody, hajného z Jilmu, a Kateřiny (?) (755). | `malcin_krest_antonin_misicka_1820` |
+| 597 | 2026-12-24 | tamtéž | str. 181 (sn. 96) | další děti v Malčíně čp. 19 | Anna * 20. 10. 1830, nemanželská dcera Anny, dcery Jana Mišičky a snad Rozálie (?) – nejspíš dcera z prvního manželství. Zapsáno jako boční příbuzní. | `malcin_krest_anna_misickova_1830` |
+| 598 | 2026-12-24 | 651e8ad8 (sign. 2548, O Štěpánov) | oddíl Štěpánov sn. 90–92 (asi 1806–1835), sn. 98 – **orientačně** | sňatek Jan Beránek × Anna Škvařilová (378 × 379) | **Nenalezen.** Sn. 89 (do 1801) na Beránka neprohlížen. Asi se brali jinde. |  |
+| 599 | 2026-12-24 | d3e8f5eb (sign. 2396, O Lučice) | oddíl Malčín sn. 16–20 (1788–1822), zmenšené snímky – **orientačně** | první sňatek Jana Mišičky (vdovec 1819) | **Nenalezen.** |  |
+| 600 | 2026-12-24 | 4ceea380 (sign. 682, N Čachotín) | oddíl Jilem sn. 70–75 (1789–1796) – **orientačně** | křest Marie Svobodové (* asi 1782) | **Nenalezen** (kniha oddílu začíná až 10/1788). Stopa: Jan Svoboda, kovář v Jilmu (dcery 1790, 1792; matka Anna Pavlasová) – vztah nedoložen. |  |
+
+- **Další krok:** křest Jana Mišičky (asi 1783; původ neznámý – zkusit d37511b0, NOZ Lučice 1779–1783, zatím neprohlédnuto) a křest Marie Svobodové (asi 1782; zjistit, kam Jilem patřil před 1788).
+
+## Veselá (farnost Slušovice): nalezen křest Antonína Křížka 1817
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 601 | 2026-12-24 | MZA id 4602 (kniha 4650), narození, oddíl Veselá; snímky obrazovky od uživatelky `pracovni/mza4602/85–96` | 1814 – 1818 (orientačně; z 1816 chybí 3–7) | křest Antonína Křížka (116) | **Nalezen: * 18. 11. 1817, čp. 16**, otec Joseph **Krischka** (Křižka) sedlák, matka Barbara, dcera † Georga **Jurase**. Jméno otce je tedy v německých zápisech Krischka – při dalším hledání brát v úvahu. V uložených svatbách Hvozdné 1785–1809 sňatek Joseph Krischka × Barbara nevidím. | https://www.mza.cz/actapublica/matrika/detail/4602 |

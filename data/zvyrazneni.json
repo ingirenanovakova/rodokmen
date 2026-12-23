@@ -2315,6 +2315,78 @@
   "status": "ok",
   "note": ""
  },
+ "vesela_krest_terezie_slaba_1786": {
+  "boxes": [
+   [
+    0.01,
+    0.27,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_franz_slaby_1789": {
+  "boxes": [
+   [
+    0.01,
+    0.46,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_frantisek_pekar_1792": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.31
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_alzbeta_slaba_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.33,
+    0.99,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_anna_pekarova_1795": {
+  "boxes": [
+   [
+    0.01,
+    0.44,
+    0.99,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_anna_slaba_1794": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "lany_krest_katerina_kopecka_1805": {
   "boxes": [
    [
@@ -2322,6 +2394,198 @@
     0.35,
     0.995,
     0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_marina_pekarova_1798": {
+  "boxes": [
+   [
+    0.01,
+    0.73,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_veronika_slaba_1799": {
+  "boxes": [
+   [
+    0.01,
+    0.63,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_katerina_pekarova_1801": {
+  "boxes": [
+   [
+    0.01,
+    0.1,
+    0.99,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_frantiska_slaba_1802": {
+  "boxes": [
+   [
+    0.01,
+    0.13,
+    0.99,
+    0.55
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_terezie_pekarova_1804": {
+  "boxes": [
+   [
+    0.01,
+    0.09,
+    0.99,
+    0.53
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_josef_capek_1826": {
+  "boxes": [
+   [
+    0.01,
+    0.79,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "udrnice_snatek_josef_capek_anna_hanusova_1817": {
+  "boxes": [
+   [
+    0.01,
+    0.77,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_josef_capek_1794": {
+  "boxes": [
+   [
+    0.01,
+    0.78,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_vaclav_capek_anna_janouskova_1786": {
+  "boxes": [
+   [
+    0.01,
+    0.58,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_anna_capkova_1842": {
+  "boxes": [
+   [
+    0.01,
+    0.77,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_josef_capek_1843": {
+  "boxes": [
+   [
+    0.01,
+    0.86,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_vaclav_capek_1847": {
+  "boxes": [
+   [
+    0.01,
+    0.85,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dolni_kalna_krest_anna_simkova_1845": {
+  "boxes": [
+   [
+    0.01,
+    0.4,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "predni_zdirnice_krest_stepan_stransky_1831": {
+  "boxes": [
+   [
+    0.05,
+    0.37,
+    0.99,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "predni_zdirnice_snatek_jan_stransky_anna_kordikova_1825": {
+  "boxes": [
+   [
+    0.01,
+    0.58,
+    0.99,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dolni_kalna_snatek_stepan_stransky_1867": {
+  "boxes": [
+   [
+    0.01,
+    0.66,
+    0.99,
+    0.89
    ]
   ],
   "status": "ok",
@@ -2357,6 +2621,30 @@
   "status": "ok",
   "note": ""
  },
+ "velis_krest_vaclav_capek_1767": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_anna_janouskova_1762": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "destna_krest_franz_klatil_1805": {
   "boxes": [
    [
@@ -2370,6 +2658,78 @@
     0.51,
     0.98,
     0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jilem_snatek_jan_misicka_marie_svobodova_1819": {
+  "boxes": [
+   [
+    0.035,
+    0.645,
+    0.955,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "malcin_krest_antonin_misicka_1820": {
+  "boxes": [
+   [
+    0.03,
+    0.665,
+    0.88,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "predni_zdirnice_snatek_jan_stransky_anna_stefanova_1797": {
+  "boxes": [
+   [
+    0.01,
+    0.45,
+    0.99,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "dolni_kalna_snatek_jan_simek_marie_noskova_1812": {
+  "boxes": [
+   [
+    0.11,
+    0.575,
+    0.92,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "malcin_krest_anna_misickova_1830": {
+  "boxes": [
+   [
+    0.005,
+    0.565,
+    0.99,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_anton_krizek_1817": {
+  "boxes": [
+   [
+    0.01,
+    0.58,
+    0.99,
+    0.87
    ]
   ],
   "status": "ok",

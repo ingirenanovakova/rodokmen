@@ -773,7 +773,7 @@
   "druh": "O",
   "datum": "19. 2. 1867",
   "nazev": "Sňatek Štěpána Stránského a Anny Šimkové",
-  "shrnuti": "Dolní Kalná, římskokatolická matrika oddaných 1852–1902 (sign. 31-7206), folio 25 (levá strana, třetí zápis; nalezeno přes abecední rejstřík 31-8161, „Stránský Štěpán, Dolní Kalná, 19. února 1867, W. W. 25“). Čp. 189 (číslo domu nevěsty). Ženich Štěpán Stránský, chalupník v Předních Ždírnicích čp. 10, 35½ roku, svobodný, katolík, manželský syn Jana Stránského, výměníka v Předních Ždírnicích čp. 10, a jeho manželky Anny, manželské dcery po Josefu Kordíkovi, domkáři v Dolní Kalné čp. 64. Nevěsta Anna Šimková, 21¾ roku, svobodná, katolička, manželská dcera Františka Šimka, rolníka v Dolní Kalné čp. 189, a jeho manželky Anny, manželské dcery Vincence Stejskala, bováře ve Studenci čp. 201 (okres Jilemnice); otec nezletilé nevěsty udělil písemný souhlas. Svědci Josef Dědek (?), chalupník z Předních Ždírnic čp. 1, a Josef Šimek, chalupník v Dolní Kalné čp. 190. Po trojím veřejném ohlášení (3. a 10. února 1867, jen v Kalné) oddal farář František Kaplan. Všichni z novopackého okresu (kromě nevěstiny matky z Jilemnicka). Čteno v plném rozlišení. Výřez a rámeček zatím nejsou (chybí ImageMagick).",
+  "shrnuti": "Dolní Kalná, římskokatolická matrika oddaných 1852–1902 (sign. 31-7206), folio 25 (levá strana, třetí zápis; nalezeno přes abecední rejstřík 31-8161, „Stránský Štěpán, Dolní Kalná, 19. února 1867, W. W. 25“). Čp. 189 (číslo domu nevěsty). Ženich Štěpán Stránský, chalupník v Předních Ždírnicích čp. 10, 35½ roku, svobodný, katolík, manželský syn Jana Stránského, výměníka v Předních Ždírnicích čp. 10, a jeho manželky Anny, manželské dcery po Josefu Kordíkovi, domkáři v Dolní Kalné čp. 64. Nevěsta Anna Šimková, 21¾ roku, svobodná, katolička, manželská dcera Františka Šimka, rolníka v Dolní Kalné čp. 189, a jeho manželky Anny, manželské dcery Vincence Stejskala, kováře ve Studenci čp. 201 (okres Jilemnice); otec nezletilé nevěsty udělil písemný souhlas. Svědci Josef Dědek (?), chalupník z Předních Ždírnic čp. 1, a Josef Šimek, chalupník v Dolní Kalné čp. 190. Po trojím veřejném ohlášení (3. a 10. února 1867, jen v Kalné) oddal farář František Kaplan. Všichni z novopackého okresu (kromě nevěstiny matky z Jilemnicka). Čteno v plném rozlišení.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/ac09fea5-af16-4318-a6f1-b47b8764eaa4/dao/ac09fea5-af16-4318-a6f1-b47b8764eaa4/file/274cd3c9-4518-4fe4-a61f-e1607adcdf1a"
  },
  {
@@ -2510,6 +2510,60 @@
   "odkaz": "https://digi.ceskearchivy.cz/3132/24"
  },
  {
+  "klic": "vesela_krest_terezie_slaba_1786",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "12. 3. 1786",
+  "nazev": "Křest Terezie Slabé, Veselá 1786",
+  "shrnuti": "Veselá čp. 27 (?), 12. března 1786: křest Terezie, manželské dcery Josefa Slabého a Alžběty, roz. Stopové (?). Kmotři Antonín Zlínský (?), mlynář, a Terezie, jeho žena.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_franz_slaby_1789",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "2. 4. 1789",
+  "nazev": "Křest Františka Slabého, Veselá 1789",
+  "shrnuti": "Veselá čp. 27, 2. dubna 1789: křest Františka, syna Josefa Slabého a Alžběty, roz. Stopové (?) (mladší bratr Terezie).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_frantisek_pekar_1792",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "8. 10. 1792",
+  "nazev": "Křest Františka Pekaře, Veselá 1792",
+  "shrnuti": "Veselá čp. 28, 8. října 1792: křest Františka, manželského syna Johanna Pekaře a Anny, roz. Oškerové. Kmotři Franz Bedřich (?), šenkýř, a Marina, jeho matka.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_alzbeta_slaba_1791",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "8. 10. 1791",
+  "nazev": "Křest Alžběty Slabé, Veselá 1791",
+  "shrnuti": "Veselá čp. 27, 8. října 1791: křest Alžběty Brigity Rosálie, dcery Josefa Slabého a Alžběty, roz. Stopové (?) (mladší sestra Terezie).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_anna_pekarova_1795",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "19. 7. 1795",
+  "nazev": "Křest Anny Pekařové, Veselá 1795",
+  "shrnuti": "Veselá, 19. července 1795: křest Anny, dcery Johanna Pekaře a Anny, roz. Oškerové (mladší sestra Františka). Číslo domu je přepsané a nečitelné.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_anna_slaba_1794",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "1. 5. 1794",
+  "nazev": "Křest Anny Slabé, Veselá 1794",
+  "shrnuti": "Veselá čp. 27, květen 1794 (den čten 1.): křest Anny, dcery Josefa Slabého a Alžběty, roz. Stopové (?) (mladší sestra Terezie).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
   "svazek": "f5060110",
   "snimek": 96,
   "druh": "N",
@@ -2518,6 +2572,151 @@
   "shrnuti": "Kniha Lázně Bělohrad 1795–1810, str. 255, Lány: 15. 7. 1805 Kateřina Alžběta, dcera Josefa Kopeckého, mlynáře, a Anny roz. Pilařové, dcery Jana Pilaře, šenkýře z Lužan čp. 28.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f5060110-681d-49de-8208-a2c4f7b416b8/dao/f5060110-681d-49de-8208-a2c4f7b416b8/file/38f65230-2489-478d-9d78-2b095f45902f",
   "klic": "lany_krest_katerina_kopecka_1805"
+ },
+ {
+  "klic": "vesela_krest_marina_pekarova_1798",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "12/1798",
+  "nazev": "Křest Mariny Pekařové, Veselá 1798",
+  "shrnuti": "Veselá čp. 19, prosinec 1798 (den nejistý): křest Mariny, dcery Johanna Pekaře, čtvrtláníka, a Anny, roz. Oškerové (mladší sestra Františka).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_veronika_slaba_1799",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "3. 2. 1799",
+  "nazev": "Křest Veroniky Slabé, Veselá 1799",
+  "shrnuti": "Veselá čp. 27, 3. února 1799: křest Veroniky, dcery Josefa Slabého, podsedníka, a Alžběty, roz. Stopové (?) (mladší sestra Terezie).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_katerina_pekarova_1801",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "26. 2. 1801",
+  "nazev": "Křest Kateřiny Pekařové, Veselá 1801",
+  "shrnuti": "Veselá čp. 28, 26. února 1801 (měsíc čten s nejistotou): křest Kateřiny, dcery Johanna Pekaře, pololáníka, a Anny, roz. Oškerové (mladší sestra Františka).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_frantiska_slaba_1802",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "1802",
+  "nazev": "Křest Františky Slabé, Veselá 1802",
+  "shrnuti": "Veselá čp. 27, začátek roku 1802 (den je na snímku zakrytý): křest Františky, dcery Josefa Slabého, čtvrtláníka, a Alžběty, roz. Stopové (?) (mladší sestra Terezie).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "vesela_krest_terezie_pekarova_1804",
+  "svazek": "mza_hvozdna_4257",
+  "druh": "N",
+  "datum": "31. 10. 1804",
+  "nazev": "Křest Terezie Pekařové, Veselá 1804",
+  "shrnuti": "Veselá čp. 33, 31. října 1804: křest Terezie, dcery Johanna Pekaře, čtvrtláníka, a Anny, roz. Oškerové (mladší sestra Františka).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4071"
+ },
+ {
+  "klic": "velis_krest_josef_capek_1826",
+  "svazek": "4da9bcd9",
+  "snimek": 22,
+  "druh": "N",
+  "datum": "19. 3. 1826",
+  "nazev": "Křest Josefa Čapka (Veliš čp. 10)",
+  "shrnuti": "Kniha narozených fary Veliš 1797–1827. 19. 3. 1826, čp. 10: Josef, otec Josef Čapek, láník, matka Anna, dcera Jana Hanuše, výměnkáře na chalupě čp. 4 v Údrnicích. Kmotři Václav Hlavaček a Josef Adamec, láníci z Veliše. Na okraji poznámka o vydání křestního listu v lednu 1847 (před svatbou).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da9bcd9-681f-442a-88be-03438f434b4f/dao/4da9bcd9-681f-442a-88be-03438f434b4f/file/b04004a2-9e05-4f7d-9da5-52c7b09afb81"
+ },
+ {
+  "klic": "udrnice_snatek_josef_capek_anna_hanusova_1817",
+  "svazek": "18c1a784",
+  "snimek": 42,
+  "druh": "O",
+  "datum": "2. 11. 1817",
+  "nazev": "Sňatek Josefa Čapka a Anny Hanušové (Údrnice)",
+  "shrnuti": "Kniha oddaných fary Libáň, oddíl Údrnice, strana 8, listopad 1817 (den čten jako 2.). Ženich Josef Čapek, sedlák z Veliše čp. 10, katolík, svobodný, věk 22 let (přepsáno z 28). Nevěsta Anna, dcera Jana Hanuše z chalupy v Údrnicích, katolička, svobodná, asi 18 let (číslice nejistá). Svědkové Josef Hubalovský (?) a Josef Brusák (?).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/18c1a784-3ae3-4722-b775-316636b64386/dao/18c1a784-3ae3-4722-b775-316636b64386/file/51854ce6-f600-44dd-9dd2-1dfedeb073a9"
+ },
+ {
+  "klic": "velis_krest_josef_capek_1794",
+  "svazek": "a1b8b45c",
+  "snimek": 12,
+  "druh": "N",
+  "datum": "17. 1. 1794",
+  "nazev": "Křest Josefa Čapka (Veliš čp. 11)",
+  "shrnuti": "Kniha narozených fary Veliš 1788–1796, strana 10. 17. 1. 1794, čp. 11: Josef, otec Václav Čapek, matka Anna (rozená Janoušková?, čtení příjmení v tomto zápisu nejisté). Kmotři z Veliše, mezi nimi Kateřina Samohrdová, selka.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/a1b8b45c-195a-4b6c-984b-67cfbcdde943/dao/a1b8b45c-195a-4b6c-984b-67cfbcdde943/file/d1f08b29-ae4d-4aac-a1eb-afe433e29034"
+ },
+ {
+  "klic": "velis_snatek_vaclav_capek_anna_janouskova_1786",
+  "svazek": "38a05158",
+  "snimek": 5,
+  "druh": "O",
+  "datum": "22. 10. 1786",
+  "nazev": "Sňatek Václava Čapka a Anny Janouškové (Veliš)",
+  "shrnuti": "Kniha oddaných fary Veliš 1784–1788, strana 3. 22. 10. 1786, čp. 11: Václav Čapek, 20 let, svobodný × Anna Janoušková z Bukvice, 22 let, svobodná. Rodiče zápis neuvádí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/38a05158-ecc0-4573-8b43-03c95db685b1/dao/38a05158-ecc0-4573-8b43-03c95db685b1/file/5d244453-284e-440c-8301-bec59dae3aaf"
+ },
+ {
+  "klic": "velis_umrti_anna_capkova_1842",
+  "svazek": "845e50a5",
+  "snimek": 16,
+  "druh": "Z",
+  "datum": "16. 12. 1842",
+  "nazev": "Úmrtí Anny Čapkové roz. Janouškové (Veliš čp. 10)",
+  "shrnuti": "Kniha zemřelých fary Veliš 1797–1850, strana 24. Anna, manželka Václava Čapka, výměnkáře na lánu čp. 10, rozená Janoušková z Bukvice, † 16. 12. 1842, pohřbena 19. 12., 82 let, sešlost věkem. U zápisu je tužkou výpočet roku narození 1760.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/845e50a5-ebab-463b-9f78-ad5323913885/dao/845e50a5-ebab-463b-9f78-ad5323913885/file/5078b481-d257-4c75-bf5b-142723801f49"
+ },
+ {
+  "klic": "velis_umrti_josef_capek_1843",
+  "svazek": "845e50a5",
+  "snimek": 16,
+  "druh": "Z",
+  "datum": "27. 11. 1843",
+  "nazev": "Úmrtí Josefa Čapka, láníka (Veliš čp. 10)",
+  "shrnuti": "Kniha zemřelých fary Veliš 1797–1850, strana 25. Josef Čapek, láník z Veliše čp. 10, † 27. 11. 1843, pohřben 29. 11., 50 let, na krvotok.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/845e50a5-ebab-463b-9f78-ad5323913885/dao/845e50a5-ebab-463b-9f78-ad5323913885/file/5078b481-d257-4c75-bf5b-142723801f49"
+ },
+ {
+  "klic": "velis_umrti_vaclav_capek_1847",
+  "svazek": "845e50a5",
+  "snimek": 17,
+  "druh": "Z",
+  "datum": "13. 7. 1847",
+  "nazev": "Úmrtí Václava Čapka, výměnkáře (Veliš čp. 10)",
+  "shrnuti": "Kniha zemřelých fary Veliš 1797–1850, strana 27. Václav Čapek, výměnkář z Veliše čp. 10, † 13. 7. 1847, pohřben 15. 7., 80 let, věkem.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/845e50a5-ebab-463b-9f78-ad5323913885/dao/845e50a5-ebab-463b-9f78-ad5323913885/file/9ff5f9d0-df79-4330-b30a-94ee5c5c01c4"
+ },
+ {
+  "klic": "dolni_kalna_krest_anna_simkova_1845",
+  "svazek": "da4e4520",
+  "snimek": 169,
+  "druh": "N",
+  "datum": "19. 5. 1845",
+  "nazev": "Křest Anny Šimkové",
+  "shrnuti": "Dolní Kalná čp. 189, narozená 19. 5., pokřtěná 20. 5. 1845 (farář František Kaplan, bába Marie Trejbal (?) z Kalné čp. 118). Otec František Šimek, sedlák v Kalné čp. 189, syn † Jana Šimka, sedláka tamtéž, a Marie, dcery po Václavu Noskovi, tesaři v Kalné čp. 116 (?). Matka Anna, dcera Vincence Stejskala, kováře ve Studenci čp. 201 (statek Studenec), a Josefy, dcery Ondřeje Otta, sedláka z Martinic čp. 2 (panství jilemnické). Kmotři Terezie Nosková a Alois Werner z Vrchlabí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/da4e4520-51f8-4a78-acf6-1bdf2efe00bf/dao/da4e4520-51f8-4a78-acf6-1bdf2efe00bf/file/99de95f8-c5df-448a-9bed-2d0623912ef5"
+ },
+ {
+  "klic": "predni_zdirnice_krest_stepan_stransky_1831",
+  "svazek": "da4e4520",
+  "snimek": 384,
+  "druh": "N",
+  "datum": "26. 12. 1831",
+  "nazev": "Křest Štěpána Stránského",
+  "shrnuti": "Přední Ždírnice čp. 10, narozen a pokřtěn 26. 12. 1831. Otec Jan Stránský, familiant (sedlák na menším gruntu). Matka Anna, dcera Josefa Kordíka, chalupníka z Kalné čp. 64, a Anny, dcery Josefa Vaňka, chalupníka z Huttendorfu. Kmotři Jan Stránský z Přední Ždírnice čp. 11 a Františka, manželka Františka Stránského z čp. 12. Bába Františka Ludvíková.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/da4e4520-51f8-4a78-acf6-1bdf2efe00bf/dao/da4e4520-51f8-4a78-acf6-1bdf2efe00bf/file/fb02c8ac-d8f9-4fda-8ec9-3ba20fd276d3"
+ },
+ {
+  "klic": "predni_zdirnice_snatek_jan_stransky_anna_kordikova_1825",
+  "svazek": "88f6c69d",
+  "snimek": 97,
+  "druh": "O",
+  "datum": "6. 2. 1825",
+  "nazev": "Sňatek Jana Stránského a Anny Kordíkové",
+  "shrnuti": "Přední Ždírnice (oddíl obce), 6. 2. 1825. Ženich Jan Stránský, 24 let, syn Jana Stránského, chalupníka v Předních Ždírnicích čp. 10, a Anny, dcery Václava Štefana ze Zadní Ždírnice. Nevěsta Anna, 18 let, dcera Josefa Kordíka, pekaře (?) v Kalné čp. 64, a Anny, dcery Josefa Vaňka, chalupníka z Huttendorfu. Otec nevěsty se pod souhlas sám podepsal (Josef Kordík).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/88f6c69d-8d05-4444-9581-4cf0f7bd5add/dao/88f6c69d-8d05-4444-9581-4cf0f7bd5add/file/f0c6428f-7cea-46d3-9494-28389a8f52fb"
  },
  {
   "klic": "predhradi_snatek_josef_karban_1816",
@@ -2540,6 +2739,26 @@
   "klic": "chotebor_snatek_josef_kopecky_anna_pilarova_1799"
  },
  {
+  "klic": "velis_krest_vaclav_capek_1767",
+  "svazek": "5a2c3df3",
+  "snimek": 10,
+  "druh": "N",
+  "datum": "10. 10. 1767",
+  "nazev": "Křest Václava Čapka (Veliš)",
+  "shrnuti": "Kniha narozených fary Veliš 1753–1776, strana 15. Pokřtěn 10. 10. 1767 Václav, otec Josef Čapek, matka Dorota. Kmotr Václav Donát, svědci Lidmila, manželka Františka Kníže, a Martin Kosina z Veliše. Číslo domu zápis neuvádí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5a2c3df3-cff6-42a2-8c96-2993506e3800/dao/5a2c3df3-cff6-42a2-8c96-2993506e3800/file/f3f83a9f-b34b-4f9c-ae3a-f819510a96f7"
+ },
+ {
+  "klic": "velis_krest_anna_janouskova_1762",
+  "svazek": "5a2c3df3",
+  "snimek": 43,
+  "druh": "N",
+  "datum": "2. 4. 1762",
+  "nazev": "Křest Anny, dcery Jana Janouška (?) z Bukvice",
+  "shrnuti": "Kniha narozených fary Veliš 1753–1776, strana 89, oddíl Bukvice. Pokřtěna 2. 4. 1762 Anna, otec Jan (příjmení čteno „Ganauček“, rejstřík má Janeček), matka Anna. Ztotožnění s Annou Janouškovou, nevěstou z roku 1786, je jen pravděpodobné.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5a2c3df3-cff6-42a2-8c96-2993506e3800/dao/5a2c3df3-cff6-42a2-8c96-2993506e3800/file/6edaba0c-d9ae-4139-be9b-b1070633542f"
+ },
+ {
   "klic": "destna_krest_franz_klatil_1805",
   "svazek": "trebon_destna_n_1774",
   "snimek": 115,
@@ -2548,5 +2767,64 @@
   "nazev": "Křest Franze Klátila, Světce (Deštná) – matka Kateřina Jirsová z Horní Radouně",
   "shrnuti": "Franz, syn Jakuba Klátila, sedláka ze Světců čp. 9 (číslo domu čteno s nejistotou), a Kateřiny, dcery Matěje Jirsy, sedláka z Horní Radouně. Kmotři Vojtěch Bilský, mlynář, a jeho manželka Marianna.",
   "odkaz": "https://digi.ceskearchivy.cz/3124/115"
+ },
+ {
+  "klic": "jilem_snatek_jan_misicka_marie_svobodova_1819",
+  "svazek": "ee769b0b",
+  "snimek": 44,
+  "druh": "O",
+  "datum": "9. 11. 1819",
+  "nazev": "Sňatek Jana Mišičky a Marie Svobodové (Jilem 1819)",
+  "shrnuti": "Str. 40, ves Jilem, č. d. 23: Jan Mišička, šenkýř z Malčína (panství Habry), 36 let, vdovec; Marie, dcera Jakuba Svobody z Jilmu, 37 let, svobodná. Po třech ohláškách oddal lokalista Antonín Hlaváček. Svědci rychtář Martin Musil a Antonín Svoboda z Chotěboře.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/ee769b0b-7e4c-490d-9763-89e19260124f/dao/ee769b0b-7e4c-490d-9763-89e19260124f/file/fcaaf70d-592f-49eb-b069-d6c67d6c4e13"
+ },
+ {
+  "klic": "malcin_krest_antonin_misicka_1820",
+  "svazek": "38664082",
+  "snimek": 88,
+  "druh": "N",
+  "datum": "25. 9. 1820",
+  "nazev": "Křest Antonína Mišičky (Malčín čp. 19, 1820)",
+  "shrnuti": "Str. 167, Malčín čp. 19: Antonín, narozený 25. 9. 1820, pokřtěný 26. 9. Otec Jan Mišička, šenkýř; matka Marie, dcera Jakuba Svobody, hajného z Jilmu, a matky Kateřiny (čtení jména nejisté). Bába Johana Mangalová z Tisu. Přípis: křestní list vydán 31. srpna 1844 (před jeho svatbou).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/38664082-e22d-4f16-8751-982173c390cf/dao/38664082-e22d-4f16-8751-982173c390cf/file/62d369cb-f9c9-42da-9a94-8bfaa5d79977"
+ },
+ {
+  "klic": "predni_zdirnice_snatek_jan_stransky_anna_stefanova_1797",
+  "svazek": "95f622ed",
+  "snimek": 111,
+  "druh": "O",
+  "datum": "26. 2. 1797",
+  "nazev": "Sňatek Jana Stránského a Anny Štefanové",
+  "shrnuti": "Přední Ždírnice (oddíl obce), 26. 2. 1797, oddáni ve farním kostele v Kalné. Ženich Jan, syn Antonína Stránského z Přední Ždírnice čp. 10, 24 let. Nevěsta Anna, dcera Václava Štefana ze Zadní Ždírnice čp. 7 (?), 20 let. Inkoust je vybledlý.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/95f622ed-92e8-4aee-9b08-0a0d36b631b0/dao/95f622ed-92e8-4aee-9b08-0a0d36b631b0/file/94ff8657-4445-47ac-a288-f450a8433f9e"
+ },
+ {
+  "klic": "dolni_kalna_snatek_jan_simek_marie_noskova_1812",
+  "svazek": "95f622ed",
+  "snimek": 42,
+  "druh": "O",
+  "datum": "20. 4. 1812",
+  "nazev": "Sňatek Jana Šimka a Marie Noskové",
+  "shrnuti": "Dolní Kalná (oddíl obce), 20. 4. 1812. Ženich Jan Šimek, sedlák, dům čp. 189, 35 let. Nevěsta Marie, dcera Václava Noska, tesaře v Kalné čp. 116, 30 let. Svědkové Augustin Nosek, rychtář, a Jan Mašek. Rodiče ženicha zápis neuvádí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/95f622ed-92e8-4aee-9b08-0a0d36b631b0/dao/95f622ed-92e8-4aee-9b08-0a0d36b631b0/file/556e7684-9ef0-4e09-882a-6365241a501c"
+ },
+ {
+  "klic": "malcin_krest_anna_misickova_1830",
+  "svazek": "38664082",
+  "snimek": 96,
+  "druh": "N",
+  "datum": "20. 10. 1830",
+  "nazev": "Křest Anny, nemanželské dcery Anny Mišičkové (Malčín čp. 19, 1830)",
+  "shrnuti": "Str. 181, Malčín čp. 19: Anna, narozená 20. 10. 1830, nemanželská. Matka Anna Mišičková, dcera Jana, hospodského, a matky Roz… (?) (rodné příjmení nevyplněno). Kmotry Kateřina Kurková, kovářka z Malčína, a Marie Mišičková, hospodská z Malčína.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/38664082-e22d-4f16-8751-982173c390cf/dao/38664082-e22d-4f16-8751-982173c390cf/file/f49a39b7-074f-4616-be4d-60e71523ec56"
+ },
+ {
+  "klic": "vesela_krest_anton_krizek_1817",
+  "svazek": "mza_slusovice_4650",
+  "druh": "N",
+  "datum": "18. 11. 1817",
+  "nazev": "Křest Antonína Křížka, Veselá 1817",
+  "shrnuti": "Veselá čp. 16, 18. listopadu 1817: křest Antona, syna sedláka Josefa Křížka (psáno Krischka) a Barbory, dcery zemřelého Jiřího Juráše, bývalého sedláka tamtéž. Rok vyplývá z pořadí stránek (oddíl 1817, před nadpisem 1818).",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4602"
  }
 ]

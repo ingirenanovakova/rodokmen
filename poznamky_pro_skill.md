@@ -67,3 +67,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 
 - (23. 12., Windows) `magick` není v PATH; výřez z více snímků obrazovky jsem složil přes Pillow. Vestavěný prohlížeč ukládá snímky obrazovky do souboru – dají se použít přímo pro výřez.
 - (23. 12.) Třeboň: úryvek pro přiblížení bere souřadnice z aktuálního pohledu, po přiblížení je potřeba je přepočítat (nebo znovu načíst snímek). Rejstříky ženichů na konci knih Deštné šetří desítky snímků.
+
+- Tip do matriky.md: než se listuje knihou, hledat farní rejstříky po písmenech (sloupce folií křtů, sňatků a úmrtí zvlášť); jeden snímek rejstříku nahradí desítky snímků knihy a z folia jde snímek dopočítat.
