@@ -2074,5 +2074,113 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "cista_snatek_vaclav_ludvik_katerina_stuchlikova_1843": {
+  "boxes": [
+   [
+    0.01,
+    0.26,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_krest_vaclav_ludvik_1816": {
+  "boxes": [
+   [
+    0.01,
+    0.28,
+    0.73,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_snatek_frantisek_ludvik_marie_plechacova_1796": {
+  "boxes": [
+   [
+    0.04,
+    0.37,
+    0.6,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_snatek_antonin_ludvik_alzbeta_plechacova_1776": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.91,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_krest_frantisek_ludvik_1778": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.95,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_krest_marie_plechacova_1779": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_snatek_jan_plechac_anna_stilcova_1769": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_krest_antonin_ludvik_1752": {
+  "boxes": [
+   [
+    0.02,
+    0.1,
+    0.95,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_krest_alzbeta_plechacova_1755": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.98,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

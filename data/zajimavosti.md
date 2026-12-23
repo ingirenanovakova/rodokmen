@@ -109,3 +109,9 @@ Domkář Václav Kadeřábek hospodařil ve Vykáni čp. 47 a zemřel před roke
 Další Kadeřábek, [Josef Kadeřábek](/osoba/josef-kaderabek-1868/), se narodil 10. srpna 1868 v Chotuticích čp. 70. V roce 1898 je zapsán jako domkář v Kostelní Lhotě čp. 64. Jeho vztah k Josefu staršímu z Vykáně zatím doložen není. Později se v Kostelní Lhotě narodila [Zita Kadeřábková](/osoba/zita-kaderabkova-1914/) (asi 1914, zemřela 1945).
 
 Na Kadeřábkových zůstává několik otevřených otázek. Otec Josefa Kadeřábka staršího není v zápisu uveden a pro další generaci nemáme doklad o jeho rodičích. Proto je rodokmen nechává zatím jako nejisté.
+
+### Ze sedláka podruhem (Ludvíkovi, Čistá u Horek)
+
+Antonín Ludvík byl roku 1776 sedlák s vlastním gruntem. Jeho syn František je v zápisech chalupníkem (menší hospodářství), vnuk Václav už podruhem, tedy nájemníkem bez vlastního domu, a pravnuk Josef dělníkem u dráhy.
+
+Na svatbě Jana Plecháče a Anny Štilcové roku 1769 byl družbou sedlák Antonín Ludvík (nevíme jistě, který ze dvou Antonínů). O 27 let později si syn mladšího Antonína, František, vzal jejich dceru Marii (pokud jde o tutéž dvojici – velmi pravděpodobně).

@@ -992,5 +992,45 @@
   "svazek": "Kardašova Řečice, matrika narozených 1692–1749 (kniha 2)",
   "popis": "Farnost Kardašova Řečice (patří k ní i Višňová). Čeští zápisy, ves na okraji. Číslo listu nahoře vpravo odpovídá zhruba číslu snímku a číslům v rejstříku (kniha 27). Rok 1737 sn. 421–431. Odkaz otevře 1. snímek.",
   "url": "https://digi.ceskearchivy.cz/4720/1"
+ },
+ "88f6c69d": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 31-8 (poř.č. 1942), 1821-1852",
+  "popis": "římskokatolická matrika ODDANÝCH, Kalná (9.1821-11.1851), Klášterská Lhota (10.1821-10.1852), Slemeno (11.1822-11.1851), Přední Ždírnice (1.1823-2.1851), Zadní Ždírnice (1.1822-11.1851), Čistá u Horek + Horka u Staré Paky (7.1821-11.1851), Vidochov + Nedaříž (8.1821-11.1851), Bukovina u Čisté + Karl",
+  "snimku": 225,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/88f6c69d-8d05-4444-9581-4cf0f7bd5add"
+ },
+ "cfdd007c": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 31-5 (poř.č. 1928), 1815-1852",
+  "popis": "římskokatolická matrika NAROZENÝCH, Čistá u Horek + Horka u Staré Paky (od 7.1815), Bukovina u Čisté + Karlov (od 12.1817), Vidochov + Nedaříž (10.1817-1848)",
+  "snimku": 399,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/cfdd007c-3672-464f-8600-3746c84a92f9"
+ },
+ "95f622ed": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 31-7 (poř.č. 1941), 1764-1821",
+  "popis": "římskokatolická matrika ODDANÝCH, farnost Dolní Kalná (Kalná, Klášterská Lhota, Slemeno, Zadní Ždírnice) do 2.1784, Kalná (11.1784-7.1821), Klášterská Lhota (11.1784-3.1821), Slemeno (11.1786-2.1821), Zadní Ždírnice (11.1784-1.1821), filiální obvod Čistá u Horek (Bukovina u Čisté, Čistá u Horek, Pře",
+  "snimku": 113,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/95f622ed-92e8-4aee-9b08-0a0d36b631b0"
+ },
+ "0a15558b": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 31-3 (poř.č. 1926), 1764-1818",
+  "popis": "římskokatolická matrika NAROZENÝCH, farnost Dolní Kalná (Kalná, Klášterská Lhota, Slemeno, Zadní Ždírnice) do 7.1784, Kalná (8.1784-9.1817), Karlov (2.1787-6.1817), Nedaříž (10.1786-6.1817), Vidochov (9.1784-9.1817), Přední Ždírnice (1.1785-11.1817), Čistá u Horek (9.1784-7.1815), filiální obvod Čis",
+  "snimku": 372,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/0a15558b-f20c-4e8f-9479-2c02a8b41d16"
+ },
+ "9ce51667": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 31-2 (poř.č. 1925), 1709-1763",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, filiální obvod Čistá u Horek (Bukovina u Čisté, Čistá u Horek, Nedaříž, Přední Ždírnice, Vidochov)",
+  "snimku": 277,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/9ce51667-d7dd-4310-ba62-e83bea7fbf7e"
  }
 }
