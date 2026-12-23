@@ -69,3 +69,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - (23. 12.) Třeboň: úryvek pro přiblížení bere souřadnice z aktuálního pohledu, po přiblížení je potřeba je přepočítat (nebo znovu načíst snímek). Rejstříky ženichů na konci knih Deštné šetří desítky snímků.
 
 - Tip do matriky.md: než se listuje knihou, hledat farní rejstříky po písmenech (sloupce folií křtů, sňatků a úmrtí zvlášť); jeden snímek rejstříku nahradí desítky snímků knihy a z folia jde snímek dopočítat.
+
+- SOA Třeboň: u řady knih je v prohlížeči v panelu „Index | Poznámky uživatelů“ (prvek `poznamky_b` v rámci `ram_obsah`) rozpis oddílů po vsích se snímky. Číst ho jako první, než se začne listovat. Matriky 1784–1805 bývají vedené po vsích ve zvláštním svazku vedle souhrnného.
