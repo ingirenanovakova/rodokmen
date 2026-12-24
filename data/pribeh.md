@@ -33,7 +33,7 @@ Josef zůstal v Lutonině, kde je roku 1910 zapsán jako tesař. Fagošové se t
 
 ## Rudolf – z Lutoniny do Velkého Oseku (1910 – asi 1982)
 
-[Rudolf Fagoš](/osoba/rudolf-fagos-1910/) se narodil 28. ledna 1910 v Lutonině a pokřtili ho ještě týž den. Ve 21 letech se oženil ve Vizovicích – a pak jeho cesta vedla do Čech. V roce 1948 bydlel ve Velkém Oseku u Kolína a pracoval v továrně, nejspíš jako předák: „předákem“ byl tedy jako jeho otec, jen místo na tesařském lešení v továrně.
+[Rudolf Fagoš](/osoba/rudolf-fagos-1910/) se narodil 28. ledna 1910 v Lutonině a pokřtili ho ještě týž den. Ve 21 letech se oženil ve Vizovicích – a pak jeho cesta vedla do Čech. V roce 1948 bydlel ve Velkém Oseku u Kolína a pracoval v továrně jako ředitel.
 
 Dne 22. května 1948 se na úřadě v Kolíně oženil s dvaadvacetiletou úřednicí [Miroslavou Karbanovou](/osoba/miroslava-karbanova-1926/) z Velkého Oseku, dcerou krejčího [Jana Karbana](/osoba/jan-karban-1900/). Karbanové byli v Oseku doma nejméně od konce 18. století – chalupníci, gruntovníci, později zámečník a krejčí; jejich příběh je v [Příběhu Karbanů](/zajimavosti/). Dne 9. prosince 1948 se jim narodila dcera [Dagmar](/osoba/dagmar-fagosova-1948/) – ve Fiľakově na jižním Slovensku. Proč zrovna tam, zatím nevíme; je to jedna z otázek pro rodinu. Rudolf zemřel podle vzpomínek rodiny kolem roku 1982, Miroslava roku 2009. Miroslava se narodila 19. března 1926 ve Velkém Oseku.
 

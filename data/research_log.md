@@ -1616,5 +1616,41 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 
 - **Orientace:** v 5243 narození fol. ≈ sn. − 2; v rejstříku 5636 narození odkazují na folia do asi 236, zemřelí na 377–435. Sourozenci podle rejstříku v čp. 201: Josef (1827, 1829), Josefa (1831), František (1836) – nezapsáni.
 - **Další krok:** sňatek Vincenc Stejskal × Josefa Ottová (před 1825, fara nevěsty – Martinice patří asi k jiné farnosti, ověřit; případně 5243 oddaní 1820–1825). Sňatek Šimek × Stejskalová dál nenalezen.
+
 | 616 | 2026-12-24 | ARON 58-2 (matrika narozených Chotěborek 1766–1799, apu 70b21fe2) sn. 73–86 (společná část, 7/1782–8/1784) a 197–200 (oddíl Lužany, 10/1784–3/1787) | křest Anny Pilařové (343), asi 1783–1784 | **Nenalezeno** (orientačně, zmenšené strany). Neprošlo 9/1784 a roky před 7/1782. Stopa, ne doklad: sn. 201, 12. 8. 1787 Lužany čp. 27 Kateřina, otec Jan Pilař, matka Kateřina (možná sestra Anny) | – |
 | 617 | 2026-12-24 | ARON 85-19 (rejstřík narozených Lázně Bělohrad) sn. 40–41, písmeno K, 1777–1787 | křest Josefa Kopeckého (342), asi 1780 | **Nenalezeno** (orientačně). Josef se nejspíš narodil v jiné farnosti | – |
+
+## 2026-12-24 – Anna Bímová (355), křest: nenalezen; Bímové ve Dvorcích a Kartouzích
+- **70-20** (vsi 1771–1784, apu 24439a6a…), rejstřík narozených, písmeno B celé (sn 60–61, str. 3–68 „Brožin Catharina“ – „Bubenikin Francisca“, str. 73–94 „Braul Joannes“ – „Budina Franciscus“): **žádný Bíma** (s dokladem).
+- **70-39** (rejstřík 1784–1835, apu cb6ede59…) B sn 6–9: na sn 6–7 (roky 1784–1808) není Anna Bíma z Kartouz ani z Jičína (čteno po celých stranách v polovičním rozlišení – orientačně). Sn 6 nahoře: „Byma Jozef, Dworce 2“ a „Byma Anna, Dworce 3“; sn 8–9 jen pozdější Bímové (Robousy, Lhota) – orientačně.
+- **70-27** (Dvorce + Soudná 1785–1790, apu 946839fd-b5c3-41de-9b9c-cd30bca9ed46), narození sn 4–6:
+  - sn 5 vlevo: * 22. 9. 1787 Josef Bíma, Dvorce čp. 52, rodiče Jan Bíma × Kateřina Šulcová(?).
+  - sn 5 vpravo dole: * 3. 1. 1790 Anna, manželská dcera Jana Bímy, familianta, a Kateřiny Schultzové; kmotra **„Anna Bymowa, šenkýřka(?) z Kartouz“**. Není to naše Anna (355): jiný otec a rok nesedí s věkem 82 let v 1864.
+  - **Stopa (ne doklad):** kmotra může být manželka šenkýře Jiřího Bímy (710), tedy kandidátka na matku Anny (355). Jan Bíma může být Jiřího příbuzný.
+- **70-11** (Jičín + Valdice-Kartouzy 1784–1791, apu 08ffd8bb-35b6-4012-8304-48a8d350326b): narození město sn cca 6–43, jen namátkou (sn 6, 30, 36, 42); sňatky a úmrtí v této knize **neprohledány**.
+- Další krok: v 70-11 (sňatky 5.1784–2.1791, úmrtí 1784–1790) a v 70-32 / 70-34 (od 1791) hledat Jiřího Bímu a jeho ženu (úmrtí s věkem, sňatek).
+
+## 2026-12-24 – Bímové: Jiří (710) a jeho žena po roce 1784 – nenalezeni
+Rejstřík 70-39 (apu cb6ede59…, 1784–1835), písmeno B, čteno po stranách v polovičním rozlišení (**orientačně**):
+- Sňatky sn 82–83: jen „Byma Jan, Robousy, fol. 134“. Jiří Bíma ani sňatek z Kartouz tam není.
+- Úmrtí sn 116–119: „Byma Gyry, Soudná, 1“ = dvouleté dítě († 27. 4. 1786, 70-27 sn 8), ne šenkýř. „Byma Magdalena, Jičín, 67“ = 70-34 (apu 610f4594…) sn 36: † 27. 6. 1798, čp. 2, chudá ve špitále, 84 let (vztah k Jiřímu neznámý). Dál jen Bímové z Robous, Dvorců a Lhoty. **Úmrtí Jiřího ani jeho ženy v rejstříku neviděno.**
+- Valdice-Kartouzy: 70-34 (úmrtí od 1791) je v popisu neuvádí – možná se od 1791 zapisovaly jinde; neověřeno.
+- Další krok (volitelný): zjistit, kam patřily Kartouzy 1791–1857; hledat sňatek Josef Neuman × Anna Bímová (rejstřík N).
+
+## 2026-12-24 – Grospič × Šrámková (122, 123, 244, 245): bez archivu SOA Praha
+eBadatelna 24. 12. v 0:15 vrátila 503 (jiné sezení), proto se na ni dnes nechodilo. Žádný nový předek.
+- Znovu čteny dva uložené snímky: 5853/25 (sňatek 1859) beze změny; 5834/98 (křest Doroty Šrámkové 1810) – zůstává jen kandidátka, druhá číslice domu nejistá (27, snad 21), každopádně ne 18.
+- Web, **nalezeno**: Kovansko se od 1784 budovalo pro přistěhovalce z Kladska a Slezska (R. Novotný, Nové poznatky k migraci kladsko-slezských katolíků…, Východočeský sborník historický 41, 2022, https://www.vcm.cz/documents/1517/novotny_vcsh41-2022.pdf; cs.wikipedia Kovansko uvádí první zmínku 1785). Grospič/Grospitsch se v textu článku při strojovém hledání nenašel (orientačně). Hypotéza zapsána v osoby.py (rod 15).
+- Web, bez výsledku: hledání „Grospitsch Kovansko“, „Grospitsch Glatz“ (jen nesouvisející a jeden německý záznam tvaru Grospietsch/Grosspitsch, bez vazby).
+- Nepřečteno (stránky brání automatickému čtení, neobcházeno): článek v Theatrum historiae 22 (2018) https://theatrum.upce.cz/index.php/theatrum/article/view/1928 (o Kovansku s. 183) a stránka „Z historie obce“ na bobnice.cz.
+| 618 | 2026-12-24 | Jen uložené snímky (bez dotazu na SOA Praha – 24. 12. v noci vracel 503): křest 1837 (Libice 02 fol. 65) znovu ve zvětšení, rejstřík Libice 08 sn. 39 | rodiče Ludmily Hůlové; Hněvsové | Zápis: Jan Hněvsa, chalupník, Choťánky čp. 1; Ludmila roz. Hůlová z Oseka čp. 19. Uložené snímky rejstříku mají jen písmeno K, H v nich není – nic nového. | – |
+| 619 | 2026-12-24 | Archiv ČÚZK, indikační skica Choťánek 1842 (BYD070018420), v prohlížeči; čtena část vsi a trati H, ne celá mapa | Hněvsové, čp. 1 | **Nalezeno:** pole za domem čp. 1 „Hněwsa Matj.“, v trati H „N. 5 Hněwsa Johann“. Vztah k Janovi (218) nedoložen. | https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=BYD070018420 |
+| 620 | 2026-12-24 | Archiv ČÚZK, indikační skica Velkého Oseku kolem 1840 (KRM454018410), v prohlížeči; čtena pole pod vsí, ne celá mapa | Hulové, čp. 19 | Nalezeni „N. 2 Hula Mathias“ a „N. 39 Hula Wenzl“. Majitele čp. 19 jsem nezjistil (**jen orientačně**). | https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KRM454018410 |
+
+## 2026-12-24 – Zmátlo × Žáková (252 × 253): příprava hledání v Čankovicích
+
+| # | datum | pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|---|---|
+| 618 | 2026-12-24 | data projektu; ARON hledání svazků „Čankovice“ a informace o rejstřících | jen katalog, žádný zápis nečten | rodiče Václava Zmátla a Barbory Žákové | Čankovice patří k farnosti **Hrochův Týnec** (SOA Zámrsk, online). Rejstříky: oddaní 1806–1884 = apu 1d48c1d5 (36 sn.), oddaní 1658–1806 = 73563c4e, narození 1757–1800 = 71ba2f31 (77 sn.). Matriky: N 1757–1786 = 988e358e, N 1784–1795 = fb675bc4, N 1796–1806 = d17b6d30, O 1784–1805 = 47e19a38, O 1806–1836 = 79641fef. Stahování rejstříku zastaveno brzdou (TimeoutError, do 13:27). eBadatelna dnes vynechána (503 v 00:15). | – |
+
+- **Další krok:** v rejstříku oddaných (1806–1884, písmeno Z; případně 1658–1806) sňatek Václav Zmátlo × Barbora Žáková (asi 1808–1816); v rejstříku narozených 1757–1800 křest Barbory Žákové v Čankovicích.

@@ -119,3 +119,17 @@ id 4601 Veselá 1785–4/1800 bez nálezu (kromě 4–6/1798 neviděno). Dál: n
 id 4601: 3. 3. 1803 křest Josefa (otec Joseph Krischka, matka Barbara Schefczak?). Ověřit, zda jde o 232 (první manželství?): křty jeho dětí 1804–1817 a úmrtí Barbory.
 
 id 4601 Veselá 1803–1808: Joseph Krischka × Barbara Schwozak (Thomas 1805). Dál: úmrtí Barbory Schwozak (1805–1817) a sňatek Krischka × Juras tamtéž/po 1809; křest Josefa Křížka kolem 1775 (starší část id 4601, čp. 15) a sňatek Johanna Křížka.
+
+## Grospičové – další kroky (24. 12. 2026), až půjde SOA Praha (eBadatelna)
+1. **Sňatek Georga Grospitsche 17. 8. 1790 v Kovansku:** kniha oddaných Chleby 08 (5838, 1785–1828); rejstřík uvádí „III. n. litt. fol. 146“. Může říct, odkud přišel a kolik mu bylo.
+2. Rejstřík Chleby 18 (5848): písmeno G v letech 1808–1835 a Š/Sch od 1785 (křty Jiřího a Doroty).
+3. Chleby 03 (5833) a 04 (5834): křty Grospitschů v Kovansku kolem 1798–1806, pak Dorota v Bobnicích čp. 18.
+4. Úmrtí Jiřího Grospiče a Doroty po 1859 (Chleby 30 = 15808, Bobnice; Kovansko má vlastní oddíl) – věk dá rok narození.
+- Volitelně otevřít ručně v prohlížeči: https://theatrum.upce.cz/index.php/theatrum/article/view/1928 (s. 183 a dál) a „Z historie obce“ na www.bobnice.cz – mohou obsahovat jména prvních osadníků Kovanska.
+
+## Hněvsové (Choťánky) a Hulové (Velký Osek) – další kroky (24. 12. 2026)
+Vše je online na SOA Praha (eBadatelna), jen se to musí projít v prohlížeči, až archiv zase poběží.
+- **Úmrtí Jana a Ludmily Hněvsových** (podle MyHeritage před / k 22. 3. 1853, Choťánky čp. 1): Libice 07 (7667, zemřelí 1785–1876) a Libice-ev 03 (9331, zemřelí 1845–1864). Dá věk obou.
+- **Sňatek Jan Hněvsa × Ludmila Hůlová** (asi 1800–1813): farnost nevěsty (Velký Osek – příslušnost a evangelický sbor ověřit), pak Libice 06 (7666).
+- **Křest Kateřiny (asi 1814)** v Choťánkách: Libice 01 (7661) nebo 02 (7662, od 1816); rejstřík Libice 08 (7668), písmeno H.
+- **Křest Ludmily** (podle MyHeritage 3. 3. 1783, Velký Osek): matrika narozených pro Velký Osek; rozhodne, zda čp. 2, nebo 19.

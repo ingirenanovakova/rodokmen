@@ -74,3 +74,8 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 
 - MZA, moravské matriky kolem 1780–1850: kniha farnosti je často dělená na oddíly po obcích (titulní list „Trauungs Buch des Dorfes …“, listuje se od folia 1). Návod by měl radit najít nejdřív oddíl obce (skoky po 10 snímcích), ne listovat po letech celou knihou.
 - V německých zápisech se české příjmení píše foneticky (např. Křížek / Křižka jako „Krischka“); před prohlášením „není“ hledat i tyto tvary.
+- Jičín od 1784: vsi mají vlastní knihu pro každou ves (sign. 70-22, 70-24, 70-27 = Dvorce + Soudná …); rejstřík 70-39 udává list v té knize. `aron_search.py "Jičín"` je nevypíše (výchozí limit) – hledat jménem vsi.
+
+- Na Windows bez Poppleru nejde číst stažené PDF (odborné články o osadnících): hodil by se v tools/ jednoduchý výtah textu z PDF. theatrum.upce.cz a bobnice.cz automatické čtení odmítají – otevírat jen ručně.
+
+- 24. 12. 2026, Archiv ČÚZK (indikační skici) ve vestavěném prohlížeči: tažení myší mapu odhodí mimo (prázdná plocha); posouvat šipkami na klávesnici, přibližovat dvojklikem po krocích a po každém čekat; tlačítko domečku vrátí celý list. Postup z portaly.md se stahováním výřezu přes adresu stránky s tokenem jsem nepoužil (snímky obrazovky stačí).

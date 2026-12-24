@@ -92,11 +92,11 @@ Chalupník [Josef Viktorin](/osoba/josef-viktorin-1810/) z čp. 42 (asi 1810, p�
 
 Jan se 13. září 1864 oženil s [Annou Benešovou](/osoba/anna-benesova-1837/) z čp. 7. Dostali se tak dohromady dva veletovské rody: Viktorinové z čp. 42 a Benešové z čp. 7.
 
-### Zmátlové, domkáři čp. 29 (asi 1816–1896)
-[František Zmátlo](/osoba/frantisek-zmatlo-1816/), domkář ve Veletově čp. 29, se narodil asi 1816. Byl dvakrát ženatý. Podruhé se 11. září 1860 oženil s vdovou [Alžbětou Horáčkovou](/osoba/alzbeta-horackova-1836/) z Veletova čp. 22, která byla asi o dvacet let mladší. V datech je u čp. 29 i [Václav Zmátlo](/osoba/vaclav-zmatlo-1785/) (asi 1785, domkář), který se oženil s Barborou Žákovou z Čankovic. Jeho vztah k Františkovi zatím doložen není.
+### Zmátlové, domkáři čp. 29 a 40 (asi 1785–1896)
+Domkář [Václav Zmátlo](/osoba/vaclav-zmatlo-1785/) z Veletova čp. 29 měl za ženu [Barboru Žákovou](/osoba/barbora-zakova-1790/), která pocházela z Čankovic na Chrudimsku. Jejich syn [František Zmátlo](/osoba/frantisek-zmatlo-1816/) se narodil asi 1816 a byl domkářem v témže domě. Byl dvakrát ženatý. Jako vdovec se 11. září 1860 oženil s [Alžbětou Horáčkovou](/osoba/alzbeta-horackova-1836/) z Veletova čp. 22, která byla asi o dvacet let mladší. Museli žádat o církevní prominutí překážky (dispens), protože Alžběta byla nejspíš sestrou Františkovy zemřelé první ženy.
 
 ### Anna, která se provdala za Karbana
-Anna Zmátlová se narodila 18. září 1868 ve Veletově čp. 40. Dne 21. ledna 1896 se ve Veletově provdala za vdovce [Václava Viktorina](/osoba/vaclav-viktorin-1870/), dělníka z čp. 14. Václav se narodil 18. října 1870 ve Veletově čp. 42. Jeho dcera [Anna Viktorinová](/osoba/anna-viktorinova-1905/) se narodila 27. ledna 1905 ve Veletově čp. 4; matka v datech zatím uvedena není. Ta se 21. listopadu 1925 provdala za krejčího [Jana Karbana](/osoba/jan-karban-1900/) a odešla do Velkého Oseku. Tím se Viktorinové a Zmátlové dostali do Karbanova příběhu.
+Anna Zmátlová se narodila 18. září 1868 ve Veletově čp. 40. Dne 21. ledna 1896 se ve Veletově provdala za vdovce [Václava Viktorina](/osoba/vaclav-viktorin-1870/), dělníka z čp. 14. Václav se narodil 18. října 1870 ve Veletově čp. 42. Jejich dcera [Anna Viktorinová](/osoba/anna-viktorinova-1905/) se narodila 27. ledna 1905 ve Veletově čp. 4. Ta se 21. listopadu 1925 provdala za krejčího [Jana Karbana](/osoba/jan-karban-1900/) a odešla do Velkého Oseku. Tím se Viktorinové a Zmátlové dostali do Karbanova příběhu.
 
 ## Příběh Kadeřábků z Vykáně a Kostelní Lhoty
 
