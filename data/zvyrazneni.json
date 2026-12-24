@@ -2878,5 +2878,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "lutonina_krest_pavel_kolda_1799": {
+  "boxes": [
+   [
+    0.01,
+    0.2,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

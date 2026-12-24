@@ -129,7 +129,9 @@ id 4601 Veselá 1803–1808: Joseph Krischka × Barbara Schwozak (Thomas 1805). 
 
 ## Hněvsové (Choťánky) a Hulové (Velký Osek) – další kroky (24. 12. 2026)
 Vše je online na SOA Praha (eBadatelna), jen se to musí projít v prohlížeči, až archiv zase poběží.
-- **Úmrtí Jana a Ludmily Hněvsových** (podle MyHeritage před / k 22. 3. 1853, Choťánky čp. 1): Libice 07 (7667, zemřelí 1785–1876) a Libice-ev 03 (9331, zemřelí 1845–1864). Dá věk obou.
+- **Úmrtí Jana a Ludmily Hněvsových** (podle MyHeritage před / k 22. 3. 1853, Choťánky čp. 1): Libice 07 (7667, zemřelí 1785–1876) a Libice-ev 03 (9331, zemřelí 1845–1864). Dá věk obou. Stav 24. 12.: Libice 16 (ne 07 – ta má Choťánky jen do 1821) rok 1853 prošlý bez nálezu; zbývá Libice-ev 03 asi sn. 40–50 (1853) a roky před 1853 (Jan mohl zemřít dřív).
 - **Sňatek Jan Hněvsa × Ludmila Hůlová** (asi 1800–1813): farnost nevěsty (Velký Osek – příslušnost a evangelický sbor ověřit), pak Libice 06 (7666).
 - **Křest Kateřiny (asi 1814)** v Choťánkách: Libice 01 (7661) nebo 02 (7662, od 1816); rejstřík Libice 08 (7668), písmeno H.
 - **Křest Ludmily** (podle MyHeritage 3. 3. 1783, Velký Osek): matrika narozených pro Velký Osek; rozhodne, zda čp. 2, nebo 19.
+
+- Doplněk (24. 12.): pozemkové knihy Kovanska (poděbradské panství, SOA Praha) by měly ukázat, komu patřila čísla po prvních osadnících (Jiří Grospitsch) a komu je předal. Článek F. J. Beranka o Kovansku (Glatzer Heimatblätter 25, 1939, s. 12–15) by mohl uvádět obec původu v Kladsku – zeptat se v knihovně.

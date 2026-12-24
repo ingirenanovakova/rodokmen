@@ -1654,3 +1654,25 @@ eBadatelna 24. 12. v 0:15 vrátila 503 (jiné sezení), proto se na ni dnes nech
 | 618 | 2026-12-24 | data projektu; ARON hledání svazků „Čankovice“ a informace o rejstřících | jen katalog, žádný zápis nečten | rodiče Václava Zmátla a Barbory Žákové | Čankovice patří k farnosti **Hrochův Týnec** (SOA Zámrsk, online). Rejstříky: oddaní 1806–1884 = apu 1d48c1d5 (36 sn.), oddaní 1658–1806 = 73563c4e, narození 1757–1800 = 71ba2f31 (77 sn.). Matriky: N 1757–1786 = 988e358e, N 1784–1795 = fb675bc4, N 1796–1806 = d17b6d30, O 1784–1805 = 47e19a38, O 1806–1836 = 79641fef. Stahování rejstříku zastaveno brzdou (TimeoutError, do 13:27). eBadatelna dnes vynechána (503 v 00:15). | – |
 
 - **Další krok:** v rejstříku oddaných (1806–1884, písmeno Z; případně 1658–1806) sňatek Václav Zmátlo × Barbora Žáková (asi 1808–1816); v rejstříku narozených 1757–1800 křest Barbory Žákové v Čankovicích.
+
+## 2026-12-24 (odpoledne) – Grospičové: seznam prvních osadníků Kovanska (jen web)
+eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
+- **Nalezeno (stopa, ne doklad):** https://kovansko.webnode.cz/historie/ (přečteno celé): mezi prvními osadníky (28 čísel, 1785–1790) „Jiří Grospitsch“; mezi nejstaršími zakladateli rod „Grospičův“; samota Cihelna – „potomek skutečného cihláře Frant. Grospič“. Stránka neuvádí pramen. Šrámek v seznamu není.
+- **Nalezen odkaz na literaturu:** F. J. Beranek, Kowansko, ein Vorposten der Pardubitzer Sprachinsel, Glatzer Heimatblätter 25, 1939, s. 12–15 (cituje R. Novotný, VČSH 29, 2016; podle jeho diplomové práce Beranek studoval i pozemkové knihy Kovanska). Text Beranka online nehledán do hloubky, nečten.
+- Bez výsledku: VČSH 29 (vcm.cz/documents/257/novotny_vcsh-29.pdf) a práce na dk.upce.cz (bitstream b851f942…) – strojové hledání „Grosp…“ nic (orientačně).
+
+## 2026-12-24 – Lutonina 1785–1839 (MZA 4082), snímek od uživatele (nejspíš sn. 100)
+- Zemřelí, fol. 22–23, VI 1805 – V 1806. Svatby Pavla Koldy tu nejsou; oddaní budou dřív v knize.
+- Vedlejší: IV 1806, čp. 39 Joseph, syn domkaře Johanna Kolaji (stáří v měsících) – tvar „Kolaja“, možná starší podoba jména Kolda (nedoloženo). Orientační čtení.
+| 621 | 2026-12-24 | eBadatelna, Libice 16 (7676, zemřelí), oddíl Choťánky, sn. 51–53 (9/1852 – 1854), v prohlížeči. Pozn.: Libice 07 má Choťánky jen 1785–1821. | úmrtí Jana a Ludmily Hněvsových (MyHeritage: k 22. 3. 1853) | **Nenalezeno** v celém roce 1853 (čteny všechny zápisy sn. 51–52). Stopa: 9/1852 † dvojčata Jan a František (10 dní), synové Jiřího Hněvsy, podruha z Choťánek čp. 13, helvétského vyznání. | https://ebadatelna.soapraha.cz/d/7676/51 |
+| 622 | 2026-12-24 | eBadatelna, Libice-ev 03 (9331, evangeličtí zemřelí 1845–1864, 93 sn.), sn. 20 (rok 1848) | Hněvsové | **Stopa:** Jan Hněvsa, výměnkář z Libice čp. 9, † 2/1848, 84 let, tam narozený; Jan Hněvsa, chalupník (?) z Choťánek čp. 5, † 4/1848 (pohřben 18. 4.), 28 (?) let 10 měs. 2 dny, souchotiny. Ani jeden zřejmě není Jan (218). Snímky v pracovni/hnevsa/. | https://ebadatelna.soapraha.cz/d/9331/20 |
+| 623 | 2026-12-24 | eBadatelna, Libice-ev 03, sn. 45 | úmrtí 1853 | **Neprohledáno: HTTP 503**, skončeno a zapsáno do brzdy. Rok 1853 odhaduji kolem sn. 40–50. | https://ebadatelna.soapraha.cz/d/9331/45 |
+- Oddaní nalezeni (stejná kniha, snímek asi kolem 80): str. s rokem 1806 (leden, červen, srpen) – bez Koldy (orientačně, pravá strana dvojstrany). Rok 1805 je v oddílu prázdný (podle uživatele). Dál: 1806–1815.
+- Oddaní XI 1806 – V 1808 (5 snímků od uživatele, orientačně): svatba Kolda × Alžběta tu není. 5. XI 1806 Elisabeth, vdova po † Paulu „Koldus“ (2. pád „Koldusses“), sedláku, 30 let × Franz Bagík(?) ze Vsemina – nejspíš jiné příjmení, ne Kolda. Svědkem opakovaně Johann Kolaja, domkař. Dál: 1809–1815.
+- Přehodnocení (podnět uživatele): vdova Elisabeth po Paulu „Koldus“ (XI 1806) JE možná kandidátka na 237 – „Koldus“ může být varianta jména Kolda a 236 jmenuje křest 1846 jako Pavla. Nedoloženo: zápis patří zřejmě do Vsemina (čp. 14), ne do Lutoniny. Platilo by, že Pavel ml. (118) se narodil před 1807 (rok 1815 je jen odhad). Ověřit: křty dětí Paul × Elisabeth asi 1798–1807 (rodné příjmení matky Turčinová?) a úmrtí Paula před XI 1806.
+
+## 2026-12-24 – Lutonina 4082, narození 1798–1799 (snímky od uživatele, čísla neznámá)
+- NALEZENO: 4. 1. 1799, čp. 54, Paul, otec Koldusschek (?) Paul, sedlák; matka Elisabeth, dcera Georga Jur(?)zaka, rychtáře z Bratřejova. Ověřeno ve zvětšení, zapsáno jako lutonina_krest_pavel_kolda_1799; ztotožnění s 118 pravděpodobné, nová 474. Uživatel měl s „Koldus = Kolda“ pravdu.
+- 1798 a II–VII 1799: jiné dítě Koldů neviděno (orientačně).
+- Dál: sňatek Pavel × Elisabeth před 1799 (v oddílu oddaných 1805 prázdné – starší sňatky nejspíš v knize Jasenná / Vizovice), případně další děti 1800–1806.
+- Ostřejší výřez od uživatele: třetí písmeno příjmení má horní kličku (jako b), čtení opraveno Jur(?)zak → Jub(?)zak = Jubčák (?); první písmeno (J/T) i zbytek nejisté.
