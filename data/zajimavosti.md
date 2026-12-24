@@ -11,7 +11,7 @@ František Janoušek se narodil 5. října 1872 v Naháči u Benešova jako nema
 *Od chalupníků z Velkého Oseku přes zámečníka a krejčího až k Miroslavě, která se vdala za Rudolfa Fagoše.*
 
 ### Chalupníci z Oseka (asi 1790–1827)
-[Jan Karban](/osoba/jan-karban-1765/) byl sedlák ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (rozená Vrkotová). Jejich syn [Josef](/osoba/josef-karban-1795/) se oženil s Alžbětou Šimonovou z Předhradí u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
+[Jan Karban](/osoba/jan-karban-1765/) byl sedlák ve Velkém Oseku na kolínském panství. Jeho žena Alžběta pocházela z Ovčár (rozená Vrkotová). Jejich syn [Josef](/osoba/josef-karban-1788/) se oženil s Alžbětou Šimonovou z Předhradí u Poděbrad. Jejich svatbu zatím nemáme: prošel jsem Osek 1810–1818 i Hradišťko 1807–1821 a nenašel jsem ji. Jediná stopa je zápis z 17. dubna 1814, kdy se Josef Karban z Oseka žení s vdovou Annou – není doloženo, že jde o téhož Josefa.
 
 ### Matěj, gruntovník z čísla 15 (1827 – ?)
 Josefův syn [Matěj Karban](/osoba/matej-karban-1827/) se narodil 4. dubna 1827 ve Velkém Oseku a byl pokřtěn týž den. Kmotry byli Jan Mrázek (?) a Anna, žena Jana Karbana. Později hospodařil jako gruntovník, tedy sedlák s celým hospodářstvím, v domě čp. 15. Ženou mu byla Marie Anna z Dolan u Kolína; podle zápisu byli její rodiče Matěj Kantůrek, sedlák z Dolan čp. 45, a Barbora rozená Benešová z Přítok.
@@ -67,10 +67,10 @@ Z Františka a Alžběty se narodil Josef (1912) a Alžběta Zita (1915). Josef�
 *Od domkářů z Veselé přes sedláky z Lutoniny k Terezii, která se vdala za tesaře z Jarcové.*
 
 ### Pekař a Slabá (1810)
-V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu jako František Pekař) s dvaadvacetiletou [Terezií Slabou](/osoba/terezie-slaba-1787/), dcerou domkáře Josefa Slabého. Jejich dcerou byla [Rosina](/osoba/rosina-pekarova-1819/): oba rodiče jmenuje zápis o její svatbě v lednu 1841, kdy už otec František nežil. Její křest zatím nemáme. Rosina pokřtěná ve Veselé v listopadu 1819 měla rodiče Josefa a Alžbětu, je to tedy jiná dívka.
+V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu jako František Pekař) s dvaadvacetiletou [Terezií Slabou](/osoba/terezie-slaba-1786/), dcerou domkáře Josefa Slabého. Jejich dcerou byla [Rosina](/osoba/rosina-pekarova-1819/): oba rodiče jmenuje zápis o její svatbě v lednu 1841, kdy už otec František nežil. Její křest zatím nemáme. Rosina pokřtěná ve Veselé v listopadu 1819 měla rodiče Josefa a Alžbětu, je to tedy jiná dívka.
 
 ### Antonín a Rosina (1841)
-[Antonín Křížek](/osoba/antonin-krizek-1816/), narozený asi 10. prosince 1816 ve Veselé, se tam 26. ledna 1841 oženil s Rosinou. Rosina zemřela před rokem 1869. Syn [Jan](/osoba/jan-krizek-1840/) byl při svatbě roku 1869 ještě nezletilý a otec mu dal písemné svolení.
+[Antonín Křížek](/osoba/antonin-krizek-1817/), narozený asi 10. prosince 1816 ve Veselé, se tam 26. ledna 1841 oženil s Rosinou. Rosina zemřela před rokem 1869. Syn [Jan](/osoba/jan-krizek-1840/) byl při svatbě roku 1869 ještě nezletilý a otec mu dal písemné svolení.
 
 ### Plnoletá za deset dní (1869)
 [Terezie Koldová](/osoba/terezie-koldova-1846/) se narodila 5. května 1846 v Lutonině čp. 34. Její otec [Pavel Kolda](/osoba/pavel-kolda-1815/) byl lutoninský sedlák, matka Anna pocházela z Jasenné. Dne 16. října 1869 ji okresní soud ve Vizovicích prohlásil za plnoletou a o deset dní později, 26. října, se provdala za Jana Křížka. Měli dcery Terezii (1871), Anežku (1877) a Františku (1879).

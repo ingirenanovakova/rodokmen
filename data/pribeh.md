@@ -5,7 +5,7 @@ lead: Od chalupníka z valašské Jarcové přes tesaře z Lutoniny až k babič
 
 ## Tři rodiny v jedné vsi (kolem 1755–1760)
 
-Nejstarší Fagoš, kterého známe jménem, je [Jiří Fagoš](/osoba/jiri-fagos-1730/), chalupník v Jarcové u Valašského Meziříčí – latinské matriky ho píšou „Georgius Fagosch“. S manželkou [Kateřinou](/osoba/katerina-1735/) měl v březnu 1757 dvojčata Josefa a Rosinu a 6. prosince 1759 nechal pokřtít syna [Martina](/osoba/martin-fagos-1759/). Kmotry byli pokaždé Martin Šimčík, mlynář z „nového mlýna nad Jarcovou“, a jeho žena Rosina.
+Nejstarší Fagoš, kterého známe jménem, je [Jiří Fagoš](/osoba/jiri-fagos-1735/), chalupník v Jarcové u Valašského Meziříčí – latinské matriky ho píšou „Georgius Fagosch“. S manželkou [Kateřinou](/osoba/katerina-holisova-1735/) měl v březnu 1757 dvojčata Josefa a Rosinu a 6. prosince 1759 nechal pokřtít syna [Martina](/osoba/martin-fagos-1759/). Kmotry byli pokaždé Martin Šimčík, mlynář z „nového mlýna nad Jarcovou“, a jeho žena Rosina.
 
 Jiří nebyl v Jarcové jediný Fagoš: v letech 1753–1759 tam křtily děti ještě dvě rodiny – Ondřej s Marinou a Jan s Marinou. Nejspíš to byli bratři. Odkud Fagošové do Jarcové přišli, zatím nevíme.
 
