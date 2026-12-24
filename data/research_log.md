@@ -1616,3 +1616,5 @@ Doplnění (2026-12-24): titul „Trauungs Buch des Dorfes Wesela im Jahre 1809�
 
 - **Orientace:** v 5243 narození fol. ≈ sn. − 2; v rejstříku 5636 narození odkazují na folia do asi 236, zemřelí na 377–435. Sourozenci podle rejstříku v čp. 201: Josef (1827, 1829), Josefa (1831), František (1836) – nezapsáni.
 - **Další krok:** sňatek Vincenc Stejskal × Josefa Ottová (před 1825, fara nevěsty – Martinice patří asi k jiné farnosti, ověřit; případně 5243 oddaní 1820–1825). Sňatek Šimek × Stejskalová dál nenalezen.
+| 616 | 2026-12-24 | ARON 58-2 (matrika narozených Chotěborek 1766–1799, apu 70b21fe2) sn. 73–86 (společná část, 7/1782–8/1784) a 197–200 (oddíl Lužany, 10/1784–3/1787) | křest Anny Pilařové (343), asi 1783–1784 | **Nenalezeno** (orientačně, zmenšené strany). Neprošlo 9/1784 a roky před 7/1782. Stopa, ne doklad: sn. 201, 12. 8. 1787 Lužany čp. 27 Kateřina, otec Jan Pilař, matka Kateřina (možná sestra Anny) | – |
+| 617 | 2026-12-24 | ARON 85-19 (rejstřík narozených Lázně Bělohrad) sn. 40–41, písmeno K, 1777–1787 | křest Josefa Kopeckého (342), asi 1780 | **Nenalezeno** (orientačně). Josef se nejspíš narodil v jiné farnosti | – |
