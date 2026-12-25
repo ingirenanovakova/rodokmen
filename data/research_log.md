@@ -1676,3 +1676,106 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - 1798 a II–VII 1799: jiné dítě Koldů neviděno (orientačně).
 - Dál: sňatek Pavel × Elisabeth před 1799 (v oddílu oddaných 1805 prázdné – starší sňatky nejspíš v knize Jasenná / Vizovice), případně další děti 1800–1806.
 - Ostřejší výřez od uživatele: třetí písmeno příjmení má horní kličku (jako b), čtení opraveno Jur(?)zak → Jub(?)zak = Jubčák (?); první písmeno (J/T) i zbytek nejisté.
+- Čtení příjmení vráceno na Jurčák (?): v oddaných téže knihy je „Jurczak“ běžné místní příjmení (1785 Susanna d. Pauli Jurczak z Jasenné; 1790 Anna, vdova po Thomasu Jurczakovi z Lutoniny). Předchozí oprava na Jubčák byla mylná.
+
+## 2026-12-24 – Lutonina 4082, oddaní 1785–1794 (10 snímků od uživatele, orientačně)
+- Sňatek Paul Kolda/Koldus × Elisabeth NEVIDĚN (roky 1785–1794). Poslední snímek (IX–XI, rok bez nadpisu) také bez nich.
+- Stopy: 30. 1. 1787 Rosina, dcera Nicolaa Koldy (?), purkmistra, × Patačík; „Kolaja Georgius“, rychtář v Lutonině, častý svědek.
+- Dál: oddaní 1795–1798.
+- Oddaní 1795 – 27. 2. 1797 (5 snímků od uživatele, orientačně): Paul Kolda/Koldus × Elisabeth NEVIDĚN. „Kollaja Georg“, rychtář z Lutoniny, svědek u většiny sňatků; 10. 2. 1795/96 jeho dcera Marina × Paul Hnilica z Jasenné.
+- Dál: zbytek 1797 a rok 1798 (při narození syna 4. 1. 1799 sňatek nejpozději na jaře 1798).
+
+## 2026-12-24 – Lutonina 4082, oddaní III 1797 – 1804 (8 snímků od uživatele, orientačně)
+- Sňatek Paul Kolda × Elisabeth NEVIDĚN; s předchozími snímky prošlé 1785–1804 → brali se nejspíš jinde (farnost nevěsty, Bratřejov).
+- 18. 1. 1801: svědek „Franz Dubcak, Richter“ z Bratřejova, latinkou a zřetelně → příjmení Alžběty z křtu 1799 čteno Dubčák; 237 a 474 přejmenovány. Vztah Franze k Jiřímu nedoložen.
+- 15. 7. (1797, rok z pořadí stran): Katharina, dcera † Niklase Kolduschka, sedláka odtud, × Georg Hjalla (?) z Vizovic – tvar Koldušek; stopa na příbuzné (Nicolaus Kolda, purkmistr 1787).
+
+## 2026-12-25 (23:00) – Kadeřábkovi (předci osoby 26): Skramníky 14, křest Václava Prejzy (106)
+- Archiv: eBadatelna, Skramníky 14 (matrikaId 11917, narození Tatce 1785–1848), **sn. 33** = levá strana 1799 – 8/1800, pravá 10/1800 – 7/1802. Čteni otcové na obou stranách (jen orientačně): **žádný Prejza**. https://ebadatelna.soapraha.cz/d/11917/33
+- Načten jen tento jeden snímek: skript stránky vrátil **HTTP 503** (večerní nedostupnost?), archiv zastaven v brzdě do 23:31 a dnes už neotevírán.
+- **Kde hledat dál:** sn. 30 = 1791–1794, sn. 33 = 1799–1802, takže křest Václava (sňatek 18. 11. 1822 ve 25 letech → asi 11/1796 – 11/1797) má být na **sn. 31–32**. Cíl: dům čp. 44, otec Jan Prejza, matka Dorota (rodné příjmení ověřit, osoba 213).
+- Pak: sňatek Jiří Kovařík × Kateřina Sochová (asi 1785–1799) v oddílu oddaných Chotutic, Skramníky 11 (11920), od sn. 3 – dal by rodiče obou (osoby 214, 215).
+
+## 25. 12. 2026 – větev Terezie Křížkové: které knihy MZA hledat dál (jen uložený katalog z 23. 12., žádný nový snímek)
+- Prošlé soubory `pracovni/mza_hled_Bratrejov.html`, `_Lutonina.html`, `_Jasenna.html`. Nový předek žádný.
+- **Bratřejov má vlastní oddané: kniha 4007 (id 3759), 1785–1898, 90 snímků.** Kniha 4004 (id 3756) jsou jen narození 1785–1849; zemřelí 1785–1899 = 4009 (id 3761).
+- Alžběta (237, * asi 1776) se narodila před 1785 → křest ve Vizovicích, kniha 4910 (id 4789), narození a oddaní 1768–1784, ne v bratřejovské knize.
+- Jasenná 4268 (id 4080), oddaní Pavel Kolda × Anna Matiaštíková: podle deníku dosud neprohledáno.
+
+## 2026-12-25 – Maryškové: křest Marie Čarhounové 1830 (Deštná 3), čtyři noví předci
+- **Nalezeno (čteno na snímku):** DigiArchiv SOA Třeboň, Deštná 3 (id 3126), sn. 193 (strana 189): Marie Čarhounová, Lhota čp. 25, * 5. 4. 1830, pokřtěna 6. 4. Otec Vojtěch (syn Jana Čarhouna, chalupníka z Chotěmic čp. 2, a Alžběty roz. Brouzové (?) z Chotěmic čp. 7), matka Kateřina (dcera Jakuba Vondrušky z Chotěmic a Barbory roz. Bažantníkové (?) z Mezné (?)). Nové osoby 324–327.
+- **Postup:** rejstřík narozených vzadu v knize, písmeno C sn. 221; číslo v rejstříku = číslo strany vlevo nahoře (str. 189 = sn. 193, str. 126 ≈ sn. 129).
+- **Stopy (nezapsáno):** v rejstříku dále Čarhoun/Čarhaun: Alžběta 28, † 37, Jozef 61, Jan 126, Marie Anna 128 – možní sourozenci nebo příbuzní (nečteno). Sn. 129: Anna Čarhounová, dcera Jana Čarhouna, nemanželské dítě (čteno jen orientačně). Sn. 129–131: dítě Vojtěcha Čarhouna jsem při malém zvětšení neviděl (orientačně).
+- **Další:** křty Vojtěcha Čarhouna (asi 1800, Chotěmice čp. 2) a Kateřiny Vondruškové (asi 1805, Chotěmice) – Deštná 2 (id 3125, členěná po vsích); sňatek Vojtěch × Kateřina (asi 1820–1830).
+
+## 2026-12-25 (noc) – Fagošova větev: VM I 6, sňatky 1770–1780 (uložené snímky), hledání Kubejů
+- Zdroj: ZAO VM I 6 (inv. č. 2169), `pracovni/juricek_vm_i_6/` str. 2–25, čteny všechny (str. 12 dřív). Orientačně, celé strany; hledán hlavně ženich Kubej, dřív se na Kubeje tyto strany nečetly.
+- **Nalezeno (čteno ve zvětšení): str. 16, 27. 1. 1777, Juřinka čp. 10: Joannes, syn † Joannese Kubieg × Marina, dcera † Wenceslaa Blably.** → `jurinka_snatek_johann_kubej_1777`, do SIDE k 228 jako možní rodiče Jiřího (114). Do stromu NEzapsáno (víc Johannů Kubejů, křest Jiřího chybí).
+- Proč to vypadá nadějně: v křtech Juřinky 1784–1793 je pár domkař Johann Kubej × Marina Blabla; čp. 10 má křest Joannese 1780 (rusticus × Marina) i Anny Kubejové 1824. Jiný pár téhož jména: rychtář × Katharina Blabla.
+- Jiří: prošlé křty IX 1778 – 1793 bez nálezu, svatba I 1777 → zbývá **X 1777 – VIII 1778 (VM I 5, asi sn. 51–59)**. Věk při úmrtí 1839 („50“ nebo „60“) to nevylučuje.
+- Sňatek Martina Juříčka × Barbory na str. 2–25 znovu nenalezen (orientačně).
+- VM I 4, oddaní: neprošlé zůstávají ražené strany 382–446 (II 1733 – IV 1755: první sňatek Jiřího Fagoše, Joannes Juřiček × Eva, asi str. 414–421) a 452–468 (1759–1769: Martin Juříček × Barbora). Uložené nejsou.
+
+## 25. 12. 2026 – Jasenná 4080, oddaní (výřez od uživatelky, číslo snímku neznámé)
+- Jeden zápis, 8. 11. 1836 (rok podle přípisu o povolení z 21. 10. 1836): Georg Mikulaschtik, vdovec, Jasenná čp. 36, 38 let × Anna Tomeczek (?), 19 let. **Není to hledaný sňatek** Pavel Kolda × Anna Matiaštíková. Ostatní zápisy strany neviděny. Uloženo `pracovni/kolda_4080/oddani_1836_11.webp`. Dál: listovat dopředu (1837–1845).
+- 9. 5. 1837 (rok od uživatelky), tamtéž: Franz Tureczek × Anna Mikulaschtik – **není náš sňatek**. Stopa: matka nevěsty Rosina roz. Brawenetz (dcera sedláka Matouše B. z Jasenné) – příjmení jako Marianna Brávencová (239), vztah nedoložen. `pracovni/kolda_4080/oddani_1837_05.webp`. Dál 1838–1845.
+- 17. 10. 1838 (rok podle přípisu z 15. 9. 838 nad zápisem): Paul Krupala (?) × Anna Tomschik (?) – **není náš sňatek**. `pracovni/kolda_4080/oddani_1838_10.webp`.
+- **Pozor:** všechny tři výřezy (1836, 1837, 1838) oddává Johann Widowsky, **evangelický** pastor (A. C.) v Jasenné. Tento oddíl jsou tedy zřejmě evangelické sňatky; Koldovi byli katolíci (křest 1799). Tyto roky se nepočítají jako prošlé pro katolické oddané. Dál: najít v knize katolický oddíl oddaných.
+- 5. 10. (asi 1841, přípis o duplikátu z 24. 1. 1842): Paul Brabenec, vdovec × Anna, dcera chalupníka z Lutoniny (matka Susanna roz. Mikulaschtik) – **není náš sňatek**; opět evangelický oddíl („hiesiges Pastorat“). `pracovni/kolda_4080/oddani_1841_10.webp`. Dál: katolické oddané Lutoniny v knize 4272 (id 4084), začátek (asi sn. 2–8, 1840–1845).
+- 3. 11. (rok na výřezu není): Paul Schimeczek × Anna Stalmach, oddává Adam Trambokrety, pastor A. C. – evangelický oddíl, **není náš sňatek**. `pracovni/kolda_4080/oddani_evang_11.webp`.
+- 20. 10. 1841: Paul Pollaschek, vdovec × Anna Tomeczek, oddává evangelický pastor Trambokrety – **není náš sňatek**. `pracovni/kolda_4080/oddani_evang_1841_10_20.png`.
+- Uživatelka prošla oddané „až do 1852“ a sňatek Pavel Kolda × Anna Matiaštíková nenašla (**orientačně**; knihu neuvedla, nejspíš 4272 = id 4084, ověřit). Dál: katolický oddíl Jasenné v 4268 (id 4080) 1831–1845, případně Lutonina 4271 (id 4082) oddaní 1830–1839.
+- Potvrzeno uživatelkou: šlo o knihu **4272 (id 4084)**, oddaní od začátku do 1852 – sňatek Pavel Kolda × Anna Matiaštíková tam není (orientačně). Dál: Lutonina 4271 (id 4082) oddaní 1830–1839, potom katolický oddíl Jasenné v 4268 (id 4080).
+- Lutonina 4271 (id 4082), oddaní cca 1830–1839: uživatelka hlásí **nenalezen** (orientačně, bez snímků). Zbývá katolický oddíl Jasenné v 4268 (id 4080), 1831–1845. Jiný den; samostatný cíl: Bratřejov oddaní 4007 (id 3759).
+
+## 25. 12. 2026 – Rabasové: Kabelkovi a Roubíčkovi ze Žeretic (ARON)
+- **Nalezeno (čteno na snímku):** sňatek Jan Kabelka × Kateřina Roubíčková 7. 10. 1826 (Žeretice 52-8 = 36586a61, sn. 48, str. 106), cesta k němu přes rejstřík 52-8333 (61934124, sn. 28: „Kabelka Johann, Trau 106, čp. 75“). Křest Jana Kabelky 24. 2. 1804 a sňatek jeho rodičů Jiří Kabelka × Kateřina Kráčková 22. 5. 1803 (Žeretice 52-5 = 21166046, sn. 59 a 11). Křest Kateřiny Roubíčkové 24. 8. 1802 (tamtéž sn. 56) – ztotožnění jen pravděpodobné (při sňatku 1826 věk 21).
+- **Sňatek Václav Roubíček × Kateřina Novosadová v 52-5 není:** oddaní sn. 5–13 (1786 – asi 1808), prošlé všechny strany, se jmény nevěst (**s dokladem** pro tyto snímky). Nevěsta byla z Miličevsi, hledat v její farnosti.
+- Křty 52-5 sn. 57–67 (1802 – srpen 1807): jiná Kateřina Václava Roubíčka nenalezena (**orientačně**). Stopa: sn. 62, 23. 2. 1805 čp. 19 dvojčata Josef a Josef/Jan Roubíčkovi (matka dcera Františka (?) Novosada z Miličevsi 6).
+- Stopa: 52-5 sn. 8, 1798, Anna (17), dcera sedláka Jiřího Kabelky z čp. 50 × Antonín Krýdl (?). V Žereticích žil i jiný Jiří Kabelka (× Kateřina Wagnerová ze Slatin, dcera Kateřina * 6. 8. 1802 čp. 32).
+- **Sňatek Jan Rabas × Františka Lorencová nenalezen** (**orientačně**): rejstřík Petrovice 125-15 (a14528c9), prohlédnuté sn. 30, 40, 45, 47; Lískovice mají po 1787 vlastní knihy. Křest Jana Rabase st. v Lískovicích 91-1 (319c1781, 1787–1814) zatím nehledán.
+- Výřez od uživatelky, nejspíš Bratřejov oddaní 4007 (id 3759), rok a číslo snímku na výřezu nejsou: Franz Papusch, 24 let × Elisabeth, dcera Johanna Straky (?), 19 let – **není náš sňatek**. `pracovni/kolda_3759/oddani_papusch_straka.png`.
+
+## 2026-12-25 – Maryškové: křest Vojtěcha Čarhouna 1782 (Deštná 1); Kateřina Vondrušková nenalezena
+- **Nalezeno (čteno na snímku):** Deštná 1 (id 3124), sn. 63 (str. 124): Adalbertus (Vojtěch), syn Jana Čarhouna a Alžběty, Chotěmice čp. 2, narozen 11. a pokřtěn 13. 4. 1782. Cesta: rejstřík C sn. 282 („Čarhaun Adal. 124“).
+- **Deštná 2 (id 3125), oddíl Chotěmice sn. 204–227 (6/1784–1805), všechny snímky při 33 % (orientačně):** křest Kateřiny, dcery Jakuba Vondrušky a Barbory, jsem neviděl; jen rodina Wondra (čp. 16). Čarhounovi: sn. 205 Anna 1785, čp. 2, otec Jan, matka Alžběta (sestra Vojtěcha, nezapsána); od 1799 v čp. 2 Jan Čarhoun × Mariana (sn. 219, 222, 225).
+- **Rejstřík Deštná 1 (W, sn. 294, čteno jen část):** několik Vondrouškových (Bartoloměj 21, Katl (?) 47, Jan 107, Josef 177 aj.). Kateřina na str. 47 by byla narozená kolem 1776 – na matku dítěte z 1830 spíš stará, neověřeno.
+- **Další:** Kateřina – sňatek Vojtěch × Kateřina (asi 1820–1830, Deštná 11 pod „Adalbert“) kvůli jejímu věku a domu; sňatek Jakub Vondruška × Barbora (Deštná 9/10).
+
+## 25. 12. 2026 – NALEZEN sňatek Pavel Kolda × Alžběta Dubčáková (236 × 237)
+- Výřez od uživatelky (nejspíš Bratřejov 4007 = id 3759; číslo snímku ani rok na výřezu nejsou): 6. 7., čp. 61, Koldauschek Paul, 23 let, syn sedláka z Lutoniny × Elisabeth, dcera Georga Dubczaka, 19 let. Svědci Joseph Kollaja (Lutonina), Johann Womatil (?) (Bratřejov). Zapsáno `bratrejov_snatek_pavel_kolda_dubcakova`; Dubčák u 237 a 474 už bez (?).
+- **Zbývá:** rok a číslo snímku, potvrdit knihu. **Další:** křty Pavla (asi 1774–1775) a Alžběty (asi 1778–1779): Vizovice 4910 = id 4789 (narození 1768–1784, s rejstříkem).
+- Doplněk od uživatelky: rok sňatku je **1796** (6. 7. 1796). Pavel tedy * asi 1773, Alžběta * asi 1777; křty hledat ve Vizovicích (id 4789).
+- Potvrzeno uživatelkou: sňatek 1796 je v knize Bratřejov 4007 (id 3759).
+- Vizovice 4910 (id 4789), výřez od uživatelky (26. den, rok a snímek neznámé): Elisabetha, rodiče Joannes Schafforzik (?) a Rosina, Jasenná – **není naše Alžběta**.
+- Vizovice 4910, další výřez: rodiče Martinus (příjmení nejisté, snad Horzicza) a Rosina, Vizovice – **není Kolda ani Dubčák**.
+- Vizovice 4910, 2. března (rok neviděn): Elisabetha z Bratřejova, rodiče Petrus Kamenetz (?) a Marina – **není naše** (otec není Georg Dubczak).
+- Vizovice 4910, 8. den: Paulus z Vizovic, rodiče Paulus Pravdík (?) a Theresia – **není náš** Pavel.
+
+## 25. 12. 2026 – Rabasové: křest Jana Rabase st. v Lískovicích (ARON, 91-1 = 319c1781)
+- **Nalezeno (čteno na snímku):** 1. 5. 1796, čp. 12, Jan, syn Josefa Rabase a Doroty, dcery Jakuba Šmitky (?) ze Starého Bydžova (sn. 9, str. 11). Ztotožnění s Janem Rabasem z čp. 15 (1819) je **pravděpodobné**: rodina Josefa a Doroty měla od roku 1800 děti v čp. 15.
+- Prošlé snímky 4–16 (str. 1–25, 1787 – začátek 1807) a 20 (1809–1810), čteno po celých stranách ve zmenšení: jiný Jan Rabas v lískovických rodinách Rabasů nenalezen (**orientačně**). Sn. 17–19 nečtené (narození po 1807 pro otce z roku 1819 nepřipadají v úvahu).
+- Stopy: sourozenci v čp. 12 a 15 (Marie 1790, Josef 1798, Mikuláš 1800, Anna 1809). V Lískovicích i jiní Rabasové: Matěj (čp. 7) × Anna Lautová (?) a druhý Josef Rabas × Kateřina Wacková (?).
+- Vizovice 4910: Paulus z Pozděchova (?), rodiče Josephus (příjmení nejisté) a Rosina – **není náš** Pavel.
+
+## 2026-12-25 – Maryškové: sňatek Vojtěcha Čarhouna a Kateřiny Vondruškové 1813 (Deštná 10)
+- **Nalezeno (čteno na snímku):** Deštná 10 (id 3133), sn. 76: 28. 9. 1813, Vojtěch (27 let, syn Jana Čarhouna a Alžběty) × Kateřina (19 let, dcera Jakuba Vondrušky, šafáře (?) z Chotěmic čp. 1, a Barbory Voborníkové (?) od myslivce na dírenské bažantnici). Kateřina tedy * asi 1794.
+- Na témže snímku (7. 3. 1813): Matěj (24), syn Jakuba Vondrušky a Barbory, z čp. 1 (nejspíš Kateřinin bratr) × Kateřina Malinová z Chotěmic čp. 7 – nezapsáno do dat.
+- **Rozpor:** věk ženicha 27 let × křest 11. 4. 1782 (31 let); rodiče souhlasí. Druhého Vojtěcha (* asi 1786) jsem v křtech Chotěmic neviděl (jen orientačně).
+- **Orientačně prošlé bez nálezu:** Deštná 10 sn. 34–46, 64–70, 75, 77–82, 105; rejstřík ženichů Deštná 11 sn. 191 (Vojtěch neuveden).
+- **Další:** křest Kateřiny (asi 1794) a Matěje (asi 1789) – mimo Chotěmice nebo na bažantnici Dírná; sňatek Jakub Vondruška × Barbora (asi před 1789).
+- Vizovice 4910: Paulus z Lutoniny, rodiče Joannes (příjmení nezačíná na K, čteno nejistě jako „Zu…“) a Katharina – **není náš** Pavel Kolda. `pracovni/kolda_4789/paulus_lutonina.png`.
+
+## 25. 12. 2026 – Rabasové: sňatek Jan Rabas × Františka Lorencová nalezen (ARON, Sobčice 57-2 = ceb5eb35)
+- **Nalezeno (čteno ve velkém rozlišení):** 19. 11. 1816, sn. 13 (folio 9), dům 14. Jan Rabas, 20, syn po † Josefu Rabasovi z Lískovic čp. 15 × Františka Lorencová, 22, dcera Augustina Lorence ze Sobčic čp. 14. Potvrzuje křest 1796 a rodiče 272, 273.
+- Sn. 13 (únor 1816 – únor 1817) dříve čtený nebyl (dříve prošlé sn. 14 a 16 začínají únorem 1817 a později). Mapa: sn. 12 = 1813 – únor 1816, sn. 15 = listopad 1818 – 1820.
+
+## 2026-12-26 – Maryškové: sňatek Jakuba Vondrušky a Barbory Voborníkové a křest Kateřiny – nenalezeno
+- Deštná 9 (id 3132, oddaní, po farnosti do 2/1784, sn. 26), rejstřík ženichů sn. 67 (W, do listu 25): Jakub Vondruška neuveden; je tam „Wondruška (?) Josef“, list 18.
+- Deštná 10 (id 3133) sn. 103–104, oddíl Chotěmice od 1784: Vondrušku jako ženicha jsem neviděl (orientačně).
+- Dírná 13, rejstřík oddaných (id 9707) sn. 50, písmeno W 1774–1799: dvojice Vondruška × Barbora neuvedena.
+- Křest Kateřiny nehledán dál: v Chotěmicích už dříve nenalezen; rejstřík narozených Dírné podle zápisu č. 368 není online.
+- **Další:** Deštná 10, oddíly ostatních vsí a Deštné 1784–1806 (sn. 1–102); křty v Dírné po snímcích (bažantnice) kolem 1789–1794; úmrtí Jakuba nebo Barbory (věk, původ).
+
+## 26. 12. 2026 – Vizovice 4910 (id 4789): Jiří Dubčák s manželkou Annou jako kmotři
+- Výřez od uživatelky (rok a snímek neviděny): Elisabetha, rodiče Joan. Polezas (?) a Catharina; kmotři Dupczak Georgius (rychtář) a Anna, jeho žena, Bratřejov. Zapsáno `vizovice_krest_kmotr_jiri_dubcak`; nová 475 Anna (prob). **Není to křest naší Alžběty.** Dál: křest dítěte Jiřího a Anny (Alžběta asi 1777).

@@ -1185,7 +1185,55 @@
   "cs": "27. září 1825, čp. 201: Anna. Otec Vincenc Stejskal, podkovář ve Studenci. Matka Josefa, manželská dcera Ondřeje Otta, sedláka v Martinicích čp. 2, a Barbory rozené Mazz (?) z Vysokého. Kmotři: Anna, dcera domkáře Josefa Pauera z Huttendorfu, a domkář ze Studence."
  },
  "lutonina_krest_pavel_kolda_1799": {
-  "orig": "Jänner 4 · Lugely (?) Johann, Lokalkapl. · 54 · Paul · [kath., männl., ehel.] Koldusschek (?) Paul, Bauer. Elisabeth, Tochter des Georg Jub(?)zak, Richter von Bratrziejow.\n[Pathen] Mikulasstjk Johann und Anna sein Eheweib · Richter von Jassena.\nHebamme Anna Matiasstik (?) aus Nro 28.",
-  "cs": "4. ledna 1799, čp. 54: pokřtěn Pavel, katolík, manželský syn. Otec Pavel Koldušek (?), sedlák; matka Alžběta, dcera Jiřího Jubčáka (?), rychtáře z Bratřejova. Kmotři Jan Mikulaštík, rychtář z Jasenné, a jeho žena Anna. Porodní bába Anna Matiaštíková (?) z čp. 28. Křtil lokální kaplan (jméno čteno nejistě)."
+  "orig": "Jänner 4 · Lugely (?) Johann, Lokalkapl. · 54 · Paul · [kath., männl., ehel.] Koldusschek (?) Paul, Bauer. Elisabeth, Tochter des Georg Dubczak, Richter von Bratrziejow.\n[Pathen] Mikulasstjk Johann und Anna sein Eheweib · Richter von Jassena.\nHebamme Anna Matiasstik (?) aus Nro 28.",
+  "cs": "4. ledna 1799, čp. 54: pokřtěn Pavel, katolík, manželský syn. Otec Pavel Koldušek (?), sedlák; matka Alžběta, dcera Jiřího Dubčáka (?), rychtáře z Bratřejova. Kmotři Jan Mikulaštík, rychtář z Jasenné, a jeho žena Anna. Porodní bába Anna Matiaštíková (?) z čp. 28. Křtil lokální kaplan (jméno čteno nejistě)."
+ },
+ "destna_krest_marie_carhounova_1830": {
+  "orig": "[strana 189, 1830] Aprilis 5/6. Lhota Nro 25. Maria Čarhoun. k(atolické), ž(enské), m(anželské). [Otec] Wogtěch Čarhaun chalupník, syn Jana Čarhauna chalupníka z Chotěmic č. 2 a Alžběty rozené Brouzowé(?) z Chotěmic č. 7. [Matka] Kateřina dcera Jakůba Wondraussky […](?) z Chotěmic a Barbory rozené Bažantnjkowy(?) z Mezné(?). [Kmotři] Wogtěch Fr…(?) […] z Chotěmic a Kateřina geho manželka. [Křtil] Fran. (…) Wrobel(?).",
+  "cs": "Duben 1830, narozena 5., pokřtěna 6. Lhota čp. 25. Marie Čarhounová, katolička, manželská. Otec Vojtěch Čarhoun, chalupník, syn Jana Čarhouna, chalupníka z Chotěmic čp. 2, a Alžběty rozené Brouzové (?) z Chotěmic čp. 7. Matka Kateřina, dcera Jakuba Vondrušky (povolání nečteno) z Chotěmic a Barbory rozené Bažantníkové (?) z Mezné (?). Kmotři Vojtěch (příjmení nečteno) z Chotěmic a jeho manželka Kateřina."
+ },
+ "jurinka_snatek_johann_kubej_1777": {
+  "orig": "[Januarius 1777] 27 · [Copulans] Idem · [Sponsi] Ho[ne]stus Juv[enis] Jo[ann]es post † Jo[ann]em Kubieg fil[ius] cum ho[ne]sta puella Marina † Wenc[eslai] Blabla filia.\n[Testes] Michael Kubin Judex, Jo[ann]es Kudrna Aedituus Krasna.\n[Religio] Cat. · [Locus] Jurzinka · [N.] 10",
+  "cs": "27. ledna 1777: počestný mládenec Johann, syn zemřelého Johanna Kubeje, s počestnou pannou Marinou, dcerou zemřelého Václava Blably. Svědci: Michael Kubin, rychtář, a Johann Kudrna, kostelník z Krásna. Juřinka čp. 10."
+ },
+ "zeretice_krest_jan_kabelka_1804": {
+  "orig": "1804, Februaryj 24, N. 50. Kabelka Jan. [kath., Knab, ehlich]. Vater: Giřj Kabelka sedlak. Mutter: Katerina dcera Frantisska Kraczka z Žeretic N. 1. Pathen: Jan Ssymon sedlak; Tomass Nowotny saused. Bapt. Matthias Brudna localista. Baba: Anna Rettorjowa (?).",
+  "cs": "24. února 1804, dům 50. Jan Kabelka (katolík, chlapec, manželský). Otec: Jiří Kabelka, sedlák. Matka: Kateřina, dcera Františka Kráčka z Žeretic č. 1. Kmotři: Jan Šimon, sedlák; Tomáš Novotný, soused. Křtil Matěj Brudna, lokalista. Porodní bába: Anna Retterová (?)."
+ },
+ "zeretice_krest_katerina_roubickova_1802": {
+  "orig": "1802, Augusti 24, N. 19. Raubiczkowa Katerina. [kath., Mädchen, ehlich]. Vater: Waclaw Raubiczek sedlak. Mutter: Katerina dcera Waclawa Nowosada z Miličzowsi N. 6. Pathen: Dorota Lochmanowa (?) chalupnicze; Franz Pillarž (?) […]. Bapt. Matthias Brudna localista. Baba: Anna Rettorjowa (?).",
+  "cs": "24. srpna 1802, dům 19. Kateřina Roubíčková (katolička, dívka, manželská). Otec: Václav Roubíček, sedlák. Matka: Kateřina, dcera Václava Novosada z Miličevsi č. 6. Kmotři: Dorota Lochmanová (?), chalupnice; Franz Pillař (?). Křtil Matěj Brudna, lokalista. Porodní bába: Anna Retterová (?)."
+ },
+ "zeretice_snatek_jan_kabelka_katerina_roubickova_1826": {
+  "orig": "1826, Octobris 7, N. 75. Jan syn Gjřjho Kabelky sedláka ze Žeretic Panst. Miličowes N. 83 a matky Katerziny rozeny Kraczkowy (?) ze Žeretic. [kath.] 23, unverehl. — Katerzina dcera Wáclawa Raubíčka sedláka ze Žeretic N. 75 a matky Kateřiny Nowosadowy z Miličewsi. [kath.] 21. Beistand: Franz Kabelka ze Žeretic podruh; Wáclaw Raubíček ze Žeretic sedlak. Hos omnes copulavit Franc. Jedniczek m.p. localis.",
+  "cs": "7. října 1826, dům 75. Jan, syn Jiřího Kabelky, sedláka ze Žeretic (panství Miličeves) č. 83, a matky Kateřiny rozené Kráčkové (?) ze Žeretic; katolík, 23 let, svobodný. — Kateřina, dcera Václava Roubíčka, sedláka ze Žeretic č. 75, a matky Kateřiny Novosadové z Miličevsi; katolička, 21 let. Svědci: Franz Kabelka, podruh ze Žeretic; Václav Roubíček, sedlák ze Žeretic. Všechny oddal Franc. Jedniček, místní duchovní."
+ },
+ "zeretice_snatek_jiri_kabelka_katerina_krackova_1803": {
+  "orig": "1803, Majus 22, N. 50. Kabelka Giřj sedlak. [kath.] 43 (?), Wittwer. — Katerina dcera Frantisska Kraczka bednarže z Žeretic N. 1. [kath.] 26, unverehl. Beystand: Karel Nowak (?) […]; Jan Swatý swedek. Kopuliral Matěj Brudna lokalista.",
+  "cs": "22. května 1803, dům 50. Jiří Kabelka, sedlák; katolík, 43 let (?), vdovec. — Kateřina, dcera Františka Kráčka, bednáře z Žeretic č. 1; katolička, 26 let, svobodná. Svědci: Karel Novák (?) a Jan Svatý. Oddal Matěj Brudna, lokalista."
+ },
+ "bratrejov_snatek_pavel_kolda_dubcakova": {
+  "orig": "Julius 6t · H. Thadäus Benjner (?) Dechant. · 61 · Koldauschek Paul, Bauers Sohn v. Lutonina · 1 · 23 · 1 · Elisabeth, des Dubczak Georg Tochter · 1 · 19 · 1 · Kollaja Joseph, Bauer Nro [...] v. Lutonin[a]; Womatil (?) Johann v. Bratrzejow.",
+  "cs": "6. července 1796, čp. 61: Pavel Koldoušek, syn sedláka z Lutoniny, katolík, 23 let, svobodný, si bere Alžbětu, dceru Jiřího Dubčáka, katoličku, 19 let, svobodnou. Svědci Josef Kolaja, sedlák z Lutoniny, a Jan Vomáčil (?) z Bratřejova. Oddával děkan Tadeáš (příjmení čteno nejistě)."
+ },
+ "destna_krest_vojtech_carhoun_1782": {
+  "orig": "[1782, str. 124] 11ma natus, 13. baptisatus. [Baptisans] P. Wenceslaus Wschetečka Capellanus. [Infans] Adalbertus subditus Dyrnensis. [Parentes] Joannes Czarhaun et Elisabeth uxor. [Patrini] Lev: Jacobus Malina. Tes: Ludmilla Hůlowa(?). [Locus] Chotiemitz. [Numerus domus] 2.",
+  "cs": "Duben 1782: narozen 11., pokřtěn 13. Křtil kaplan P. Václav Všetečka. Dítě Vojtěch, poddaný panství Dírná. Rodiče Jan Čarhoun a manželka Alžběta. Kmotr Jakub Malina, svědkyně Ludmila Hůlová (?). Chotěmice čp. 2."
+ },
+ "liskovice_krest_jan_rabas_1796": {
+  "orig": "1796, Majus 1, N. 12. Jan Syn Jozefa Rabase. [kath., mužské, z poctivého lože]. Otec: Jozef Rabas. Matka: Dorota cera Jakuba Zmytky (?) ze Stareho Byžova Panstwj Smjdarske. Kmotři: Gyržj Taucha […]; Waclaw Kraj chalupnik; Ana Kubesstowa (?) […]. Obst. Marye Čyžkowa. Babt. Hilarius Nowak Cap. localis (?).",
+  "cs": "1. května 1796, dům 12. Jan, syn Josefa Rabase (katolík, chlapec, manželský). Otec: Josef Rabas. Matka: Dorota, dcera Jakuba Šmitky (?) ze Starého Bydžova, panství Smidary. Kmotři: Jiří Taucha; Václav Kraj, chalupník; Anna Kubešová (?). Porodní bába Marie Čyžková. Křtil Hilarius Novák, místní kaplan (?)."
+ },
+ "destna_snatek_vojtech_carhoun_1813": {
+  "orig": "[1813] 28 d(itt)o [7bris]. Chotěmic N. 25(?). Wogtěch syn Jana Čarhauna chalupnjka z Chotěmic, Alžběty rozeny Brouzowy(?) z Chotěmic. k. 27 let, swob. – Kateržina dcera Jakuba Wondraužka ssafáře(?) z Chotěmic N. 1. a Barbory rozeny Woborníkowy(?) mysliwce na bažantnicy Dírenské. k. 19, [swob.]",
+  "cs": "28. září 1813. Ženich Vojtěch, syn Jana Čarhouna, chalupníka z Chotěmic, a Alžběty rozené Brouzové (?), 27 let, svobodný, z Chotěmic čp. 25 (?). Nevěsta Kateřina, dcera Jakuba Vondrušky, šafáře (?) z Chotěmic čp. 1, a Barbory rozené Voborníkové (?), od myslivce na dírenské bažantnici, 19 let."
+ },
+ "sobcice_snatek_jan_rabas_frantiska_lorencova_1816": {
+  "orig": "1816, Novemb. Dne 19, N. 14. Rabas Jan syn pot: Joz: Rabas chalup: z Lyskowic z N. 15 Smydar. panstwj. [kath.] 20, swobodny. — Lorenc Frantisska dcera Augustina Lorence famil: ze Sobssic z N. 14. [kath.] 22, swobodna. Swedkowe: Waclaw Chlubna chalup: z Lyskowic; Waclaw Struba (?) sedlak ze Sobssic. Copul. Jos. Rubin Local.",
+  "cs": "19. listopadu 1816, dům 14. Jan Rabas, syn po zemřelém Josefu Rabasovi, chalupníkovi z Lískovic č. 15 na smidarském panství; katolík, 20 let, svobodný. — Františka Lorencová, dcera Augustina Lorence, familianta ze Sobčic č. 14; katolička, 22 let, svobodná. Svědci: Václav Chlubna, chalupník z Lískovic; Václav Struba (?), sedlák ze Sobčic. Oddal Josef Rubín, lokalista."
+ },
+ "vizovice_krest_kmotr_jiri_dubcak": {
+  "orig": "Eadem · Idem · Elisabetha · Polezas (?) Joan[nes], inquilinus et Catharina · Dupczak Georgius Justitius (?) et Anna uxor ejus, Bratrze[iow] · Cath. · Bratrziejow",
+  "cs": "Téhož dne, tentýž kněz: Alžběta, dcera Jana Polčase (?), podruha, a Kateřiny. Kmotři Jiří Dubčák, rychtář, a Anna, jeho žena, z Bratřejova. Katolíci, Bratřejov."
  }
 }

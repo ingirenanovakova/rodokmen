@@ -206,7 +206,7 @@
   "archiv": "SOA Praha – Sbírka matrik",
   "portal": "eBadatelna",
   "svazek": "Skramníky 14 – římskokatolická matrika narozených 1785–1848, obec Tatce",
-  "popis": "Kniha jen pro Tatce (fara Skramníky). Snímek = dvojstrana, ~12–20 zápisů; sn. 30 = 1791–1794, sn. 38 = 1809–1810, sn. 40 = 1812–1813, sn. 41 = 1813–1814 (levá strana 1813, pravá 1814), sn. 42 = 1815.",
+  "popis": "Kniha jen pro Tatce (fara Skramníky). Snímek = dvojstrana, ~12–20 zápisů; sn. 30 = 1791–1794, sn. 33 = 1799–1802, sn. 38 = 1809–1810, sn. 40 = 1812–1813, sn. 41 = 1813–1814 (levá strana 1813, pravá 1814), sn. 42 = 1815.",
   "url": "https://ebadatelna.soapraha.cz/d/11917/1"
  },
  "mza_hvozdna_4258": {
@@ -1219,5 +1219,58 @@
   "svazek": "Lutonina, kniha 4271 – matrika N, O, Z 1785–1839",
   "popis": "Římskokatolická lokálie Lutonina (okres Zlín); snímek kolem 100 = zemřelí 1805–1806.",
   "url": "https://www.mza.cz/actapublica/matrika/detail/4082"
+ },
+ "36586a61": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 52-8 (poř.č. 3589), 1826-1846",
+  "popis": "římskokatolická matrika ODDANÝCH, Hradíšťko (7.1826-9.1846), Stříbrnice (do 11.1846), Vlhošť (6.1826-1.1845), Vrbice (do 8.1844), Žeretice (2.1826-11.1846)",
+  "snimku": 81,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/36586a61-43d6-4a7d-b910-873037b3a5aa"
+ },
+ "21166046": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 52-5 (poř.č. 3582), 1785-1825",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Žeretice\nN do 1.1824, O do 10.1825",
+  "snimku": 142,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/21166046-9a69-4493-acc1-1bb9e591afa8"
+ },
+ "mza_3759": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "Bratřejov, kniha 4007 – matrika O 1785–1898",
+  "popis": "Římskokatolická farnost Bratřejov (okres Zlín). Snímky obrazovky od rodiny.",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/3759"
+ },
+ "319c1781": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 91-1 (poř.č. 6439), 1787-1814",
+  "popis": "římskokatolická matrika NAROZENÝCH, Lískovice (od 3.1787), Sylvárův Újezd (2.1787-11.1814), Domoslavice (od 3.1787), Kouty (6.1787-5.1814), Šaplava (2.1787-10.1788), Sukorady (od 3.1787)\nfol. 73 vojenské zápisy 1787-1799",
+  "snimku": 75,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/319c1781-404b-409a-bd28-deb034dbab7d"
+ },
+ "trebon_destna_o_1784": {
+  "archiv": "SOA Třeboň",
+  "portal": "DigiArchiv SOA Třeboň (digi.ceskearchivy.cz)",
+  "svazek": "Deštná, matrika oddaných (O) 1784–1817 (Deštná 10)",
+  "popis": "Římskokatolická farnost Deštná. Do 1806 po vsích (Chotěmice sn. 103–105), pak celá farnost dohromady (mj. sn. 34–46, 64–70, 75–82).",
+  "odkaz": "https://digi.ceskearchivy.cz/3133/1"
+ },
+ "ceb5eb35": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 57-2 (poř.č. 10411), 1789-1831",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Sobčice",
+  "snimku": 148,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/ceb5eb35-f9bd-4408-b591-e3136652f0e7"
+ },
+ "mza_4789": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "Vizovice, kniha 4910 – matrika N, O 1768–1784",
+  "popis": "Římskokatolická farnost Vizovice (okres Zlín), patřil k ní i Bratřejov a Lutonina. Snímky obrazovky od rodiny.",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/4789"
  }
 }

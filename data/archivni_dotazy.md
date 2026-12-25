@@ -65,12 +65,24 @@ Denně nejvýš 10–15 snímků.
 **Vyřešeno 22. 12. 2026, dotaz není potřeba:** kniha „1788 XXX“ je 123-3351 (N 1788–1902, O 1796–1902, Čejkovice), na ARONu pod ostruženskou signaturou. Křest z 19. 6. 1865 je zapsán (`cejkovice_krest_alois_neuman_1865`).
 
 ## Křížkovi, Koldovi, Matiaštíkovi (Veselá, Lutonina, Jasenná) – další snímky z MZA Brno (23. 12. 2026)
-Adresa knihy: https://www.mza.cz/actapublica/matrika/detail/<id>. Stačí snímky obrazovky; denně nejvýš 10–15 snímků (společně s ostatními větvemi). Pořadí:
+Adresa knihy: https://www.mza.cz/actapublica/matrika/detail/<id>. Stačí snímky obrazovky; denně nejvýš 10–15 snímků (společně s ostatními větvemi).
+
+**Aktuální pořadí (25. 12. 2026; starší seznam níže je historie):**
+*(Sňatek Pavel Kolda × Alžběta Dubčáková NALEZEN: 6. 7. 1796. Teď první: Vizovice id 4789, křty Pavla Koldy (asi 1773, z Lutoniny) a Alžběty (asi 1777, z Bratřejova). Bod o bratřejovských oddaných je vyřízený.)*
+*(25. 12.: v knize 4080 jsme byli v evangelickém oddílu, 1836–1841, bez nálezu. Nejdřív zkusit katolické oddané Lutoniny v knize 4272, id 4084, asi sn. 2–8, roky 1840–1845; potom katolický oddíl v 4080.)*
+*(Později 25. 12.: kniha 4272 prošlá do 1852 bez nálezu, orientačně. Teď: Lutonina 4271 = id 4082, oddaní 1830–1839; potom katolický oddíl v 4080.)*
+
+1. **Jasenná, kniha 4268 (id 4080), oddaní asi 1835–1845:** ženich Pavel Kolda z Lutoniny × Anna Matiaštíková z Jasenné. Zatím neprohledáno. Ověří, že Pavel (118) je syn Pavla a Alžběty a jak byl starý (křest 1799 je jen pravděpodobně jeho). Číslo snímku neznámé; v sesterské knize 4272 jsou oddaní na začátku, proto zkusit nejdřív asi sn. 10–25 (odhad).
+2. **Bratřejov, oddaní, kniha 4007 (id 3759), 1785–1898, 90 snímků:** Paul Kolda (Koldus, Koldusschek) × Elisabeth, asi 1794 – jaro 1798. Začátek knihy, odhad sn. 2–10. Zápis dá věk a rodiče obou.
+3. **Vizovice, narození 1768–1784, kniha 4910 (id 4789), 213 snímků, má rejstřík:** Alžběta, dcera Jiřího Dubčáka (?) z Bratřejova, asi 1774–1780 → jméno matky. Bratřejov patřil před 1785 k Vizovicím; bratřejovská kniha narozených (id 3756) začíná až 1785.
+4. **Slušovice, oddaní 4662 (id 4604), oddíl Veselá před 1785:** Josef Slabý × Alžběta (470 × 471), případně Johann Křížek (464). Slabší cíl; že tam sňatek je, nevíme.
+
+Starší seznam:
 1. **Veselá 1784–1809** (kniha 4257, id **4071**, jen 30 snímků): narození Terezie Slabé (asi 1788), Františka Pekaře (asi 1792) a Barbory Zurasové (asi 1790), sňatek Josefa Slabého, případně Josefa Křížka × Barbory. Nejlevnější cesta k další generaci.
 2. **Slušovice, narození 1809–1851** (kniha 4650, id **4602**): křest Antonína Křížka (asi 1816) v té části Veselé, která patřila ke Slušovicím.
 3. **Jasenná 1831–1883** (kniha 4268, id **4080**), oddaní asi 1840–1846: Pavel Kolda × Anna Matiaštíková (nevěsta z Jasenné). Když tam nebude, oddaní v knize 4272 (id 4084).
 4. **Lutonina 1785–1839** (kniha 4271, id **4082**): křest Pavla Koldy ml. (asi 1815) a sňatek Pavel Kolda × Alžběta (asi 1805–1815).
-5. **Bratřejov, narození 1785–1849** (kniha 4004, id **3756**): Alžběta Turčinová (nebo Jurčinová), asi 1790.
+5. **Bratřejov, narození 1785–1849** (kniha 4004, id **3756**): Alžběta Dubčáková (?), dcera rychtáře Jiřího, asi 1776 (křest Pavla 1799). Hledat i sňatek × Pavel Kolda (~1794–1798; v Lutonině 1785–1804 není). Zda kniha obsahuje oddané, neověřeno.
 
 Online není: Jasenná 1785–1830 (kniha 4267, v katalogu 0 snímků) – tam by byly křty Anny Matiaštíkové (asi 1820) a jejích rodičů; zeptat se MZA Brno.
 
@@ -135,3 +147,14 @@ Vše je online na SOA Praha (eBadatelna), jen se to musí projít v prohlížeč
 - **Křest Ludmily** (podle MyHeritage 3. 3. 1783, Velký Osek): matrika narozených pro Velký Osek; rozhodne, zda čp. 2, nebo 19.
 
 - Doplněk (24. 12.): pozemkové knihy Kovanska (poděbradské panství, SOA Praha) by měly ukázat, komu patřila čísla po prvních osadnících (Jiří Grospitsch) a komu je předal. Článek F. J. Beranka o Kovansku (Glatzer Heimatblätter 25, 1939, s. 12–15) by mohl uvádět obec původu v Kladsku – zeptat se v knihovně.
+
+## 25. 12. 2026 – Čarhounovi a Vondruškovi (předci osoby 81), SOA Třeboň, farnost Deštná
+- Křest Vojtěcha Čarhouna (162) NALEZEN (11. 4. 1782, Deštná 1 sn. 63). Křest Kateřiny Vondruškové (163): v Deštné 2 (Chotěmice 1784–1805) nenalezen (orientačně); sňatek 1813 nalezen (19 let, * asi 1794). Zbývá křest a sňatek rodičů Jakub Vondruška × Barbora Voborníková (?) (asi před 1789); v rejstřících Deštná 9 (do 1783) a Dírná O nenalezen.
+- Sňatek Vojtěch × Kateřina: Deštná 11 (id 3134), v rejstříku hledat i pod „Adalbert“ (latinsky/německy Vojtěch).
+- Starší: sňatky Jan Čarhoun × Alžběta a Jakub Vondruška × Barbora (před asi 1805).
+
+## Fagošova větev – další snímky (ZA Opava, digi.archives.cz, fara Valašské Meziříčí), stav 25. 12. 2026
+1. **VM I 5 (inv. č. 2168), křty, snímky 51–59** (ražené číslo vpravo nahoře = snímek + 72, tedy 123–131): křest **Georgius**, rodiče **Kubieg Joannes × Marina**, Juřinka (čp. 10), X 1777 – VIII 1778. Potvrdil by sňatek 1777 (osoby 228, 229).
+2. **VM I 4 (inv. č. 2167), oddaní, snímky 452–468** (1759–1769): **Martinus Juřiček × Barbara**, Jarcová (rodiče Martina a příjmení Barbory).
+3. **VM I 4, oddaní, snímky 414–421** (asi 1743–1746, odhad): **Joannes Juřiček × Eva**, Jarcová.
+4. **VM I 4, oddaní, snímky 382–446** (1733–1755): první sňatek **Georgius Fagosch**, Jarcová (i Juřičkové cestou).

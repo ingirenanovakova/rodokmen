@@ -79,3 +79,7 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - Na Windows bez Poppleru nejde číst stažené PDF (odborné články o osadnících): hodil by se v tools/ jednoduchý výtah textu z PDF. theatrum.upce.cz a bobnice.cz automatické čtení odmítají – otevírat jen ručně.
 
 - 24. 12. 2026, Archiv ČÚZK (indikační skici) ve vestavěném prohlížeči: tažení myší mapu odhodí mimo (prázdná plocha); posouvat šipkami na klávesnici, přibližovat dvojklikem po krocích a po každém čekat; tlačítko domečku vrátí celý list. Postup z portaly.md se stahováním výřezu přes adresu stránky s tokenem jsem nepoužil (snímky obrazovky stačí).
+
+- 25. 12. 2026, souběžná vlákna a eBadatelna: brzda o prohlížeči neví, takže „jen jedno hledání na archiv“ si vlákna musí domlouvat samy (pomohl sdílený soubor s rezervací a frontou). Návrh: `slusne.py rezervuj <web>` / `uvolni`. Ve 23:00 vrátil archiv 503 už na skript stránky; snímek, který se stihl načíst (`#scanImage`), šel číst přes canvas bez dalšího dotazu.
+
+- SOA Třeboň (vestavěný prohlížeč): snímky obrazovky se ukládají jako .jpg do složky tool-results, odtud jdou zkopírovat do pracovni/ a oříznout (bez ImageMagicku přes Pillow). Rejstřík narozených vzadu v knize odkazuje na číslo strany, ne snímku – v portaly.md by pomohla zmínka.

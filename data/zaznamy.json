@@ -2949,8 +2949,126 @@
   "druh": "N",
   "datum": "4. 1. 1799",
   "nazev": "Křest Pavla Koldy",
-  "shrnuti": "Lutonina, 4. 1. 1799, čp. 54: Pavel, syn Pavla Kolduška (?), sedláka, a Alžběty, dcery Jiřího Jubčáka (?), rychtáře z Bratřejova. Kmotři Jan Mikulaštík, rychtář z Jasenné, a Anna, jeho žena. Bába Anna Matiaštíková (?) z čp. 28.",
+  "shrnuti": "Lutonina, 4. 1. 1799, čp. 54: Pavel, syn Pavla Kolduška (?), sedláka, a Alžběty, dcery Jiřího Dubčáka (?), rychtáře z Bratřejova. Kmotři Jan Mikulaštík, rychtář z Jasenné, a Anna, jeho žena. Bába Anna Matiaštíková (?) z čp. 28.",
   "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4082",
   "klic": "lutonina_krest_pavel_kolda_1799"
+ },
+ {
+  "klic": "destna_krest_marie_carhounova_1830",
+  "svazek": "trebon_destna_n_1818",
+  "snimek": 193,
+  "druh": "N",
+  "datum": "5. 4. 1830, křest 6. 4. 1830",
+  "nazev": "Křest Marie Čarhounové, Lhota čp. 25 (farnost Deštná)",
+  "shrnuti": "Deštná, narození 1818–1832, snímek 193 (strana 189): Marie Čarhounová, Lhota čp. 25, narozena 5. a pokřtěna 6. dubna 1830, manželská. Otec Vojtěch Čarhoun, chalupník, syn Jana Čarhouna, chalupníka z Chotěmic čp. 2, a Alžběty rozené Brouzové (?) z Chotěmic čp. 7. Matka Kateřina, dcera Jakuba Vondrušky z Chotěmic a Barbory rozené Bažantníkové (?) z Mezné (?).",
+  "odkaz": "https://digi.ceskearchivy.cz/3126/193"
+ },
+ {
+  "svazek": "zao_2169",
+  "druh": "O",
+  "datum": "27. 1. 1777",
+  "nazev": "Sňatek Johanna Kubeje a Mariny Blablové",
+  "shrnuti": "Valašské Meziříčí, 27. 1. 1777, Juřinka čp. 10: svobodný Johann, syn † Johanna Kubeje, a svobodná Marina, dcera † Václava Blably. Svědci Michael Kubin, rychtář, a Johann Kudrna, kostelník z Krásna. Strana 16.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 16,
+  "klic": "jurinka_snatek_johann_kubej_1777"
+ },
+ {
+  "svazek": "21166046",
+  "snimek": 59,
+  "druh": "N",
+  "datum": "24. 2. 1804",
+  "nazev": "Křest Jana Kabelky",
+  "shrnuti": "Žeretice čp. 50, 24. 2. 1804 (str. 75). Jan, katolík, manželský. Otec Jiří Kabelka, sedlák; matka Kateřina, dcera Františka Kráčka z Žeretic čp. 1. Kmotři Jan Šimon, sedlák, a Tomáš Novotný, soused. Křtil Matěj Brudna, lokalista; porodní bába Anna Retterová (?).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/21166046-9a69-4493-acc1-1bb9e591afa8/dao/21166046-9a69-4493-acc1-1bb9e591afa8/file/7720274e-a0a5-4c18-be6c-0610c51eb6b2",
+  "klic": "zeretice_krest_jan_kabelka_1804"
+ },
+ {
+  "svazek": "21166046",
+  "snimek": 56,
+  "druh": "N",
+  "datum": "24. 8. 1802",
+  "nazev": "Křest Kateřiny Roubíčkové",
+  "shrnuti": "Žeretice čp. 19, 24. 8. 1802 (str. 68). Kateřina, katolička, manželská. Otec Václav Roubíček, sedlák; matka Kateřina, dcera Václava Novosada z Miličevsi čp. 6. Kmotři Dorota Lochmanová (?), chalupnice, a Franz Pillař (?). Ztotožnění s nevěstou z roku 1826 je pravděpodobné, ne jisté: ta uvádí věk 21 let, této by bylo 24.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/21166046-9a69-4493-acc1-1bb9e591afa8/dao/21166046-9a69-4493-acc1-1bb9e591afa8/file/423c8c86-a1ab-4829-98ac-9bd3cd69778f",
+  "klic": "zeretice_krest_katerina_roubickova_1802"
+ },
+ {
+  "svazek": "36586a61",
+  "snimek": 48,
+  "druh": "O",
+  "datum": "7. 10. 1826",
+  "nazev": "Sňatek Jana Kabelky a Kateřiny Roubíčkové",
+  "shrnuti": "Žeretice, 7. 10. 1826 (str. 106, dům 75). Ženich Jan, 23 let, svobodný, syn Jiřího Kabelky, sedláka ze Žeretic čp. 83, a Kateřiny roz. Kráčkové (?) ze Žeretic. Nevěsta Kateřina, 21 let, dcera Václava Roubíčka, sedláka ze Žeretic čp. 75, a Kateřiny Novosadové z Miličevsi. Svědci Franz Kabelka, podruh, a Václav Roubíček, sedlák, oba ze Žeretic. Oddal Franc. Jedniček, lokalista.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/36586a61-43d6-4a7d-b910-873037b3a5aa/dao/36586a61-43d6-4a7d-b910-873037b3a5aa/file/7a1d689a-0c48-4785-855f-7bf992460f4b",
+  "klic": "zeretice_snatek_jan_kabelka_katerina_roubickova_1826"
+ },
+ {
+  "svazek": "21166046",
+  "snimek": 11,
+  "druh": "O",
+  "datum": "22. 5. 1803",
+  "nazev": "Sňatek Jiřího Kabelky a Kateřiny Kráčkové",
+  "shrnuti": "Žeretice, 22. 5. 1803 (str. 14). Ženich Jiří Kabelka, sedlák, čp. 50, 43 let, vdovec. Nevěsta Kateřina, dcera Františka Kráčka, bednáře z Žeretic čp. 1, 26 let, svobodná. Oddal Matěj Brudna, lokalista.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/21166046-9a69-4493-acc1-1bb9e591afa8/dao/21166046-9a69-4493-acc1-1bb9e591afa8/file/75b1a5be-7deb-4223-bd9e-18f22913d5bc",
+  "klic": "zeretice_snatek_jiri_kabelka_katerina_krackova_1803"
+ },
+ {
+  "klic": "bratrejov_snatek_pavel_kolda_dubcakova",
+  "svazek": "mza_3759",
+  "druh": "O",
+  "datum": "6. 7. 1796",
+  "nazev": "Sňatek Pavla Koldy a Alžběty Dubčákové",
+  "shrnuti": "6. 7. 1796: Pavel Koldoušek (Kolda), 23 let, syn sedláka z Lutoniny, × Alžběta, dcera Jiřího Dubčáka, 19 let. Dům čp. 61. Svědci Josef Kolaja, sedlák z Lutoniny, a Jan Vomáčil (?) z Bratřejova.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/3759"
+ },
+ {
+  "klic": "destna_krest_vojtech_carhoun_1782",
+  "svazek": "trebon_destna_n_1774",
+  "snimek": 63,
+  "druh": "N",
+  "datum": "11. 4. 1782, křest 13. 4. 1782",
+  "nazev": "Křest Vojtěcha (Adalberta) Čarhouna, Chotěmice čp. 2 (farnost Deštná)",
+  "shrnuti": "Deštná, narození 1774–1818, snímek 63 (strana 124): Adalbertus (Vojtěch), syn Joannese (Jana) Čarhouna a jeho manželky Elisabeth (Alžběty), Chotěmice čp. 2, poddaný panství Dírná; narozen 11., pokřtěn 13. dubna 1782 (měsíc podle nadpisu In Aprili na předchozí straně). V rejstříku knihy „Čarhaun Adal. 124“.",
+  "odkaz": "https://digi.ceskearchivy.cz/3124/63"
+ },
+ {
+  "svazek": "319c1781",
+  "snimek": 9,
+  "druh": "N",
+  "datum": "1. 5. 1796",
+  "nazev": "Křest Jana Rabase",
+  "shrnuti": "Lískovice čp. 12, 1. 5. 1796 (str. 11 knihy). Jan, syn Josefa Rabase a Doroty, dcery Jakuba Šmitky (?) ze Starého Bydžova (panství Smidary). Porodní bába Marie Čyžková; kmotři Jiří Taucha, Václav Kraj, chalupník, a Anna Kubešová (?). Ztotožnění s Janem Rabasem, chalupníkem z čp. 15 (1819), je pravděpodobné: rodina bydlela nejpozději od roku 1800 v čp. 15, ale přímý doklad (sňatek) nemáme.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/319c1781-404b-409a-bd28-deb034dbab7d/dao/319c1781-404b-409a-bd28-deb034dbab7d/file/6747d4b4-0328-4f10-b379-70267b9ee58a",
+  "klic": "liskovice_krest_jan_rabas_1796"
+ },
+ {
+  "klic": "destna_snatek_vojtech_carhoun_1813",
+  "svazek": "trebon_destna_o_1784",
+  "snimek": 76,
+  "druh": "O",
+  "datum": "28. 9. 1813",
+  "nazev": "Sňatek Vojtěcha Čarhouna a Kateřiny Vondruškové (Deštná)",
+  "shrnuti": "Deštná, oddaní 1784–1817, snímek 76: ženich Vojtěch, syn Jana Čarhouna, chalupníka z Chotěmic, a Alžběty rozené Brouzové (?), Chotěmice čp. 25 (?), katolík, 27 let, svobodný. Nevěsta Kateřina, dcera Jakuba Vondrušky, šafáře (?) z Chotěmic čp. 1, a Barbory rozené Voborníkové (?), (dcery) myslivce na dírenské bažantnici, 19 let. Datum: „28. d°“ pod zápisem z 5. září 1813.",
+  "odkaz": "https://digi.ceskearchivy.cz/3133/76"
+ },
+ {
+  "svazek": "ceb5eb35",
+  "snimek": 13,
+  "druh": "O",
+  "datum": "19. 11. 1816",
+  "nazev": "Sňatek Jana Rabase a Františky Lorencové",
+  "shrnuti": "Sobčice, 19. 11. 1816 (folio 9, dům 14). Ženich Jan Rabas, 20 let, syn po zemřelém Josefu Rabasovi, chalupníkovi z Lískovic čp. 15 (panství Smidary). Nevěsta Františka, 22 let, dcera Augustina Lorence, familianta ze Sobčic čp. 14. Svědci Václav Chlubna, chalupník z Lískovic, a Václav Struba (?), sedlák ze Sobčic. Oddal Josef Rubín, lokalista.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/ceb5eb35-f9bd-4408-b591-e3136652f0e7/dao/ceb5eb35-f9bd-4408-b591-e3136652f0e7/file/0d43933e-80f2-4d23-8e33-0588091d5889",
+  "klic": "sobcice_snatek_jan_rabas_frantiska_lorencova_1816"
+ },
+ {
+  "klic": "vizovice_krest_kmotr_jiri_dubcak",
+  "svazek": "mza_4789",
+  "druh": "N",
+  "datum": "rok na výřezu není (kniha 1768–1784)",
+  "nazev": "Jiří Dubčák a jeho žena Anna kmotry",
+  "shrnuti": "Bratřejov: při křtu Alžběty, dcery Jana Polčase (?), podruha, a Kateřiny, jsou kmotry rychtář Jiří Dubčák a jeho žena Anna.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4789"
  }
 ]

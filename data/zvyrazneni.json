@@ -2890,5 +2890,149 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "destna_krest_marie_carhounova_1830": {
+  "boxes": [
+   [
+    0.005,
+    0.42,
+    0.9,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_snatek_johann_kubej_1777": {
+  "boxes": [
+   [
+    0.02,
+    0.795,
+    0.985,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zeretice_snatek_jiri_kabelka_katerina_krackova_1803": {
+  "boxes": [
+   [
+    0.04,
+    0.36,
+    0.98,
+    0.585
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zeretice_krest_jan_kabelka_1804": {
+  "boxes": [
+   [
+    0.04,
+    0.51,
+    0.96,
+    0.775
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zeretice_krest_katerina_roubickova_1802": {
+  "boxes": [
+   [
+    0.06,
+    0.59,
+    0.99,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zeretice_snatek_jan_kabelka_katerina_roubickova_1826": {
+  "boxes": [
+   [
+    0.08,
+    0.71,
+    0.93,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "bratrejov_snatek_pavel_kolda_dubcakova": {
+  "boxes": [
+   [
+    0.01,
+    0.13,
+    0.95,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "destna_krest_vojtech_carhoun_1782": {
+  "boxes": [
+   [
+    0.02,
+    0.55,
+    0.96,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "liskovice_krest_jan_rabas_1796": {
+  "boxes": [
+   [
+    0.01,
+    0.69,
+    0.98,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "destna_snatek_vojtech_carhoun_1813": {
+  "boxes": [
+   [
+    0.02,
+    0.36,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "sobcice_snatek_jan_rabas_frantiska_lorencova_1816": {
+  "boxes": [
+   [
+    0.02,
+    0.66,
+    0.97,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vizovice_krest_kmotr_jiri_dubcak": {
+  "boxes": [
+   [
+    0.575,
+    0.24,
+    0.768,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
