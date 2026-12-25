@@ -1785,3 +1785,12 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - Doplnění od uživatelky: Pavlův zápis je z **ledna 1773** – sedí na věk 23 let v červenci 1796. 472 a 473 zůstávají „prob“ (sňatek otce ženicha nejmenuje). Zbývá číslo snímku a křest Alžběty.
 - **NALEZEN křest Alžběty (237):** Vizovice 4910, 24. den: Elisabeth, Georg Dubczak, rusticus, et Marina, Bratřejov; kmotři Jan Hnilica, hostinský, a Elisabeth. Zapsáno `vizovice_krest_alzbeta_dubcakova`; 475 opravena z Anny na **Marinu** (Anna je jiná žena Jiřího). Chybí rok, měsíc a číslo snímku.
 - Doplnění od uživatelky: Alžbětin křest je z **července 1777** (24. 7.). Sedí na sňatek 1796; 475 Marina nově „doc“.
+
+## 2026-12-26 – Klátil × Jirsová: Horní Radouň patří do farnosti Kostelní Radouň
+- Deštná 10 (id 3133), oddíl Světce sn. 95–102, všechny snímky (sn. 95–102, orientačně): Jakub Klátil jako ženich jsem neviděl (sn. 98 Josef Klátil, sn. 102 Franz Klátil – jiní).
+- Horní Radouň patří do farnosti **Kostelní Radouň** (cs.wikipedia, Římskokatolická farnost Kostelní Radouň – území farnosti; dnešní stav, pro 18. století neověřeno).
+- **Další:** Kostelní Radouň, oddaní asi 1790–1801 (číslo knihy v DigiArchivu zatím neznáme; strom archivu čeká na potvrzení podmínek uživatelkou).
+
+## 2026-12-26 – NALEZENO: sňatek Jakuba Klátila a Kateřiny Jirsové 18. 11. 1794
+- Rejstřík oddaných Kostelní Radouň 21 (id 4874) sn. 16, pak zápis v Kostelní Radouň 7 (id 4860, jen Horní Radouň) sn. 9, strana 7: dům čp. 17, ženich 20 let, nevěsta 18 let, dcera Matěje Jirsy. S dokladem (čteno na snímku).
+- Ženichovi rodiče zápis neuvádí. Další krok: Jakubův křest kolem 1774 (farnost Deštná, Světce – předpoklad, z tohoto zápisu neplyne) a Kateřinin křest kolem 1776 v Kostelní Radouni 3 (id 4856, od 1776) nebo 2 (id 4855, do 1775).
