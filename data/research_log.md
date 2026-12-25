@@ -1779,3 +1779,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 
 ## 26. 12. 2026 – Vizovice 4910 (id 4789): Jiří Dubčák s manželkou Annou jako kmotři
 - Výřez od uživatelky (rok a snímek neviděny): Elisabetha, rodiče Joan. Polezas (?) a Catharina; kmotři Dupczak Georgius (rychtář) a Anna, jeho žena, Bratřejov. Zapsáno `vizovice_krest_kmotr_jiri_dubcak`; nová 475 Anna (prob). **Není to křest naší Alžběty.** Dál: křest dítěte Jiřího a Anny (Alžběta asi 1777).
+
+## 2026-12-26 – Koldovi a Dubčákovi: křty ve Vizovicích (4910)
+- **NALEZEN pravděpodobný křest Pavla (236):** Vizovice 4910, výřez od uživatelky: 21. (?) den, Paulus, Lutonina, rodiče Kolduschek Nicolaus, rusticus, et Anna. Zapsáno `vizovice_krest_pavel_kolda`, noví 472 Mikuláš a 473 Anna (prob). Chybí měsíc, rok a číslo snímku.
+- Doplnění od uživatelky: Pavlův zápis je z **ledna 1773** – sedí na věk 23 let v červenci 1796. 472 a 473 zůstávají „prob“ (sňatek otce ženicha nejmenuje). Zbývá číslo snímku a křest Alžběty.
+- **NALEZEN křest Alžběty (237):** Vizovice 4910, 24. den: Elisabeth, Georg Dubczak, rusticus, et Marina, Bratřejov; kmotři Jan Hnilica, hostinský, a Elisabeth. Zapsáno `vizovice_krest_alzbeta_dubcakova`; 475 opravena z Anny na **Marinu** (Anna je jiná žena Jiřího). Chybí rok, měsíc a číslo snímku.
+- Doplnění od uživatelky: Alžbětin křest je z **července 1777** (24. 7.). Sedí na sňatek 1796; 475 Marina nově „doc“.

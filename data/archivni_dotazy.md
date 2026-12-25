@@ -68,6 +68,7 @@ Denně nejvýš 10–15 snímků.
 Adresa knihy: https://www.mza.cz/actapublica/matrika/detail/<id>. Stačí snímky obrazovky; denně nejvýš 10–15 snímků (společně s ostatními větvemi).
 
 **Aktuální pořadí (25. 12. 2026; starší seznam níže je historie):**
+*(26. 12.: nalezeny i oba křty ve Vizovicích – body o Vizovicích jsou vyřízené; dál sňatky rodičů Mikuláš × Anna a Jiří × Marina, asi 1750–1776.)*
 *(Sňatek Pavel Kolda × Alžběta Dubčáková NALEZEN: 6. 7. 1796. Teď první: Vizovice id 4789, křty Pavla Koldy (asi 1773, z Lutoniny) a Alžběty (asi 1777, z Bratřejova). Bod o bratřejovských oddaných je vyřízený.)*
 *(25. 12.: v knize 4080 jsme byli v evangelickém oddílu, 1836–1841, bez nálezu. Nejdřív zkusit katolické oddané Lutoniny v knize 4272, id 4084, asi sn. 2–8, roky 1840–1845; potom katolický oddíl v 4080.)*
 *(Později 25. 12.: kniha 4272 prošlá do 1852 bez nálezu, orientačně. Teď: Lutonina 4271 = id 4082, oddaní 1830–1839; potom katolický oddíl v 4080.)*

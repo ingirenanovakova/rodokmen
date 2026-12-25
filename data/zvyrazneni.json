@@ -3034,5 +3034,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vizovice_krest_pavel_kolda": {
+  "boxes": [
+   [
+    0.01,
+    0.2,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vizovice_krest_alzbeta_dubcakova": {
+  "boxes": [
+   [
+    0.01,
+    0.12,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
