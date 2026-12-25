@@ -1808,8 +1808,19 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - Deštná 1 (id 3124): rejstřík sn. 287 (písmeno K) uvádí Jakuba na str. 19; zápis sn. 11: 6. 7. 1775, Světce, rodiče František Klátil a Alžběta. Čp. nejisté. Nové osoby 644, 645 (prob): při sňatku 11/1794 mu zápis dává 20 let, podle křtu by bylo 19.
 - Rejstřík prošlý jen ORIENTAČNĚ (první sloupce písmene K); jiný Jakub Klátil kolem 1774 tam vidět nebyl.
 
+## 2026-12-26 (0:40) – Kadeřábkovi, Václav (210): jen příprava, archiv neotevřen
+- eBadatelnu drží vlákno Vokner; čekám ve frontě (sdílená poznámka `praha_prohlizec.md`). Žádný snímek nenačten, žádný nový předek.
+- **Pořadí čtení** (vše SOA Praha): (1) úmrtí Václava čp. 47: Vyšehořovice 22 (8148) **sn. 2–7**, roky 1795–1813, neprošlé (věk → rok narození); (2) úmrtí Ludmily (211) po 1830: rejstřík 8153 sn. 23 vpravo a sn. 24; (3) křest Magdaleny (asi 1795–1804) v **Přistoupimi**, odkud byla Ludmila: kniha matrikaId 13168, Přistoupim fol. 101–126, N 1785–1804 (nález z vyhledávače, v archivu neověřeno; zatím nezkoušeno); (4) křest Václava Prejzy: Skramníky 14 (11917) sn. 31–32.
+
 ## 26. 12. 2026 – Rabasové: křest Josefa Rabase 1766 (ARON, Petrovice 125-2 = 8e380283; rejstřík 125-14 = 7da8cd86)
 - **Nalezeno (čteno ve velkém rozlišení):** 13. 3. 1766, sn. 40, str. 71, Lískovice: Josef, otec Jakub Rabas, matka Alžběta (272, 544, 545).
 - Vyloučen Josef pokřtěný 13. 2. 1768 (sn. 54, str. 98): otec Matěj Rabas, matka Anna.
 - Stopa: v únoru 1766 (str. 71) kmotra „Dorota, vdova po † Jakubovi Rabasovi z Lískovic“ – jiný Jakub. Rejstřík má také Jacobus Rabas, Lískovice 1736, str. 116 (neotevřeno).
 - Rejstřík 125-14: písmeno R na sn. 69.
+
+## 2026-12-26 – NALEZENO: předci Františka Stuchlíka (170)
+- ARON 31-21 (index zemřelých, písmeno S sn. 46–50, orientačně celé strany) -> 31-10 (aafa5746) sn. 262: úmrtí 26. 7. 1852, Čistá čp. 62, 58 let. Rodiče neuvádí.
+- ARON 31-14 (index narozených) sn. 40: Ignác (list 122), Antonín (list 144). 31-5 (cfdd007c) sn. 125: křest Ignáce 24. 4. 1842 s prarodiči: František Stuchlík (Pecka čp. 56) × Anna Vobalová (?). Nové 340, 341, 682. S dokladem.
+- ROZPOR k 343/686: zápis 1842 jmenuje otcem Anny Pilařové Františka Pilaře z Bělohradu, ne Jana z Lužan.
+- Děti v rejstříku zemřelých (orientačně): Alžběta † 1. 1. 1852 (18 let), Antonie, Anna, Ignác, Josefa.
+- Další: křest Františka kolem 1794 v Pecce (matriky farnosti Pecka), sňatek rodičů.

@@ -3118,5 +3118,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "cista_umrti_frantisek_stuchlik_1852": {
+  "boxes": [
+   [
+    0.0,
+    0.63,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cista_krest_ignac_stuchlik_1842": {
+  "boxes": [
+   [
+    0.0,
+    0.48,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
