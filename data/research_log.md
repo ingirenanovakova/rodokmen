@@ -1799,3 +1799,7 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Nalezeno (čteno ve velkém rozlišení):** 27. 9. 1789, sn. 4 (folio 2), č. domu 12. Josef, 24, syn po † Jakubu Rabosovi chalupníkovi z Lískovic × Dorota, 18, dcera Jakuba Zmítka sedláka ze Starého Bydžova.
 - Příjmení nevěsty je Zmitko (dřívější čtení Šmitka z křtu 1796 opraveno u 273, 546).
 - Lískovice O 91-3 (f6cfe71c) sn. 4–5 (1787–1794) prohlédnuto jen orientačně, Josef tam neviděn.
+
+## 2026-12-26 – NALEZENO: křest Kateřiny Jirsové 30. 4. 1775
+- Rejstřík narozených Kostelní Radouň 19 (id 4872) sn. 27 (rok 1775), zápis v Kostelní Radouň 2 (id 4855) sn. 97, strana 188: Horní Radouň čp. 17, rodiče Matěj Jirsa (sedlák) a Kateřina. S dokladem. Nová osoba 647.
+- Dál: rodné příjmení matky Kateřiny – sňatek Matěje Jirsy (oddaní 1750–1775 v téže knize, sn. 164–198).
