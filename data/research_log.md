@@ -1803,3 +1803,7 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 ## 2026-12-26 – NALEZENO: křest Kateřiny Jirsové 30. 4. 1775
 - Rejstřík narozených Kostelní Radouň 19 (id 4872) sn. 27 (rok 1775), zápis v Kostelní Radouň 2 (id 4855) sn. 97, strana 188: Horní Radouň čp. 17, rodiče Matěj Jirsa (sedlák) a Kateřina. S dokladem. Nová osoba 647.
 - Dál: rodné příjmení matky Kateřiny – sňatek Matěje Jirsy (oddaní 1750–1775 v téže knize, sn. 164–198).
+
+## 2026-12-26 – Křest Jakuba Klátila (pravděpodobný)
+- Deštná 1 (id 3124): rejstřík sn. 287 (písmeno K) uvádí Jakuba na str. 19; zápis sn. 11: 6. 7. 1775, Světce, rodiče František Klátil a Alžběta. Čp. nejisté. Nové osoby 644, 645 (prob): při sňatku 11/1794 mu zápis dává 20 let, podle křtu by bylo 19.
+- Rejstřík prošlý jen ORIENTAČNĚ (první sloupce písmene K); jiný Jakub Klátil kolem 1774 tam vidět nebyl.
