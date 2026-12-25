@@ -1794,3 +1794,8 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 ## 2026-12-26 – NALEZENO: sňatek Jakuba Klátila a Kateřiny Jirsové 18. 11. 1794
 - Rejstřík oddaných Kostelní Radouň 21 (id 4874) sn. 16, pak zápis v Kostelní Radouň 7 (id 4860, jen Horní Radouň) sn. 9, strana 7: dům čp. 17, ženich 20 let, nevěsta 18 let, dcera Matěje Jirsy. S dokladem (čteno na snímku).
 - Ženichovi rodiče zápis neuvádí. Další krok: Jakubův křest kolem 1774 (farnost Deštná, Světce – předpoklad, z tohoto zápisu neplyne) a Kateřinin křest kolem 1776 v Kostelní Radouni 3 (id 4856, od 1776) nebo 2 (id 4855, do 1775).
+
+## 26. 12. 2026 – Rabasové: sňatek Josef Rabas × Dorota Zmítková nalezen (ARON, Starý Bydžov 153A-3547 = 6e56d676)
+- **Nalezeno (čteno ve velkém rozlišení):** 27. 9. 1789, sn. 4 (folio 2), č. domu 12. Josef, 24, syn po † Jakubu Rabosovi chalupníkovi z Lískovic × Dorota, 18, dcera Jakuba Zmítka sedláka ze Starého Bydžova.
+- Příjmení nevěsty je Zmitko (dřívější čtení Šmitka z křtu 1796 opraveno u 273, 546).
+- Lískovice O 91-3 (f6cfe71c) sn. 4–5 (1787–1794) prohlédnuto jen orientačně, Josef tam neviděn.
