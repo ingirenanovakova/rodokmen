@@ -1824,3 +1824,8 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - ROZPOR k 343/686: zápis 1842 jmenuje otcem Anny Pilařové Františka Pilaře z Bělohradu, ne Jana z Lužan.
 - Děti v rejstříku zemřelých (orientačně): Alžběta † 1. 1. 1852 (18 let), Antonie, Anna, Ignác, Josefa.
 - Další: křest Františka kolem 1794 v Pecce (matriky farnosti Pecka), sňatek rodičů.
+
+## 26. 12. 2026 – Rabasové: hledání rodičů Jakuba Rabase (ARON, Petrovice)
+- **Nalezeno:** sňatek 1. 5. 1765 (125-2 = 8e380283, sn. 140, str. 273): vdovec Jakub Rabas z Lískovic × Alžběta, dcera † Petra Ondráčka z Petrovic. Rodiče ženicha neuvedeni.
+- Křest 20. 12. 1736 (125-1 = 513f5d9b, sn. 62, str. 116): Jacobus, syn Jana Rabase a Magdalény. Rejstřík 125-14 sn. 68 má i Jacobus Rabas 1733, str. 94 (neotevřeno). Který je Josefův otec, nelze určit – **nezapsáno do osob**.
+- Rejstřík oddaných 125-15 (a14528c9) sn. 46–47, ženiši R: Jacob 1763 (str. 261: 1. 5. 1763 vdovec Jakub × Kateřina, dcera † Matěje Řezáka (?)) a 1765; před 1760 žádný Jacob.
