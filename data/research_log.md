@@ -1807,3 +1807,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 ## 2026-12-26 – Křest Jakuba Klátila (pravděpodobný)
 - Deštná 1 (id 3124): rejstřík sn. 287 (písmeno K) uvádí Jakuba na str. 19; zápis sn. 11: 6. 7. 1775, Světce, rodiče František Klátil a Alžběta. Čp. nejisté. Nové osoby 644, 645 (prob): při sňatku 11/1794 mu zápis dává 20 let, podle křtu by bylo 19.
 - Rejstřík prošlý jen ORIENTAČNĚ (první sloupce písmene K); jiný Jakub Klátil kolem 1774 tam vidět nebyl.
+
+## 26. 12. 2026 – Rabasové: křest Josefa Rabase 1766 (ARON, Petrovice 125-2 = 8e380283; rejstřík 125-14 = 7da8cd86)
+- **Nalezeno (čteno ve velkém rozlišení):** 13. 3. 1766, sn. 40, str. 71, Lískovice: Josef, otec Jakub Rabas, matka Alžběta (272, 544, 545).
+- Vyloučen Josef pokřtěný 13. 2. 1768 (sn. 54, str. 98): otec Matěj Rabas, matka Anna.
+- Stopa: v únoru 1766 (str. 71) kmotra „Dorota, vdova po † Jakubovi Rabasovi z Lískovic“ – jiný Jakub. Rejstřík má také Jacobus Rabas, Lískovice 1736, str. 116 (neotevřeno).
+- Rejstřík 125-14: písmeno R na sn. 69.

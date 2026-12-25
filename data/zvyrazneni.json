@@ -3106,5 +3106,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "petrovice_krest_josef_rabas_1766": {
+  "boxes": [
+   [
+    0.0,
+    0.875,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
