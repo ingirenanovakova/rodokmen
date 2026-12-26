@@ -1847,3 +1847,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 ## 2026-12-26 (1:05) – Prejzovi: kde hledat sňatek Jana Prejzy a Doroty Bryčkové (jen katalog, žádný snímek)
 - eBadatelna, hledání knih pro lokalitu Tatce: oddaní z doby před 1795 jsou u řk. farnosti Skramníky v **05 (11928, 1761–1784)**, **11 (11920, 1785–1850; Chotutice a Tatce)** a **14 (11917, Tatce, popis knihy uvádí oddané 1785–1846; bez rozvržení stran)**. Oddíl oddaných v 11917 zatím nenalezen (ř. 148: zkusit sn. 111–118).
 - Zatím neprošlé kvůli tomuto sňatku nic.
+- Doplnění: sn. 108–113 (X/1792 – VII/1795) projity ORIENTAČNĚ po sloupci otců (zmenšeně): dřívějšího Františka od Františka Stuchlíka a Anny nevidím, takže křest 1. 11. 1795 zůstává jediný kandidát (prob).
+- Pozor, v Pecce je DRUHÝ švec František Stuchlík, ženatý s Marií (děti Ignác František IV/1793, Terezie 1795) – neplést.
