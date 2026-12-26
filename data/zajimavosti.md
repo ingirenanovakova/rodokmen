@@ -73,7 +73,7 @@ V březnu 1810 se ve Veselé oženil osmnáctiletý ženich (příjmení čtu ja
 [Antonín Křížek](/osoba/antonin-krizek-1817/), narozený asi 10. prosince 1816 ve Veselé, se tam 26. ledna 1841 oženil s Rosinou. Rosina zemřela před rokem 1869. Syn [Jan](/osoba/jan-krizek-1840/) byl při svatbě roku 1869 ještě nezletilý a otec mu dal písemné svolení.
 
 ### Plnoletá za deset dní (1869)
-[Terezie Koldová](/osoba/terezie-koldova-1846/) se narodila 5. května 1846 v Lutonině čp. 34. Její otec [Pavel Kolda](/osoba/pavel-kolda-1815/) byl lutoninský sedlák, matka Anna pocházela z Jasenné. Dne 16. října 1869 ji okresní soud ve Vizovicích prohlásil za plnoletou a o deset dní později, 26. října, se provdala za Jana Křížka. Měli dcery Terezii (1871), Anežku (1877) a Františku (1879).
+[Terezie Koldová](/osoba/terezie-koldova-1846/) se narodila 5. května 1846 v Lutonině čp. 34. Její otec [Pavel Kolda](/osoba/pavel-kolda-1799/) byl lutoninský sedlák, matka Anna pocházela z Jasenné. Dne 16. října 1869 ji okresní soud ve Vizovicích prohlásil za plnoletou a o deset dní později, 26. října, se provdala za Jana Křížka. Měli dcery Terezii (1871), Anežku (1877) a Františku (1879).
 
 ### Terezie a tesař (1895)
 [Terezie Křížková](/osoba/terezie-krizkova-1871/) se narodila 6. prosince 1871. Při svatbě s [Josefem Fagošem](/osoba/josef-fagos-1866/) 22. října 1895 už matka nežila a otec jí dal svolení. Žili v Lutonině; jejich syn Rudolf se narodil roku 1910 (viz [Příběh Fagošů](/pribeh/)).
