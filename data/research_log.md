@@ -1857,3 +1857,13 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - 125-1 (513f5d9b) sn. 51, str. 94: křest 3. 6. 1733 Jakub, otec Jakub Rabbas, matka Rosina, Lískovice. Druhý kandidát 20. 12. 1736 (Jan × Magdaléna). Věk 36 v r. 1771 vychází na 1735 → nerozhoduje.
 - Mapa: 125-2 oddíl zemřelých str. 338 = sn. 174–175, str. 368 = sn. 204, str. 371 = sn. 207–208.
 - Dál by šlo: první sňatek Jakuba (1. 5. 1763, znovu přečíst s přiblížením), gruntovní kniha / soupis obyvatel pro Lískovice čp. 12.
+
+## 2026-12-26 – Prejzovi: hledání sňatku Jana Prejzy a Doroty Bryčkové (eBadatelna) – **nenalezeno**
+| Kde | Co prošlo | Výsledek |
+|---|---|---|
+| Dobřichov 06 (4999; O 1784–1799), oddíl Radim | sn. 22 (1785–87), 23 (1788–90), 24 (1791 – 1/1793), 25 (2/1793–1799) | Prejza ani nevěsta Bryčková nenalezeni (**orientačně**: část zápisů je vybledlá, ne každý řádek zvětšen). Sn. 26 už jsou Ratenice, sn. 13 Dobřichov. |
+| Skramníky 30 (11932, rejstřík oddaných farnosti) | sn. 39–40, písmeno P | Mezi lety 1733 a 1805 v rejstříku nic (jen dopsaný zápis z 1773): pro 1785–1794 nepomůže. |
+| Skramníky 14 (11917) | sn. 114 (zemřelí 1845), 119 a 132 (křty 1842, 1846) | Oddíl sňatků tam není. |
+| Skramníky 05 (11928; 1761–1784, 201 sn.) | jen popis knihy | Zatím neprošlo; popis neuvádí rozvržení. |
+- Knihy pro obec Radim najde v eBadatelně hledání lokality **„Radím“** (Dobřichov 01–51), ne „Radim“ (jen novější).
+- **Další:** (1) sňatek před 1785: Skramníky 05 (oddaní Tatce) a farnost Dobřichov 05 (4998, 1761–82), 17 (5010, 1783), Radim 1784; (2) křty dětí Jana a Doroty před 1794 (Skramníky 05/14) – ukážou, od kdy byli manželé; (3) křest Doroty v Radimi (Dobřichov 05).
