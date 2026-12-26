@@ -1829,3 +1829,13 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Nalezeno:** sňatek 1. 5. 1765 (125-2 = 8e380283, sn. 140, str. 273): vdovec Jakub Rabas z Lískovic × Alžběta, dcera † Petra Ondráčka z Petrovic. Rodiče ženicha neuvedeni.
 - Křest 20. 12. 1736 (125-1 = 513f5d9b, sn. 62, str. 116): Jacobus, syn Jana Rabase a Magdalény. Rejstřík 125-14 sn. 68 má i Jacobus Rabas 1733, str. 94 (neotevřeno). Který je Josefův otec, nelze určit – **nezapsáno do osob**.
 - Rejstřík oddaných 125-15 (a14528c9) sn. 46–47, ženiši R: Jacob 1763 (str. 261: 1. 5. 1763 vdovec Jakub × Kateřina, dcera † Matěje Řezáka (?)) a 1765; před 1760 žádný Jacob.
+
+## 2026-12-26 (0:45–1:00) – Kadeřábkovi a Prejzovi: čtení v eBadatelně (vestavěný prohlížeč, po snímku, pauzy 10 s, bez 403/503)
+| pramen | rozsah | cíl | výsledek | odkaz |
+|---|---|---|---|---|
+| Vyšehořovice 22 (8148), zemřelí Vykáň | sn. 2–5 (1795–1801) jen ze zmenšené celé dvojstrany, sn. 6–7 (1801–2/1811) po čtvrtinách, sn. 8 (1811–1813) | úmrtí Václava Kadeřábka čp. 47 (210) | Dospělý Václav Kadeřábek **nenalezen** (sn. 2–5 orientačně, sn. 6–7 s přečtenými jmény). Jiní: Jan Kadeřávek, výminkář, 68 let, † 3. 1. 1803; Jiří Kadeřávek, sedlák, † 4/1807. | https://ebadatelna.soapraha.cz/d/8148/6 |
+| tamtéž sn. 8 | zápis 12. 9. 1811 | věk Václava † 1811 | Václav Kadeřábek, baráčník z Vykáně, věk čtu **84** (ne 34; první číslice má jiný tvar než 3 v téže knize), číslo domu nezapsáno. Otec Magdaleny to tedy nejspíš není. | https://ebadatelna.soapraha.cz/d/8148/8 |
+| Přistoupim 02 (13168) | rejstřík narozených 1785–1804, sn. 133 (písmeno K); rejstřík ženichů 1785–1805, sn. 144 | křest Magdaleny Kadeřábkové, sňatek Václav × Ludmila | **V oddílu K žádný Kadeřábek** (křty ani ženiši). Korotvička tam také není. Křty před 1785 (fol. 1–100, bez rejstříku) neprošlé. Mapa: snímek ≈ folio + 4 (sn. 141 = fol. 137); sn. 132–133 rejstřík N, 142–144 rejstřík O, 147 zemřelí 1786–1787. | https://ebadatelna.soapraha.cz/d/13168/133 |
+| Skramníky 14 (11917), Tatce | sn. 31–32 (1794 – zač. 1799) | křest Václava Prejzy (106) | **Nalezeno:** Václav * 23. (?) 10. 1794, Tatce čp. 4, rodiče Jan Prejza a Dorota roz. Bryčková; sestra Barbora * 20. 6. 1798 (tamtéž). Zapsáno (106, 212, 213, SIDE). Na sn. 32 i Václav (1. 11. 1797), syn Jiřího Prejse (?), baráčníka, a Anny roz. Sobolové – jiná rodina, možná příbuzní. | https://ebadatelna.soapraha.cz/d/11917/31 |
+
+- **Další:** (1) rodiče Jana Prejzy a Doroty Bryčkové: sňatek asi 1785–1794 (Skramníky 11, nebo farnost nevěsty – Radim); (2) Václav Kadeřábek: úmrtí Ludmily po 1830 (rejstřík 8153 sn. 23 vpravo, 24) a Magdaleny po 1839 – věk a rodiště; (3) Kateřina Kovaříková: sňatek rodičů (Skramníky 11).

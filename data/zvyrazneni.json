@@ -3154,5 +3154,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "tatce_krest_vaclav_prejza_1794": {
+  "boxes": [
+   [
+    0.0,
+    0.49,
+    0.96,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "tatce_krest_barbora_prejzova_1798": {
+  "boxes": [
+   [
+    0.0,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
