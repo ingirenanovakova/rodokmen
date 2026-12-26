@@ -83,3 +83,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - 25. 12. 2026, souběžná vlákna a eBadatelna: brzda o prohlížeči neví, takže „jen jedno hledání na archiv“ si vlákna musí domlouvat samy (pomohl sdílený soubor s rezervací a frontou). Návrh: `slusne.py rezervuj <web>` / `uvolni`. Ve 23:00 vrátil archiv 503 už na skript stránky; snímek, který se stihl načíst (`#scanImage`), šel číst přes canvas bez dalšího dotazu.
 
 - SOA Třeboň (vestavěný prohlížeč): snímky obrazovky se ukládají jako .jpg do složky tool-results, odtud jdou zkopírovat do pracovni/ a oříznout (bez ImageMagicku přes Pillow). Rejstřík narozených vzadu v knize odkazuje na číslo strany, ne snímku – v portaly.md by pomohla zmínka.
+
+- SOA Praha ve vestavěném prohlížeči Claude: snímek se někdy načítá 20–40 s. Po načtení jde výřez zvětšit bez dalšího dotazu na archiv: JavaScriptem překreslit část `#scanImage` do překryvného `canvas` přes celé okno a vyfotit obrazovku. Uložený snímek obrazovky pak poslouží jako vstup pro `vyrez.py` (návod v `portaly.md` uvádí jen Playwright).
