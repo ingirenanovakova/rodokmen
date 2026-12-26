@@ -1839,3 +1839,7 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 | Skramníky 14 (11917), Tatce | sn. 31–32 (1794 – zač. 1799) | křest Václava Prejzy (106) | **Nalezeno:** Václav * 23. (?) 10. 1794, Tatce čp. 4, rodiče Jan Prejza a Dorota roz. Bryčková; sestra Barbora * 20. 6. 1798 (tamtéž). Zapsáno (106, 212, 213, SIDE). Na sn. 32 i Václav (1. 11. 1797), syn Jiřího Prejse (?), baráčníka, a Anny roz. Sobolové – jiná rodina, možná příbuzní. | https://ebadatelna.soapraha.cz/d/11917/31 |
 
 - **Další:** (1) rodiče Jana Prejzy a Doroty Bryčkové: sňatek asi 1785–1794 (Skramníky 11, nebo farnost nevěsty – Radim); (2) Václav Kadeřábek: úmrtí Ludmily po 1830 (rejstřík 8153 sn. 23 vpravo, 24) a Magdaleny po 1839 – věk a rodiště; (3) Kateřina Kovaříková: sňatek rodičů (Skramníky 11).
+
+## 2026-12-26 – Pecka: křest Františka Stuchlíka (pravděpodobný)
+- ARON 124-3 (168f36a3) sn. 114: * 1. 11. 1795, Pecka čp. 50, rodiče František Stuchlík (švec) a Anna, dcera Václava Vobatého (?). Čteno na snímku.
+- Věk při úmrtí (58 let v 7/1852) ukazuje na 1794: ještě vyloučit dřívějšího Františka na sn. 108–113 (sn. 110 = I–V 1794, orientačně bez něj).
