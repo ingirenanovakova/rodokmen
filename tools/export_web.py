@@ -292,6 +292,11 @@ def main():
             children=[slugs[c] for c in [k // 2] + [a // 2 for a in aliases_of.get(k, [])] if k > 1 and c in slugs],
             also=[dict(k=a, rel=relation(a), line=line_of(a), child=slugs.get(a // 2)) for a in aliases_of.get(k, [])],
         )
+        if k == 1 and p.get("s2"):   # dvě výchozí osoby: v seznamech a stromech stojí vedle sebe
+            d2, x = p["s2"], people[slugs[k]]
+            x["name"] = f'{p["n"]} a {d2["n"]}'
+            x["y"] = f'{p.get("y", "")}, {d2.get("y", "")}'
+            x["years"] = f'{years(p.get("y"))}, {years(d2.get("y"))}'
         if aliases_of.get(k):
             for a in aliases_of[k]:
                 people[slugs[k]]["records"] = list(dict.fromkeys(people[slugs[k]]["records"] + [r for r in P.get(a, {}).get("r", []) if r in recs]))

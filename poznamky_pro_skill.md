@@ -87,3 +87,7 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - SOA Praha ve vestavěném prohlížeči Claude: snímek se někdy načítá 20–40 s. Po načtení jde výřez zvětšit bez dalšího dotazu na archiv: JavaScriptem překreslit část `#scanImage` do překryvného `canvas` přes celé okno a vyfotit obrazovku. Uložený snímek obrazovky pak poslouží jako vstup pro `vyrez.py` (návod v `portaly.md` uvádí jen Playwright).
 
 - SOA Praha, hledání knih podle lokality: varianty názvu obce v našeptávači („Radim“ × „Radím“) vracejí různé sady knih; starší knihy mohou být jen u jedné. Když u obce vyjdou jen knihy po roce 1825, zkus další variantu.
+
+- ged_export.py a export_web.py: sourozenec výchozí osoby (pole s2) se nevyvážel jako osoba do GEDCOM a v seznamech/stromech webu chyběl – upraveno lokálně v tools/ (patří do skillu). Žijícím bez faktů se s --zijici nepřenášel rok narození z pole y – také upraveno.
+
+- ged_export.py: u žijících s --zijici upraveno lokálně na jen jméno, pohlaví, datum a místo narození (přesné údaje v pracovni/zijici.json); bez poznámek, sňatků, dokladů a bočních žijících příbuzných.

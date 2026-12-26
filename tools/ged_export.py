@@ -57,6 +57,7 @@ NOT_OCCU = ("dcera", "syn ", "vdova", "vdovec", "bratr", "sestra", "manžel", "n
             "bydl", "zemřel", "narozen", "pohřben", "křtěn", "táž osoba")
 PROTECT_DEATH_YEARS = 30    # nedávno zemřelí (stejná lhůta jako u archivu pro úmrtí)
 LIVING_BIRTH_YEARS = 100    # bez úmrtí a narozen v posledních 100 letech = žijící
+S2 = 1 << 30   # pomocné číslo sourozence výchozí osoby (mimo Kekulého čísla)
 RECENT_YEARS = 100          # poznámky a příčiny úmrtí jen u lidí starších než ~100 let
 CLOUD = ("Google Drive", "Můj disk", "My Drive", "GoogleDrive", "OneDrive", "Dropbox", "iCloud", "Mobile Documents")
 
@@ -443,6 +444,10 @@ class Export:
             self.root = r
             inc = self.subtree(r)
             self.persons = [k for k in self.persons if k in inc]
+        # sourozenec výchozí osoby (pole s2, druhá polovina středu vějíře) se vyváží jako samostatná osoba
+        if P[1].get("s2") and self.root in (None, 1):
+            P[S2] = dict(st=P[1].get("st", "fam"), f=[], sex="M", **P[1]["s2"])
+            self.persons.append(S2)
         self.pset = set(self.persons)
         self.aliases = {}
         for a, c in SAME.items():
@@ -469,6 +474,8 @@ class Export:
         return k if k in self.pset else None
 
     def sex(self, k):
+        if k == S2:
+            return self.P[S2]["sex"]
         if k == 1:
             return "F" if self.P[1].get("sex") == "F" else "M"
         return "M" if k % 2 == 0 else "F"
@@ -508,6 +515,10 @@ class Export:
         for k in self.persons:
             p = self.P[k]
             facts = [f for f in p.get("f", []) if not f.startswith("TÁŽ OSOBA")]
+            # žijící mívají jen rok v „y“ a žádné fakty – ať se rok narození do souboru dostane
+            rok = re.match(r"\*\s*(\d{4})\s*$", str(p.get("y", "")))
+            if self.living and rok and not any(f.lstrip().startswith("*") for f in facts):
+                facts.insert(0, "* " + rok[1])
             events, free, marr = [], [], []
             for f in facts:
                 e = parse_fact(f, self.places, self.partner_names(k))
@@ -533,7 +544,8 @@ class Export:
                     est = self.now
             prot = not self.living and is_protected(p, events, self.now, est)
             recent = not self.living and (dy or by or est or 0) > self.now - RECENT_YEARS
-            self.info[k] = dict(events=events, free=free, marr=marr, protected=prot, recent=recent, died=died)
+            live = is_protected(p, events, self.now, est) and not died
+            self.info[k] = dict(events=events, free=free, marr=marr, protected=prot, recent=recent, died=died, live=live)
             if prot:
                 self.stats["protected"] += 1
                 self.stats["rec_protected"].update(self.records_of(k))
@@ -550,6 +562,10 @@ class Export:
         self.fams = []
         for n, ((fa, mo), kids) in enumerate(sorted(fams.items(), key=lambda x: min(x[1])), 1):
             self.fams.append(dict(id=f"@F{n}@", h=fa, w=mo, c=sorted(set(kids))))
+        if S2 in self.pset:
+            for f in self.fams:
+                if 1 in f["c"]:
+                    f["c"].append(S2)
         self.famc, self.fams_of = {}, {}
         for f in self.fams:
             for c in f["c"]:
@@ -712,6 +728,11 @@ class Export:
             return L
         clean = re.sub(r"\s+", " ", re.sub(r"\([^)]*\)", "", p["n"]).replace("?", "")).strip()
         parts = clean.split()
+        if inf["live"]:
+            jmeno, prijmeni = " ".join(parts[:-1]), parts[-1]
+            L += [f"1 NAME {jmeno} /{prijmeni}/", f"2 GIVN {jmeno}", f"2 SURN {prijmeni}", f"1 SEX {self.sex(k)}"]
+            L += self.live_birth(k)
+            return L + [f"1 FAMC {x}" for x in self.famc.get(k, [])] + [f"1 FAMS {x}" for x in self.fams_of.get(k, [])]
         given, surname = " ".join(parts[:-1]), parts[-1] if parts else ""
         if len(parts) == 1:
             given, surname = parts[0], ""
@@ -771,7 +792,9 @@ class Export:
         for s in self.SIDE:
             if self.canon(s.get("k")) != k:
                 continue
-            if not self.living and side_protected(s.get("n", ""), self.now):
+            if k == 1 and S2 in self.pset and s.get("n", "").startswith(self.P[S2]["n"]):
+                continue   # sourozenec už je v souboru jako osoba
+            if side_protected(s.get("n", ""), self.now):   # o žijících příbuzných nic
                 self.stats["side_skipped"] += 1
                 continue
             L += gtext(1, "NOTE", "Příbuzný: " + s.get("n", "") + (" – " + s["t"] if s.get("t") else ""))
@@ -828,7 +851,7 @@ class Export:
             persons = list(dict.fromkeys(c for c in (self.canon(k) for k in d.get("osoby", [])) if c))
             if not persons:
                 continue
-            if not self.living and any(self.info[c]["protected"] for c in persons):
+            if any(self.info[c]["protected"] or self.info[c]["live"] for c in persons):
                 self.stats["docs_skipped"] += 1
                 continue
             if is_portrait(key):
@@ -982,6 +1005,19 @@ class Export:
     def tree_sub(node, tag):
         return [n for n in node["_sub"] if n["tag"] == tag]
 
+    def live_birth(self, k):
+        """Narození žijícího: přesné údaje z pracovni/zijici.json (mimo historii), jinak z dat."""
+        f = os.path.join(ROOT, "pracovni", "zijici.json")
+        o = {}
+        if os.path.isfile(f):
+            with open(f, encoding="utf-8") as fh:
+                o = json.load(fh).get(str(k), {})
+        e = next((e for e in self.info[k]["events"] if e["tag"] == "BIRT"), {})
+        datum, misto = o.get("datum") or e.get("date"), o.get("misto") or e.get("plac")
+        if not (datum or misto):
+            return []
+        return ["1 BIRT"] + ([f"2 DATE {datum}"] if datum else []) + ([f"2 PLAC {misto}"] if misto else [])
+
     def anchor_lines(self, k):
         """Kotva: osoba ze stromu jen tak, jak ji strom zná (jméno, pohlaví, narození, úmrtí) – po importu ji Kontrola
         duplicit ve FTB najde a spojí s originálem; nové osoby se připojí přes ni."""
@@ -993,6 +1029,9 @@ class Export:
         L += self.tree_name_lines(ind) or [f"1 NAME {self.P[k]['n']}"]
         sx = [n["val"].strip() for n in self.tree_sub(ind, "SEX")]
         L.append(f"1 SEX {sx[0] if sx else self.sex(k)}")
+        if self.info[k]["live"] and self.living:
+            L += self.live_birth(k)
+            return L + [f"1 FAMC {x}" for x in self.famc.get(k, [])] + [f"1 FAMS {x}" for x in self.fams_of.get(k, [])]
         for tag in ("BIRT", "DEAT"):
             for e in self.tree_sub(ind, tag)[:1]:
                 L.append(f"1 {tag}" + (f" {e['val'].strip()}" if e["val"].strip() else ""))
@@ -1117,7 +1156,7 @@ class Export:
         if rozpory:
             L += ["", "## 4. Rozpory údajů u ostatních osob ve stromu", ""]
             L += [f"- {k} {self.P[k]['n']}: {c}" for k, c in rozpory]
-        return "\n".join(L) + "\n"
+        return ("\n".join(L) + "\n").replace(str(S2), "1b")
 
     def build(self):
         self.load()
@@ -1128,7 +1167,7 @@ class Export:
         self.sources = {}
         for f in self.fams:
             e, recs = self.marriage(f)   # i u chráněného páru – fakty „×“ se tím označí jako použité (nejdou do poznámek)
-            if any(x and self.info[x]["protected"] for x in (f["h"], f["w"])):
+            if any(x and (self.info[x]["protected"] or self.info[x]["live"]) for x in (f["h"], f["w"])):
                 e, recs = None, []
             f["marr"], f["mrecs"] = e, recs if e else []
         self.documents()
