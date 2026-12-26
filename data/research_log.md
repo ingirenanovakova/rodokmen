@@ -1843,3 +1843,7 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 ## 2026-12-26 – Pecka: křest Františka Stuchlíka (pravděpodobný)
 - ARON 124-3 (168f36a3) sn. 114: * 1. 11. 1795, Pecka čp. 50, rodiče František Stuchlík (švec) a Anna, dcera Václava Vobatého (?). Čteno na snímku.
 - Věk při úmrtí (58 let v 7/1852) ukazuje na 1794: ještě vyloučit dřívějšího Františka na sn. 108–113 (sn. 110 = I–V 1794, orientačně bez něj).
+
+## 2026-12-26 (1:05) – Prejzovi: kde hledat sňatek Jana Prejzy a Doroty Bryčkové (jen katalog, žádný snímek)
+- eBadatelna, hledání knih pro lokalitu Tatce: oddaní z doby před 1795 jsou u řk. farnosti Skramníky v **05 (11928, 1761–1784)**, **11 (11920, 1785–1850; Chotutice a Tatce)** a **14 (11917, Tatce, popis knihy uvádí oddané 1785–1846; bez rozvržení stran)**. Oddíl oddaných v 11917 zatím nenalezen (ř. 148: zkusit sn. 111–118).
+- Zatím neprošlé kvůli tomuto sňatku nic.
