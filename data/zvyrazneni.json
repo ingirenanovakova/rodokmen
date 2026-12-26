@@ -3190,5 +3190,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "petrovice_umrti_jakub_rabas_1771": {
+  "boxes": [
+   [
+    0.01,
+    0.735,
+    0.99,
+    0.845
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

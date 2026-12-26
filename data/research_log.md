@@ -1849,3 +1849,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - Zatím neprošlé kvůli tomuto sňatku nic.
 - Doplnění: sn. 108–113 (X/1792 – VII/1795) projity ORIENTAČNĚ po sloupci otců (zmenšeně): dřívějšího Františka od Františka Stuchlíka a Anny nevidím, takže křest 1. 11. 1795 zůstává jediný kandidát (prob).
 - Pozor, v Pecce je DRUHÝ švec František Stuchlík, ženatý s Marií (děti Ignác František IV/1793, Terezie 1795) – neplést.
+
+## 2026-12-26 – Rabasové: úmrtí Jakuba Rabase (544)
+- Rejstřík zemřelých 125-16 (ARON 3df93bc3, sn. 52–53, čteno zmenšeně = ORIENTAČNĚ): Jakub Rabas z Lískovic 1760 (str. 338) a 1771 (str. 371); 1781–1785 žádný.
+- 125-2 (8e380283) sn. 208: **Jacobus Rabas, chalupník, Lískovice čp. 12, 36 let, zapsán s datem 25. 6. 1771** → 544 (pravděpodobně; sedí jméno, obec, dům).
+- 125-2 sn. 175 (strana před 339): 1. 12. 1760 zemřel jiný Jakub Rabbas z Lískovic, 66 let (není náš předek 544).
+- 125-1 (513f5d9b) sn. 51, str. 94: křest 3. 6. 1733 Jakub, otec Jakub Rabbas, matka Rosina, Lískovice. Druhý kandidát 20. 12. 1736 (Jan × Magdaléna). Věk 36 v r. 1771 vychází na 1735 → nerozhoduje.
+- Mapa: 125-2 oddíl zemřelých str. 338 = sn. 174–175, str. 368 = sn. 204, str. 371 = sn. 207–208.
+- Dál by šlo: první sňatek Jakuba (1. 5. 1763, znovu přečíst s přiblížením), gruntovní kniha / soupis obyvatel pro Lískovice čp. 12.
