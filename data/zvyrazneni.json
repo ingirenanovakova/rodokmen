@@ -3550,5 +3550,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "ostruzno_krest_jan_rychna_1749": {
+  "boxes": [
+   [
+    0.02,
+    0.1,
+    0.97,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ostruzno_umrti_magdalena_rychnova_1758": {
+  "boxes": [
+   [
+    0.01,
+    0.17,
+    0.99,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_jan_rychna_dorota_zednikova_1758": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ostruzno_umrti_jan_rychna_1773": {
+  "boxes": [
+   [
+    0.02,
+    0.54,
+    0.99,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

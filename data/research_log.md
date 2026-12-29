@@ -2013,3 +2013,23 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Křest Marie Karbanové 17./18. 5. 1844 přečten celý:** prarodiče Václav Karban, kovář z Úmyslovic čp. 20 × **Dorota** roz. Součková z Kanína čp. 20; † **Jan Hněvsa**, šenkýř z Choťánek čp. 1 × **Alžběta** roz. Hůlová z Oseka. Dorota je tím potvrzena (1837 „Kateřina“ = omyl). Jan Hněvsa zemřel před 18. 5. 1844. Jméno Alžběta souhlasí s MyHeritage, proti je jen křest 1837 (Ludmila).
 - **Stopa:** tamtéž 31. 7. 1844 Jan, syn Václava Kašíka a Kateřiny, dcery „Františka“ Karbana z čp. 28 a Doroty Součkové – nejspíš sestra Františka (108). Zapsáno `libice_krest_jan_kasik_1844`.
 - Vokner × Vobner (101, 202): výřezy zápisů 1844, 1847, 1873 a 1885 na disku nejsou, bez archivu nejde dál.
+
+## 2026-12-29 (pokračování 4) – Rychnovi ve Starém Místě čp. 7 (1202, 2404, 2405)
+- **Křest 1202:** ARON 123-1 (1e708df9), sn. 143 = s. 240: 19. 9. 1749 Jan, rodiče Jan Rychna a Magdalena. Zbylé dva křty Jana Rychny ve Starém Místě z rejstříku nejsou jeho: 7. 2. 1753 (123-2 s. 5, sn. 8) a 12. 8. 1757 (s. 34, sn. 23) mají rodiče Václava a Uršulu; ten první zemřel nejspíš v říjnu 1757 (s. 17, sn. 181, „Jan, syn Václava Rychny“).
+- **Děti Jana a Magdaleny** (123-1, sn. 141–143): Kateřina (srpen 1739), Václav 1741, Kateřina 1743, Dorota (leden, 1744 nebo 1745), Anna 30. 7. (1747), Jan 1749. Souběžně křtí ve vsi Václav Rychna a Uršula.
+- **Magdalena (2405, `prob`):** † 14. 3. 1758, pohřbena 16. 3. (123-2 s. 22, sn. 184). **Druhý sňatek vdovce Jana Rychny** 20. 6. 1758 Veliš s Dorotou, vdovou po Matěji Zedníkovi ze Střevače (169-3 s. 485, sn. 226).
+- **Úmrtí 2404:** 1. 5. 1773, čp. 7, sedlák a rychtář (judex), věk 49 (123-2 s. 121, sn. 234). Věk nesedí s dětmi od 1739.
+- **Jiří Rychna** pohřbený 10. 2. 1757 (s. 15, sn. 180) byl třítýdenní syn Jana, ne předek.
+- **Nenalezeno:** sňatek Jana × Magdaleny (před 1739) – v rejstříku 123-16 (R, sn. 84–85) ani 169-17 (sn. 247) není. Křest Jana staršího v rejstříku 123-16 není.
+- **Stopy na rodiče 2404:** 123-1 s. 225 (sn. 136): 1717 Alžběta, rodiče Jiří Rychna a Kateřina; s. 226: 1718 Anna, rodiče Václav Rychna a Kateřina. V rejstříku ještě úmrtí Jiřího Rychny (s. 27, oddíl od 1715). S. 243 (sn. 145): 1751 Alžběta (Václav a Uršula), leden 1752 Kateřina (Jan a Magdalena) – jiný pár s otcem Janem se na přečtených stranách 1738–1752 neobjevil. Nepřečteno: křty Rychnů s. 227–228 a úmrtí s. 66, 72, 82.
+- Přepočet 123-1: s. 216 = sn. 130, s. 225 = sn. 136, s. 235 = sn. 141, s. 240 = sn. 143.
+- **Další krok:** úmrtí Jiřího, Václava a Kateřiny Rychnových v 123-1 (věk, dům); sňatek Josefa Rambouska (1200).
+
+## 2026-12-29/30 – „Janouškovi“ z Bukvice jsou JANEČKOVI (305, 610, 611, 1220), ARON
+- **Oprava čtení (na snímku):** příjmení je Janeček / Janečková ve všech pěti zápisech: sňatek 1786, křest 1794 (matka „Janeczkowa“, kmotr Jan Janečko z Veliše), úmrtí 1842 („rozena Ganečkowa z Bukwice“), křest 1762, sňatek 1755. Rejstřík 169-17 má také Janeček. Klíče zápisů zůstaly původní.
+- **Rejstřík 169-17, J, křty 1720–1773 (sn. 69–71) a oddaní 1685–1841 (sn. 227–228), přečteno celé:** Anna Janečková z Bukvice je jen ta z 2. 4. 1762. Sourozenci (čteno i na snímcích 169-3): Jan 20. 12. 1756 (sn. 40, s. 82), Josef 29. 10. 1758 (sn. 41, s. 84), Josef 16. 1. 1760 (sn. 42, s. 86).
+- **Kmotři ze Střevače:** Jan Štýgl a Karel Pav (?) 1756; Anna, žena Jiřího Hrdého 1758; Jan Štýgl a Jiří Hrdý 1760. Nevěsta z roku 1755 byla ze Střevače a družička Anna Hrdá z Bukvice.
+- **Druhý sňatek mezi rodinami:** 20. 5. 1787 Josef Janeček z Bukvice čp. 10, 26 let × Anna Čapková, Veliš čp. 11 (169-11 sn. 5, s. 3). Věk sedí na Josefa * 1760.
+- **Proti jistotě u sňatku 1755:** druhý pár Jan a Anna Janečkovi v Jičíněvsi, křty Josef 18. 3. 1756 (169-3 sn. 149, s. 323) a Jan 13. 8. 1757 (sn. 150, s. 324). V rejstříku je sňatek Jan × Anna jen jeden (1755). V Bukvici navíc * 23. 2. 1724 Jan, syn Augustina a Alžběty (II 87, jen rejstřík). Osoby 611, 1220, 1222 proto zůstávají `prob`.
+- **Nenalezeno:** křest Jana, syna Matěje Janečka, 1720–1738 (rejstřík 169-17).
+- **Další krok:** úmrtí Jana a Anny Janečkových v Bukvici čp. 10 (rejstřík 169-17, zemřelí J; věk Jana rozhodne mezi * 1724 a mladším); křest 1724 (169-2, s. 87); Augustin Janeček × Alžběta Záhorská (?) 14. 8. 1717 (I 422, v rejstříku „Anton“ ?).
