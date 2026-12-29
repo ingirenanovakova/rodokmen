@@ -67,7 +67,13 @@ Denně nejvýš 10–15 snímků.
 ## Křížkovi, Koldovi, Matiaštíkovi (Veselá, Lutonina, Jasenná) – další snímky z MZA Brno (23. 12. 2026)
 Adresa knihy: https://www.mza.cz/actapublica/matrika/detail/<id>. Stačí snímky obrazovky; denně nejvýš 10–15 snímků (společně s ostatními větvemi).
 
-**Aktuální pořadí (25. 12. 2026; starší seznam níže je historie):**
+**Aktuální pořadí (29. 12. 2026; vše níže je historie). Čísla snímků zatím neznáme, proto u každé knihy nejdřív jen stránku knihy s „Částmi matriky“ (rozsahy snímků), ne listovat naslepo:**
+1. **Štípa, kniha 4710 (id 4707), narození, oddaní i zemřelí 1761–1784, 202 snímků – v deníku dosud nehledaná.** Podle katalogu obsahuje i Veselou a Hvozdnou, tedy dobu před hvozdenskou knihou 4257. Hledat ve Veselé: sňatek Josef Slabý × Alžběta Stopová (470 × 471, před 3/1786); křest Anny Oškerové NALEZEN (sn. 40, únor 1771); křest Barbory Jurášové (233, před 1785, otec Jiří; 1774–1775 nenalezena, orientačně); křest Josefa Křížka (232) v 1774–1775 nenalezen (orientačně), teď Slušovice, bod 4; sn. 52 = srpen 1774; křest Johanna Pekaře (468, asi 1759–1760) jen pokud kniha sahá tak daleko, jinak Fryšták, narození 1715–1759, kniha 4065 (id 3830).
+2. **Jasenná, kniha 4268 (id 4080), 1831–1883:** sňatek Pavel Kolda × Anna Matiaštíková, 1831–1845. Podle katalogu je kniha římskokatolická, výřezy z 25. 12. ale oddával evangelický pastor – ověřit, zda nebyly z evangelické knihy oddaných 5056 (id 4866, 1796–1858).
+3. **Jasenná evangelická, narození 1796–1856, kniha 5048 (id 4861), 175 snímků:** křest Anny Matiaštíkové (119, asi 1820). Jen domněnka, že rodina byla evangelická (Brávencovi a Mikulaštíkovi se v evangelických zápisech Jasenné vyskytují); vyznání Matiaštíků doložené nemáme. Katolická kniha 1785–1830 (4267) online není.
+4. **Slušovice, narození 1753–1808, kniha 4649 (id 4601), část před 1785:** totéž co v bodě 1, pokud rodina patřila ke slušovické části Veselé (Barbora Jurášová, Josef Křížek).
+
+**Starší pořadí (25. 12. 2026):**
 *(26. 12.: nalezeny i oba křty ve Vizovicích – body o Vizovicích jsou vyřízené; dál sňatky rodičů Mikuláš × Anna a Jiří × Marina, asi 1750–1776.)*
 *(Sňatek Pavel Kolda × Alžběta Dubčáková NALEZEN: 6. 7. 1796. Teď první: Vizovice id 4789, křty Pavla Koldy (asi 1773, z Lutoniny) a Alžběty (asi 1777, z Bratřejova). Bod o bratřejovských oddaných je vyřízený.)*
 *(25. 12.: v knize 4080 jsme byli v evangelickém oddílu, 1836–1841, bez nálezu. Nejdřív zkusit katolické oddané Lutoniny v knize 4272, id 4084, asi sn. 2–8, roky 1840–1845; potom katolický oddíl v 4080.)*
@@ -154,8 +160,32 @@ Vše je online na SOA Praha (eBadatelna), jen se to musí projít v prohlížeč
 - Sňatek Vojtěch × Kateřina: Deštná 11 (id 3134), v rejstříku hledat i pod „Adalbert“ (latinsky/německy Vojtěch).
 - Starší: sňatky Jan Čarhoun × Alžběta a Jakub Vondruška × Barbora (před asi 1805).
 
-## Fagošova větev – další snímky (ZA Opava, digi.archives.cz, fara Valašské Meziříčí), stav 25. 12. 2026
-1. **VM I 5 (inv. č. 2168), křty, snímky 51–59** (ražené číslo vpravo nahoře = snímek + 72, tedy 123–131): křest **Georgius**, rodiče **Kubieg Joannes × Marina**, Juřinka (čp. 10), X 1777 – VIII 1778. Potvrdil by sňatek 1777 (osoby 228, 229).
-2. **VM I 4 (inv. č. 2167), oddaní, snímky 452–468** (1759–1769): **Martinus Juřiček × Barbara**, Jarcová (rodiče Martina a příjmení Barbory).
+## Fagošova větev – další snímky (ZA Opava, digi.archives.cz, fara Valašské Meziříčí), stav 29. 12. 2026
+1. **VM I 5 (inv. č. 2168), křty, snímky 50–59** (ražené číslo vpravo nahoře = číslo snímku, tedy 50–59; dřívější údaj „snímek + 72“ tu neplatí): křest **Georgius**, rodiče **Kubieg Joannes × Marina**, Juřinka (čp. 10), asi X 1777 – IX 1778. Potvrdil by sňatek 1777 jako sňatek rodičů Jiřího (osoby 228, 229). Zároveň si všímat dětí Martina Juříčka × Barbory z Jarcové.
+2. **VM I 4 (inv. č. 2167), oddaní, snímky 452–468** (1759–1769): **Martinus Juřiček × Barbara**, Jarcová (rodiče Martina a příjmení Barbory). Ve VM I 6 od I 1770 do VIII 1780 sňatek není (všechny strany přečteny ve zvětšení). Nejstarší známé dítě je až z června 1780, proto je možná i svatba kolem 1775–1780 v jiné farnosti, odkud byla nevěsta.
 3. **VM I 4, oddaní, snímky 414–421** (asi 1743–1746, odhad): **Joannes Juřiček × Eva**, Jarcová.
 4. **VM I 4, oddaní, snímky 382–446** (1733–1755): první sňatek **Georgius Fagosch**, Jarcová (i Juřičkové cestou).
+
+## Větev Zdenka Janouška – přehled nejasností (osoby 12, 13 a předci), stav 29. 12. 2026
+Seřazeno podle přínosu. Vše v části A je SOA Praha (eBadatelna, jen v prohlížeči). „Ověřeno“ = knihu už někdo z nás otevřel nebo viděl její popis; „odhad“ = knihu je potřeba teprve najít.
+
+### A. Dá se řešit online
+| # | Co je nejasné | Co to rozhodne | Kniha | Online | Co už se prošlo |
+|---|---|---|---|---|---|
+| 1 | Matka Anny Hamplové (55): Rozálie, nebo Mariana? Na tom stojí i 110, 111, 220–223, 444–447 (z velké části cizí strom). | Sňatek Matěj Karban × Anna Hamplová (asi 1860–1864), pak křest Anny (asi 1840, Mečíř) | Libice-ev 02 (9330, O 1845–1867); jinak evangelické knihy Bošína | 9330 ověřeno, Bošín po 1831 odhad | 9330 sn. 65–68 (5/1861 – 2/1862) s dokladem není; dál sn. 69–80, pak 64–58 |
+| 2 | **Z větší části vyřešeno 29. 12. 2026** (snímky od uživatelky): matka je Sochová, její otec Jan Socha (?) (430). Zbývá, zda Kateřina Kovaříková (107) je ta pokřtěná 1795 | Mladší Kateřina kolem 1799 nebo úmrtí té z 28. 12. 1795 | Skramníky 11 (11920) N sn. 33–34, Z sn. 90–95 | ověřeno | křest 1795 a sňatek 1785 přečteny; N 1797–1813 jen orientačně |
+| 3 | Anna Potměšilová (201): křest a příjmení matky Magdaleny (403); úmrtí otce Václava (402) | Křest asi 1788, Kostelní Lhota čp. 33; úmrtí 10. 3. (?) 1817, fol. 57 | rejstřík Kostelní Lhota 08 (7011), P před sn. 40 (sn. 39, pak 38 – odhad) → Kostelní Lhota 01 (7004); kniha zemřelých Kostelní Lhoty 1817 | 7011 a 7004 ověřeno, zemřelí odhad | sn. 40 = P 1815–1827, rok 1788 na něm není |
+| 4 | Vokner, nebo Vobner? (101, 202) a Millerová (203) | Křest Marie 7. 3. 1820 | Kovanice 03 (7143) oddíl Chvalovice od sn. 100; Kostelní Lhota 01 (7004), rok 1820; Pňov | první dvě ověřeno, Pňov odhad | Hořátev 1820 (7144 sn. 123) s dokladem, Kovanice 1820 orientačně |
+| 5 | Rodiče Josefa Janouška (392, 393) jsou jen pravděpodobní | Úmrtí Josefa (po 1843), sňatek František × Kateřina (před 1785) | rejstřík ve Vranově 04 (7575) je až od 1786; starší kniha a zemřelí | 7575 ověřeno, ostatní odhad | sňatek 1812 otce neuvádí |
+| 6 | Příjmení Anny, matky Anny Kopjatové (395) | Křest Anny asi 1794, Drahňovice | křty farnosti Divišov | odhad (oddaní Divišov online jsou) | nic |
+| 7 | Barbora Flamichová (99): křest; rodiče Flamich × Kisánková | Křest před 8/1814, sňatek rodičů | Chocerady 03 (5911), najít oddíl Chocerady | ověřeno | 8/1814–11/1815 bez nálezu |
+| 8 | Hněvsovi (218, 219): Ludmila × Alžběta, data jen z cizího stromu | Úmrtí 1853 | Libice-ev 03 (9331) asi sn. 40–50 | ověřeno | Libice 16, rok 1853, bez nálezu; křest vnučky 1844 (7671 sn. 13) má Alžbětu a Jana už jako zemřelého |
+| 9 | Rodiče Jana Prejzy a Doroty Bryčkové (212, 213) | Sňatek před 1794 | Skramníky 05 (11928), Dobřichov 05 (4998) | ověřen popis knih | Radim 1785–1799 orientačně |
+| 10 | Kadeřábek × Korotvičková (210, 211), věk Magdaleny (105) | Úmrtí Ludmily po 1830 a Magdaleny po 1839 | rejstřík Vyšehořovice 26 (8153) sn. 23–24 → 22 (8148) | ověřeno | zemřelí 1795–1813, Přistoupim, bez nálezu |
+| 11 | Žďára × Vedralová (204, 205) | Sňatek asi 1805–1813 | farnost, kam patřily Lipany | odhad | Škrámník a Tatce bez nálezu |
+| 12 | František Sedláček (50): datum křtu | Křest podle věku asi podzim 1843 | Kovanice 05 (7145), oddíly Kovanice a Chvalovice | ověřeno | Hořátev 11/1842–3/1846 a Kostelní Lhota 1843–1846; rodiče známe, přínos malý |
+
+### B. Online nejde
+- **Zita (13):** narození po 1908, sňatek a úmrtí 1. 5. 1945 → farní úřad ČCE Hořátev, matriční úřad. Výjimka: zemřela-li v Praze, je v online rejstříku zemřelých 1940–1949 (AHMP, UP-IZ 17b, ženské strany kolem sn. 76–88 a 90+); o čtení tohoto archivu rozhoduje Irena.
+- **Josef Janoušek (12):** celý zápis o narození 1912 (známe jen rejstřík) a úmrtí asi 1952 → matriční úřad. Že je to otec Zdenka, potvrzuje křestní list i rodina.
+- **Otec Františka Janouška (48) a otec Josefa Kadeřábka st. (104):** nemanželské děti, zápisy otce neuvádějí. Z matrik se to nejspíš nezjistí.

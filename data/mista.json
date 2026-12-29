@@ -468,5 +468,19 @@
   "lat": 50.4132,
   "lon": 15.2594,
   "osm": "Střevač, okres Jičín, Královéhradecký kraj, 507 22, Česko"
+ },
+ "Chyjice": {
+  "re": "Chyji",
+  "dotaz": "Chyjice, Česko",
+  "lat": 50.3875,
+  "lon": 15.289,
+  "osm": "Chyjice, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Čejkovice": {
+  "re": "Čejkovic",
+  "dotaz": "Čejkovice, Podhradí, okres Jičín",
+  "lat": 50.4193,
+  "lon": 15.347,
+  "osm": "Čejkovice, Podhradí, okres Jičín, Královéhradecký kraj, 506 42, Česko"
  }
 }

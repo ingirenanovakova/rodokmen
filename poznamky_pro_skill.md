@@ -91,3 +91,17 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - ged_export.py a export_web.py: sourozenec výchozí osoby (pole s2) se nevyvážel jako osoba do GEDCOM a v seznamech/stromech webu chyběl – upraveno lokálně v tools/ (patří do skillu). Žijícím bez faktů se s --zijici nepřenášel rok narození z pole y – také upraveno.
 
 - ged_export.py: u žijících s --zijici upraveno lokálně na jen jméno, pohlaví, datum a místo narození (přesné údaje v pracovni/zijici.json); bez poznámek, sňatků, dokladů a bočních žijících příbuzných.
+
+- 29. 12. 2026: orientační čtení uložených snímků obrazovky přehlédlo hledaný sňatek a deník ho zapsal jako „není tu“. Pomohlo projít uložené snímky znovu se zvětšením, než se požádá o nové. Návrh do metodiky: u zaseknuté větve nejdřív znovu přečíst uložené snímky a v uloženém katalogu projít i mateřské a sousední fary (sloupec obcí), nejen faru, kde byla rodina později.
+
+- Matriky, čtení uložených snímků: osvědčila se montáž jen potřebných sloupců (dítě, rodiče, obec; u sňatků snoubenci a obec) ze dvou stran vedle sebe – celý ročník jde přečíst ve zvětšení z několika obrázků. Pozor na okraje, sloupce nejsou na všech stranách stejně široké. Mohl by to umět `mapa_knihy.py`.
+
+- `folio.py` / stránkování: posun mezi raženým číslem a snímkem nemusí platit pro celou knihu. Před žádostí o snímky ho ověřit na snímku ze stejného oddílu.
+
+- 29. 12. 2026, ARON: tvrzení „kniha online není“ v deníku se ukázalo jako chybné (kniha byla vedená pod jinou signaturou téže fary). Návrh do metodiky: před koncem linie ověřit znovu hledáním podle obce i podle sousední fary.
+- Rejstříky: vesnice často patřila před reformami kolem 1787 k jiné faře. Když rejstřík dnešní fary začíná až koncem 18. století, hledat starší faru (v popisu svazku ARON jsou vypsané obce).
+- `aron_search.py`: hledání „farnost X“ vrací nulu, samotný název obce funguje.
+- Vlastní dávkový `.sh` neupravovat, dokud běží na pozadí (bash ho čte průběžně a skončí chybou syntaxe).
+- Pomohl by nástroj, který z jednoho seznamu udělá výřez, záznam, přepis a rámeček najednou (tady dočasný skript nad `aron_img.py`, `vyrez.py`, `zapis.py` a `ramecek.py`).
+- ARON v noci: přenos velkých snímků se několikrát přerušil (`IncompleteRead`) a `aron_img.py` skončil chybou, opakování pomohlo. Hodilo by se jedno automatické opakování po pauze.
+- Obec mohla patřit v 18. století k jiné faře než později: než se hledá v matrikách „velké“ farnosti, vyplatí se vypsat z `aron_search.py` všechny knihy s danou obcí a seřadit je podle let (Čejkovice: do 1784 Ostružno, pak vlastní kniha, rejstřík i u Jičína).

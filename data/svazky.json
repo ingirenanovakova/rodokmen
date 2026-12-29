@@ -122,7 +122,7 @@
   "archiv": "SOA Praha – Sbírka matrik",
   "portal": "eBadatelna",
   "svazek": "Kostelní Lhota 01 – římskokatolická matrika narozených (N) 1785–1822, fara Kostelní Lhota (Kostelní, Písková, Přední a Vrbová Lhota)",
-  "popis": "Dvojstrana na snímek (tištěný formulář „N. II. Geburtsbuch“ od cca 1810); fol. 109 = sn. 111, fol. 110 = sn. 112. Rejstřík v knize Kostelní Lhota 08 (matrikaId 7011; písmeno S = sn. 46–49, P = sn. 40).",
+  "popis": "Dvojstrana na snímek (tištěný formulář „N. II. Geburtsbuch“ od cca 1810); fol. 109 = sn. 111, fol. 110 = sn. 112. Rejstřík v knize Kostelní Lhota 08 (matrikaId 7011; písmeno S = sn. 46–49, P 1815–1827 = sn. 40, starší P před ním).",
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7004"
  },
  "ebad_7007": {
@@ -1318,5 +1318,43 @@
   "popis": "římskokatolická matrika NAROZENÝCH, farnost Pecka (Arnoštov, Bělá u Pecky, Borovnička, Bukovina u Pecky, Dolní Javoří, Horní Javoří, Kal, Lhota u Pecky, Pecka, Radkyně, Staňkov, Stupná, Uhlíře, Vidonice) + filiální obvod Borovnice (Borovnice) 6.1774-10.1784, Pecka (od 10.1784), Lhota u Pecky (10.178",
   "snimku": 213,
   "url": "https://aron.vychodoceskearchivy.cz/apu/168f36a3-b65f-4651-be01-0513497c4649"
+ },
+ "mza_stipa_4710": {
+  "archiv": "Moravský zemský archiv v Brně",
+  "portal": "Acta Publica (MZA)",
+  "svazek": "Štípa, kniha 4710 – matrika N, O, Z (1761–1784)",
+  "popis": "Římskokatolická farnost Štípa (okres Zlín); vsi Štípa, Hvozdná, Veselá, Lukov, Ostrata, Kostelec, Velíková, Vlčková; 202 snímků. Snímky obrazovky od rodiny.",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/4707"
+ },
+ "f061914e": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 169-4 (poř.č. 12071), 1776-1784",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost (Batín, Bukvice, Dolany, Hlásná Lhota, Chyjice, Jičíněves, Kostelec, Křelina, Nadslav, Podhradí, Střevač, Štidla, Veliš, Vesec, Vokšice, Žitětín)",
+  "snimku": 212,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f061914e-f3df-4145-958e-ac8731e098bb"
+ },
+ "1ea2aa94": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 123-7 (poř.č. 8343), 1785-1860",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Čejkovice\nN do 10.1790, O 7.1785-1.1796, Z do 9.1860",
+  "snimku": 60,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/1ea2aa94-c4fe-4a68-8e84-cada4c16681f"
+ },
+ "136d6bc8": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 123-3 (poř.č. 8339), 1774-1787",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost (Brada, Březina, Čejkovice, Dolní Lochov, Holín, Horní Lochov, Ohaveč, Ostružno, Prachov, Rybníček, Staré Místo) + lokalita z okolí (Jinolice)\nN 10.1774-2.1787, O 10.1774-1.1785, Z 10.1774-2.1787",
+  "snimku": 117,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/136d6bc8-e007-4d6a-9e7c-716e9220175c"
+ },
+ "ebad_9330": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Libice nad Cidlinou-ev 02 – evangelická matrika: O 1845–1867 (94 snímků)",
+  "popis": "Barevné, dobře čitelné, česky; 3–4 zápisy na dvojstranu, u snoubenců rodiče a datum narození. Snímek = folio + 3: sn. 65 = fol. 62 (5/1861), sn. 66 = 6–7/1861, sn. 67 = 7–11/1861, sn. 68 = fol. 65 (2/1862).",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9330"
  }
 }

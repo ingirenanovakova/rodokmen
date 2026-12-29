@@ -217,8 +217,8 @@
   "cs": "Narozen 26. října 1837, pokřtěn 27. října 1837 v domě čp. 28: Matěj, evangelík, manželský. Otec František Karban, evangelík, baráčník z Choťánek, syn Václava Karbana, kováře z čp. 13, panství Poděbrady, a Kateřiny rozené Součkové z Kanína čp. 18. Matka Kateřina, evangelička, dcera Jana Hněvsy, chalupníka z Choťánek čp. 1, a Ludmily rozené Hůlové z Oseka čp. 19. Kmotři čteni nejistě."
  },
  "libice_krest_marie_karbanova_1844": {
-  "orig": "[Rok, měsíc a den] 1844, Mai 17. narozena, 18. pokřtěna\n[Číslo domu] 28\n[Jméno] Marie\n[Vyznání, pohlaví] evang., ženské, manželské\n[Otec] František Karban, […]\n[Matka] Kateřina […]\n[Kmotři] […]",
-  "cs": "[Narozena] 17. května 1844, pokřtěna 18. května 1844\n[Dům] čp. 28\n[Dítě] Marie, evangelička, ženské, manželské\n[Otec] František Karban […]\n[Matka] Kateřina […]\n[Pozn.] ostatní sloupce čteny jen zčásti"
+  "orig": "[Rok, den] 1844, Dne 17ho Mája narozena, dne 18ho Mája pokřtěna\n[Číslo domu] 28\n[Dítě] Marie, pokřtěna od Štěpána […], past. Helv. conf. v Libici […]; protestantské, ženské, manželské\n[Otec] František Karban, helvitského vyznání, baráčník z Chotánek, vlastní syn Václava Karbana, kováře z Aumyslovic N 20 v panství Poděbradského, a jeho manželky Doroty rozené Saučzek z Kanína N 20 na panství Kolínském\n[Matka] Kateřina, helvitského vyznání, manželská dcera † Jana Hněwsy, ssenkýře z Chotánek N 1 na panství Poděbradském, a jeho manželky Alžběty rozené Hůla z Woseka N[…] na panství Kolínském\n[Kmotři] Giřj Křička (?), chalupník z Chotánek N 3; Anna Wewerkowa, manželka Václava Wewerky, ssenk[ýře] (?) z Libice N 38 (?)\n[Bába] Bába zkaušená Johanna Kulich z Libice N 68 (?)",
+  "cs": "17. května 1844 se v Choťánkách čp. 28 narodila a 18. května byla evangelickým farářem z Libice pokřtěna Marie. Otec František Karban, helvetského vyznání, baráčník z Choťánek, syn Václava Karbana, kováře z Úmyslovic čp. 20, a Doroty rozené Součkové z Kanína čp. 20. Matka Kateřina, helvetského vyznání, dcera zemřelého Jana Hněvsy, šenkýře z Choťánek čp. 1, a Alžběty rozené Hůlové z Oseka. Kmotři Jiří Křička (?), chalupník z Choťánek čp. 3, a Anna Veverková, manželka Václava Veverky z Libice."
  },
  "libice_umrti_marie_karbanova_1847": {
   "orig": "[Měsíc a den] dne 22. Máje zemřela, dne 24. Máje pochována\n[Číslo domu] 28\n[Jméno] Marie, manželská dcera pot. (?) Františka Karbana, chalupníka z Choťánek, pochována od Jana Jelena, past. H.C. z Libice\n[Stáří] 1½ léta",
@@ -485,20 +485,20 @@
   "cs": "Narozena 30. dubna a pokřtěna 1. května 1854 ve Střebějicích čp. 3: Františka, dcera Františka Ondřeje, sedláka ze Střebějic čp. 3 (syna Vavřince Ondřeje, sedláka tamtéž, a Marie rozené Molíkové z Dírné čp. 22), a Anny, dcery Jakuba Pavlíka, sedláka ze Závsí čp. 13, a Anny rozené Žákové ze Střebějic čp. 25. Kmotři Bartoloměj Pavlík, sedlák ze Závsí, a jeho manželka Františka Pavlíková; křtil farář Josef Fikr (?); bába Anna Baránek."
  },
  "jurinka_snatek_georg_kubej_1820": {
-  "orig": "[Jahr, Monat, Tag der Trauung] 1820 July 2 · [Haus Nro] 17\n[Bräutigam] Georg Kubyeg, Sohn nach dem Johann Kubyeg, Häusler. [katholisch, Alter, ledig] 1 – 35 – 1\n[Braut] Anna, Tochter nach dem Johann Jaworek, Häusler. [katholisch, Alter, ledig] 1 – 28 – 1\n[Beistände – Namen, Stand] Martin Dlabla, Richter; Johann Jaworek (?), Bauer\n[Hat getraut] Joseph Rudenský (?), Coop.\n[pod zápisem] Hos ritu catholico copulatos esse, testor. Antecessoris nomine: Klatil (?) Parochus",
-  "cs": "Dne 2. července 1820 se oženil Jiří Kubej (psáno Kubyeg), 35 let, svobodný katolík, syn Johanna Kubeje, domkaře; s Annou, 28 let, svobodnou katoličkou, dcerou Johanna Javorka (Jawerk, Jaworek), domkaře. Svědky byli Martin Dlabla, rychtář, a Johann Jawerk (?), sedlák. Oddal kooperátor Joseph Rudenský (?). Pod zápisem farář potvrzuje, že sňatek byl uzavřen katolickým obřadem. Číslo 17 ve sloupci „Haus Nro“ je nejspíš číslo domu (význam nejistý)."
+  "orig": "[Jahr, Monat, Tag der Trauung] 1820 July 2 · [Haus Nro] 17\n[Bräutigam] Georg Kubyeg, Sohn nach dem Johann Kubyeg, Häusler. [katholisch, Alter, ledig] 1 – 35 – 1\n[Braut] Anna, Tochter nach dem Johann Jaworek, Häusler. [katholisch, Alter, ledig] 1 – 28 – 1\n[Beistände – Namen, Stand] Martin Blabla, Richter; Johann Jaworek (?), Bauer\n[Hat getraut] Joseph Rudenský (?), Coop.\n[pod zápisem] Hos ritu catholico copulatos esse, testor. Antecessoris nomine: Klatil (?) Parochus",
+  "cs": "Dne 2. července 1820 se oženil Jiří Kubej (psáno Kubyeg), 35 let, svobodný katolík, syn Johanna Kubeje, domkaře; s Annou, 28 let, svobodnou katoličkou, dcerou Johanna Javorka (Jawerk, Jaworek), domkaře. Svědky byli Martin Blabla, rychtář, a Johann Jawerk (?), sedlák. Oddal kooperátor Joseph Rudenský (?). Pod zápisem farář potvrzuje, že sňatek byl uzavřen katolickým obřadem. Číslo 17 ve sloupci „Haus Nro“ je nejspíš číslo domu (význam nejistý)."
  },
  "jurinka_krest_maria_kubejova_1821": {
-  "orig": "[Zeit der Geburt/Taufe] April 20/21 (?) 1821 · [Haus Nro] 12 · [Name des Täuflings] Marina · [katholisch, ehelich, Geschlecht] 1 – 1 – (ž)\n[Vater] Georg Kubenj, Häusler\n[Mutter] Anna, Tochter nach dem Johann Jaworek, Häusler\n[Paten] Johann Rubla (?), Bauer; Marina, dessen Ehewirtin (?)\n[Hebamme] (nečteno)",
-  "cs": "Duben 1821 (den 20. nebo 21.), dům č. 12: Maria, manželská dcera Jiřího Kubeje (psáno Georg Kubenj), domkaře, a Anny, dcery Johanna Javorka (Jawerk), domkaře. Kmotry byli Johann Rubla (?), sedlák, a jeho manželka Marina (?). Číslo domu a čtení kmotrů nejisté."
+  "orig": "[Zeit der Geburt/Taufe] April 20/21 (?) 1821 · [Haus Nro] 12 · [Name des Täuflings] Marina · [katholisch, ehelich, Geschlecht] 1 – 1 – (ž)\n[Vater] Georg Kubenj, Häusler\n[Mutter] Anna, Tochter nach dem Johann Jaworek, Häusler\n[Paten] Johann Kubla, Bauer; Marina, dessen Ehewirtin (?)\n[Hebamme] (nečteno)",
+  "cs": "Duben 1821 (den 20. nebo 21.), dům č. 12: Maria, manželská dcera Jiřího Kubeje (psáno Georg Kubenj), domkaře, a Anny, dcery Johanna Javorka (Jawerk), domkaře. Kmotry byli Johann Kubla, sedlák, a jeho manželka Marina (?). Číslo domu nejisté."
  },
  "jurinka_krest_anna_kubejova_1824": {
-  "orig": "[Jahr] 1824 · [Zeit der Geburt/Taufe] (Juni) 22 derselben · [Haus Nro] 10 · [Name des Täuflings] Anna · [katholisch, ehelich] 1 – 1\n[Vater] Georg Kubenj, Häusler\n[Mutter] Anna, Tochter nach dem Johann Jaworek, Häusler\n[Paten] Johann Rubla (?), Bauer; Marina, dessen Ehewirtin (?)\n[pozn.] měsíc podle předchozích řádků „April 25“ a „Juni 8“, v samotném řádku jen „22 derselben“",
-  "cs": "22. (června?) 1824, dům č. 10 (?): Anna, manželská dcera Jiřího Kubeje (Georg Kubenj), domkaře, a Anny, dcery Johanna Javorka (Jawerk), domkaře. Kmotry byli Johann Rubla (?), sedlák, a jeho manželka Marina (?). Rok 1824 je nadpis nad řádky, měsíc červen vyplývá z pořadí zápisů. Rozpor: při sňatku 1848 je Anně 25 let (→ 1822/23); zde by jí bylo 23 let a 8 měsíců, číslo domu 10 se liší od čp. 32 z roku 1848."
+  "orig": "[Jahr] 1824 · [Zeit der Geburt/Taufe] (Juni) 22 derselben · [Haus Nro] 10 · [Name des Täuflings] Anna · [katholisch, ehelich] 1 – 1\n[Vater] Georg Kubenj, Häusler\n[Mutter] Anna, Tochter nach dem Johann Jaworek, Häusler\n[Paten] Johann Kubla, Bauer; Marina, dessen Ehewirtin (?)\n[pozn.] měsíc podle předchozích řádků „April 25“ a „Juni 8“, v samotném řádku jen „22 derselben“",
+  "cs": "22. (června?) 1824, dům č. 10 (?): Anna, manželská dcera Jiřího Kubeje (Georg Kubenj), domkaře, a Anny, dcery Johanna Javorka (Jawerk), domkaře. Kmotry byli Johann Kubla, sedlák, a jeho manželka Marina (?). Rok 1824 je nadpis nad řádky, měsíc červen vyplývá z pořadí zápisů. Rozpor: při sňatku 1848 je Anně 25 let (→ 1822/23); zde by jí bylo 23 let a 8 měsíců, číslo domu 10 se liší od čp. 32 z roku 1848."
  },
  "jurinka_umrti_georg_kubej_1839": {
-  "orig": "[Zeit des Absterbens und Begrabens] 1839 April 10 / 12 · [Haus Nro] 32 [pod ním přeškrtnuté číslo]\n[Namen der Gestorbenen] Georg Kubenj, Häusler u. d. (?)\n[katholisch, ehelich/verheiratet (?), Alter] 1 – 1 – 50 (?) Jahre\n[Krankheit und Todesart] Lungensucht\n[Hat versehen] Franz Blažej Bayer (?)\n[Hat begraben] derselbe",
-  "cs": "Jiří Kubej (psáno Georg Kubenj), domkař, zemřel 10. dubna 1839 a byl pohřben 12. dubna 1839; dům č. 32. Věk čtu jako 50 let (nejisté, mohlo by být 60), příčina smrti souchotiny. Zaopatřen a pohřben duchovním, jehož jméno čtu nejistě (Franz Blažej …). Poznámka: při sňatku 1820 mu bylo 35 let, to by dávalo ~54 let v roce 1839; věk v zápise tedy nesedí přesně."
+  "orig": "[Zeit des Absterbens und Begrabens] 1839 April 10 / 12 · [Haus Nro] 32 [pod ním začerněné číslo]\n[Namen der Verstorbenen] Georg Kubenj, Häusler v[on] da\n[katholisch, männlich, Alter] 1 – 1 – 60 (?) [Jahre]\n[Krankheit und Todesart] Lungensucht\n[Hat versehen] Franz Blažeg (?), Kaplan\n[Hat begraben] Franz Blažeg (?), Kaplan",
+  "cs": "Jiří Kubej (psáno Georg Kubenj), zdejší domkař, zemřel 10. dubna 1839 a byl pohřben 12. dubna 1839; dům č. 32. Věk čtu 60 let (dřív čteno 50): první číslice má stejný tvar jako u věků 63 a 69 na téže straně. Příčina smrti souchotiny. Zaopatřil a pohřbil ho kaplan Franz Blažej (?). Poznámka: při sňatku 1820 je uvedeno 35 let, to by v roce 1839 dávalo asi 54; věky v obou zápisech se tedy neshodují."
  },
  "staremisto_krest_jan_pav_1763": {
   "orig": "Stary Mysto. Die 28. Ja Joannes Brisen pokrstil gsem w Chramu Pane w Ostruzni Ditie [Jan?] Rod.: Jirik Pav (?) a Dorothy. Lev.: bil Jan Dišna (?). Test.: Jan Mnicek (?) a Ludmila wdowa po + Josefowi Malandowi (?).",
@@ -1169,16 +1169,16 @@
   "cs": "14. července oddán v kostele v Chyjicích (?) Václav, syn Václava Čapka z Kostelce, s Kateřinou, dcerou po nebožtíku Václavu Kubištovi z Veliše. Svědkové Matěj (příjmení nejisté), Karel Hrdý z Kostelce a Rozina, manželka Václava Kosinky (?) z Veliše."
  },
  "vesela_krest_josef_krizek_1803": {
-  "orig": "[1803] Martius den 3ten – 12 – Joseph – kath., männl., ehelich. Vater: Joseph Krischka, Bauer. Mutter: Barbara Schwoczakin. Pathen: Joseph Bobal, Schenker v. Luschkowitz; Rosina, sein Weib. Peter Meinhall (?) Coop. v. Zelechowitz. Hebamme Anna Schwozakin No 8.",
-  "cs": "3. března 1803, dům č. 12: Josef, katolík, manželský. Otec Josef Křížek, sedlák; matka Barbora, rozená Schwozaková. Kmotři Josef Bobal, hostinský z Lužkovic, a jeho žena Rosina. Křtil Peter Meinhall (?), kaplan ze Želechovic. Porodní bába Anna Schwozaková z č. 8."
+  "orig": "[1803] Martius den 3ten – 12 – Joseph – kath., männl., ehelich. Vater: Joseph Krischka, Bauer. Mutter: Barbara Schefczakin. Pathen: Joseph Bobal, Schenker v. Luschkowitz; Rosina, sein Weib. Peter Meinhall (?) Coop. v. Zelechowitz. Hebamme Anna Schewczakin No 8.",
+  "cs": "3. března 1803, dům č. 12: Josef, katolík, manželský. Otec Josef Křížek, sedlák; matka Barbora, rozená Ševčáková. Kmotři Josef Bobal, hostinský z Lužkovic, a jeho žena Rosina. Křtil Peter Meinhall (?), kaplan ze Želechovic. Porodní bába Anna Ševčáková z č. 8."
  },
  "vesela_snatek_josef_krizek_1799": {
-  "orig": "1799 Jänner 28. – Georg Hoffmann Administrator – 15 – Joseph des Johann Krischka Häuslers Sohn, kath., 24 J., ledig. Barbara des Georg Schwozak Bauers Tochter, kath., 19 J., ledig. Beistände: Georg Stoppa; Joseph […].",
-  "cs": "28. ledna 1799, dům č. 15: Josef, syn domkaře Johanna Křížka, katolík, 24 let, svobodný. Barbora, dcera sedláka Georga Schwozaka (česky asi Švozák), katolička, 19 let, svobodná. Svědkové: Georg Stoppa, Josef […]."
+  "orig": "1799 Jänner 28. – Georg Hoffmann Administrator – 15 – Joseph des Johann Krischka Häuslers Sohn, kath., 24 J., ledig. Barbara des Georg Schewczak Bauers Tochter, kath., 19 J., ledig. Beistände: Georg Stoppa; Joseph […].",
+  "cs": "28. ledna 1799, dům č. 15: Josef, syn domkaře Johanna Křížka, katolík, 24 let, svobodný. Barbora, dcera sedláka Jiřího Ševčáka (psáno Schewczak), katolička, 19 let, svobodná. Svědkové: Georg Stoppa, Josef […]."
  },
  "vesela_krest_tomas_krizek_1805": {
-  "orig": "[1805] Februarius den 9ten – Michael Mandak, Loc. Cap. v. Zelechowitz – 16 – Thomas † – kath., männl., ehelich. Vater: Joseph Krischka, Bauer. Mutter: Barbara Schwoczakin. Pathen: Joseph Bobal, Schenker v. Luschkowitz; Rosina, sein Weib. Obige Hebamme.",
-  "cs": "9. února 1805, dům č. 16: Tomáš (†), katolík, manželský. Otec Josef Křížek, sedlák; matka Barbora, rozená Schwozaková. Kmotři Josef Bobal, hostinský z Lužkovic, a jeho žena Rosina."
+  "orig": "[1805] Februarius den 9ten – Michael Mandak, Loc. Cap. v. Zelechowitz – 16 – Thomas † – kath., männl., ehelich. Vater: Joseph Krischka, Bauer. Mutter: Barbara Schewczakin. Pathen: Joseph Bobal, Schenker v. Luschkowitz; Rosina, sein Weib. Obige Hebamme.",
+  "cs": "9. února 1805, dům č. 16: Tomáš (†), katolík, manželský. Otec Josef Křížek, sedlák; matka Barbora, rozená Ševčáková. Kmotři Josef Bobal, hostinský z Lužkovic, a jeho žena Rosina."
  },
  "studenec_krest_anna_stejskalova_1825": {
   "orig": "1825 September. Den 27ten. 201. Anna. – Vater: Vinzenz Steyskal Hufschmied in Studenetz. – Mutter: Josepha ehel. Tochter des Andreas Ott Bauer in Martinitz No 2, und der Barbara gebornen Mazz (?) von Hochstadt. – Pathen: Anna Tochter des Jos: Pauer Häusler in Huttendf. No […]; Josef […] Häusler in Studenetz. – Bapt. Jos: Girauneck (?) Local. Heb: Barbara Buchar von Martinitz.",
@@ -1291,5 +1291,121 @@
  "petrovice_umrti_jakub_rabas_1771": {
   "orig": "[Záhlaví] Mense Junio; Dies, Sepeliens, Provisus à, Mortui, Religio, Cœmeterium, Locus, Nrus, Ætas annor./mens./dier.\n25a | ipsissimus | ut supra | Jacobus Rabas casarius | Cathol(icus) | filial(is) | Liskowicz | 12 | 36 | „ | „",
   "cs": "Červen (1771), 25. dne: Jakub Rabas, chalupník, katolík, pohřben při filiálním kostele, z Lískovic čp. 12, věk 36 let."
+ },
+ "vesela_snatek_johann_pekar_1791": {
+  "orig": "1791 – [7. Februar (?); původní číslo dne škrtnuto a přepsáno] – derselbe [= Hermeland Stawrzik (?), Lokalkaplan] – Haus Nro 28 – Bräutigam: Johan Pekarz, kath., 31 J., ledig. – Braut: Anna Oskerin, kath., 20 J., ledig. – Beistände: Wenzl […] (?), Inman (?); Joseph Walek (?), Podsedker.",
+  "cs": "Únor 1791 (nejspíš 7. února; den je v zápisu přepsaný), Veselá, dům č. 28. Ženich Jan Pekař, katolík, 31 let, svobodný. Nevěsta Anna Oškerová, katolička, 20 let, svobodná. Svědci Václav […] (?), podruh (?), a Josef Válek (?), podsedník. Rodiče snoubenců tato kniha neuvádí."
+ },
+ "jurinka_krest_josef_kubej_1783": {
+  "orig": "[Martius 1783] 28 · [Baptisans] Idem [Antonius Coop.] · [Baptisatus] Josephus\n[Parentes] Kubieg Joannes rust[icus], Marina\n[Patrini] Georgius Blabla rusticus et Elisabetha soror ejus (?), ambo Jurzinka\n[Locus] Jurzinka · [Nrus] 10",
+  "cs": "28. března 1783 byl pokřtěn Josef, syn sedláka Johanna Kubeje a Mariny, Juřinka čp. 10. Kmotři: Georg (Jiří) Blabla, sedlák, a Alžběta, snad jeho sestra (?), oba z Juřinky."
+ },
+ "jurinka_krest_marina_kubejova_1788": {
+  "orig": "[1788, Aprill] 24. Balner Coop. · [Hauß Nro] 10 · [Namen] Marina Kubiegin · [Katholisch] 1\n[Vater] Johann Kubieg, Häusler\n[Mutter] Marina Blablin\n[Pathen] Georg Blabla, Rosina Gemahlin – Bauer alda",
+  "cs": "24. dubna 1788, Juřinka čp. 10: Marina, dcera Johanna Kubeje, domkaře, a Mariny Blablové. Kmotři: Georg (Jiří) Blabla, zdejší sedlák, a jeho manželka Rosina. Křtil kooperátor Balner."
+ },
+ "skramniky_krest_katerina_kovarikova_1795": {
+  "orig": "[Rok, záhlaví strany] 1795\n[Měsíc a den] Dece(mbris) 28\n[Číslo domu] 3\n[Dítě] Katržina\n[Otec] Girži Kowaržik, zdegssi (?) Saused\n[Matka] Katržina roz: Sochowá\n[Křtil] Baptis(avit) (?) P. Fran(ciscus) Skaliczky (?) Capellan\n[Kmotři] Matieg Musil, Saused; Katržina (?) […]kowa, Sausedka, oba z Chotutic (?) (křížky)\n[Bába] Baba […] Anna Kazakowa (?)",
+  "cs": "28. prosince 1795 byla v Chotuticích čp. 3 pokřtěna Kateřina. Otec Jiří Kovařík, soused, matka Kateřina rozená Sochová. Křtil kaplan František Skaličský (?). Kmotři Matěj Musil, soused, a Kateřina (?), jejíž příjmení čtu nejistě, oba asi z Chotutic. Bába Anna Kazaková (?)."
+ },
+ "chotutice_snatek_jiri_kovarik_katerina_sochova_1785": {
+  "orig": "[Rok] 1785\n[Měsíc a den] Listop(ad) 13.\n[Číslo domu] 3.\n[Ženich] Girži Kowaržik, Saused; katolík; 28; vdovec\n[Nevěsta] Katržina ce[ra] Jana Sochi (?), Sau[s]eda (?); katolička; 19; svobodná\n[Svědci] Jan Bleha (?), Saused Chotuticky; Dorota Marjatowa (?), cera Sedlak(a) (?) tam(též)\n[Oddával] […] Skramni[k] […] Paroch(us) (?)",
+  "cs": "13. listopadu 1785 byli v Chotuticích čp. 3 oddáni Jiří Kovařík, soused, katolík, 28 let, vdovec, a Kateřina, dcera Jana Sochy (?), souseda (?), katolička, 19 let, svobodná. Svědci Jan Blecha (?), soused chotutický, a Dorota Marjatová (?), dcera sedláka (?) odtud. Oddávající kněz ze Škrámníku, jméno nečtu jistě."
+ },
+ "vesela_krest_anna_oskerova_1770": {
+  "orig": "[1771, Februarius – podle nadpisu mimo výřez] – 14 (?) [nebo 17] – Cap[ellanus] loci – Anna. – Parentes: Wenceslaus Oschkera, rusticus, Wessela, et Margaretha. – Patrini: Wenceslaus Diviles (?), rusticus inde, et Rosina, uxor ejus.",
+  "cs": "14. (nebo 17.) února 1771; měsíc a rok jsou v knize mimo výřez. Křtil místní kaplan. Dítě: Anna. Rodiče: Václav Oškera, sedlák z Veselé, a Markéta. Kmotři: Václav Divíleš (?), sedlák odtamtud, a jeho žena Rozina."
+ },
+ "velis_krest_jan_komarek_1780": {
+  "orig": "Mense Septembri 1. | D. P. Nepo: Junek Capella[nus] | Joannes: | Wenceslaus Komarek Inquilinus et Elisabetha: | Lev: Joannes Waniczek rust. Tes: Jacob: Hawelka rust. et Ludmilla uxor Joann. Lhotta oes [omnes] Žitietinio | Cath. | Žitietinio | 23",
+  "cs": "1. září (1780), křtil P. Nepomuk Junek, kaplan. Dítě: Jan. Rodiče: Václav Komárek, podruh, a Alžběta. Kmotr Jan Vaníček, sedlák; svědci Jakub Havelka, sedlák, a Ludmila, manželka Jana Lhoty, všichni ze Žitětína. Katolík, Žitětín čp. 23."
+ },
+ "velis_snatek_vaclav_komarek_alzbeta_hanusova_1780": {
+  "orig": "13 | Idem | Honestus Adolescens Wenceslaus filius post † Georgium Komarek et Honesta Elisabetha filia def. Wenc: Hanusch. | Testes: Jacobus Havelka rusticus Žitietinio et Ludmilla filia ejusdem. | Cath. Cath. | Chigicio nunc Czeschovio (?) 27; pariter 27",
+  "cs": "13. (ledna 1780), oddával týž (kaplan Junek). Poctivý mládenec Václav, syn po zemřelém Jiřím Komárkovi, a poctivá Alžběta, dcera zemřelého Václava Hanuše. Svědci: Jakub Havelka, sedlák ze Žitětína, a jeho dcera Ludmila. Oba katolíci. Z Chyjic, nyní z Češova (?) čp. 27; rovněž 27."
+ },
+ "slatiny_krest_anna_hlavackova_1794": {
+  "orig": "Februa[r] den 26. | 6 Žitětin | Anna | Waczlaw Hlawaczek Chalupnik | Lydmilla rozena Hurichowa ze Žitětina | levans Katerzina Manzel. Frantisska Konupek +++ Selka; testes Jakub Naywrt pullanik, Lydmilla Lhotowa +++ wegmin[…] (?), wssichni z Žitětina. | Baptisans Nicodemus Goldauf Cooperator Wrsec[…] (?) | obstet: Alzbieta Kundowa",
+  "cs": "26. února (1794), Žitětín čp. 6: Anna. Otec Václav Hlaváček, chalupník; matka Ludmila rozená Hůrychová ze Žitětína. Kmotra Kateřina, manželka Františka Konůpka, selka; svědci Jakub Najvrt (?), půlláník, a Ludmila Lhotová, výměnice (?), všichni ze Žitětína. Křtil Nikodém Goldauf, kooperátor. Porodní bába Alžběta Kundová."
+ },
+ "slatiny_snatek_vaclav_hlavacek_ludmila_palickova_1792": {
+  "orig": "1792. Maji Dne 14. | 6. | Wacslaw Syn po † Janowi Hlawačkowi z Bukwicze, Chalupnik. | 25 | Lidmilla Wdowa po † Matěgowi Paličkowi ze Žitětina. | 23 | Gan Lhota Sedlak. Jan Bidžowsky swobodny mladenecz. | Copulavit P. Franc. Wawrausch p. t. Administrator.",
+  "cs": "14. května 1792, čp. 6: Václav, syn po zemřelém Janu Hlaváčkovi z Bukvice, chalupník, 25 let, svobodný. Ludmila, vdova po zemřelém Matěji Paličkovi ze Žitětína, 23 let. Svědci Jan Lhota, sedlák, a Jan Bydžovský, svobodný mládenec. Oddával P. František Wawrausch, toho času administrátor."
+ },
+ "velis_krest_ludmila_hurychova_1769": {
+  "orig": "Dne 11. Marty Pokrztiena gest Lydmylla. Otecz Jozeff Hürych. Mat: Anna. Lev: Lydmylla manž. Jana Adamcze mladssiho. Test: Anna wdowa pozust. po neb. Janowi Haknowi, a Test: Matieg Palyczka, wssichni ze Žitietina. Bapt: Giczinowessy (?) de licentia Venerandus P. Mauritius Gelinek Franciscanus.",
+  "cs": "Dne 11. března (1769) pokřtěna Ludmila. Otec Josef Hůrych, matka Anna. Kmotra Ludmila, manželka Jana Adamce mladšího; svědkové Anna, vdova pozůstalá po nebožtíku Janu Haknovi, a Matěj Palička, všichni ze Žitětína. Křtil v Jičíněvsi (?) s povolením ctihodný P. Mauritius Jelínek, františkán."
+ },
+ "velis_krest_jan_rambousek_1796": {
+  "orig": "[Aprilis] 30 | 16. | Rambausek Jan | Jan Rambausek | Anna Dcera Jana Richny z Czeykowicz N. 3. | Gyrzik Sskalaud z Chig[icz] +++ Sedlak. Jakub Wesely z Chigicz +++ Sedlak | P. Wenzl […] ut supra baba",
+  "cs": "30. (dubna 1796), čp. 16: Jan Rambousek. Otec Jan Rambousek; matka Anna, dcera Jana Rychny z Čejkovic čp. 3. Kmotři Jiří Škaloud, sedlák z Chyjic, a Jakub Veselý, sedlák z Chyjic. Křtil P. Václav (?) […]; porodní bába jako výše (Anna Pavlová z Chyjic čp. 28)."
+ },
+ "slatiny_krest_marie_rambouskova_1808": {
+  "orig": "Maji 4. | 20. | Marye Rambausek | Jan Rambausek Pull: | Anna dc: Jana Rychny Sedl: z Czegkowic. | Matieg Hawelka. Sedlak; Anna Naywrtka. Selka | bapt. idem. Baba eadem.",
+  "cs": "4. května (1808), čp. 20: Marie Rambousková. Otec Jan Rambousek, půlláník; matka Anna, dcera Jana Rychny, sedláka z Čejkovic. Kmotři Matěj Havelka, sedlák, a Anna Najvrtka, selka. Křtil týž, porodní bába táž."
+ },
+ "slatiny_snatek_jan_rambousek_anna_palickova_1809": {
+  "orig": "Apr: 17. | 19 | Jan Rambausek Pullanik | 38. [vdovec] | Anna dc. po † Matieg: Paličkowi Sedl. ze Žittětina | 25 | Matieg Janda. Kostelnik. Franc Hawel Baračn: oba ze Slatin. | cop: Frid: Horaczek (?)",
+  "cs": "17. dubna (1809), čp. 19: Jan Rambousek, půlláník, 38 let, vdovec. Anna, dcera po zemřelém Matěji Paličkovi, sedlákovi ze Žitětína, 25 let, svobodná. Svědci Matěj Janda, kostelník, a Franc Havel, baráčník, oba ze Slatin. Oddával Fridrich Horáček (?)."
+ },
+ "slatiny_umrti_jan_rambousek_1852": {
+  "orig": "dne 23 prosince w 9 hodin rano zemrel 26. pochowan. | 20 | Jan Rambousek wejmenik ze Žitětina ode mne zaopatřen a pochowan Waclawa […] (?) faráře. | 55 | dle umrtni zprawy od 23 prosince 1852 na dussnost. N. Ex: 20. | L. M. editae 9 Maji 1874 P. Jos: Kifter (?)",
+  "cs": "Dne 23. prosince (1852) v 9 hodin ráno zemřel, 26. pohřben. Čp. 20. Jan Rambousek, výměník ze Žitětína, zaopatřen a pohřben farářem Václavem (příjmení nejisté). 55 let. Podle úmrtní zprávy z 23. prosince 1852 zemřel na dušnost. Pozdější poznámka: vydán úmrtní list 9. května 1874."
+ },
+ "slatiny_umrti_vaclav_kozak_1853": {
+  "orig": "dne 2 ledna 1853 we 2 hodiny odpoledne zemrel a 4. na to pochowan | 10 | Waclaw Kozak mlinarz ze Žitetina z N. 10 ode mne zaopatren a pochowan Waclawa […] (?) farare. | 56 | Dle umrtniho listu dne 2 ledna 1853 na Sauchotiny. N. Exh. 1 | U. l. 18 6/9 80. (?)",
+  "cs": "Dne 2. ledna 1853 ve 2 hodiny odpoledne zemřel a 4. téhož měsíce pohřben. Čp. 10. Václav Kozák, mlynář ze Žitětína z čp. 10, zaopatřen a pohřben farářem Václavem (příjmení nejisté). 56 let. Podle úmrtního listu z 2. ledna 1853 zemřel na souchotiny. Pozdější poznámka: úmrtní list 6. 9. 1880 (?)."
+ },
+ "velis_snatek_jiri_komarek_dorota_hladackova_1738": {
+  "orig": "Item 28 in Ecclesia Chigicensi Poctl[iwy] Mladenecz Girzik poz[ustaly] Syn po Neb[ožtíku] Girzikowi (?) Komarkowi, S poctl[iwau] diewečzkau Dorotau wlastni dczerau Waczl[awa] Hladaczka, oba z Chigicz. T: Girzik Kozelka, Jan Holub z Bukwicze. Adhibit[is] […] Nepoluc[enus] Hortulan[us] (?) […] Francisc[anus]",
+  "cs": "Týž měsíc 28. (ledna 1738) v chyjickém kostele: poctivý mládenec Jiří, pozůstalý syn po nebožtíku Jiřím (?) Komárkovi, s poctivou děvečkou Dorotou, vlastní dcerou Václava Hladačky (Hladáčka), oba z Chyjic. Svědkové Jiří Kozelka a Jan Holub z Bukvice. Oddával františkán, jméno čteno nejistě."
+ },
+ "slatiny_umrti_vaclav_komarek_1787": {
+  "orig": "1787. Martij dne 16. | 23. | Waczlaw Komarek Podruch. | 1 [katolík] | 1 [mužské] | 46. leth. | na Kamen.",
+  "cs": "16. března 1787, čp. 23: Václav Komárek, podruh, katolík, 46 let, zemřel na kámen."
+ },
+ "slatiny_umrti_anna_rambouskova_1809": {
+  "orig": "Mortui anno 1809. 3 Jan: | 21. | Anna M[anželka] Jana Rambauska Pul[lanika] | 1 | 1 | 43 leta | od Sauchotin N. 1. | sep: Frid: Horaczek (?) Cur:",
+  "cs": "Zemřelí roku 1809. 3. ledna, čp. 21: Anna, manželka Jana Rambouska, půlláníka, 43 let, zemřela na souchotiny. Pohřbil Fridrich Horáček (?), duchovní správce."
+ },
+ "slatiny_umrti_ludmila_hlavackova_1826": {
+  "orig": "April 19. | 6. | Lidmilla manzelka Wacława Hlawačka wymienjka na chalupie. Prov: et sepel: Joan: Makesch Curat: | 1 | 1 | 58 let. | Na sauchotinowau zymnici. ut Nro 8.",
+  "cs": "19. dubna (1826), čp. 6: Ludmila, manželka Václava Hlaváčka, výměnkáře na chalupě, 58 let, zemřela na souchotinovou zimnici. Zaopatřil a pohřbil Jan Makesch, duchovní správce."
+ },
+ "slatiny_umrti_jan_rambousek_starsi_1830": {
+  "orig": "October 24. | 20. | Jan Rambausek wymienjk. Prov: et sepel: idem | 1 | 1 | 65 let. | Dussnost. ut Nro 17",
+  "cs": "24. října (1830), čp. 20: Jan Rambousek, výměnkář, 65 let, zemřel na dušnost. Zaopatřil a pohřbil týž (Jan Makesch)."
+ },
+ "slatiny_umrti_vaclav_hlavacek_1850": {
+  "orig": "dne 10 dubna w 5 hodin ráno zemřel a 12 dubna pochowán | 6 | Wáclaw Hlawaček weyměnjk ze Žitětina okres Gičin ode mě zaopatřen a pochowán Wáclawa Jahody faráře | 1 | 1 | 96. | dle umrtnj zpráwy od 10 dubna 850 na sesslost wěku. N Exh. 10. | [na okraji] lit. edit. 22 Dec. (?) 1858.",
+  "cs": "10. dubna (1850) v 5 hodin ráno zemřel a 12. dubna byl pochován, čp. 6: Václav Hlaváček, výměnkář ze Žitětína, okres Jičín, zaopatřen a pochován mnou, Václavem Jahodou, farářem. Katolík, muž, 96 let. Podle úmrtní zprávy z 10. dubna 1850 zemřel sešlostí věkem. Na okraji: listina vydána 22. prosince (?) 1858."
+ },
+ "cejkovice_snatek_jan_rambousek_anna_rychnova_1793": {
+  "orig": "1793 | May. dne 14. | 5. | Jan wlastnj Syn po † Jozeffowj Rambauskowj z Chigicz | 1. | 23. | 1. | Anna wlastnj dcera Jana Rychny z Czegkowicz | 1. | 19. | 1. | Mateg Bryscegn (?) hrnčjř, Girzik Wanjczek Sedlak. | Copulavit Thaddaeus Questell (?) Curatus.",
+  "cs": "14. května 1793, čp. 5: Jan, vlastní syn po zemřelém Josefu Rambouskovi z Chyjic, katolík, 23 let, svobodný; Anna, vlastní dcera Jana Rychny z Čejkovic, katolička, 19 let, svobodná. Svědci: Matěj Bryscejn (?), hrnčíř, a Jiřík Vaníček, sedlák. Oddal Thaddaeus Questell (?), kurát."
+ },
+ "ostruzno_krest_anna_rychnova_1774": {
+  "orig": "Anno 1774 in Mense Decembri | 6 | Ego Pr. Administrator | Anna | Joannes Richna rusticus et Dorothea | Catharina Uxor Wencesl: Sobotka Molitoris Czeykovicensis | Anna Uxor Georgij Woves (?) et Mathi: Briscen (?) figulus ambo Czeykovicio | Cath: | Czeykovicio | 5.",
+  "cs": "Prosinec 1774, 6. den: (křtil) já, administrátor. Dítě: Anna. Rodiče: Jan Rychna, sedlák, a Dorota. Kmotra: Kateřina, manželka Václava Sobotky, mlynáře z Čejkovic. Svědci: Anna, manželka Jiřího Vovse (?), a Matěj Bryscejn (?), hrnčíř, oba z Čejkovic. Katolické, Čejkovice, čp. 5."
+ },
+ "ostruzno_snatek_jan_rychna_dorota_skaloudova_1772": {
+  "orig": "Mense Septembri | 20 | R. P. Caspar Pardubsky fundatista Giczinens: | Honestus Adolescens Joannes filius Joannis Richna rustici et Doroth: filia post defunctum Mathiam Skalaud rusticum | Tes: Geor: Janeczko (?) Cas: Bukvicen: Math: Briscen (?) figulus et Georgi: Wowess (?) rusticus ambo Czeykovicenses. | Cathol. | Staro Mista 7 | Czeykovicio 5.",
+  "cs": "Září (1772), 20. den. Oddal ctihodný P. Kašpar Pardubský, fundatista z Jičína: poctivý mládenec Jan, syn sedláka Jana Rychny, a Dorota, dcera po zemřelém sedláku Matěji Skaloudovi. Svědci: Jiří Janečko (?), chalupník z Bukvice, Matěj Bryscejn (?), hrnčíř, a Jiří Voves (?), sedlák, oba z Čejkovic. Katolíci. Ze Starého Místa čp. 7; z Čejkovic čp. 5."
+ },
+ "ostruzno_umrti_matej_skaloud_1772": {
+  "orig": "[Mensis Augustus] 7 | Ego Pr. Administrator | Idem | Mathias Skalaud rusticus Czeykovicensis | Catho: | ad Eccl. Staro Mistensem | Czeykovicio | 5. | 42.",
+  "cs": "Srpen (1772), 7. den. Pohřbil i zaopatřil: já, administrátor. Matěj Skaloud, sedlák z Čejkovic, katolík, (pohřben) u kostela ve Starém Místě, Čejkovice čp. 5, 42 let."
+ },
+ "velis_krest_jan_rambousek_1770": {
+  "orig": "Dne 20. Maye Pokřtěn gest Jan Nep: Otecz Jozeff Rambausek. Mat: Kateřyna. Lev: Tomass Zachowal (?). Test: Jakub Dussek, a Lydmylla Manžl: Jana Hawelky wssichni z Chygicz. Bapt: Welissii Pr. Georg: Pulpan (?) p. t. Cap: Local: in Welisch.",
+  "cs": "Dne 20. května (1770) byl pokřtěn Jan Nepomucký. Otec Josef Rambousek, matka Kateřina. Kmotr Tomáš Zachoval (?), svědci Jakub Dušek a Lidmila, manželka Jana Havelky, všichni z Chyjic. Křtil ve Veliši P. Jiří Pulpán (?), toho času místní kaplan ve Veliši."
+ },
+ "libice_snatek_matej_karban_mrzena_1862": {
+  "orig": "[Den] Druhého /:2:/ února 1862\n[Místo] Poděbrady č.d. 90, okres Poděbrady\n[Ženich] Matěj Karban [přeškrtnuto, nadepsáno: Mrzena], čeledín z Poděbrad č. 90, nemanželský [přeškrtnuto, nadepsáno: legitimovaný syn Jana Mrzeny, domkáře z Křečkova č. 2 (?), a] syn Anny Karbanovy, dcery Václava Karbana, kováře z Oumyslovic č.d. […] (Viz matriku narozených lit. B. fol. 128. čís. 9.)\n[Náboženství, léta] Evang. H.C.; 27¾, nar. 7. dubna 1834; svobodný\n[Nevěsta] Alžběta Herčíkova, nábož. evanj., manželská dcera po † Václavovi Herčíkovi, baráčníkovi z Kánina č.d. 10. a jeho manželky Alžběty rozené Loula z Kánina č.d. 4.; 24½, nar. […] července 1837\n[Poznámka] S povolením od slav. c. k. okres. úřadu v Poděbradech z 15. ledna 1862 čís. 9. a po prošlých ohláškách dne 19. a 26. ledna, pak 2ho února 1862 oddával v chrámě ev. libickém Jan Jelen, ev. farář libický\n[Svědkové] Jan […], domkář z Poděbrad č. 92; […]; Alois Miler, čeledín z Poděbrad č. 3",
+  "cs": "2. února 1862 byli v evangelickém chrámu v Libici oddáni Matěj Karban (později opraveno na Mrzena), čeledín z Poděbrad čp. 90, narozený 7. dubna 1834, legitimovaný syn Jana Mrzeny, domkáře z Křečkova, a Anny Karbanové, dcery Václava Karbana, kováře z Úmyslovic, a Alžběta Herčíková, dcera zemřelého Václava Herčíka, baráčníka z Kanína čp. 10, a Alžběty rozené Loulové. Oddával farář Jan Jelen."
+ },
+ "libice_krest_jan_kasik_1844": {
+  "orig": "[Rok, den] 1844, Dne 31. Juli narozen, dne 4ho (?) Augusti pokřtěn; na okraji † 16. října 1844\n[Číslo domu] 14\n[Dítě] Ján K., pokřtěn od P. Pavla Dusilka (?), koop.; katolické, mužské, manželské\n[Otec] Wáclaw Kaššjk, katolík, podruh v Chotánkách, vlastní syn Matěje Kašška, baráčníka z Chotánek N 26, a jeho manželky Anny rozené Mrzena z Chotánek N […], oba panství Poděbradského poddaní\n[Matka] Kateřina, helvetského vyznání, vlastní dcera Františka Karbana, baráčníka z Chotánek N 28, a jeho manželky Doroty rozené Sauček z Kanína N –, otec z Poděbradského a matka z Kolínského panství\n[Kmotři] […] Adamec (?), vlastní dcera Václava Adamce, podruha z […]; Jan Křička (?), vlastní syn Jiřího Křičky (?), chalupníka z Chotánek N 3",
+  "cs": "31. července 1844 se v Choťánkách čp. 14 narodil Jan, pokřtěný začátkem srpna; zemřel 16. října 1844. Otec Václav Kašík, katolík, podruh, syn Matěje Kašíka z čp. 26 a Anny rozené Mrzenové. Matka Kateřina, helvetského vyznání, podle zápisu dcera Františka Karbana, baráčníka z Choťánek čp. 28, a Doroty rozené Součkové z Kanína."
  }
 }

@@ -3202,5 +3202,353 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vesela_snatek_johann_pekar_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.775,
+    0.985,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_josef_kubej_1783": {
+  "boxes": [
+   [
+    0.02,
+    0.815,
+    0.97,
+    0.905
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_marina_kubejova_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.86,
+    0.99,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "skramniky_krest_katerina_kovarikova_1795": {
+  "boxes": [
+   [
+    0.0,
+    0.85,
+    1.0,
+    0.941
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "chotutice_snatek_jiri_kovarik_katerina_sochova_1785": {
+  "boxes": [
+   [
+    0.0,
+    0.22,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_anna_oskerova_1770": {
+  "boxes": [
+   [
+    0.025,
+    0.16,
+    0.965,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_komarek_1780": {
+  "boxes": [
+   [
+    0.06,
+    0.47,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_vaclav_komarek_alzbeta_hanusova_1780": {
+  "boxes": [
+   [
+    0.05,
+    0.17,
+    0.97,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_krest_anna_hlavackova_1794": {
+  "boxes": [
+   [
+    0.03,
+    0.1,
+    0.985,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_snatek_vaclav_hlavacek_ludmila_palickova_1792": {
+  "boxes": [
+   [
+    0.02,
+    0.06,
+    0.97,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_ludmila_hurychova_1769": {
+  "boxes": [
+   [
+    0.02,
+    0.17,
+    0.98,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_rambousek_1796": {
+  "boxes": [
+   [
+    0.02,
+    0.19,
+    0.97,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_krest_marie_rambouskova_1808": {
+  "boxes": [
+   [
+    0.04,
+    0.3,
+    0.98,
+    0.76
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_snatek_jan_rambousek_anna_palickova_1809": {
+  "boxes": [
+   [
+    0.03,
+    0.22,
+    0.99,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_jan_rambousek_1852": {
+  "boxes": [
+   [
+    0.03,
+    0.14,
+    0.97,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_vaclav_kozak_1853": {
+  "boxes": [
+   [
+    0.03,
+    0.1,
+    0.97,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_jiri_komarek_dorota_hladackova_1738": {
+  "boxes": [
+   [
+    0.02,
+    0.03,
+    0.985,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_vaclav_komarek_1787": {
+  "boxes": [
+   [
+    0.01,
+    0.64,
+    0.98,
+    0.83
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_anna_rambouskova_1809": {
+  "boxes": [
+   [
+    0.03,
+    0.24,
+    0.98,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_ludmila_hlavackova_1826": {
+  "boxes": [
+   [
+    0.01,
+    0.22,
+    0.98,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_jan_rambousek_starsi_1830": {
+  "boxes": [
+   [
+    0.01,
+    0.24,
+    0.98,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_vaclav_hlavacek_1850": {
+  "boxes": [
+   [
+    0.02,
+    0.12,
+    0.98,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "cejkovice_snatek_jan_rambousek_anna_rychnova_1793": {
+  "boxes": [
+   [
+    0.01,
+    0.58,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ostruzno_krest_anna_rychnova_1774": {
+  "boxes": [
+   [
+    0.02,
+    0.39,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ostruzno_snatek_jan_rychna_dorota_skaloudova_1772": {
+  "boxes": [
+   [
+    0.01,
+    0.58,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ostruzno_umrti_matej_skaloud_1772": {
+  "boxes": [
+   [
+    0.02,
+    0.05,
+    0.98,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_rambousek_1770": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "libice_snatek_matej_karban_mrzena_1862": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.49
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "libice_krest_jan_kasik_1844": {
+  "boxes": [
+   [
+    0.03,
+    0.1,
+    0.98,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
