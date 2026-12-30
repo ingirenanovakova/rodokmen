@@ -4684,5 +4684,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "krinec_snatek_vaclav_hampl_simackova_1721": {
+  "boxes": [
+   [
+    0.03,
+    0.425,
+    0.985,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
