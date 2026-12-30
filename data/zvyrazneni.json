@@ -4960,5 +4960,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "krinec_krest_vaclav_zednicek_1697": {
+  "boxes": [
+   [
+    0.01,
+    0.33,
+    0.94,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_dorota_novotna_1709": {
+  "boxes": [
+   [
+    0.01,
+    0.37,
+    0.96,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
