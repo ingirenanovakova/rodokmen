@@ -2534,3 +2534,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Stopy, vztah k Matějovi nedoložen:** 31. 10. 1728 Mladějov, Anna, dcera Václava Knoba a Doroty (5223, sn. 250); 2. 2. 1729 Zámostí, Kateřina, dcera Jana Knoba a Kateřiny (sn. 253); 15. 12. 1729 Zámostí, Dorota, dcera týchž (sn. 263); 13. 2. 1730 Hubojedy, svědkyně Dorota, manželka Václava Knoba ze Samšiny (sn. 265); 2. 5. 1686 Drštěkryje, svědkyně Dorota, manželka Václava „Knobla“ (5221, sn. 57), snad totéž příjmení.
 - Kateřina ze Zámostí (1729) věkem odpovídá naší 1197, ale otec je Jan; sňatek 1751 uvádí otce Matěje. Neztotožňuji.
 - **Další:** 5221 sn. asi 33–50 a 66–80 (1683–1685, 1687–1689); sňatky Sobotky 5234 (1684–1734).
+
+## 2026-12-30 – Matěj Knob v Sobotce, křty 1683–1688 (větev Josefa Komárka, třiadvacáté kolo)
+- **Kniha 5221:** sn. 33–50 (11. 5. 1683 – 24. 9. 1685) a sn. 66–82 (12. 2. 1687 – 13. 6. 1688), všechny zápisy čteny ve zmenšenině 1900 px. S minulým kolem (sn. 51–65) je tak souvisle přečteno 11. 5. 1683 – 13. 6. 1688. Křest **Matěje Knoba (2394) nenalezen**.
+- **Orientace:** sn. 33 = květen a červen 1683, 35 vpravo = listopad 1683, 36 vpravo = leden 1684, 39 = květen 1684, 43 = přelom 1684/1685, 66 = únor 1687, 76 = přelom 1687/1688, 79 = 17. 3. – 4. 4. 1688, 82 = 17. 5. – 13. 6. 1688. Na sn. 35 je tužkou nadepsán rok 1684, patří ale k roku 1683.
+- **Stopy v Drštěkryjích, vztah k Matějovi nedoložen:** 20. 7. 1683 Václav, syn **Václava Knoba a Doroty**, kmotr Štěpán Svoboda (sn. 34 vlevo); 20. 5. 1687 Jiří, syn **Mikoláše Knoba a Alžběty**, mezi svědky Jiří Marků z Hubojed (sn. 70 vlevo). Dorota, manželka Václava „Knobla“ z 2. 5. 1686 (sn. 57), je nejspíš táž jako matka z roku 1683.
+- „Knobloch“ z Oseka (Jiří, 1683–1688) je jiné příjmení.
+- **Další:** sňatky Sobotky 5234 (1684–1734), křty před 5/1683 a po 6/1688 (nečteny).
