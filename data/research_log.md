@@ -2716,3 +2716,8 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Mapa 10015, Předhradí:** sn. 12 = 4–12/1793, 13 = 1–11/1794, 14 = 12/1794 – 1/1796, 15 = 3–7/1796, 16 = 9/1796 – 6/1797, 17 = 8/1797 – 1/1799, 18 = 1–8/1799, 19 = 9/1799 – 5/1800, 20 = 6/1800 – 2/1801, 21 = 5/1801 – 4/1802, 23 = 6–10/1803, 26 = 3–5/1805; sn. 22, 24, 25 nečteny.
 - **Mapa 10019:** Předhradí sn. 4 = 1787–1789, 5 = 11/1789 – 1/1792, 6 = 1793 – 1/1796, 7 = 1799–1800; Pňov sn. 16 = 1786 – 9/1788 (ves nevyplněna, odhad), 17 = 1789 – 5/1793, 18 = 5/1794 – 11/1796. Sňatek Mirel × Hollakovská tam není.
 - **Kde dál:** křest Václava Šimona asi 1766 v Sokolči a Doroty Trnkové asi 1768 v Předhradí (starší matriky).
+
+### 31. 12. 2026 (po půlnoci) – křest Václava Voknera 1793, Hořátev
+- **Nalezeno:** Hořátev-ev 01 (8612) sn. 9, str. 12, * 24. 6. 1793 čp. 7 (`horatev_krest_vaclav_vokner_1793`): otec baráčník Jiří Wogner, matka Kateřina „Petrayskowa“ (?). Sestra Kateřina * 14. 10. 1795 (sn. 10): matka „Katerina Josefa Petrayska“, tedy otec Josef. Noví předci 405, 810.
+- **Mapa 8612, Hořátev:** sn. 8 = 3/1791 – 6/1793, 9 = 6/1793 – 8/1795, 10 = 8/1795 – 2/1797, 12 = 5/1798 – 12/1799. Sn. 8–10 čteny celé ve zvětšení, před 6/1793 dítě Jiřího Wognera není. Jiní Wognerové v Hořátvi: Václav, sedlák čp. 30 (žena Dorota Nováková); Jan, sedlák čp. 29 (katolík, žena Anna); Marie, žena Jana Kvíze, dcera Václava Wognera. Příbuzenství nedoloženo.
+- **Kde dál:** sňatek Jiřího Voknera a Kateřiny asi 1791–1793 (Hořátev-ev, oddaní).

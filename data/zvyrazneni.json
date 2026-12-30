@@ -5608,5 +5608,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "horatev_krest_vaclav_vokner_1793": {
+  "boxes": [
+   [
+    0.02,
+    0.645,
+    0.97,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
