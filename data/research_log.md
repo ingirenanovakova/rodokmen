@@ -2455,3 +2455,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Matěj Hrdý (2398):** další dva Matějové Hrdí ze Slatin † 2. 3. 1746 (40 let) a 2. 4. 1746 (62 let), sn. 420. Úmrtí 5. 2. 1755 zůstává pro 2398 nejpravděpodobnější, protože ve sňatku dcery 1753 není uveden jako zemřelý.
 - **Vedlejší stopy (nezapsány k osobám):** Jiří Hůrych, Bukvice, † 2. 7. 1746, 75 let (sn. 421); Ludmila, manželka Pavla Bydžovského, Liběšice, † 16. 6. 1748 (sn. 429) a Pavel Bydžovský, tamtéž, † 17. 9. 1755, 70 let (169-3 sn. 378); Václav Horáček, Střevač, † 1. 5. 1745, 70 let (sn. 417); Jiří Hukal, Bukvice, † 12. 9. 1750, 63 let (sn. 437).
 - **Další krok:** úmrtí Jana Horáčka (2396) ve Střevači po únoru 1753 (169-3, oddíl Střevač).
+
+## 2026-12-30 – Úmrtí Jana Horáčka ze Střevače (větev Josefa Komárka, dvacáté kolo)
+- **NENALEZENO s dokladem:** Jan Horáček (2396), 169-3, oddíl kaple sv. Prokopa v Nadslavi (Střevač, Nadslav, Štidla, Batín), sn. 322–340, od 4. 1. 1753 do září 1776, celý oddíl čten po zápisech. Žil ještě 8. 10. 1752 (úmrtí manželky Anny). Křest 1696 tím věkem ověřit nejde, 2396, 4792 a 4793 zůstávají `prob`.
+- **Kde ještě může být:** zemřelí z Chyjic (sn. 343–351 se dosud četly jen kvůli Rambouskovým, na Horáčky ne; sn. 341–342, leden 1753 – červenec 1757, prohlédnuty a není tam), oddíl Veliš v téže knize (nečten), jiná farnost, nebo po roce 1776.
+- **Vedlejší stopy (nezapsány k osobám):** Vojtěch Horáček, Štidla, † 31. 5. 1757, 54 let (sn. 324). Václav Horáček, Střevač, chalupník, 1773 čp. 10: dcery Anna † 11. 5. 1759 (sn. 326), Anna † 29. 6. 1763 (sn. 329), Anna † 25. 6. 1764 (sn. 330), Ludmila pohřbena 4. 1. 1773 (sn. 337); možná syn Jana a Anny, * 1732. Matěj Komárek, Chyjice, † 9. 4. 1754, 54 let (sn. 341), možná příbuzný Jiřího Komárka (1184). Dorota, dcera po † Janu Motmanovi z Chyjic, † 10. 4. 1754, 50 let (sn. 341).
+- **Stavba knihy 169-3 (zemřelí):** Nadslav se Střevačem sn. 322–340, Chyjice od sn. 341 vpravo, Kostelec, Dolany a Žitětín asi sn. 354–376, Slatiny a Liběšice od sn. 377 vpravo.
+- **Další krok:** přečíst zemřelé z Chyjic sn. 343–351 na Horáky a Horáčky (snímky už stažené).
