@@ -2619,3 +2619,13 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **S dokladem není v Kostelní Lhotě:** 7004 sn. 117 = 12/1819 – 7. 4. 1820 (v březnu jen Josef Blažej (?) 8. 3. čp. 27), sn. 118 = 4–6/1820.
 - **Stopa:** František Vokner, kovář z Chvalovic čp. 6, kmotr 4. 1. 1820 u evangelického křtu Václava Málka (7143 sn. 134; https://ebadatelna.soapraha.cz/d/7143/134). Příjmení je tam rozdělené „Wok-ner“. Příjmení Vokner tedy v sousední vsi existovalo; příbuzenství nedoloženo.
 - **Dále:** evangelické knihy Hořátev (8612–8606), rok 1820; Pňov; Voknerovi v Chvalovicích čp. 6 (7143 sn. 100–149).
+
+## 2026-12-30 (23:35) – Voknerovi v Hořátvi se píšou „Wogner“ (101, 202)
+- **Evangelická kniha Hořátev-ev 02 (8611)** je vedená chronologicky pro všechny obce: sn. 14 = 5–8/1802, 97 = 15. 1. – 28. 2. 1820, 98 = 12. 3. – 6. 6. 1820, 107 = konec 1821. **Marie * 7. 3. 1820 tam s dokladem není** (v březnu jen 12., 17. a 23. 3.).
+- **Kovanice 04 (7144), oddíl Hořátev:** sn. 125 = 2–6/1821, sn. 126 = 6–8/1821. Marie ani dítě Václava Voknera tam není. Sn. 127 archiv nevydal (503).
+- **Stopy na příjmení Wogner v Hořátvi (příbuzenství s 202 nedoloženo):**
+  - 7144 sn. 126, 18./19. 8. 1821 **čp. 15**: Anna, otec Matěj Kubíček (?), podruh, helvétského vyznání; matka Kateřina, dcera po Janu Wognerovi z Hořátve a Anně, dceři po Jakubu Klap[…]. Stejný dům, kde se 1820 narodila Marie (101). https://ebadatelna.soapraha.cz/d/7144/126
+  - 7144 sn. 125, 5/1821 čp. 48: Rosalie, otec Matěj Wogner, půlsedlák, matka Kateřina, dcera Václava Wognera, chalupníka z Hořátve. https://ebadatelna.soapraha.cz/d/7144/125
+  - 8611 sn. 14, 20. 5. 1802 čp. 32: Kateřina, otec Franc Wogner, kovář; 15. 8. 1802 kmotr Jan Wogner, sedlák čp. 29, katolík. https://ebadatelna.soapraha.cz/d/8611/14
+  - 8611 sn. 98, 1. 6. 1820: kmotra Anna, dcera po Janu Wognerovi (?), panna z Hořátve čp. 47, katolička.
+- **Dále hledat i pod „Wogner“:** sourozenci Marie v Hořátvi (7144 sn. 115–122 a 127–135; u matky bývá uveden její otec), křest Václava asi 1785–1800 (7143, Hořátev do sn. 98).
