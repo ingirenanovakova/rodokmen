@@ -2613,3 +2613,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Prošlé snímky 5911, Chocerady (ve zvětšení):** sn. 3 = 1–5/1785, 4 = 6/1785 – 8/1786, 5 = 9/1786 – 9/1787, 6 = 1788, 7 = 1789, 8 = 1/1790 – 6/1791, 9 = 6/1791 – 9/1792, 10 = 9/1792 – 12/1793, 11 = 1794. Jiný Tlamicha tam není.
 - **Dále:** sňatek Josefa Tlamichy před 1790 a sňatek Jana asi 1812–1814 (kniha oddaných Chocerady před 1819, číslo neznáme).
 - **Rožďalovice 10 (11192) sn. 11** = 10/1735 – 2/1736: Kunc ani Sobota není; zbývá sn. 10 a níž a sn. 30.
+
+## 2026-12-30 (noc) – Marie Voknerová (101), křest 7. 3. 1820
+- **S dokladem není v Chvalovicích:** Kovanice 03 (7143) sn. 133 = 5–9/1819, 134 = 11/1819 – 18. 1. 1820, 135 = 22. 2. – 6. 6. 1820 (v březnu jen Josef 16. 3. čp. 32 a Marie Littera 22. 3. čp. 29). Oddíl Chvalovice: sn. 101 = 1786–87, 131 = 1818.
+- **S dokladem není v Kostelní Lhotě:** 7004 sn. 117 = 12/1819 – 7. 4. 1820 (v březnu jen Josef Blažej (?) 8. 3. čp. 27), sn. 118 = 4–6/1820.
+- **Stopa:** František Vokner, kovář z Chvalovic čp. 6, kmotr 4. 1. 1820 u evangelického křtu Václava Málka (7143 sn. 134; https://ebadatelna.soapraha.cz/d/7143/134). Příjmení je tam rozdělené „Wok-ner“. Příjmení Vokner tedy v sousední vsi existovalo; příbuzenství nedoloženo.
+- **Dále:** evangelické knihy Hořátev (8612–8606), rok 1820; Pňov; Voknerovi v Chvalovicích čp. 6 (7143 sn. 100–149).
