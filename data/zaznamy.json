@@ -4465,5 +4465,35 @@
   "nazev": "Sňatek Václava Zedníka a Kateřiny Holantové, Zábrdovice",
   "shrnuti": "Farnost Křinec, Zábrdovice: 14. 1. 1719 oddáni Václav, syn Kryštofa Zedníka, a svobodná dívka („děvečka“) Kateřina Holantová. Jméno družby písař nedoplnil.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/7325/29"
+ },
+ {
+  "snimek": 187,
+  "datum": "23. 1. 1756",
+  "nazev": "Úmrtí Pavla Vašici",
+  "shrnuti": "23. 1. 1756, Jarcová (fara Valašské Meziříčí): Pavel Vašica, 46 let. Manželka ani povolání neuvedeny. VM I 7, snímek 187, pravá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_pavel_vasica_1756"
+ },
+ {
+  "snimek": 197,
+  "datum": "20. 3. 1759",
+  "nazev": "Úmrtí Matěje Holiše",
+  "shrnuti": "20. 3. 1759, Jarcová (fara Valašské Meziříčí): Matěj Holiš, 70 let. Manželka ani povolání neuvedeny. VM I 7, snímek 197, levá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_matej_holis_1759"
+ },
+ {
+  "snimek": 188,
+  "datum": "16. 2. 1756",
+  "nazev": "Úmrtí Anny, manželky Jiřího Fagoše",
+  "shrnuti": "16. 2. 1756, Jarcová (fara Valašské Meziříčí): Anna, manželka Jiřího Fagoše, 70 let. VM I 7, snímek 188, levá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_anna_fagosova_1756"
  }
 ]

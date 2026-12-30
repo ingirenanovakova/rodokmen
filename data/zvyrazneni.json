@@ -4780,5 +4780,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_umrti_pavel_vasica_1756": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    0.77
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_matej_holis_1759": {
+  "boxes": [
+   [
+    0.0,
+    0.46,
+    1.0,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
