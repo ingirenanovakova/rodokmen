@@ -713,8 +713,8 @@
   "cs": "12. září 1828, čp. 10. Jan. Otec Václav Kozák, mlynář. Matka Ignácie, dcera Josefa Tůmy, mlynáře z Ústí, panství Kumburk, a Anny Sedláčkové ze Studňan."
  },
  "chocerady_krest_jan_flamich_1814": {
-  "orig": "28 Augusti. [Č. d.] 39. Jan. bapt. Engelb: Rödl (?). Baba Katrz. Henzelinowa (?). [Otec] Jan Flamiha, Sswec. [Matka] Anna dcera Antonina Kisanka z Hradku. [Kmotři] Jan Horzičky +++, mlinar z […]; Rozarie Daussowa +++, pekarzka z […].",
-  "cs": "28. srpna 1814, čp. 39. Jan. Otec Jan Flamich, švec. Matka Anna, dcera Antonína Kisánka z Hrádku. Kmotři Jan Hořický, mlynář, a Rozárie Daušová, pekařka."
+  "orig": "28 Augusti. [Č. d.] 39. Jan. bapt. Engelb: Rödl (?). Baba Katrz. Henzelinowa (?). [Otec] Jan Tlamicha, Sswec. [Matka] Anna dcera Antonina Kisanka z Hradku. [Kmotři] Jan Horzičky +++, mlinar z […]; Rozarie Daussowa +++, pekarzka z […].",
+  "cs": "28. srpna 1814, čp. 39. Jan. Otec Jan Tlamicha, švec. Matka Anna, dcera Antonína Kisánka z Hrádku. Kmotři Jan Hořický, mlynář, a Rozárie Daušová, pekařka."
  },
  "vranov_krest_josef_janousek_1813": {
   "orig": "Martii 12–13. [Č. d.] 18. Nahač. Jozef pokřtěn odemne P. Martina Bisgrana (?) Loc. Bab. Anna Skoudopole. [Otec] Jozef Janaussek soused. [Matka] Anna rozená Koppakowá (?) z Dranowzic (?) panstwj Sstternberského. [Kmotři] Jozef Melyssek +++; Alžběta Šustowa +++.",
@@ -2011,5 +2011,13 @@
  "usti_snatek_vaclav_kozak_ignacie_tumova_1819": {
   "orig": "[1819] Julius d. 5. [č. d.] 40. [Ženich] Wacław Kozak mlinář ze Žitětina N. 10 panstwi Gičjnowesy (?). [katol.] 1, [věk] 24, [svobodný] 1. [Nevěsta] Ignatia dcera Jozefa Tumi mlináře pod (?) […] N. 40 (?). [katol.] 1, [věk] 23, [svobodná] 1. [Svědkové] Jozef Prohaska, pekař; Franc Sedlaček, mljnař. Copul. P. Jos. (?) Erbann Coop. in filiali Veteropacna.",
   "cs": "5. července 1819, Ústí čp. 40. Ženich Václav Kozák, mlynář ze Žitětína čp. 10, panství Jičíněves (?), katolík, 24 let, svobodný. Nevěsta Ignácie, dcera Josefa Tůmy, mlynáře […] čp. 40 (?), katolička, 23 let, svobodná. Svědkové Josef Procházka, pekař, a František Sedláček, mlynář. Oddal P. Josef (?) Erban, kooperátor, ve filiálním kostele ve Staré Pace."
+ },
+ "chocerady_krest_barbora_tlamichova_1815": {
+  "orig": "[1815] 27 Decembr. [Č. d.] 39. Barbora. bapt. Engelb. Rödich (?) Curatus. Baba Barbor[a] Birnerowa (?). [Katolička, ženského pohlaví, manželská.] [Otec] Jan Tlamicha, Sswec. [Matka] Anna dcera Antonina Kisanka z Hradku. [Svědkové] Barbora Czernohorska +++, Hospodska z Hradku; Frantz Daussa +++, Pekarz z Kocerad.",
+  "cs": "27. prosince 1815, Chocerady čp. 39. Barbora, manželská dcera Jana Tlamichy, ševce, a Anny, dcery Antonína Kisánka z Hrádku. Kmotři Barbora Černohorská, hospodská z Hrádku, a František Dauša, pekař z Chocerad. Křtil farář Engelbert Rödich (?), porodní bába Barbora Birnerová (?)."
+ },
+ "chocerady_krest_anna_kisankova_1790": {
+  "orig": "1790 dne 9 Februar. N: 9 Hradek. Anna, Apollenia (?), pokrz: w Kapli Hradku od […] Ber: Xstopha Capl. Mista (?). [Katolička, ženského pohlaví, manželská.] [Otec] Antonin Kyssanek, Mistr Sswecz[owsky], poddani k Hradku Komor[nimu]. [Matka] Anna Drozowa. [Kmotři] Anna Francowa (?), dczera Pana Direktora; Jann Rutner (?), Podstarssy z Hradku +.",
+  "cs": "9. února 1790, Komorní Hrádek čp. 9. Anna Apolena, pokřtěná v hrádecké kapli místním kaplanem Bernardem Kryštofem (?). Otec Antonín Kyšánek, mistr ševcovský, poddaný ke Komornímu Hrádku. Matka Anna Drozová. Kmotři Anna Francová (?), dcera pana direktora, a Jan Rutner (?), podstarší z Hrádku."
  }
 }

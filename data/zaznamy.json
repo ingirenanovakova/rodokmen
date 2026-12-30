@@ -1789,9 +1789,9 @@
   "snimek": 3,
   "druh": "N",
   "datum": "28. 8. 1814",
-  "nazev": "Křest Jana Flamicha, Chocerady čp. 39",
+  "nazev": "Křest Jana Tlamichy, Chocerady čp. 39",
   "odkaz": "https://ebadatelna.soapraha.cz/d/5912/3",
-  "shrnuti": "Jan, syn Jana Flamicha, ševce (čtení „Sswec“), a Anny, dcery Antonína Kisánka z Hrádku. Bratr Barbory. Kmotři Jan Hořický, mlynář, a Rozárie Daušová, pekařka. Křtil Engelbert Rödl (?), bába Kateřina Henzelinová (?)."
+  "shrnuti": "Jan, syn Jana Tlamichy, ševce (čtení „Sswec“), a Anny, dcery Antonína Kisánka z Hrádku. Bratr Barbory. Kmotři Jan Hořický, mlynář, a Rozárie Daušová, pekařka. Křtil Engelbert Rödl (?), bába Kateřina Henzelinová (?)."
  },
  {
   "klic": "vranov_krest_josef_janousek_1813",
@@ -4997,5 +4997,25 @@
   "nazev": "Sňatek Václava Kozáka a Ignácie Tůmové, Ústí čp. 40",
   "shrnuti": "Ústí čp. 40: Václav Kozák, 24 let, mlynář ze Žitětína čp. 10, panství Jičíněves, a Ignácie, 23 let, dcera mlynáře Josefa Tůmy. Oddáni ve filiálním kostele ve Staré Pace. Rodiče ženicha zápis neuvádí.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/82d97197-4d64-4f04-a2b6-27e5837fcccd/dao/82d97197-4d64-4f04-a2b6-27e5837fcccd/file/8137ae49-0166-4560-ba45-04c4e244d3a9"
+ },
+ {
+  "klic": "chocerady_krest_barbora_tlamichova_1815",
+  "svazek": "ebad_5912",
+  "snimek": 7,
+  "druh": "N",
+  "datum": "27. 12. 1815",
+  "nazev": "Křest Barbory Tlamichové, Chocerady čp. 39",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/5912/7",
+  "shrnuti": "Chocerady čp. 39, 27. 12. 1815: Barbora, manželská dcera Jana Tlamichy, ševce, a Anny, dcery Antonína Kisánka z Hrádku. Kmotři Barbora Černohorská, hospodská z Hrádku, a František Dauša, pekař z Chocerad. Příjmení otce je psáno „Tlamicha“ (dříve jsme je četli Flamich)."
+ },
+ {
+  "klic": "chocerady_krest_anna_kisankova_1790",
+  "svazek": "ebad_5911",
+  "snimek": 34,
+  "druh": "N",
+  "datum": "9. 2. 1790",
+  "nazev": "Křest Anny Apoleny Kisánkové, Komorní Hrádek čp. 9",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/5911/34",
+  "shrnuti": "Komorní Hrádek čp. 9, 9. 2. 1790: Anna Apolena, manželská dcera Antonína Kyšánka, mistra ševcovského, poddaného ke Komornímu Hrádku, a Anny Drozové. Pokřtěna v zámecké kapli. Kmotři Anna Francová (?), dcera pana direktora, a Jan Rutner (?), podstarší z Hrádku. Ztotožnění s Annou, matkou Barbory Tlamichové, je pravděpodobné: shodují se jméno otce, místo a doba, ale roku 1843 se u Anny uvádí čp. 13."
  }
 ]

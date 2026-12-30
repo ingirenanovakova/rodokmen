@@ -40,7 +40,7 @@ Z Miroslavy a Rudolfa je Dagmar a z Dagmar Irena, maminka Terezy a Davida.
 *Od domkářů z Naháče a krejčího z Lhoty k čeledínovi, o kterém se vyprávělo, že je císařův syn.*
 
 ### Domkáři z Naháče (asi 1815–1844)
-Kolem roku 1815 se narodil [Jan Janoušek](/osoba/jan-janousek-1815/), syn domkáře Josefa Janouška z Naháče u Benešova (panství Komorní Hrádek). Dne 14. listopadu 1843 se v Choceradech oženil s [Barborou Flamichovou](/osoba/barbora-flamichova-1815/), dcerou mistra Jana Flamicha z Chocerad čp. 39 (řemeslo v zápisu nečtu). Dcera [Marie](/osoba/marie-janouskova-1844/) se narodila 27. března 1844 v Naháči čp. 12, asi čtyři a půl měsíce po svatbě.
+Kolem roku 1815 se narodil [Jan Janoušek](/osoba/jan-janousek-1815/), syn domkáře Josefa Janouška z Naháče u Benešova (panství Komorní Hrádek). Dne 14. listopadu 1843 se v Choceradech oženil s [Barborou Tlamichovou](/osoba/barbora-tlamichova-1815/), dcerou ševce a později pivovarského mistra Jana Tlamichy z Chocerad čp. 39. Dcera [Marie](/osoba/marie-janouskova-1844/) se narodila 27. března 1844 v Naháči čp. 12, asi čtyři a půl měsíce po svatbě.
 
 ### Marie a její syn (1872)
 Dne 5. října 1872, v osmadvaceti letech, Marie porodila syna [Františka](/osoba/frantisek-janousek-1872/). Zápis ve Vranově ho vede jako nemanželského, otec není uveden. V rodině se vypráví, že se o něm povídalo, že je levobočkem císaře Františka Josefa I., který prý tehdy místem projížděl. Matriky to nepotvrzují ani nevyvracejí.
@@ -59,7 +59,7 @@ Záhadou zůstává narození Františka Sedláčka, který se podle věku narod
 ### Dnes
 Z Františka a Alžběty se narodil Josef (1912) a Alžběta Zita (1915). Josefův syn Zdenek je dědeček Terezy a Davida.
 
-*Nejisté: příjmení s (?), řemeslo Jana Flamicha, narození Františka Sedláčka. Církev: matriky dokládají u Františka a Alžběty přestup do církve československé roku 1921.*
+*Nejisté: příjmení s (?), narození Františka Sedláčka. Církev: matriky dokládají u Františka a Alžběty přestup do církve československé roku 1921.*
 
 
 ## Příběh Křížků a Koldů z Lutoniny
