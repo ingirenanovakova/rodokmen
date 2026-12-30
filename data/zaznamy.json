@@ -4393,7 +4393,67 @@
   "druh": "O",
   "datum": "19. 2. 1721",
   "nazev": "Sňatek Václava Hampla a dcery Václava Šimáčka, Mečíř",
-  "shrnuti": "Farnost Křinec, Mečíř: 19. 2. 1721 oddáni mládenec Václav Hampl (psán Hampel) a děvečka, dcera Václava Šimáčka; její křestní jméno písař neuvedl. Družba Jan Šimáček.",
+  "shrnuti": "Farnost Křinec, Mečíř: 19. 2. 1721 oddáni mládenec Václav Hampl (psán Hampel) a svobodná dívka („děvečka“), nejspíš dcera Václava Šimáčka. Písař vynechal její křestní jméno i slovo „dcera“; že šlo o dceru, vyplývá z podoby ostatních zápisů v knize. Družba Jan Šimáček.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/7325/33"
+ },
+ {
+  "klic": "velis_umrti_dorota_hukalova_1712",
+  "svazek": "9c6ffe8c",
+  "snimek": 235,
+  "druh": "Z",
+  "datum": "27. 8. 1712",
+  "nazev": "Úmrtí Doroty Hukalové ve Střevači",
+  "shrnuti": "Střevač (fara Veliš), s. 486: Dorota, manželka Tomáše Hukala, asi 50 let, pochována v Nadslavi. Poslední pomazání nedostala, protože manžel z nedbalosti nedal faráři vědět. Rok je z rejstříku.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/1dfb3677-892e-420a-a2b8-e8c389362aa5"
+ },
+ {
+  "svazek": "zao_2170",
+  "snimek": 263,
+  "druh": "Z",
+  "datum": "8. 5. 1775",
+  "nazev": "Úmrtí Johanna Kubeje",
+  "shrnuti": "8. 5. 1775, Juřinka čp. 10 (fara Valašské Meziříčí): Johann Kubej, sedlák, 60 let, pohřben v Krásně. Den, měsíc a rok podle rubriky a nadpisů. VM I 7, snímek 263, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jurinka_umrti_johann_kubej_1775"
+ },
+ {
+  "svazek": "zao_2170",
+  "snimek": 256,
+  "druh": "Z",
+  "datum": "17. 3. 1774",
+  "nazev": "Úmrtí Martina Javorka",
+  "shrnuti": "17. 3. 1774, Jarcová čp. 26 (fara Valašské Meziříčí): Martin Javorek, domkař a kovář, 50 let. Měsíc a rok podle nadpisů. VM I 7, snímek 256, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_martin_javorek_1774"
+ },
+ {
+  "svazek": "zao_2170",
+  "snimek": 247,
+  "druh": "Z",
+  "datum": "10. 12. 1771",
+  "nazev": "Úmrtí Martina, syna Martina Juříčka",
+  "shrnuti": "10. 12. 1771, Jarcová čp. 29 (fara Valašské Meziříčí): Martin, syn podruha Martina Juříčka, 6 měsíců. Matka neuvedena. VM I 7, snímek 247, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_martin_juricek_1771"
+ },
+ {
+  "svazek": "zao_2167",
+  "snimek": 436,
+  "druh": "O",
+  "datum": "2. 11. 1750",
+  "nazev": "Sňatek Johanna Kubeje a Zuzany Řehanové",
+  "shrnuti": "2. 11. 1750 (fara Valašské Meziříčí): vdovec Johann Kubej z Juřinky a dívka Zuzana Řehanová („Rzehaniova“) z Poličné. Svědci Martin Kubej a Michael Kubej z Juřinky. Rodiče neuvedeni. VM I 4, oddaní, snímek 436, levá strana (ražené číslo 437).",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jurinka_snatek_johann_kubej_1750"
+ },
+ {
+  "svazek": "zao_2167",
+  "snimek": 220,
+  "druh": "N",
+  "datum": "7. 10. 1751",
+  "nazev": "Křest Johanna Kubeje",
+  "shrnuti": "7. 10. 1751, Juřinka (fara Valašské Meziříčí): Johann, syn Johanna Kubeje a Zuzany. Kmotři Martin Kubej a Marianna Pistlaková (?). Den „téhož dne“ podle předchozího zápisu. VM I 4, snímek 220, pravá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jurinka_krest_johann_kubej_1751"
  }
 ]
