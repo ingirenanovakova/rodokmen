@@ -4888,5 +4888,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_umrti_jiri_kabelac_1739": {
+  "boxes": [
+   [
+    0.01,
+    0.13,
+    0.97,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_vaclav_hampl_1698": {
+  "boxes": [
+   [
+    0.03,
+    0.06,
+    0.98,
+    0.29
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -4555,5 +4555,25 @@
   "nazev": "Úmrtí Alžběty Hrdé ve Slatinách",
   "shrnuti": "Slatiny (fara Veliš): Alžběta, vdova po Matěji Hrdém, 59 let, pohřbena 16. 11. Kněze nevolali, protože až do konce chodila.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5a2c3df3-cff6-42a2-8c96-2993506e3800/dao/5a2c3df3-cff6-42a2-8c96-2993506e3800/file/724a22d4-2d31-41fd-b011-53c14c3e2973"
+ },
+ {
+  "snimek": 78,
+  "datum": "31. 3. 1739",
+  "nazev": "Úmrtí Jiřího Kabeláče",
+  "shrnuti": "31. 3. 1739, Jarcová (fara Valašské Meziříčí): Jiří Kabeláč, 56 let. Manželka ani povolání neuvedeny. VM I 7, snímek 78, levá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_jiri_kabelac_1739"
+ },
+ {
+  "klic": "krinec_krest_vaclav_hampl_1698",
+  "svazek": "ebad_7325",
+  "snimek": 113,
+  "druh": "N",
+  "datum": "26. 7. 1698",
+  "nazev": "Křest Václava Hampla, Mečíř",
+  "shrnuti": "Farnost Křinec, Mečíř: 26. 7. 1698 pokřtěn Václav, otec Jindřich Hampl, matka Dorota. Kmotři Jan Dědek, Pavel Kožíšek (?) a Kateřina Jirsová (?). Rok podle nadpisu „Létha Páně 1698“ na snímku 111.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/113"
  }
 ]
