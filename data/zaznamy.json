@@ -3262,9 +3262,9 @@
   "klic": "vesela_krest_anna_oskerova_1770",
   "svazek": "mza_stipa_4710",
   "druh": "N",
-  "datum": "14. (?) 2. 1771",
+  "datum": "14. 2. 1771",
   "nazev": "Křest Anny Oškerové, Veselá 1771",
-  "shrnuti": "Veselá, 14. (možná 17.) února 1771: křest Anny, dcery sedláka Václava Oškery a Markéty. Kmotři Václav Divíleš (?), sedlák odtud, a jeho žena Rozina. Štípa, kniha 4710, snímek 40.",
+  "shrnuti": "Veselá, 14. února 1771: křest Anny, dcery sedláka Václava Oškery a Markéty. Kmotři Václav Divíleš (?), sedlák odtud, a jeho žena Rozina. Štípa, kniha 4710, snímek 40.",
   "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4707"
  },
  {
@@ -3736,5 +3736,14 @@
   "nazev": "Křest Václava Bareše (?) ze Starého Místa, svědek Václav, syn Václava Rychny",
   "shrnuti": "Staré Místo (křest ve Veliši): dítě čeledína Jana Bareše (?). Svědkem je Václav, syn Václava Rychny ze Starého Místa. Zápis dokládá Václava Rychnu staršího a mladšího.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1e708df9-af53-4cbe-8f3f-df6cc9ed98ba/dao/1e708df9-af53-4cbe-8f3f-df6cc9ed98ba/file/851bbbdd-9207-4783-aa9e-892f07b4b193"
+ },
+ {
+  "klic": "stipa_krest_anna_oskerova_1771",
+  "svazek": "mza_stipa_4710",
+  "druh": "N",
+  "datum": "5. 3. 1771",
+  "nazev": "Křest Anny Oškerové, dcery Josefa, Štípa 1771",
+  "shrnuti": "5. března 1771: křest Anny, dcery sedláka Josefa Oškery a Anny. Ves zapsána jako Ostrata, kmotři ale byli Václav Stopa, sedlák „odtud“, a jeho žena Kateřina, stejní jako u Josefova syna z Veselé v roce 1774. Štípa, kniha 4710, snímek 40.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4707"
  }
 ]

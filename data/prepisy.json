@@ -1313,8 +1313,8 @@
   "cs": "13. listopadu 1785 byli v Chotuticích čp. 3 oddáni Jiří Kovařík, soused, katolík, 28 let, vdovec, a Kateřina, dcera Jana Sochy (?), souseda (?), katolička, 19 let, svobodná. Svědci Jan Blecha (?), soused chotutický, a Dorota Marjatová (?), dcera sedláka (?) odtud. Oddávající kněz ze Škrámníku, jméno nečtu jistě."
  },
  "vesela_krest_anna_oskerova_1770": {
-  "orig": "[1771, Februarius – podle nadpisu mimo výřez] – 14 (?) [nebo 17] – Cap[ellanus] loci – Anna. – Parentes: Wenceslaus Oschkera, rusticus, Wessela, et Margaretha. – Patrini: Wenceslaus Diviles (?), rusticus inde, et Rosina, uxor ejus.",
-  "cs": "14. (nebo 17.) února 1771; měsíc a rok jsou v knize mimo výřez. Křtil místní kaplan. Dítě: Anna. Rodiče: Václav Oškera, sedlák z Veselé, a Markéta. Kmotři: Václav Divíleš (?), sedlák odtamtud, a jeho žena Rozina."
+  "orig": "[1771, Februarius – podle nadpisu mimo výřez] – 14 – Cap[ellanus] loci – Anna. – Parentes: Wenceslaus Oschkera, rusticus, Wessela, et Margaretha. – Patrini: Wenceslaus Diviles (?), rusticus inde, et Rosina, uxor ejus.",
+  "cs": "14. února 1771; měsíc a rok jsou v knize mimo výřez. Křtil místní kaplan. Dítě: Anna. Rodiče: Václav Oškera, sedlák z Veselé, a Markéta. Kmotři: Václav Divíleš (?), sedlák odtamtud, a jeho žena Rozina."
  },
  "velis_krest_jan_komarek_1780": {
   "orig": "Mense Septembri 1. | D. P. Nepo: Junek Capella[nus] | Joannes: | Wenceslaus Komarek Inquilinus et Elisabetha: | Lev: Joannes Waniczek rust. Tes: Jacob: Hawelka rust. et Ludmilla uxor Joann. Lhotta oes [omnes] Žitietinio | Cath. | Žitietinio | 23",
@@ -1503,5 +1503,9 @@
  "ostruzno_krest_vaclav_bares_1730": {
   "orig": "16 Augusti, Pokrztieno ditie w Chramie Panie Wellyskem Waczlaw, z Rodi: Otc: Jana Baresse (?) Slauhy tam odtjud a Matk: Katerzyny. Lev: Girzyk Syn Girzyka Drbohlawa z Pazeskych Lhoty (?) nadwornik tenkrat w Starym Mistie. Testes: Waczlaw Syn Waczlawa Rychny ze Staryho Mista a Dorota Manzel: Matiege Perniczka z Czegkowicz.",
   "cs": "16. srpna (1730) bylo v chrámu Páně velišském pokřtěno dítě Václav z rodičů: otce Jana Bareše (?), čeledína odtamtud, a matky Kateřiny. Kmotr: Jiří, syn Jiřího Drbohlava z Pažezské Lhoty (?), tehdy nádvorník ve Starém Místě. Svědci: Václav, syn Václava Rychny ze Starého Místa, a Dorota, manželka Matěje Perníčka z Čejkovic."
+ },
+ "stipa_krest_anna_oskerova_1771": {
+  "orig": "[1771, Martius] – 5. – Cap[ellanus] loci – Anna – [Parentes] Josephus Oschkera, rusticus, Ostrata, et Anna. – [Patrini] Wenceslaus Stopa, rusticus inde, et Catharina, uxor ejus.",
+  "cs": "5. března 1771. Křtil místní kaplan. Dítě: Anna. Rodiče: Josef Oškera, sedlák, Ostrata, a Anna. Kmotři: Václav Stopa, sedlák odtamtud, a jeho žena Kateřina."
  }
 }
