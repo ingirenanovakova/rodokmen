@@ -5176,5 +5176,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "rozdalovice_krest_magdalena_sobotova_1773": {
+  "boxes": [
+   [
+    0.01,
+    0.3,
+    0.945,
+    0.67
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
