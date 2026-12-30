@@ -5080,5 +5080,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "velis_umrti_anna_horackova_1752": {
+  "boxes": [
+   [
+    0.01,
+    0.34,
+    0.99,
+    0.59
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_vaclav_hladacek_1744": {
+  "boxes": [
+   [
+    0.01,
+    0.33,
+    0.99,
+    0.67
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_jan_skarda_1734": {
+  "boxes": [
+   [
+    0.02,
+    0.1,
+    0.98,
+    0.52
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

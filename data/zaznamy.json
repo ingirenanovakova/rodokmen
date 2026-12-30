@@ -4715,5 +4715,35 @@
   "nazev": "Křest Františka Hampla, Mečíř",
   "shrnuti": "Farnost Křinec, Mečíř: 11. 11. 1731 pokřtěn František, otec Václav Hampl (psán Hambl), matka Marie. Kmotři Franc Moudrý (?) z Ronova (?), Pavel Plachý ze Vsi (?) a Anna, manželka Šimona Drobného z Křince. Měsíc je v nadpisu na levé straně.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/7325/254"
+ },
+ {
+  "klic": "velis_umrti_anna_horackova_1752",
+  "svazek": "4da69625",
+  "snimek": 443,
+  "druh": "Z",
+  "datum": "8. 10. 1752",
+  "nazev": "Úmrtí Anny Horáčkové ve Střevači",
+  "shrnuti": "Střevač (fara Veliš): Anna, manželka Jana Horáčka, 52 let, zaopatřena, pohřbena 9. 10. v Nadslavi. Rok je z pořadí zápisů před lednem 1753.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/afbd902d-078c-4557-8c13-0be86d5bc2aa"
+ },
+ {
+  "klic": "velis_umrti_vaclav_hladacek_1744",
+  "svazek": "4da69625",
+  "snimek": 415,
+  "druh": "Z",
+  "datum": "12. 12. 1744",
+  "nazev": "Úmrtí Václava Hladáčka v Chyjicích",
+  "shrnuti": "Chyjice (fara Veliš): Václav Hladáček, 63 let, zaopatřen, pohřben 13. 12. v Chyjicích. Rok je z pořadí před nadpisem 1745.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/727cff40-d51a-4da0-b9da-22d39d179ab6"
+ },
+ {
+  "klic": "krinec_krest_jan_skarda_1734",
+  "svazek": "ebad_7325",
+  "snimek": 269,
+  "druh": "N",
+  "datum": "4. 4. 1734",
+  "nazev": "Voršila Novotná ze Sovenic kmotrou, Bošín",
+  "shrnuti": "Farnost Křinec, Bošín: 4. 4. 1734 pokřtěn Jan, otec Jakub Škarda (?), matka Marie. Mezi svědky Pavel Kořínek a Voršila, manželka Jana Novotného, oba ze Sovenic. Doklad, že Jan Novotný s manželkou Voršilou žil v Sovenicích.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/269"
  }
 ]
