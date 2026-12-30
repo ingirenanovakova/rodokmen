@@ -4828,5 +4828,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "velis_umrti_matej_knob_1756": {
+  "boxes": [
+   [
+    0.01,
+    0.31,
+    0.99,
+    0.54
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_anna_havlikova_1754": {
+  "boxes": [
+   [
+    0.01,
+    0.37,
+    0.99,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_matej_hrdy_1755": {
+  "boxes": [
+   [
+    0.01,
+    0.41,
+    0.99,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_jakub_havlik_1764": {
+  "boxes": [
+   [
+    0.01,
+    0.34,
+    0.99,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_alzbeta_hrda_1764": {
+  "boxes": [
+   [
+    0.01,
+    0.29,
+    0.99,
+    0.74
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
