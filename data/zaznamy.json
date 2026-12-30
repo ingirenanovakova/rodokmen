@@ -2922,7 +2922,7 @@
   "druh": "O",
   "datum": "28. 1. 1799",
   "nazev": "Sňatek Josefa Křížka a Barbory Ševčákové, Veselá 1799",
-  "shrnuti": "Veselá, 28. ledna 1799: Josef, syn domkaře Johanna Krischky (Křížka), 24 let, si bere Barboru, dceru sedláka Jiřího Ševčáka (psáno Schewczak), 19 let. Pravděpodobně první manželství Josefa Křížka; matka Antonína (1817) je zapsána jako Jurášová.",
+  "shrnuti": "Veselá, 28. ledna 1799: Josef, syn domkaře Johanna Krischky (Křížka), 24 let, si bere Barboru, dceru sedláka Jiřího Ševčáka (psáno Schewczak), 19 let. Barbora je pravděpodobně táž žena jako matka Antonína (1817), zapsaná jako Jurášová.",
   "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4604"
  },
  {
@@ -4855,5 +4855,59 @@
   "druh": "Z",
   "odkaz": "https://digi.archives.cz/da/",
   "klic": "jarcova_umrti_marina_fagosova_1782"
+ },
+ {
+  "klic": "slusovice_krest_josef_dohnalek_1776",
+  "svazek": "mza_slusovice_4649",
+  "druh": "N",
+  "datum": "17. 6. 1776",
+  "nazev": "Křest Josefa Dohnálka, Veselá 1776",
+  "shrnuti": "17. června 1776: křest Josefa, syna sedláka Jana Dohnálka z Veselé čp. 15 a Anny. Kmotři Antonín Bedřich, hostinský z Veselé, a jeho žena Marina. Pravděpodobně jde o Josefa Křížka; rodina z čp. 15 je psána Dohnálek i Křížek. Slušovice, snímek 105, strana 203.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4601"
+ },
+ {
+  "klic": "slusovice_krest_barbora_sevcakova_1776",
+  "svazek": "mza_slusovice_4649",
+  "druh": "N",
+  "datum": "29. 11. 1776",
+  "nazev": "Křest Barbory Ševčákové, Veselá 1776",
+  "shrnuti": "29. listopadu 1776: křest Barbory, dcery sedláka Jiřího Ševčáka z Veselé a Anny. Kmotři Jan Divílek, sedlák z Veselé, a jeho žena Rozina. Číslo domu je u hřbetu knihy špatně čitelné (4 nebo 7). Slušovice, snímek 107; měsíc a rok podle uživatelky, která snímek pořídila.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4601"
+ },
+ {
+  "klic": "vesela_krest_anna_dohnalkova_1791",
+  "svazek": "mza_slusovice_4649",
+  "druh": "N",
+  "datum": "červen 1791",
+  "nazev": "Křest Anny Dohnálkové, Veselá 1791",
+  "shrnuti": "Červen 1791 (den nahoře uříznutý, nejspíš 11.): křest Anny, dcery Antona Dohnálka a Veroniky Šenkeříkové (?), Veselá čp. 15. Při sňatku v roce 1808 je nejspíš tatáž Anna zapsaná jako dcera Antona Křížky. Slušovice, oddíl Veselá.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4601"
+ },
+ {
+  "klic": "vesela_snatek_anna_krizkova_1808",
+  "svazek": "mza_slusovice_oddani_4604",
+  "druh": "O",
+  "datum": "1. 2. 1808",
+  "nazev": "Sňatek Franze Krajíčka (?) a Anny Křížkové, Veselá 1808",
+  "shrnuti": "1. února 1808: Franz Krajíček (?), 18 let, syn Johanna, podsedníka z Klečůvky, a Anna, 18 let, dcera zemřelého Antona Křížky, sedláka z Veselé. Anton Křížka v křtech Veselé 1785–1808 není, Anton Dohnálek z čp. 15 († před dubnem 1804) ano. Doklad, že se rodina psala Dohnálek i Křížka. Slušovice, oddíl Veselá.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4604"
+ },
+ {
+  "klic": "vesela_umrti_jiri_sevcak_1803",
+  "svazek": "mza_slusovice_zemreli_4608",
+  "druh": "Z",
+  "datum": "21. 5. 1803",
+  "nazev": "Úmrtí Jiřího Ševčáka, Veselá 1803",
+  "shrnuti": "21. května 1803: Jiří Ševčák, sedlák, Veselá čp. 6, 65 let, píchání v boku. Pravděpodobně týž muž jako Jiří Juráš. Slušovice, snímek 158, strana 12.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4608"
+ },
+ {
+  "klic": "vesela_umrti_anna_sevcakova_1806",
+  "svazek": "mza_slusovice_zemreli_4608",
+  "druh": "Z",
+  "datum": "25. 4. 1806",
+  "nazev": "Úmrtí Anny Ševčákové, Veselá 1806",
+  "shrnuti": "25. dubna 1806: Anna, vdova po zemřelém sedlákovi Jiřím Ševčákovi, Veselá čp. 6, 60 let, plicní nemoc. Slušovice, snímek 159, strana 15.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4608"
  }
 ]

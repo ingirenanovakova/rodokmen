@@ -5248,5 +5248,77 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slusovice_krest_josef_dohnalek_1776": {
+  "boxes": [
+   [
+    0.0,
+    0.74,
+    0.97,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slusovice_krest_barbora_sevcakova_1776": {
+  "boxes": [
+   [
+    0.01,
+    0.15,
+    0.995,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_krest_anna_dohnalkova_1791": {
+  "boxes": [
+   [
+    0.02,
+    0.0,
+    0.99,
+    0.55
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_snatek_anna_krizkova_1808": {
+  "boxes": [
+   [
+    0.04,
+    0.05,
+    0.96,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_umrti_jiri_sevcak_1803": {
+  "boxes": [
+   [
+    0.03,
+    0.45,
+    0.98,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "vesela_umrti_anna_sevcakova_1806": {
+  "boxes": [
+   [
+    0.02,
+    0.05,
+    0.98,
+    0.58
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
