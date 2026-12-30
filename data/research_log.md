@@ -2675,3 +2675,8 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - Oba snoubenci byli evangelíci a oddával pastor z Velimi; křest Marie 7. 3. 1820 může být i v evangelické knize Velim nebo v Předhradí (oddíl Pňov).
 - Mapa Předhradí 07: sn. 3 = Předhradí 1816, 17 = Pňov 1815 – 2/1819, 18 = Pňov 1819 – 2/1821, 20 = Pňov 1824–1826, 38 = Oseček 1817–1821, 60 = Klipec 1825–1827. Svědek 22. 10. 1815: Jan Wokner, familiant z Pňova čp. 2 (sn. 17).
 - **Nesedí:** v 1844 je Kateřina z Pňova čp. 14, svatba byla v čp. 12.
+
+### 31. 12. 2026 (po půlnoci) – křest Marie Voknerové, Pňov 1820
+- **Nalezeno:** Předhradí 03 (10016) sn. 26, fol. 27, * 7. 3. 1820 Pňov čp. 18 (`predhradi_krest_marie_voknerova_1820`). Rodiče i prarodiče z matčiny strany se shodují se sňatkem 14. 2. 1820, takže Jiří Vokner (404), Václav Mirel (406) a Marie Hollakovská (407) jsou doložení. Václav Mirel byl krejčí, Václav Vokner zeměbranec.
+- Mapa Předhradí 03, oddíl Pňov: sn. 26 = 1–5/1820, 27 = 6–9/1820, 30 = 8–10/1821.
+- **Dále:** křest Kateřiny Mirelové asi 1793–1794 (Předhradí 02, 10015, 272 sn.), sňatek Mirel × Hollakovská před 1794 (Předhradí 06, 10019), křest Václava Voknera asi 1794 v Hořátvi.
