@@ -1528,11 +1528,27 @@
   "snimku": 142,
   "url": "https://aron.vychodoceskearchivy.cz/apu/4dee24db-4e81-4b5c-8637-516cb3e6b4fb"
  },
+ "24439a6a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 70-20 (poř.č. 4787), 1771-1784",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Jičín (Dílce, Kacákova Lhota, Kbelnice, Moravčice, Robousy, Studeňany, Zebín)\nNZ do 4.1784, O do 2.1784",
+  "snimku": 163,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/24439a6a-a7b9-44bc-8eec-0fa13b9f8d81"
+ },
  "ebad_predhradi_03": {
   "archiv": "SOA Praha",
   "portal": "eBadatelna (ebadatelna.soapraha.cz)",
   "svazek": "Předhradí 03, matrika narozených 1815–1828",
   "popis": "Římskokatolická farnost Předhradí (Klipec, Oseček, Pňov, Předhradí, Sokoleč), 122 snímků, kniha po vsích; zapisováni i evangelíci, které křtil pastor z Velimi.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/10016/1"
+ },
+ "6f6fb8de": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 94-16 (poř.č. 6697), 1764-1786",
+  "popis": "římskokatolická matrika ODDANÝCH, farnost (Kamenice, Kovač, Konecchlumí, Lužany, Pustá Proseč, Řeheč, Úlibice, Třtěnice, Vojice) do 4.1784, Třtěnice (8.1784-10.1786)",
+  "snimku": 69,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/6f6fb8de-5691-4e46-a47f-7cc3dd82e74e"
  }
 }

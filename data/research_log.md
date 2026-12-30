@@ -2686,3 +2686,21 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Orientačně (čtení pomocníků, neověřeno):** 19. 6. 1693 Zábrdovice Anna, dcera Kryštofa a Lidmily Zedníčkových (7325 sn. 104). Děti Martina Kunce a Magdaleny: Anna 18. 9. 1768 (11181 sn. 108), Magdalena Dorota 17. 3. 1774 Podlužany čp. 19 (sn. 136). Jan Pšenský z Košíka, evangelík, svědek 1825–1831 (8571 sn. 66, 68, 70).
 - **Kde dál:** Jiří Zedník v rejstříku 7326 (sn. 288) listy 17 a 34; úmrtí 1690–1746 v 7325; Kateřina Pšenská (247): Bošín-ev 02 (8573), rejstřík P.
 - **Kateřina Mirelová (203) – křest:** Předhradí 02 (10015), Pňov: sn. 55 = 2–10/1793, 56 = 12/1793 – 4/1794, 57 = 9/1794 – 4/1795, celé strany čteny, Mirel není. Sn. 80 = Pňov 6–10/1807.
+
+## 2026-12-30 – Anna Sedláčková ze Studeňan čp. 34 (větev Josefa Komárka, šestadvacáté kolo)
+- **Fara Radim, rejstřík 137-9 (1765–1801):** písmeno S celé (sn. 58–63) a B jen z části (sn. 6–8: sňatky do listu 29, křty do listu 187; další strany B ani úmrtí na B nečteny). Křest Anny, dcery Jiřího, ani sňatek Jiřího Sedláčka z čp. 34 tam není. Rejstřík označuje jedním číslem líc listu i rub, který je až na dalším snímku.
+- **Matrika 137-1, čtené zápisy jiných Sedláčkových:** 14. 3. 1779 Anna Kateřina, Studeňany čp. 1, otec Jan (sn. 121); 26. 10. 1777 Anna, Soběraz čp. 5, otec Jan, zahradník (sn. 113); † 23. 11. 1775 Dorota, 40 let, dcera Jana, Studeňany čp. 1 (sn. 295); † 16. 8. 1776 Anna, 54 let, manželka Jana, Studeňany čp. 1 (sn. 297). Křty: list 151 = sn. 112, list 159 = sn. 120; úmrtí: list 333 = sn. 294.
+- **Studeňany patřily před rokem 1784 ke dvěma farám:** část Radim, část Jičín (filiálky Robousy a Zebín). Obě knihy uvádějí poddané radimské, panství tedy farnost nerozlišuje.
+- **Jičín 70-20 (1771–1784, 163 sn.):** křty od sn. 4, strana 47 = sn. 27, rejstřík křtů M = sn. 70, S = sn. 74–75, rejstřík zemřelých od sn. 145. Křty 8/1777 – 9/1778 čteny (sn. 26–30).
+- **Nález:** Anna Sedláčková, 26. (?) 10. 1777, Studeňany čp. 34, str. 47 (sn. 27): Jiří Sedláček, sedlák, a Ludmila, dcera Matěje Kopeckého z Úlibic.
+- **Další děti Sedláčkových ze Studeňan v rejstříku 70-20 (rodiče nečteni):** Jan str. 35, Kateřina 62, Josef 78 (?), Ludmila 95, Anna 103.
+- **Domněnka vyvrácena:** Jiří Budina, sedlák ze Studeňan, bydlel v čp. 6 (křest 11. 10. 1777, sn. 27), není to Jiří Sedláček.
+- **Stopa:** v lednu 1771 je svědkem Jan Sedláček, rychtář ve Studeňanech (sn. 4); příbuzenství s Jiřím neznáme.
+- **Další:** sňatek Jiřího a Ludmily, 94-16 (oddaní fary Lužany 1764–1786, 69 sn.) a rejstřík 94-17 (126 sn.).
+
+## 2026-12-31 – Sňatek Jiřího Sedláčka a Ludmily Kopecké (větev Josefa Komárka, šestadvacáté kolo, dokončení)
+- **Lužany 94-16 (oddaní 1764–1786, 69 sn.):** dvojstrana 70–71 = sn. 40, strana 30–31 = sn. 20. Od roku 1772 latinské sloupce, svatby celé farnosti podle data; písmeno u oddávajícího zřejmě značí kostel (A = Úlibice). Sn. 34–44 čteny (7/1772 – začátek 2/1776), sn. 20 (1767) ukázka.
+- **Nález:** 8. 5. 1774, str. 69 (sn. 39): Jiří, syn Jana Jiřího (?) Sedláčka, sedláka ze Studeňan, čp. 34, a Ludmila, dcera Matěje Kopeckého, sedláka z Úlibic, poddaní kartuziánů. Svědek Jan Sedláček, sedlák ze Studeňan.
+- **Kopečtí z Úlibic:** 16. 7. 1775 (sn. 43) Matěj, syn sedláka Matěje Kopeckého, × Kateřina, dcera šafáře Jana Vrány, čp. 24 – nejspíš Ludmilin bratr. Matěj Kopecký z Kamenice (1772 chalupník, 8/1774 zemřelý) je jiný.
+- **Rejstřík 94-17:** oddaní N = sn. 85 (řazeno po vsích, list); sn. 100 se kvůli přerušenému spojení nestáhl.
+- **Další:** křest Ludmily (Úlibice, 94-2, N 1738–1769) a Jiřího (Studeňany, Jičín 70-19, 1744–1770).

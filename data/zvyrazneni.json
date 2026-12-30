@@ -5513,6 +5513,18 @@
   "status": "ok",
   "note": ""
  },
+ "studenany_krest_anna_sedlackova_1777": {
+  "boxes": [
+   [
+    0.01,
+    0.25,
+    0.99,
+    0.615
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "predhradi_snatek_vaclav_vokner_katerina_mirelova_1820": {
   "boxes": [
    [
@@ -5532,6 +5544,18 @@
     0.626,
     0.97,
     0.957
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ulibice_snatek_jiri_sedlacek_ludmila_kopecka_1774": {
+  "boxes": [
+   [
+    0.01,
+    0.54,
+    0.99,
+    0.975
    ]
   ],
   "status": "ok",
