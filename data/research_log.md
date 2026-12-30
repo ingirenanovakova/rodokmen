@@ -2680,3 +2680,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Nalezeno:** Předhradí 03 (10016) sn. 26, fol. 27, * 7. 3. 1820 Pňov čp. 18 (`predhradi_krest_marie_voknerova_1820`). Rodiče i prarodiče z matčiny strany se shodují se sňatkem 14. 2. 1820, takže Jiří Vokner (404), Václav Mirel (406) a Marie Hollakovská (407) jsou doložení. Václav Mirel byl krejčí, Václav Vokner zeměbranec.
 - Mapa Předhradí 03, oddíl Pňov: sn. 26 = 1–5/1820, 27 = 6–9/1820, 30 = 8–10/1821.
 - **Dále:** křest Kateřiny Mirelové asi 1793–1794 (Předhradí 02, 10015, 272 sn.), sňatek Mirel × Hollakovská před 1794 (Předhradí 06, 10019), křest Václava Voknera asi 1794 v Hořátvi.
+
+### 31. 12. 2026 (po půlnoci) – uložené snímky projité pomocníky, sňatek Novotných 1706
+- **Nalezeno a ověřeno:** Křinec 02 (7325) sn. 15, 10. 10. 1706 Jan Novotný z Podlužan × Voršila, vdova po Janu Petráčkovi z Bošína (`krinec_snatek_jan_novotny_vorsila_1706`), pravděpodobně 1766 × 1767. Tamtéž 1. 11. 1705 Jan Ládr × Anna, dcera † Jana Petráčka (?) z Bošína: vztah k 884 a 885 nedoložen.
+- **Orientačně (čtení pomocníků, neověřeno):** 19. 6. 1693 Zábrdovice Anna, dcera Kryštofa a Lidmily Zedníčkových (7325 sn. 104). Děti Martina Kunce a Magdaleny: Anna 18. 9. 1768 (11181 sn. 108), Magdalena Dorota 17. 3. 1774 Podlužany čp. 19 (sn. 136). Jan Pšenský z Košíka, evangelík, svědek 1825–1831 (8571 sn. 66, 68, 70).
+- **Kde dál:** Jiří Zedník v rejstříku 7326 (sn. 288) listy 17 a 34; úmrtí 1690–1746 v 7325; Kateřina Pšenská (247): Bošín-ev 02 (8573), rejstřík P.
+- **Kateřina Mirelová (203) – křest:** Předhradí 02 (10015), Pňov: sn. 55 = 2–10/1793, 56 = 12/1793 – 4/1794, 57 = 9/1794 – 4/1795, celé strany čteny, Mirel není. Sn. 80 = Pňov 6–10/1807.

@@ -5536,5 +5536,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "krinec_snatek_jan_novotny_vorsila_1706": {
+  "boxes": [
+   [
+    0.11,
+    0.46,
+    0.99,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
