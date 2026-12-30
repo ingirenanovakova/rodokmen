@@ -2669,3 +2669,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Pozor na jmenovce:** Václav Wogner, baráčník v Hořátvi **čp. 8**, manželka Kateřina, dcera Václava Horn[…] (?), chalupníka z Hořátve, syn Jan pokřtěn 8. 12. 1819 (sn. 121). Podle data ani původu ženy to není náš Václav (202). Další: Václav Wokner (?), chalupník čp. 47, kmotr 4. 2. 1819 (sn. 119).
 - V čp. 15 žil v 12/1818 a 8/1821 Matěj Kubíček, tesař, s Kateřinou, dcerou Jana Wognera, chalupníka z Hořátve; v letech 1820 a 1823 tam jsou nemanželské děti Anny Mikšovské.
 - **Možnost:** Marie (101) se mohla narodit mimo Hořátev, například v Pňově u rodiny matky. Dále kniha pro Pňov.
+
+### 23:58 – sňatek Václav Vokner × Kateřina Mirelová, Pňov 1820
+- **Nalezeno:** Předhradí 07 (10020) sn. 18, pag. 21, Pňov čp. 12, 14. 2. 1820 (`predhradi_snatek_vaclav_vokner_katerina_mirelova_1820`). Noví pravděpodobní předci: Jiří Vokner (404), Václav Mirel (406), Marie Hollakovská (407). „Millerová“ (203) je nejspíš zkomolenina jména Mirel.
+- Oba snoubenci byli evangelíci a oddával pastor z Velimi; křest Marie 7. 3. 1820 může být i v evangelické knize Velim nebo v Předhradí (oddíl Pňov).
+- Mapa Předhradí 07: sn. 3 = Předhradí 1816, 17 = Pňov 1815 – 2/1819, 18 = Pňov 1819 – 2/1821, 20 = Pňov 1824–1826, 38 = Oseček 1817–1821, 60 = Klipec 1825–1827. Svědek 22. 10. 1815: Jan Wokner, familiant z Pňova čp. 2 (sn. 17).
+- **Nesedí:** v 1844 je Kateřina z Pňova čp. 14, svatba byla v čp. 12.
