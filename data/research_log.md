@@ -2046,6 +2046,14 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Proti jistotě u sňatku 1755:** druhý pár Jan a Anna Janečkovi v Jičíněvsi, křty Josef 18. 3. 1756 (169-3 sn. 149, s. 323) a Jan 13. 8. 1757 (sn. 150, s. 324). V rejstříku je sňatek Jan × Anna jen jeden (1755). V Bukvici navíc * 23. 2. 1724 Jan, syn Augustina a Alžběty (II 87, jen rejstřík). Osoby 611, 1220, 1222 proto zůstávají `prob`.
 - **Nenalezeno:** křest Jana, syna Matěje Janečka, 1720–1738 (rejstřík 169-17).
 - **Další krok:** úmrtí Jana a Anny Janečkových v Bukvici čp. 10 (rejstřík 169-17, zemřelí J; věk Jana rozhodne mezi * 1724 a mladším); křest 1724 (169-2, s. 87); Augustin Janeček × Alžběta Záhorská (?) 14. 8. 1717 (I 422, v rejstříku „Anton“ ?).
+
+## 2026-12-29 – Kontrola příjmení předků ve vějíři (na pokyn uživatelky)
+- **Rozsah:** 507 osob, 181 příjmení. (1) Návaznost příjmení otec–dítě a shoda s přepisy: bez rozporu. (2) Každé příjmení čteno na snímku aspoň v jednom zápisu: výřezy ve složce a 5 znovu stažených snímků ARON (Jičíněves 1850, 1871, 1893, 1894, Velešice 1841). Není to nové čtení všech 357 zápisů; křestní jména ani osoby bez zápisu kontrolovány nebyly.
+- **Opraveno:** Janoušek → Janeček (305, 610, 1220, viz výše). Otazník odstraněn: Vobatý (341, 682; 1795 zřetelně „Wobati“), Tančáková (281; „Tančak“ s háčkem). Václav Kykal st. (280) je chalupník, ne zahradník.
+- **Zůstává nejisté:** Brouzová / Bronzová / Broncová (325; 1813 „Broncowy“, 1830 se „z“), Kopjata (394; „Koppata“), Stopová (471), Mazzová (543).
+- **Na snímku neověřeno (výřez ve složce není), 24 osob:** SOA Praha, dnes zastaveno: 50, 51, 63, 93, 101, 103, 121, 125, 126, 187, 201, 203, 205, 206, 211, 249, 251, 255, 413, 415, 481, 503; MZA Brno, jen v prohlížeči: 119, 239. Nejdřív nejisté: 101/202 Voknerová, 203 Millerová, 211 Korotvičková, 251/502 Fuříková, 413 Čaliborová, 415 Hrubišková.
+- Doplněny výřezy a rámečky k pěti zápisům z ARONu.
+
 ## 2026-12-29 (pokračování 5) – Rambouskovi z Chyjic, větev Josefa Komárka (18), ARON
 - **Úmrtí 1200:** Josef Rambousek, pololáník, Chyjice čp. 16, 18. 3. 1771, 35 let (169-3, 5a2c3df3, sn. 349). V čp. 16 se narodil i vnuk Jan 1796.
 - **Vdova Kateřina (1201):** předsvatební výslech 18. 5. 1771 s Václavem, synem Matěje Havelky z Češova (sn. 444); sňatek čp. 16 na s. 587 (sn. 277) stojí pod nadpisem „únor“ s datem 18., což odporuje úmrtí prvního muže i výslechu. Nadpis měsíce nejspíš chybí. Rodné příjmení nikde.
@@ -2056,6 +2064,21 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Stavba knihy 169-3:** zemřelí z Chyjic sn. asi 342–352, zemřelí z Kostelce kolem sn. 370, předsvatební výslechy sn. asi 400–450 (425 = 1759, 429 = 1762, 432 = konec 1763, 444 = 1771).
 - **Další krok:** sňatek Josefa × Kateřiny (asi 1763) hledat u far, kde by mohla být doma nevěsta; pro sousední Žlunice, Vysoké Veselí a Kopidlno rejstřík sňatků pro rok 1763 není, šlo by o čtení po stránkách. Původ Jana Rambouska: rejstřík uvádí v roce 1732 Václava Rambouska v Dolanech.
 - **Upřesnění k úmrtí Judity (2401):** přečten i sn. 342 knihy 169-3 (září 1754 – červenec 1757), Judita ani jiný Rambousek tam není. Prošlé s dokladem je tedy září 1754 – leden 1774; neprojité zůstává 1749 – srpen 1754.
+
+## 2026-12-30 (8:34–8:50) – větev Zdenka Janouška: Karban × Hamplová (54, 55) a Potměšilovi (201, 402, 403), SOA Praha v prohlížeči
+- **Libice-ev 02 (9330), sn. 58–64 a 69–79 přečteny celé** (fol. 55–61: 12. 2. 1860 č. 4 – 11. 2. 1861 č. 8; fol. 66–76: 2. 3. 1862 č. 4 – 12. 2. 1865 č. 4). S dřívějšími sn. 65–68 je tak s dokladem prošlé období 12. 2. 1860 – 12. 2. 1865: **sňatek Karban × Hamplová tam NENÍ.** Nečteno: leden 1860 a starší, od 2/1865 dál (první dítě Václav * 1864 podle MyHeritage, sňatek tedy čekám dřív).
+- **Kde hledat dál:** farnost nevěsty, evangelické knihy Bošína (Mečíř); id knihy zatím neznáme.
+- **Stopa, sn. 64 č. 7, 10. 2. 1861:** Václav Karban, čeledín z Poděbrad, * 18. (?) 6. 1832 Choťánky čp. 28, nemanželský syn Anny Karbanové, dcery Václava, bývalého kováře v Úmyslovicích × Kateřina Březinová. Nejspíš bratr Matěje Karbana-Mrzeny a bratranec 54. Zapsáno `libice_snatek_vaclav_karban_katerina_brezinova_1861`. https://ebadatelna.soapraha.cz/d/9330/64
+- **Další výskyty tamtéž (vztah neznámý):** sn. 58 č. 4, 12. 2. 1860 Matěj Hampl, vdovec, baráčník z Vrbice (?) čp. 17, syn Jiřího (?) Hampla ze Senic čp. 1; sn. 76 č. 5 Anna Mrzenová z Choťánek (dcera † Matěje); sn. 78 č. 14 Anna Kozáková z Choťánek čp. 39, matka Kateřina roz. Hněvsová; sn. 79 č. 2 Jan Zahradníček, baráčník z Choťánek čp. 28 (dům Karbanů).
+- **Kostelní Lhota 08 (7011), rejstřík, písmeno P:** sn. 37 = 1785 – asi 1794, sn. 38 = 1793–1808, sn. 39 = 1808–1815 (sn. 40 = 1815–1827). Přečteno celé. **Křest Anny Potměšilové (201) kolem 1788 tam není.** Anny jsou jen 4. 3. 1785 (fol. 196) a 2. 11. 1785 (fol. 198), pak až 1803, 1805 a 1809.
+- **Kostelní Lhota 01 (7004), obě Anny z roku 1785 vyloučeny:** sn. 194 (fol. 196) otec Matěj Potměšil a Anna, sn. 196 (fol. 198) otec František Potměšil a Alžběta, obojí Písková Lhota.
+- **NALEZENO, sn. 22 (fol. 20):** Kateřina, * 21. 1. 1793, Kostelní Lhota čp. 68, otec Václav Potměšil, usedlík, matka Magdalena, dcera † N. Povolného, služebníka na děkanství v Poděbradech. https://ebadatelna.soapraha.cz/d/7004/22
+- **NALEZENO, sn. 41 (fol. 39):** Matěj, * 1. 6. 1799, čp. 68, titíž rodiče; matka Magdalena Povolná z Poděbrad (?), její otec Vít Povolný, podruh. https://ebadatelna.soapraha.cz/d/7004/41
+- **Závěr:** 403 je nejspíš Magdalena Povolná, nový předek **806 Vít Povolný** (`prob`). Pro ztotožnění mluví jména obou rodičů a obec, proti je číslo domu (68 × 33). Anna se asi narodila před příchodem rodiny do Kostelní Lhoty; křest 1847 zmiňuje „Petmišl z Libice čp. 15“, matka byla z Poděbrad.
+- **Stopy z rejstříku (nečteno v knize):** sňatky Potměšilů: Jiří × Alžběta Suchá 10. 1. 1803 (fol. 123), Václav × Veronika […] 25. 11. 1805 (fol. 17), Václav × Anna Nováková 16. 2. 1809 (fol. 129), Matěj × Anna Skálová 18. 9. 1814 (fol. 88). Křty Potměšilů v Pískové Lhotě: Václav 9. 1. 1788 (fol. 204), František 19. 11. 1789 (fol. 207).
+- **Stavba knihy 7004:** Kostelní Lhota od fol. 1 (snímek = folio + 2, ověřeno na fol. 20, 39 a 109), Písková Lhota kolem fol. 196–200 (snímek = folio − 2).
+- U sn. 194 vrátil skript stránky **HTTP 503**, web zastaven v brzdě do 16:50 (3. odmítnutí za 24 h), dál nic neotevřeno; už načtený snímek dočten z paměti prohlížeče. Otevřeno bylo asi 25 stránek za 16 minut s pauzami 10 s a delšími.
+- **Další krok (nejdřív 31. 12.):** Bošín-ev oddaní asi 1860–1864; Poděbrady kolem 1785–1790 (sňatek Potměšil × Povolná, křest Anny); úmrtí Václava Potměšila 1817, fol. 57.
 
 ## 2026-12-30 – Rambouskovi z Bartoušova (Dolany), větev Josefa Komárka (18), ARON
 
@@ -2070,6 +2093,37 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Neprojito:** sňatky Libáň před rokem 1726 (87-13, sn. 65 a níž), křty ostatních vsí fary Libáň 1711–1735, společný oddíl křtů 1684–1710 (87-2).
 - **Další krok:** křty Libáň asi 1698–1704 (87-2) – hledat Jana, syna Václava Rambouska z Bartoušova; potom sňatky 1722–1725.
 
+## 2026-12-30 (9:12) – SOA Praha: vyhodnocení tempa a chyb 503 (jen z deníku a sdílených poznámek, archiv neotevřen)
+| kdy | kolik snímků, než přišla 503 |
+|---|---|
+| 22. 12. | desítky snímků za den, pak 503 na stránce 6758 |
+| 24. 12. 0:15 | hned první |
+| 24. 12. 13:15 | asi pátý |
+| 25. 12. 23:01 | hned první |
+| 26. 12. 0:45–1:28 | asi 20 snímků, žádná 503 |
+| 29. 12. 21:37 | hned první |
+| 29. 12. 23:22 | čtvrtý |
+| 30. 12. 8:50 | asi pětadvacátý |
+- Pauza byla pokaždé stejná (aspoň 10 s). Chyba nepřichází po určitém počtu snímků, třikrát přišla hned na první. Uživatelka hlásí 503 i při ručním prohlížení. **Pravděpodobně jde o vytížení serveru, ne o reakci na naše tempo; jisté to není** (na stejné síti se mohou dotazy sčítat).
+- Bezpečné tempo z dat určit nejde. Dotaz archivu připraven v `pracovni/dotaz_soa_praha.md`, odesílá uživatelka. Pravidlo brzdy zatím beze změny.
+
+## 2026-12-30 (9:12) – Janouškovi a Karbanovi: znovu přečtené uložené výřezy (archiv neotevřen)
+- **Křest dvojčat 12. 7. 1787 (7572, sn. 5):** měsíc je zřetelně červenec. Matka Kateřina (393) je nejspíš rozená **Musilová** („Musilin“, nejisté). Nově kmotři: Martin Stiskal, sedlák z Vranova; Vojtěch Dlabalec (?) z Komorního Hrádku; Kateřina Pohořalová (?) z Údolnice (?).
+- **Sňatek 4. 2. 1812 (4916, sn. 26):** Jakub Kopjata (394) z Drahňovic čp. 2, asi **slouha** (obecní pastýř, nejisté). Pastýři se často stěhovali, takže Anna se kolem 1794 mohla narodit jinde.
+- **Křest Matěje Karbana 1837 (Libice, fol. 65):** „Lidmilly rozené Hůlowy“ čteno zřetelně. Rozpor Ludmila (1837) × Alžběta (1844) tedy není chyba našeho čtení.
+
+## 2026-12-30 (9:06 a dál) – Roubíčkovi, Novosadovi a Kráčkovi (278, 279, 558, 277, 554 → nově 555), ARON
+- SOA Praha po ranní 503 jsem neotevírala (od 9:19 ji má obsazenou původní konverzace větve Zdenka Janouška: Bošín, Poděbrady).
+- **NALEZENO: sňatek Václav Roubíček × Kateřina Novosadová**, 26. 10. 1788, Miličeves čp. 6 (112-5 = 3dc1ed4a, sn. 10, str. 5), oba 20 let, svobodní; rodiče neuvedeni. Cesta: rejstřík 112-9 (85a4f878), sn. 45, „Raubiczek Wenzl, Trau 5“.
+- **Stavba 112-5:** Milíčeves 1784–1789 = sn. 8 a dál (str. 1 = sn. 8, str. 4–5 = sn. 10), 1790 a dál znovu od str. 1 (sn. 30), str. 4–5 = sn. 32, str. 6–7 = sn. 33. Rejstřík 112-9: H sn. 25, N sn. 38, R sn. 45.
+- **Vedlejší nález:** 2. 5. 1791 čp. 6 Barbora, dcera Václava Novosada, šenkýře × Václav Holec, voják (sn. 31, str. 2). Podporuje jméno Václav u 558. V rejstříku N jsou v Miličevsi křty dětí Novosadových (Franz 7, Johann 11, Wenzl 7, Anna 1 nebo 2) a úmrtí Mathias (nečteno).
+- **Žeretice 52-4797 (f77a8e15), 1756–1774, první otevření:** Hradíšťko a Stříbrnice křty sn. 5 (1756–57), 12 (1767), 13 (1768 – 3/1769), 14 (4/1769 – 8/1770); Žeretice sn. 33 (4–10/1766), 34 (11/1766 – 3/1767), 35, 36 (8/1767 – 2/1768), 37 (1768), 38, 39 (9/1769 – 2/1770), 40 (1770), 41 (1–7/1771); Vrbice sn. 78 (1773–74); oddaní 1772 sn. 100; zemřelí sn. 138, rejstřík zemřelých sn. 142 (několik Kráčků, fol. 111 a 113). Rejstřík křtů jsem nenašla.
+- **NALEZENO:** František Kráček a Anna křtí v Žereticích Jana 2. 6. 1767 (sn. 35) a Františku 13. 12. 1769 (sn. 39) → nová osoba **555 Anna** (`prob`). Druhá rodina: Jan Kráček a Magdalena (křty 14. 8. 1767 a 10. 10. 1769, Jan tehdy už mrtvý).
+- **Křest Václava Roubíčka (asi 1768):** s dokladem přečteny Žeretice 4/1766 – 7/1771 a Hradíšťko se Stříbrnicí 2/1767 – 8/1770. Jediný Václav: **9. 12. 1769 Dolní Hradíšťko, rodiče Jiří Roubíček a Kateřina** (sn. 14, https://aron.vychodoceskearchivy.cz/apu/f77a8e15-ab7b-4b63-bcc6-10e577ca14da/dao/f77a8e15-ab7b-4b63-bcc6-10e577ca14da/file/6c6d1d5d-8273-43dc-bf8a-a8710ba56905). Věk nesedí (18 let 10 měsíců místo 20), proto jen kandidát, viz ISSUES. Vlhošť a Vrbice nečteny.
+- **Stopa:** 19. 3. 1776 Žeretice čp. 19 Barbora, rodiče Jan Roubíček, podruh, a Kateřina (52-4798 = 3db78016, sn. 9); titíž 29. 5. 1770 Josef (52-4797 sn. 40). V čp. 19 bydlel 1802 Václav (278).
+- **Křest Kateřiny Kráčkové (277, 26 let v 5/1803):** 52-4798 sn. 9–14 (17. 3. 1776 – 18. 7. 1777) přečteny celé, **není tam**. Zbývají sn. 5–8 (1775 – začátek 1776) a 15–17.
+- **Další krok:** 52-4798 sn. 5–8 a 15–17 (Kráčkovi); oddaní 52-4797 před rokem 1767; křest Kateřiny Novosadové (fara Jičín, 1768).
+
 ## 2026-12-30 – Rambouskovi z Bartoušova, křty a sňatky v Libáni (předci Josefa Komárka 18, osmé kolo)
 - **Cíl:** křest Jana Rambouska (2400, * asi 1701) a jeho sňatek s Juditou (2401).
 - **Nalezeno (87-2, sn. 82, květen 1701):** 28. 5. 1701 Bartoušov, Anna Kateřina, dcera Václava Rambouska a **Kateřiny**; kmotři na začátku sn. 83. Nejspíš Kateřina, dcera † Václava, † 13. 5. 1736 v Dolanech (uvedeno 36 let). U dětí z let 1715 a 1719 je matkou Ludmila, Václav byl tedy nejspíš ženatý dvakrát; sňatky nečteny.
@@ -2081,6 +2135,16 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Neprojito:** křty Libáň před 3. 9. 1696 a od 11. 5. 1706 do roku 1711 (87-2, sn. 60 a níž, 104 a dál), sňatky před 31. 1. 1723 (87-13, sn. 59 a níž).
 - **Další krok:** křty Libáň květen 1706 – 1711 (kdyby byl Jan mladší, než uvádí zápis o úmrtí), sňatky 1720 – leden 1723.
 
+## 2026-12-30 (9:15–9:58) – Hamplovi a Zedníkovi z Mečíře a Sovenic (větev Zdenka Janouška)
+- **Knihy evangelického sboru Bošín (Mečíř, Sovenice, Doubravany):** 01 = 8574 (N 1784–1799, O 1784–1798, Z 1784–1799), 02 = 8573 (N 1800–1831 + rejstřík), 03 = 8572 (N 1831–1858 + rejstřík), 04 = 8571 (O 1800–1849), 05 = 8570 (O 1850–1874), 06 = 8569 (Z 1800–1843 + rejstřík), 07 = 8567 (N 1858–1873), 09 = 8568 (Z 1844–1886 + rejstřík).
+- **Nalezeno (8570, sn. 42):** sňatek Matěj Karban × Anna Hamplová, Bošín 18. 10. 1863. František Karban (108) už nežil. Matka ženicha je i tady omylem „Součková z Kanína“.
+- **Nalezeno (8572, sn. 58, str. 110, č. 15):** Anna Hamplová, * 10. 4. 1842 Mečíř čp. 22, rodiče Václav Hampl a Marie Zedníková, uvedeni i všichni prarodiče. Pozor na jmenovkyni z téhož dne: Sovenice čp. 39, otec František (str. 111, č. 16).
+- **Nalezeno (8571, sn. 66):** sňatek Václav Hampl (22 let) × Marie Zedníková (20 let), Sovenice čp. 42, 29. (?) 1. 1826.
+- **Rozhodnuto:** matka Anny je Marie (Mariana, * 1806), ne Rozálie. Rozálie Zedníková se 18. 2. 1828 vdala za Jana Buška (?) (8571, sn. 67); „Rozalie“ v křtu vnučky 1873 je omyl.
+- **Příbuzní cestou:** František Zedník × Anna Hamplová z Mečíře čp. 7, 13. 6. 1828 (sn. 68); Jan Hampl, syn Františka z Mečíře, předsvatební výslech 23. 1. 1820 s Kateřinou Kutmanovou (sn. 126).
+- **Přečteno:** 8570 sn. 40–45 (6/1863–5/1864); 8571 sn. 66–71 (9/1824–8/1833), dále orientačně sn. 8, 50, 78, 90.
+- **Archiv:** 503 v 9:26, 9:44, 9:56 a 9:58, vždy jen u některých pomocných souborů stránky nebo u celé stránky; opakování po pauze prošlo. Po čtvrté chybě delší pauza.
+
 ## 2026-12-30 – Libáň dočtena: křty 1706–1710 a sňatky 1720–1723 (předci Josefa Komárka 18, deváté kolo)
 - **Cíl:** křest Jana Rambouska (2400) a jeho sňatek s Juditou (2401).
 - **Nalezeno (87-2, sn. 114):** 9. 7. 1708 Bartoušov, Václav, syn Václava Rambouska a **Ludmily**. Nejspíš ženich z Dolan z roku 1732. Ludmila byla tedy Václavovou ženou nejpozději roku 1708; Kateřina je jako matka doložena naposledy 1701. Druhý sňatek (1701–1708) nečten.
@@ -2090,6 +2154,29 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Vyhodnocení:** Libáň je pro Jana uzavřená, noví předci nepřidáni. Původ z Bartoušova zůstává hypotézou.
 - **Neprojito:** sňatky Libáň před rokem 1720 (87-13, sn. 49 vlevo a níž, kromě sn. 49 vlevo = únor–listopad 1719, přečteno, nic).
 - **Další krok:** Rambouskovy odložit. Rychnovi ve Starém Místě: úmrtí Jiřího a Václava Rychny (123-1), možných otců rychtáře Jana (2404).
+
+### 2026-12-30 (pokračování) – starší Hamplovi, Ládrovi, Zedníkovi a Barákovi (SOA Praha, eBadatelna)
+- **Nalezené sňatky, Křinec 04 (7327):** 28. 1. 1783 Mečíř čp. 6 František Hampl × Dorota, dcera † Václava Ládra, oba helvétského vyznání (sn. 86); 30. 6. 1771 Sovenice čp. 22 Jiří, syn Jiřího Zedníka, × Kateřina, dcera † Jana Baráka (sn. 73). **Noví předci 888 Jiří Zedník starší a 890 Jan Barák** (`doc`); 444 a 445 nově `doc`.
+- **Nalezené křty, Křinec 03 (7326):** František Hampl 1762 (sn. 99; rodiče František a Rozálie, `prob` 440 a 441), Kateřina Ládrová 1762 (sn. 100), Dorota Ládrová 1764 (sn. 111; matka Dorota = 443), Jan Zedník 1773 (sn. 158).
+- **Bošín-ev 01 (8574):** křest Jiřího Hampla 1789 (sn. 39), úmrtí Kateřiny Zedníkové 1787 (sn. 87) a Barbory Zedníkové 1796 (sn. 88, matka roz. Baráková). Bošín-ev 02 (8573): křty Václava Hampla 1804 a Mariany Zedníkové 1806.
+- **Přečtené snímky:** 8573 sn. 16, 21, 22, 103–106; 8574 sn. 9, 11–13, 15, 38–40, 75, 80–88, 95, 106; 7326 sn. 99, 100, 111, 112, 158, 170 a rejstřík 253, 260, 261, 268, 279, 288; 7327 sn. 45–55, 58, 71–73, 86–90 (sn. 45–55 = 5/1759 – 6/1763, čteno na celou stranu, hledáni jen Hampl a Ládr).
+- **Nenalezeno:** sňatek Jan Zedník × Marie Sobotová (asi 1790) v oddavkách Mečíře, Sovenic a Úherců (8574 sn. 11, 12, 15); oddavky Doubravan v 8574 nečteny. Úmrtí Václava Ládra v 8574 není, zemřel před lednem 1783.
+- **Stopy:** další děti Hamplových v rejstříku 7326 (listy 6, 70, 74, 79, 85, 94, 97, 106, 108, 121, 132, 151), Ládrovi listy 15, 19, 33, 41, 44, 51, 109, 118; Kateřina Baráková * asi 1755: listy 45, 48, 51, 54, 70. V Sovenicích žil i Jiří Barák (dcera Kateřina svědkyní 1762, 7327 sn. 54). Katolický Mečíř a Sovenice od 1788: Bošín 02 (4140) a 03 (4141); Doubravany a Košík: Rožďalovice 03 (11181, N 1749–1788), 10 (11192, O 1734–1814), 13 (11196, Z 1732–1806).
+- **Sňatek František Hampl × Rozina Dědková (?) nalezen:** 10. 10. 1756 Sovenice (7327 sn. 37); noví předci `prob` **880 Václav Hampl starší** a **882 Jiří Dědek (?)**. Bratr Václav Hampl × Anna Dědková (?) v říjnu 1761 (sn. 51).
+- **Václav Ládr × Dorota nalezen:** 29. 4. 1749 Zábrdovice (7327 sn. 13): Václav, syn † Jana Ládra z Mečíře, a Dorota, vdova po Jeremiáši Jeřábkovi. Nový předek `prob` **884 Jan Ládr**. Jiný Václav Ládr, syn † Václava ze Zábrdovic, × 21. 6. 1751 Magdalena z Bošína (sn. 21); Matěj Ládr z Mečíře, vdovec, × 9. 9. 1748 Marie ze Sovenic (sn. 11).
+- **Dorota Ládrová (443) je nejspíš rozená Zedníková:** 8. 5. 1746 Zábrdovice, Jeremiáš Jeřábek × Dorota, dcera Václava Zedníka (Křinec 02, 7325 sn. 90). Nový předek `prob` **886 Václav Zedník**. Možní její sourozenci: Václav, syn Václava Zedníka, × 1/1753 a Jan × 15. 10. 1758 (7327 sn. 26, 43).
+- **Křinec 04 (7327) přečten sn. 8–55** (6/1747 – 6/1763, celé strany v prohlížeči, bez zvětšení). Sňatek Jana Baráka × Doroty (890, 891) v něm není, je tedy asi starší: Křinec 02 (7325, O 1691–1746). Rodiče Baráka neznáme; v Sovenicích byli tehdy hospodáři Jiří, Václav († před 11/1748), Petr a Jan Barákovi.
+- **Václav Hampl starší (880)** zemřel před 23. 1. 1752 (dcera Kateřina družičkou, sn. 24); v lednu 1750 není psán jako nebožtík (sn. 17).
+- **Křest Kateřiny Barákové** (445): duben 1755 Sovenice, rodiče Jan a Dorota (Křinec 03, 7326 sn. 57) – `prob`, nová **891 Dorota**. Další Kateřiny Barákové: 27. 11. 1753 Mečíř, rodiče František a Dorota (sn. 48); 6. 8. 1757 Sovenice, rodiče Jan a Kateřina roz. Zemanová (sn. 73; sňatek 18. 1. 1757, 7327 sn. 38). Vyloučeny otcem nebo věkem.
+- **Ládrovi v Zábrdovicích:** 19. 10. 1753 Dorota, rodiče Václav a Marie (7326 sn. 47); 16. 10. 1754 Václav, rodiče Václav a Dorota (sn. 54). Jestli je to náš Václav (442) z Mečíře, nevíme. V 7326 platí snímek = list + 3 (do listu 70 asi, list 71 = sn. 73–74).
+- **Chyby 503** přicházely i při pomalém čtení (většinou u pomocného souboru stránky); po pauze vždy pokračovalo.
+
+## 2026-12-30 – Fagošova větev: křest Jiřího Kubeje nalezen (VM I 5, snímky 50–59 od uživatelky)
+- **Nalezeno (sn. 53, str. 102):** 27. 11. 1777 Juřinka čp. 10, Georgius, syn „Joan. Kubieg Rust.“ a Mariny; kmotři Georg Blabla, sedlák, a Kateřina, manželka. → `jurinka_krest_jiri_kubej_1777`.
+- **Přečteno ve zvětšení, sn. 50–59 (str. 96–115):** 6. 7. 1777 – 8. 9. 1778. Opory: 50 = 6. 7. – 13. 8. 1777, 51 = 13. 8. – 20. 9., 52 = 21. 9. – 10. 11., 53 = 12. 11. – 29. 12. 1777, 54 = 1. 1. – 8. 2. 1778, 55 = 8. 2. – 6. 3., 56 = 7. 3. – 17. 4., 57 = 17. 4. – 7. 6., 58 = 8. 6. – 8. 8., 59 = 10. 8. – 8. 9. 1778. Jiný Georgius Kubej tam není, dítě Martina Juříčka × Barbory z Jarcové také ne.
+- **Vyhodnocení:** s předchozím čtením je to jediný Jiří Kubej ve farnosti VII 1777 – X 1793 (sn. 70–79 jen orientačně). Deset měsíců po svatbě Johann × Marina Blablová (27. 1. 1777); věk při úmrtí 1839 sedí (61, zápis 60 (?)), věk 35 při sňatku 1820 ne. Ztotožnění velmi pravděpodobné, ne výslovně doložené → noví předci 229, 456 a 458 jako `prob`.
+- **Stopy cestou:** sn. 57, 11. 5. 1778: Michael Kubieg, rychtář v Juřince, a Kateřina (kmotři); sn. 59, 8. 9. 1778: Josef, syn Josefa Kubiega a Mariny, Meziříčí čp. 87; sn. 55, 13. 2. 1778: Jan, syn Martina Juříčka, podruha, a Zuzany, Poličná čp. 20 (jiný Martin).
+- **Další krok:** VM I 4 oddaní sn. 452–468 (Martin Juříček × Barbora); rodiče 456 a 458 a sňatky starších Kubejů a Blablů ve VM I 4.
 
 ## 2026-12-30 – Rychnovi ve Starém Místě: možní rodiče rychtáře Jana (2404) (SOA Zámrsk, ARON, desáté kolo)
 - **Úmrtí, 123-1 (1e708df9), oddíl zemřelých:** Jiří Rychna 10. 4. 1723, „přes 94 let“ (sn. 212, s. 27; rok není na straně, plyne z věku dítěte Kateřiny Pávové, křtěné 3. 5. 1721 a zemřelé v březnu ve věku 1 rok 44 týdnů); Václav Rychna 8. 2. 1736, 60 let (sn. 232, s. 66); Kateřina Rychnová 17. 7. 1737, 47 let (sn. 235, s. 72). Zápis na s. 82 (sn. 240) je čtrnáctitýdenní Kateřina, dcera Václava, tedy ne předek. Domy ani příbuzní u nich nejsou.
@@ -2106,6 +2193,27 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - Starší dochovaná gruntovní kniha panství je jen pro zámostskou rychtu 1638–1691 (inv. č. 945: Březka, Dolní Lochov, Ohařice), Staré Místo v ní není.
 - Seznam pro badatelnu: `archivni_dotazy.md`, oddíl „Gruntovní (purkrechtní) knihy panství Veliš-Vokšice“.
 
+## 2026-12-30 – Fagošova větev: sňatek Martina Juříčka a Barbory nalezen (VM I 4, oddaní, snímky 452–468 od uživatelky)
+- **Nalezeno (sn. 464 vlevo):** 13. 1. 1766 Martinus, syn Joannese Juřička, × Barbara, dcera Pauli Waschitza (Vašica), Jarcová; svědek Joannes Juřiček z Jarcové. → `jarcova_snatek_martin_juricek_1766`; noví předci 452 Jan Juříček a 454 Pavel Vašica (`prob`), 227 má příjmení Vašicová.
+- **Proč týž pár jako v křtech 1780 a 1784:** žádný jiný sňatek Martina Juříčka s Barborou z Jarcové od IX 1759 do VIII 1780 (VM I 4 a VM I 6); kmotra 1780 Marina, manželka Jana Fagoše, je podle sňatku 1758 také dcera Pavla Vašici. Proti: mezi svatbou a prvním známým dítětem je 14 let; křty 1766–1777 kvůli nim nečteny.
+- **Přečteno celé:** sn. 452–468, IX 1759 – X 1769. Opory: 452 vlevo = IX 1759 – II 1760, 453 vpravo = III–VI 1760, 454 vlevo = VII–XI 1760, 455 vpravo = XI 1760 – I 1761, 457 vlevo = X 1761 – II 1762, 458 vpravo = IX 1762 – I 1763, 460 vpravo = I–III 1764, 462 = XI 1764 – V 1765, 464 = I–VII 1766, 465 vpravo = XI 1766 – IV 1767, 467 = I–IX 1768, 468 = X 1768 – X 1769. **Pozor, svázáno na přeskáčku:** 452 vpravo a 453 vlevo jsou I–VII 1769. Snímek 455 vlevo opakuje stranu ze sn. 454 (překrytou vloženým lístkem).
+- **Fagošové:** 27. 7. 1760 Jiří, syn Jiřího, × Alžběta, dcera Václava Vlčka z Poličné (sn. 454) → SIDE k 448. 9. 8. 1761 Marina, vdova po Ondřeji Fagošovi, × Jiří Hrubiš (sn. 456); 24. 2. 1767 Pavel, syn Ondřeje Fagoše, × Marina, dcera Jana Holiše (sn. 465), jen stopy.
+- **Blablovi:** 22. 1. 1769 Rosina, dcera Václava Blably, × Josef Mikunda z Krhové (sn. 468) → SIDE k 229. 26. 5. 1767 Anna, dcera Ondřeje Blably, × Martin Vlček z Poličné (sn. 466).
+- **Kubejové z Juřinky (stopy, nezapsáno do stromu):** 10. 6. 1760 vdovec Jiří × Rosina Hotzlavská (sn. 453); **21. 10. 1760 Jiří, syn Ondřeje Blably, × Alžběta, vdova po Johannu Kubejovi** (sn. 454); 13. 2. 1764 Marina, dcera Martina (sn. 460); 28. 11. 1765 Martin, syn † Václava, × Marina Kozáková z Jarcové (sn. 463); **1. 7. 1766 vdovec Johann × Veronika, schovanka Martina Heriana** (sn. 464); 24. 1. 1769 Anna, dcera Martina (sn. 468). Otcem Johanna (228) může být Johann † před X 1760, nebo vdovec z roku 1766.
+- **Vašicovi z Jarcové:** Matěj, syn Pavla, × Kateřina Špůrková 18. 11. 1760 (sn. 455); Jan, syn Pavla, × Anna Švábová 26. 1. 1768 (sn. 467).
+- **Javorkovi:** 30. 9. 1766 Matěj, syn Martina Javorka, × Anna Zelenková, Jarcová (sn. 465), možná bratr Jana (230).
+- **Další krok:** VM I 4 křty str. 141–159 (Martin Juříček, Barbora Vašicová, Johann Kubej asi 1742–1744; nemáme), oddaní 414–421 (Jan Juříček × Eva). V uložených křtech str. 101–140 a 160–200 hledat Barboru, dceru Pavla Vašici (dala by jméno matky), a Johanna Kubeje a Marinu Blablovou (do str. 280); na ně se dřív nečetlo.
+
+## 2026-12-30 – Fagošova větev: křest Barbory Vašicové nalezen (VM I 4, křty, snímky 101–200)
+- **Nalezeno (sn. 157 vlevo):** 2. 12. 1743 Jarcová, Barbara, rodiče Paulus Waschicza a Marina, kmotři Jan Czurnik a Zuzana. → `jarcova_krest_barbora_vasicova_1743`; nová osoba 455 Marina (rodné příjmení neznámé).
+- **Přečteno:** sn. 101–140 a 160–200 (dřív uložené) a 141–159 (nové, od uživatelky), tj. V 1738 – I 1749 bez mezery; sloupce den, obec, dítě, rodiče na všech stranách, klíčové zápisy ve zvětšení i s kmotry. Opory: 107 = I 1739, 119 = I 1740, 129 = I 1741, 138 = I 1742, 147 = I 1743, 157 = XII 1743 / I 1744, 167 = I 1745, 177 = I 1746, 186 = I 1747, 193 = I 1748, 200 = I 1749.
+- **Martin Juříček (226) v tomto úseku není.** Rok jeho narození je nejspíš před V 1738, nebo se narodil jinde. Jan Juříček × Eva, Jarcová: Matouš 12. 9. 1743 (sn. 155) – starší než dosud první známé dítě (1746).
+- **Děti Pavla Vašici a Mariany/Mariny:** Jan 8. 6. 1738 (sn. 101), Matěj 17. 2. 1741 (sn. 130), Barbora 1743 (sn. 157), dvojčata Rosina a Anna 13. 2. 1747 (sn. 186). U prvních tří stejní kmotři. Jiní Vašicové v Jarcové: Jan × Barbora (Josef 28. 2. 1745, sn. 170), Mikuláš × Marianna (Rosina 7. 5. 1748, sn. 195).
+- **Javorkovi (Martin × Kateřina), Jarcová:** Matěj 24. 2. 1743 (sn. 149), Pavel 5. 6. 1745 (sn. 173), Martin 7. 9. 1748 (sn. 198).
+- **Kubejové, Juřinka (stopy):** Johann 9. 11. 1740, rodiče Johann × Kateřina (sn. 127); Anna 16. 2. 1748, Johann × Marianna (sn. 194); Václav × Zuzana: Martin 11. 10. 1743 (sn. 155), Rosina 26. 2. 1746 (sn. 178), Jiří 11. 1. 1748 (sn. 193).
+- **Blablovi, Juřinka (stopy):** Václav × Marianna: Jiří 6. 4. 1747 (sn. 188); Ondřej × Anna: Jiří 11. 5. 1741 (sn. 132), Martin 11. 11. 1743 (sn. 156), Anna IV 1746 (sn. 179), Marianna 30. 12. 1748 (sn. 200); Josef × Marina: Barbora 1742 (sn. 143), Alžběta 1743 (sn. 155), Josef 1745 (sn. 169), Jan 1747 (sn. 187).
+- **Další krok:** uložené křty sn. 201–280 (1749–1761): Johann Kubej (228) a Marina Blablová (229), kvůli nim nečteno; uložené křty do sn. 100 (před V 1738): Martinus Juříček. Od uživatelky: oddaní sn. 414–421, případně 382–446.
+
 ## 2026-12-30 – Komárkova větev: Havlíkovi, Horáčkovi, Knobovi a Hrdí ze Slatin
 - **Oprava staršího zápisu deníku:** Anna Havlíková (299) v rejstříku Slatin je (112A-3378, křest 25. 12. 1791, kniha III s. 9); dřívější „není, s dokladem“ bylo chybné.
 - **Anna Havlíková (299):** křest 25. 12. 1791 Slatiny čp. 44 (112A-3377 sn. 6, s. 9), otec Jan Havlík, chalupník, matka Anna Horáčková; na okraji připsáno „† 21 Dec. 1861“. Úmrtí 20. 12. 1861 čp. 50 (112A-8 sn. 56, s. 100), manželka výměnkáře Jana Krejčího, roz. Havlíková, 70 let.
@@ -2117,6 +2225,40 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Jen z rejstříku, nečteno:** děti Havlíkových 1754–1761 a Horáčkových 1754 a 1756; Jan Horáček † 9. 6. 1792 (IV/6), Anna Horáčková † 12. 9. 1778 (I/144) nebo 21. 11. 1790 (IV/3). Úmrtí Jana Havlíka (598) v rejstříku 1795–1830 není (sn. 33), od roku 1830 neprohlédnuto.
 - **Stopa k Rambouskovým:** 7. 11. 1751 vdovec Matěj Čistecký (?) z Veliše × Ludmila, dcera Jana Rambouska z Chyjic (169-2 sn. 339, s. 666), možná sestra Josefa (1200).
 - **Další krok:** křty Jakuba Havlíka (asi 1723), Kateřiny Knobové (asi 1729), Jana Horáčka ze Střevače a Anny Hrdé v rejstříku Veliše 169-17; úmrtí Horáčkových (112A-8 s. 3 a 6).
+
+## 2026-12-30 – Fagošova větev: uložené křty VM I 4 sn. 1–100 a 201–280 (Juříček, Blabla, Hinek, Kubej)
+- **Nalezeno, vše pravděpodobné:** 11. 2. 1729 Jarcová Martinus, rodiče Joannes Juržiczek a Susanna (sn. 39) → 226, nová 453 Zuzana. 6. 11. 1753 Juřinka Marina, Wenceslaus Blabla a Marina (sn. 235) → 229, nová 459 Marina. 2. 7. 1750 Juřinka Marianna, Mathias Hinek a Barbara (sn. 211) → 231, nová 463 Barbora.
+- **Proti u Martina Juříčka:** při svatbě 1766 by mu bylo skoro 37 let, u dětí 1780 a 1784 51 a téměř 55. Dřívější závěr „narozen asi 1737“ tím padá.
+- **Přečteno:** sn. 5–100 (1723 – V 1738) a 201–280 (I 1749 – III 1762), sloupce den, obec, dítě, rodiče; klíčové zápisy ve zvětšení i s kmotry. Sn. 1–4 poškozené, nečteny celé (sn. 3 jen zběžně). Opory: 7 = XI 1723, 14 = I 1725, 25 = 1727, 38 = 1729, 49 = 1731, 63 = 1734, 79 = 1736, 96 = 1738, 208 = I 1750, 215 = I 1751, 222 = I 1752, 230 = I 1753, 236 = I 1754, 241 = I 1755, 247 = I 1756, 252 = I 1757, 257 = I 1758, 261 = I 1759, 267 = I 1760, 273 = I 1761, 279 = I 1762.
+- **Johann Kubej (228) nerozhodnut, dva kandidáti z Juřinky:** 7. 10. 1751 (Johann × Zuzana, sn. 220) a 26. 9. 1756 (Johann × Alžběta, sn. 251). Johann × Zuzana dál: Josef 23. 1. 1756 (sn. 247), Marina 12. 8. 1761 (sn. 276). Johann × Alžběta: Anna 24. 11. 1754 (sn. 240). Johann × Marina: Voršila 12. 6. 1752 (sn. 226), Zuzana 15. 2. 1755 (sn. 242). Jiní otcové: Jan 5. 7. 1752 (Jiří × Zuzana, sn. 226), Jan 22. 10. 1752 (Václav × Marina, sn. 229), Jan 17. 5. 1757 (Michael × Kateřina, sn. 254).
+- **Václav Blabla × Marina, Juřinka:** Jan 22. 4. (?) 1749 (sn. 203), Rosina 20. 4. 1751 (sn. 217), Marina 1753, Kateřina 24. 2. 1756 (sn. 248), Barbora 20. 8. 1759 (sn. 265), Alžběta 21. 10. 1760 (sn. 271).
+- **Pavel Vašica × Marianna:** Marianna 6. 10. 1734 (sn. 69), Štěpán 9. 12. 1736 (sn. 86), Kateřina 25. 11. 1749 (sn. 208). Před X 1734 žádné dítě → svatba nejspíš kolem 1733–1734.
+- **Juříčkové, stopa:** 3. 5. 1730 Jarcová, nemanželský Jan, matka Kateřina, dcera Jana Juříčka (sn. 45) → buď starší Jan, nebo dva Janové.
+- **Javorkovi (Martin × Kateřina):** Jiří 17. 2. 1751 (sn. 216), Jan 2. 7. 1753 (sn. 233, už v datech), Rosina 10. 2. 1756 (sn. 248), Josef 12. 11. 1758 (sn. 261).
+- **Fagošové, stopy:** Ondřej × Marina: Martin 10. 5. 1751 (sn. 218), Rosina 22. 2. 1753 (sn. 231), Marina 19. 2. 1754 (sn. 236), Josef 24. 3. 1756 (sn. 249), pohrobek Kateřina 9. 7. 1761 (sn. 275). Jan × Marina: Marina 18. 2. 1759 (sn. 262). Jiří × Alžběta: Rosina 10. 7. 1761 (sn. 275).
+- **Další krok:** uložené oddaní sn. 362–381 na sňatek Jan Juříček × Zuzana (před II 1729); od uživatelky oddaní 382–397 (Pavel Vašica × Marina), pak 398–413 (Jan Juříček × Eva).
+
+## 2026-12-30 – VM I 4, oddaní sn. 382–419 (VI 1733 – II 1744, od uživatelky) a uložené sn. 362–381 (VIII 1723 – I 1733)
+- Čteno po celých dvoustranách (sloupec Patria: Jarcová, Juřinka), nálezy ve zvětšení. Číslo snímku = číslo souboru; ražené číslo na pravé straně je u sn. 382–419 o 1 vyšší. Opory let: nadpisy 1734 sn. 383, 1736 sn. 390, 1737 sn. 393, 1738 sn. 397–398, 1739 sn. 402, 1740 sn. 406, 1741 sn. 409, 1742 sn. 411, 1743 sn. 415, 1744 sn. 419.
+- **NALEZENO (sn. 384 vlevo):** 14. 6. 1734 Jarcová, Paulus, syn † Nicolai Waschicza × Marianna, dcera Georgij Kabelacž; svědci Joannes Kabelacž a Wenceslaus Czervenka. → `jarcova_snatek_pavel_vasica_1734`; 455 = Marina Kabeláčová; noví 908 Mikuláš Vašica, 910 Jiří Kabeláč (`prob`).
+- **NALEZENO (sn. 412 vpravo):** 22. 4. 1742 Jarcová, [škrtnuto Georgius] Martinus (?) Javorek × Catharina Schkrobakiana. → `jarcova_snatek_martin_javorek_1742`; 461 = Kateřina Škrobáková (`prob`). „Martinus“ stojí ve sloupci oddávajícího, nejspíš jako oprava jména ženicha.
+- Sn. 414 vpravo: 11. 9. 1742 Jarcová, Joannes Jurzicza × Eva Kabelacziana, vdova; svědci Andreas a Georg Fagosch. Nejspíš Jan Juříček × Eva z křtů 1743–1750.
+- Sn. 369 vlevo: 16. (?) 11. 1727 Jarcová, Georgius Kabelacž, vdovec × Eva, dcera Martina Juřici (?) z Poličné; možná táž Eva a otec Mariny (455). Jen stopa.
+- **Nenalezeno:** Jan Juříček × Zuzana (sn. 362–371; levá strana sn. 362 je z větší části překrytá vloženým listem, sn. 368 zčásti vybledlý); 25. 6. 1726 (sn. 366) je ženich Jan, syn Martina Madierky, ne Juříček. Václav Blabla × Marina, Matěj Hinek × Barbora, Johann Kubej (žádný ženich toho jména) – do II 1744 nejsou.
+- Fagošovi: jediný ženich je Jiří 15. 2. 1729 (sn. 372, už zapsán v SIDE). Jiný první sňatek Jiřího Fagoše v 1723 – II 1744 není. Totožnost s 448 zůstává nedoložená.
+- Další stopy: sn. 391 Kateřina Blablová × Jan Jesch (Gesch?) 22. 1. 1736; sn. 407 Mikuláš Kubej × Anna Kubínová II 1740; sn. 408 Václav Kubej × Zuzana Janošová 25. 9. 1740 a Josef Blabla × Marianna Dvorská 2. 10. 1740; sn. 409 Jan Vašica × Barbora Pačisková (?) 1. 11. 1740 a Ondřej Blabla × Anna Řehanová 6. 11. 1740; sn. 411 Jiří Javorek, vdovec × Anna Urbanová, vdova 30. 7. 1741; sn. 419 Ondřej Kabeláč × Rosina Juřenková (?) 14. 1. 1744.
+- **Další krok:** oddaní sn. 420–435, pak 436–446.
+
+## 2026-12-30 – VM I 4, oddaní sn. 420–437 a 439–445 (III/IV 1744 – IV 1755, od uživatelky)
+- Čísla = čísla souborů; ražené číslo na pravé straně je o 1 vyšší. Čteno po celých dvoustranách, klíčové zápisy ve zvětšení. Opory: „1745“ sn. 421, „1746“ sn. 424–425, „1747“ sn. 427, „1748“ sn. 429, „1749“ sn. 431, „1750“ sn. 434, „1751“ sn. 436, 1752 sn. 439, „1753“ sn. 441, „1754“ sn. 443, „1755“ sn. 445. **Chybí sn. 438** (X 1751 – asi III 1752) a z dřívějška **sn. 381** (I–VI 1733).
+- **NALEZENO (sn. 425 vpravo):** 17. 5. 1746 Juřinka, Wenceslaus Blabla × Marianna Kübingin (?), svědci Andreas Blabla a Martin Kubieg. → `jurinka_snatek_vaclav_blabla_1746`; 459 = Marina Kubejová (?). Příjmení čteno „Kübingin“, výklad Kubieg + -in je pravděpodobný, ne jistý.
+- **Johannové Kubejové z Juřinky (228 dál nerozhodnut):** 23. 11. 1745 mládenec Johann × Marina Fogtiana (sn. 424); **8. 2. 1750 mládenec Johann × Alžběta Machaczkin z Poličné** (sn. 434, svědci Stephan Jurzicza a Martin Machaczek); **2. 11. 1750 vdovec Johann × Zuzana Rzehaniova z Poličné** (sn. 436, svědci Martin a Michael Kubieg). Křty 7. 10. 1751 (Johann × Zuzana) a 26. 9. 1756 (Johann × Alžběta) tedy patří dvěma různým otcům, oba páry jsou doložené. Rozhodnout by mohla úmrtí: zemřelo-li jedno z dětí malé, zůstane druhé.
+- **Nenalezeno:** Matěj Hinek × Barbora (VIII 1723 – IV 1755 kromě sn. 381 a 438; Matěj byl kovář, mohl se ženit jinde); Jiří Fagoš, první sňatek.
+- Fagošovi: 11. 11. 1745 Andreas Fagosch × Marina Pastiržikin, Jarcová, svědek Georg Fagosch (sn. 424); Georg Fagosch svědkem 7. 11. 1752 (sn. 440).
+- Holiš: 29. 1. 1754 Rosina, dcera Mathiase Hollische z Jarcové × vdovec Martin Kössak (?) (sn. 443); Matěj není psán jako zemřelý.
+- Vašicovi, Jarcová: 2. 11. 1745 Kateřina Vašicová, vdova × Jan Tyrala (sn. 424); 10. 1. 1746 Mikuláš × Marina Červenková (sn. 424). Pavel Vašica svědkem 22. 11. 1746 (sn. 426).
+- Další Juřinka: 11. 8. 1745 Jan Hinek, vdovec × Zuzana Sulovská, vdova (sn. 423); 18. 8. 1748 Martin Blabla × Rosina Hrbáčová, Bynina (sn. 430); 9. 8. (?) 1750 Antonín Hinek × Alžběta Slijkin (?) (sn. 435); VIII 1753 Jan, syn † Martina Blably (sn. 442); 15. 1. 1754 Zuzana, dcera † Martina Kubeje × Josef Kutálek (sn. 443); 27. 1. 1754 Michael, syn † Johanna Kubeje × Kateřina Klanicová, dispens pro příbuzenství (sn. 443); 14. 1. 1755 Anna, dcera Václava Hinka × Ondřej Hrziva (sn. 445).
+- **Další krok:** sn. 381 a 438; oddaní před sn. 361 (asi 345–360, odhad 1712–1722) kvůli Janu Juříčkovi × Zuzaně; zjistit, zda je online kniha zemřelých fary Valašské Meziříčí pro asi 1750–1780.
 
 ## 2026-12-30 – Havlíkovi, Horáčkovi, Hrdí a Knobovi: rodiče podle Veliše (větev Josefa Komárka, dvanácté kolo)
 - Rejstřík 169-17 přečten: křty H 1714–1748 (sn. 38–44), křty K 1716–1735 (sn. 78–80 a levá strana sn. 81), sňatky H 1685–1734 (sn. 220 vpravo a 221), sňatky K 7/1708–1735 (sn. 230).

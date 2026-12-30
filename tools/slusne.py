@@ -83,6 +83,9 @@ VOLNE = ("localhost", "127.0.0.1", "::1", "0.0.0.0", "netlify.app", "netlify.com
 UA = "Mozilla/5.0 (rodokmen)"           # jak se představuje slusne.py curl (stejně jako nástroje)
 STOPKY = (30 * 60, 2 * 3600, 8 * 3600)   # stopka po 1., 2. a 3. (i každém dalším) odmítnutí webu během OKNO
 OKNO = 24 * 3600
+# Místní úprava projektu (30. 12. 2026, rozhodnutí uživatelky): eBadatelna vrací 503 i při ručním prohlížení a bez ohledu
+# na tempo (deník 30. 12. 2026). Po 503 proto vždy jen 30 sekund. 403 a 429 beze změny.
+KRATKA_503 = {"soapraha.cz": 30}
 BAN_TEXT = {"archives.cz": re.compile(rb"zablokov[a\xc3\xa1]n|byl[a ]+zablokov|blocked", re.I)}
 OBRAZEK_RE = re.compile(r"\.(jpe?g|png|gif|webp|tiff?|jp2|bmp)(\?|$)|_files/|/tilegroup|/ximage/|zoomify|iipsrv|"
                         r"isrv8\.cgi|/iiif/|/tile|/image/|/thumb|//img\.|/referencedfiles/", re.I)   # ARON: celý sken
@@ -267,6 +270,14 @@ def pockej(url_nebo_host, obrazek=None):
         time.sleep(slot - ted)
 
 
+def _konec_stopky(skupina, duvod, odm, ted):
+    """Do kdy web zastavit: obvykle STOPKY, u KRATKA_503 po HTTP 503 vždy krátce."""
+    kratka = next((v for k, v in KRATKA_503.items() if skupina == k or skupina.endswith("." + k)), None)
+    if kratka is None or "503" not in duvod or re.search(r"\b(403|429)\b", duvod):
+        return ted + STOPKY[min(len(odm), len(STOPKY)) - 1]
+    return ted + kratka
+
+
 def zastav(host, duvod):
     skupina, _ = _skupina(host)
     if not skupina:
@@ -277,7 +288,7 @@ def zastav(host, duvod):
         ted = time.time()
         if st.get("stop", 0) <= ted:   # už zastavený web = odpověď na souběžný dotaz, ne nové odmítnutí
             odm = [t for t in st.get("odmitnuti", []) if t > ted - OKNO] + [ted]
-            st.update(stop=ted + STOPKY[min(len(odm), len(STOPKY)) - 1], duvod=duvod,
+            st.update(stop=_konec_stopky(skupina, duvod, odm, ted), duvod=duvod,
                       kdy=time.strftime("%Y-%m-%d %H:%M"), odmitnuti=odm, poradi=len(odm))
             _uloz(path, st)
     _ohlas(skupina, st)

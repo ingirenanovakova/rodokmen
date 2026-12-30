@@ -122,7 +122,7 @@
   "archiv": "SOA Praha – Sbírka matrik",
   "portal": "eBadatelna",
   "svazek": "Kostelní Lhota 01 – římskokatolická matrika narozených (N) 1785–1822, fara Kostelní Lhota (Kostelní, Písková, Přední a Vrbová Lhota)",
-  "popis": "Dvojstrana na snímek (tištěný formulář „N. II. Geburtsbuch“ od cca 1810); fol. 109 = sn. 111, fol. 110 = sn. 112. Rejstřík v knize Kostelní Lhota 08 (matrikaId 7011; písmeno S = sn. 46–49, P 1815–1827 = sn. 40, starší P před ním).",
+  "popis": "Po obcích, dvojstrana na snímek (tištěný formulář „N. II. Geburtsbuch“). Kostelní Lhota od fol. 1: snímek = folio + 2 (fol. 20 = sn. 22, fol. 109 = sn. 111); Písková Lhota: snímek = folio − 2 (fol. 196 = sn. 194, fol. 200 = sn. 198). Rejstřík v knize Kostelní Lhota 08 (matrikaId 7011; písmeno S = sn. 46–49, P = sn. 37–40: 1785–1794, 1793–1808, 1808–1815, 1815–1827).",
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7004"
  },
  "ebad_7007": {
@@ -1373,6 +1373,71 @@
   "snimku": 382,
   "url": "https://aron.vychodoceskearchivy.cz/apu/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b"
  },
+ "3dc1ed4a": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 112-5 (poř.č. 7796), 1784-1819",
+  "popis": "římskokatolická matrika ODDANÝCH, Nemyčeves (5.1784-10.1818), Milíčeves (5.1784-1.1819), Vitiněves (5.1784-2.1819)\nfol. 51-60 vlepený tisk",
+  "snimku": 62,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/3dc1ed4a-5e12-4e61-ad90-1896a007a7b2"
+ },
+ "f77a8e15": {
+  "archiv": "Státní oblastní archiv v Hradci Králové",
+  "portal": "ARON",
+  "svazek": "Sbírka matrik Východočeského kraje, sign.: 52-4797 (poř.č. 3576), 1756-1774",
+  "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Hradíšťko + Stříbrnice (pouze N do 11.1774), Žeretice (pouze N do 1774), Vlhošť (pouze N do 11.1774), Vrbice (pouze N 2.1756-9.1774), farnost (Hradíšťko, Stříbrnice, Vlhošť, Vrbice, Žereti",
+  "snimku": 144,
+  "url": "https://aron.vychodoceskearchivy.cz/apu/f77a8e15-ab7b-4b63-bcc6-10e577ca14da"
+ },
+ "ebad_8570": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Bošín-ev 05 – evangelická matrika: O 1850–1874 (156 snímků)",
+  "popis": "Česky, dobře čitelné, 2 zápisy na dvojstranu, u snoubenců rodiče a datum narození. Snímek = folio + 1 kolem fol. 39–44 (sn. 40 = 6/1863, sn. 42 = 10/1863, sn. 45 = 5/1864), na konci folio − 2 (sn. 144 = fol. 146, 9/1874). Rejstřík ženichů po letech od sn. 146: 1868–1870; sn. 148 = 1876–1880.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8570"
+ },
+ "ebad_8572": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Bošín-ev 03 – evangelická matrika: N 1831–1858 (161 snímků)",
+  "popis": "Česky, u dítěte oboje prarodiče s čísly domů. Sn. 58 = str. 109–110 (3.–4. 1842), sn. 59 = str. 111–112, sn. 65 = str. 121–122 (3.–5. 1843). Rejstřík kolem sn. 153 (F, I, H): jméno, obec, dům, strana – číslo zápisu.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8572"
+ },
+ "ebad_8571": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Bošín-ev 04 – evangelická matrika: O 1800–1849 (130 snímků)",
+  "popis": "Dvě části: ohlášky (sn. 8 = 1804, sn. 50 = 1844–1845) a kniha oddavek (sn. 66 = 9/1824–1/1826, 67 = 1826–6/1828, 68 = 1828–1829, 69 = 1830–1831, 70 = 1831–1832, 71 = 1833, 78 = 1838–1839, 90 = 1845). Sn. 126: předsvatební výslech Jana Hampla 1820 a rejstřík písmene T.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8571"
+ },
+ "ebad_8573": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Bošín-ev 02 – evangelická matrika: N 1800–1831 (116 snímků)",
+  "popis": "Česky, velmi čitelné. Snímek = list + 2 (sn. 16 = list 14, 12/1803–3/1804). U matky její otec a číslo domu, později připsaná data úmrtí. Rejstřík na konci po písmenech otců: H sn. 103 (1800–1809) a 104 (1810–1824), I/J a K sn. 105–106.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8573"
+ },
+ "ebad_8574": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Bošín-ev 01 – evangelická matrika: N 1784–1799, O 1784–1798, Z 1784–1799 (115 snímků)",
+  "popis": "Po vsích, černobílý snímek, bez rejstříku. Oddaní na začátku mezi opisy nařízení: Mečíř sn. 11, Sovenice sn. 12, Úherce sn. 15. Křty: Mečíř sn. 39–40, Vinařice a Veselice sn. 75. Zemřelí: Doubravany a Košík sn. 83, Jabkenice sn. 95, konec sn. 106.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8574"
+ },
+ "ebad_7326": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Křinec 03 – N 1747–1788 s rejstříkem (292 snímků; Bošín, Křinec, Mečíř, Mutínsko, Nové Zámky, Sovenice, Vestec, Zábrdovice)",
+  "popis": "Latinsky, dvojstrany po měsících, u každého zápisu číslo domu. List je na snímku vpravo, posun kolísá od 2 do 4 (list 97 = sn. 99, 98 = 100, 108 = 111, 109 = 112, 154 = 158, 166 = 170); číslo v rejstříku může znamenat i levou stranu téhož snímku. Rejstřík na konci, písmeno Z sn. 288. Mimo Křinec jen do roku 1787.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7326"
+ },
+ "ebad_7327": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Křinec 04 – O 1747–1788 (100 snímků; Bošín, Křinec, Mečíř, Mutínsko, Nové Zámky, Seletice, Sovenice, Zábrdovice)",
+  "popis": "Psáno česky, bez rejstříku. Opory: sn. 8 = 6–9/1747, 10 = 1–5/1748, 13 = 1–4/1749, 17 = 1–5/1750, 20 = 1–5/1751, 24 = 1–2/1752, 27 = 1–2/1753, 31 = 2–4/1754, 34 = 2–10/1755, 37 = 10–11/1756, 40 = 11/1757 – 1/1758, 44 = 1–2/1759, 58 = 1–8/1764, 71 = konec staré části (11/1770), 72 vpravo = 8–11/1770 (nová část s tabulkou), 73 = 11/1770 – 7/1771, 86 = 7/1782 – 5/1783, 90 = 10/1785 – 5/1787.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7327"
+ },
  "1e4087c1": {
   "archiv": "Státní oblastní archiv v Hradci Králové",
   "portal": "ARON",
@@ -1380,5 +1445,12 @@
   "popis": "římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost (Liběšice, Slatiny) N 3.1769-4.1784 (od 4.1777 také Milíčeves, Nemyčeves a Vitíněves, od 3.1779 Butoves a od 2.1782 Tuř), O 5.1769-2.1784 (ojediněle Jičíněves), Z 3.1769-3.1784, Slatiny + Slatinky (N 5.1784-10.1786, O 10.1784-7.1786, Z",
   "snimku": 91,
   "url": "https://aron.vychodoceskearchivy.cz/apu/1e4087c1-9f52-41c2-9fce-2921b4430368"
+ },
+ "ebad_7325": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Křinec 02 – N 1690–1746, O 1691–1746, Z 1690–1746 (517 snímků; Bošín, Jíkev, Křinec, Mečíř, Mutínsko, Nové Zámky, Sovenice, Vestec, Zábrdovice)",
+  "popis": "Sňatky fol. 1–89, křty fol. 90–359, úmrtí fol. 360–475, rejstřík křtů jen 1690–1720. U sňatků snímek = folio + 3: sn. 88 = 7–9/1745, 89 = 10/1745 – 1/1746, 90 = 1–6/1746.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7325"
  }
 }

@@ -793,7 +793,7 @@
   "druh": "N",
   "datum": "8. 12. 1841",
   "nazev": "Křest Jana Kykala (Volanice)",
-  "shrnuti": "Volanice (farnost Velešice), pag. 862, 8. 12. 1841, č. domu 17. Jan, katolík, chlapec, manželský. Otec Václav Kykal, baráčník z Volanic č. 17, syn Václava Kykala, zahradníka z Volanic č. 90, a jeho ženy Barbory roz. Tančakové (?) z Nemyčevsi č. 67, panství Milíčeves. Matka Barbora, dcera Petra Mlejnka, sedláka z Češova č. 33, a jeho ženy Anny roz. Kučerové z Češova č. 42, oba fary Jičíněves. Kmotři Jan Bičík (?) a Josef Kučera, svobodní synové z Volanic. Křtila babice Anna z Volanic č. 98 (čtení nejisté). Okrajová poznámka: křestní list vydán 5. 4. 1871 k sňatku (viz sňatek Jana Kykala a Anny Havlové 30. 5. 1871). Rok 1841 podle nadpisu stránky; v sčítání 1910 je rok 1840. Výřez a rámeček zatím nejsou (chybí ImageMagick).",
+  "shrnuti": "Volanice (farnost Velešice), pag. 862, 8. 12. 1841, č. domu 17. Jan, katolík, chlapec, manželský. Otec Václav Kykal, baráčník z Volanic č. 17, syn Václava Kykala, chalupníka z Volanic č. 90, a jeho ženy Barbory roz. Tančákové z Nemyčevsi č. 67, panství Milíčeves. Matka Barbora, dcera Petra Mlejnka, sedláka z Češova č. 33, a jeho ženy Anny roz. Kučerové z Češova č. 42, oba fary Jičíněves. Kmotři Jan Bičík (?) a Josef Kučera, svobodní synové z Volanic. Křtila babice Anna z Volanic č. 98 (čtení nejisté). Okrajová poznámka: křestní list vydán 5. 4. 1871 k sňatku (viz sňatek Jana Kykala a Anny Havlové 30. 5. 1871). Rok 1841 podle nadpisu stránky; v sčítání 1910 je rok 1840.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4d3b651f-f0a6-4f47-9982-327c3a127b50/dao/4d3b651f-f0a6-4f47-9982-327c3a127b50/file/b0881d28-4c24-4a1e-9517-e95c74e74c83"
  },
  {
@@ -1811,17 +1811,17 @@
   "datum": "4. 2. 1812",
   "nazev": "Sňatek Josefa Janouška a Anny Kopjatové, Drahňovice",
   "odkaz": "https://ebadatelna.soapraha.cz/d/4916/26",
-  "shrnuti": "4. února 1812 (pag. 101). Ženich Josef Janoušek, 25 let, z Naháče (popis jeho postavení nečten), otec neuveden. Nevěsta Anna, 18 let, dcera Jakuba a Anny Kopjatových (?) z Drahňovic, číslo domu nejasné (2, nebo nevyplněno), panství Šternberk. Svědci Matěj Maršinek (?), kovář z Drahňovic, a Jan Štika (?), chalupník ze Lhoty."
+  "shrnuti": "4. února 1812 (pag. 101). Ženich Josef Janoušek, 25 let, z Naháče, poddaný nejspíš panství Komorní Hrádek; otec neuveden. Nevěsta Anna, 18 let, dcera Jakuba a Anny Kopjatových (psáno „Koppata“) z Drahňovic čp. 2, panství Šternberk; Jakub byl asi slouha, tedy obecní pastýř (čteno nejistě). Svědci Matěj Maršinek (?), kovář z Drahňovic, a Jan Štika (?), chalupník ze Lhoty."
  },
  {
   "klic": "vranov_krest_josef_janousek_1787",
   "svazek": "ebad_7572",
   "snimek": 5,
   "druh": "N",
-  "datum": "12. 7. 1787 (měsíc nejistý)",
+  "datum": "12. 7. 1787",
   "nazev": "Křest dvojčat Josefa a Václava Janouškových, Naháč čp. 17",
   "odkaz": "https://ebadatelna.soapraha.cz/d/7572/5",
-  "shrnuti": "Naháč čp. 17, dvojčata Josef a Václav. Otec František Janoušek, chalupník; matka Kateřina rozená Muschl… (?). Že jde o Josefa Janouška, který se ženil 1812, je pravděpodobné, ne doložené."
+  "shrnuti": "Naháč čp. 17, dvojčata Josef a Václav. Otec František Janoušek, chalupník; matka Kateřina rozená asi Musilová (psáno snad „Musilin“, čteno nejistě). Kmotři Martin Stiskal, sedlák z Vranova, a Vojtěch Dlabalec (?) z Komorního Hrádku, u každého dítěte ještě kmotra. Že jde o Josefa Janouška, který se ženil 1812, je pravděpodobné, ne doložené."
  },
  {
   "klic": "stara_paka_snatek_josef_ludvik_josefa_srnova_1887",
@@ -3196,7 +3196,7 @@
   "druh": "N",
   "datum": "1. 11. 1795",
   "nazev": "Křest Františka Stuchlíka (Pecka čp. 50)",
-  "shrnuti": "Pecka, narození 1774–1797, snímek 114: 1. 11. 1795, dům čp. 50, Franz, syn Franze Stuchlíka, ševce, a Anny, dcery Václava Vobatého (?), kožešníka z Pecky čp. 139 (?). Kmotři Franz Kuntz, kramář, a Franz Münsel, švec. Křtil kaplan Josef Maywald.",
+  "shrnuti": "Pecka, narození 1774–1797, snímek 114: 1. 11. 1795, dům čp. 50, Franz, syn Franze Stuchlíka, ševce, a Anny, dcery Václava Vobatého, kožešníka z Pecky čp. 139 (?). Kmotři Franz Kuntz, kramář, a Franz Münsel, švec. Křtil kaplan Josef Maywald.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/168f36a3-b65f-4651-be01-0513497c4649/dao/168f36a3-b65f-4651-be01-0513497c4649/file/296535cf-f25e-4f90-be1a-e5ad5464a6c8"
  },
  {
@@ -3678,6 +3678,56 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b/dao/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b/file/62bfeba1-bb43-4f1d-9967-bfc287ac9a26"
  },
  {
+  "klic": "kostelni_lhota_krest_katerina_potmesilova_1793",
+  "svazek": "ebad_7004",
+  "snimek": 22,
+  "druh": "N",
+  "datum": "21. 1. 1793",
+  "nazev": "Křest Kateřiny Potměšilové",
+  "shrnuti": "Kostelní Lhota čp. 68, * 21. 1. 1793, pokřtěna 22. 1. 1793 (fol. 20): Kateřina, katolička, manželská. Otec Václav Potměšil, usedlík (incola). Matka Magdalena, dcera zemřelého N. Povolného, služebníka na děkanství v Poděbradech. Kmotři Dorota Nováková, žena sedláka Jana Nováka, a Tomáš Novák, pastýř vepřů (subulcus), oba z Kostelní Lhoty. Pravděpodobně sestra Anny Potměšilové (201): shodují se jména obou rodičů i obec, dům je jiný (68, v letech 1808 a 1818 čp. 33). Výřez je složený: záhlaví, levá a pravá strana.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7004/22"
+ },
+ {
+  "klic": "kostelni_lhota_krest_matej_potmesil_1799",
+  "svazek": "ebad_7004",
+  "snimek": 41,
+  "druh": "N",
+  "datum": "1. 6. 1799",
+  "nazev": "Křest Matěje Potměšila",
+  "shrnuti": "Kostelní Lhota čp. 68, narozen a pokřtěn 1. 6. 1799 (fol. 39): Matěj, katolík, manželský. Otec Václav Potměšil, usedlík (incola). Matka Magdalena Povolná z Poděbrad, její otec Vít Povolný, podruh (inquilinus); její matka není vyplněna. Kmotři Jan Novák, sedlák, a Jan Bureš, sedlák, oba z Kostelní Lhoty. Pravděpodobně bratr Anny Potměšilové (201). Výřez je složený ze záhlaví a řádku zápisu.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7004/41"
+ },
+ {
+  "klic": "libice_snatek_vaclav_karban_katerina_brezinova_1861",
+  "svazek": "ebad_9330",
+  "snimek": 64,
+  "druh": "O",
+  "datum": "10. 2. 1861",
+  "nazev": "Sňatek Václava Karbana a Kateřiny Březinové, Poděbrady",
+  "shrnuti": "Libice (evangelický chrám), 10. 2. 1861, fol. 61, č. 7: Václav Karban, čeledín z Poděbrad, 28½ roku, * 18. (?) 6. 1832 v Choťánkách čp. 28, svobodný, nemanželský syn Anny Karbanové, dcery Václava Karbana, bývalého kováře v Úmyslovicích. Nevěsta Kateřina Březinová, služebná v Poděbradech, 32¾ roku, * 24. 4. 1828, dcera Josefa Březiny, sedláka z Vintéšenovic (?) čp. 2, okres Kutná Hora, a Kateřiny roz. Fráškové (?). Ženich je nejspíš bratranec Matěje Karbana (54). Výřez je složený: nahoře ženich, dole nevěsta.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/9330/64"
+ },
+ {
+  "klic": "milicoves_snatek_vaclav_roubicek_katerina_novosadova_1788",
+  "svazek": "3dc1ed4a",
+  "snimek": 10,
+  "druh": "O",
+  "datum": "26. 10. 1788",
+  "nazev": "Sňatek Václava Roubíčka a Kateřiny Novosadové",
+  "shrnuti": "Milíčeves (Miličeves) čp. 6, 26. 10. 1788, str. 5: Václav Roubíček, katolík, 20 let, svobodný, a Kateřina Novosadová, katolička, 20 let, svobodná. Rodiče ani ženichova obec uvedeni nejsou. Svědci Jan Donat, rychtář, a Matěj Woberst (?). Oddával Jiří Šádek (?). Dům čp. 6 je dům Novosadových i podle křtu dcery 1802 v Žereticích. Rejstřík: 112-9, sn. 45 („Raubiczek Wenzl, Trau 5“). Výřez je složený: záhlaví strany a řádek zápisu.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/3dc1ed4a-5e12-4e61-ad90-1896a007a7b2/dao/3dc1ed4a-5e12-4e61-ad90-1896a007a7b2/file/6e3e54aa-f73f-4fb8-831e-b1e082ab41ad"
+ },
+ {
+  "klic": "milicoves_snatek_vaclav_holec_barbora_novosadova_1791",
+  "svazek": "3dc1ed4a",
+  "snimek": 31,
+  "druh": "O",
+  "datum": "2. 5. 1791",
+  "nazev": "Sňatek Václava Holce a Barbory Novosadové",
+  "shrnuti": "Milíčeves (Miličeves) čp. 6, 2. 5. 1791, str. 2: Václav, syn sedláka Josefa Holce, voják pěšího pluku Gemmingen, 20 (?) let, svobodný, a Barbora, dcera Václava Novosada, šenkýře, 17 let, svobodná. Svědci Jan Donat, rychtář, a Jan Klobouček (?), svobodný. Barbora je nejspíš sestra Kateřiny Novosadové (279) – stejné příjmení i dům. Výřez je složený: záhlaví strany a zápis.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/3dc1ed4a-5e12-4e61-ad90-1896a007a7b2/dao/3dc1ed4a-5e12-4e61-ad90-1896a007a7b2/file/69734ace-0daa-4228-9be9-e36faf162b9f"
+ },
+ {
   "klic": "liban_krest_anna_katerina_rambouskova_1701",
   "svazek": "dfb0f59a",
   "snimek": 82,
@@ -3688,6 +3738,76 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b/dao/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b/file/0f9bee46-c178-46a3-9ed9-2c13852a7079"
  },
  {
+  "klic": "zeretice_krest_jan_kracek_1767",
+  "svazek": "f77a8e15",
+  "snimek": 35,
+  "druh": "N",
+  "datum": "2. 6. 1767",
+  "nazev": "Křest Jana Kráčka",
+  "shrnuti": "Žeretice, pokřtěn 2. 6. 1767 v kostele ve Velešicích, manželský (levá strana před fol. 29): Jan, rodiče František Kráček a Anna. Kmotr Jan Knap z Dřevěnice (?), svědci Matěj Kazda (?) a Anna, manželka Václava Piláře, oba ze Žeretic. Nejspíš bratr Kateřiny Kráčkové (277). Výřez je složený: záhlaví a zápis.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f77a8e15-ab7b-4b63-bcc6-10e577ca14da/dao/f77a8e15-ab7b-4b63-bcc6-10e577ca14da/file/e3fa3839-dd23-4ffd-acb3-4cbfad0fe77b"
+ },
+ {
+  "klic": "zeretice_krest_frantiska_krackova_1769",
+  "svazek": "f77a8e15",
+  "snimek": 39,
+  "druh": "N",
+  "datum": "13. 12. 1769",
+  "nazev": "Křest Františky Kráčkové",
+  "shrnuti": "Žeretice, pokřtěna 13. 12. 1769 v kostele ve Velešicích, manželská (fol. 33): Františka, rodiče František Kráček a Anna. Kmotra Františka, manželka Jiřího Novosada, svědci Anna, manželka Václava Piláře, a Matěj Kaška, všichni ze Žeretic. Nejspíš sestra Kateřiny Kráčkové (277). Výřez je složený: záhlaví a zápis.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f77a8e15-ab7b-4b63-bcc6-10e577ca14da/dao/f77a8e15-ab7b-4b63-bcc6-10e577ca14da/file/4f9c9da5-c9bf-4187-8316-fd4cd3c97227"
+ },
+ {
+  "klic": "bosin_snatek_matej_karban_anna_hamplova_1863",
+  "svazek": "ebad_8570",
+  "snimek": 42,
+  "druh": "O",
+  "datum": "18. 10. 1863",
+  "nazev": "Sňatek Matěje Karbana a Anny Hamplové, Mečíř",
+  "shrnuti": "Evangelický sbor Bošín, 18. 10. 1863 (č. 5, fol. 41). Ženich Matěj Karban, * 26. 10. 1837, helvetského vyznání, syn † Františka Karbana, domkáře z Choťánek čp. 28, a Kateřiny, rozené podle zápisu „Součkové z Kanína“ (stejný omyl jako v křtu 1837; Součková byla ženichova babička). Nevěsta Anna, * 10. 4. 1842, helvetského vyznání, dcera Václava Hampla, výměnkáře z Mečíře čp. 22, a Marie roz. Zedníkové ze Sovenic. Svědci Václav Hampl, sedlák z Mečíře čp. 12, a Josef Mohsin (?), domkář z Choťánek čp. 20. Otec nevěsty Václav Hampl svolení vlastnoručně podepsal. Oddával Samuel z Tardy.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8570/42"
+ },
+ {
+  "klic": "bosin_krest_anna_hamplova_1842",
+  "svazek": "ebad_8572",
+  "snimek": 58,
+  "druh": "N",
+  "datum": "10. 4. 1842 (křest 12. 4.)",
+  "nazev": "Křest Anny Hamplové, Mečíř čp. 22",
+  "shrnuti": "Evangelický sbor Bošín, str. 110, č. 15: Anna, * 10. 4. a pokřtěna 12. 4. 1842, Mečíř čp. 22. Otec Václav Hampl, chalupník, syn † Františka Hampla, sedláka z Mečíře čp. 12, a Doroty Ládrové z Mečíře čp. 12. Matka Marie, dcera † Jana Zedníka, sedláka ze Sovenic čp. 42, a Marie Sobotové z Doubravan. Všichni helvetského vyznání. Kmotři Anna Vlčková, chalupnice z Jeseníka čp. 80, a František Roza (?), chalupník z Mečíře. Téhož dne se v Sovenicích čp. 39 narodila jiná Anna Hamplová (str. 111, č. 16), dcera Františka Hampla z Bošína a Kateřiny Najmonové – nezaměnit.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8572/58"
+ },
+ {
+  "klic": "bosin_snatek_vaclav_hampl_marie_zednikova_1826",
+  "svazek": "ebad_8571",
+  "snimek": 66,
+  "druh": "O",
+  "datum": "29. (?) 1. 1826",
+  "nazev": "Sňatek Václava Hampla a Marie Zedníkové, Sovenice čp. 42",
+  "shrnuti": "Evangelický sbor Bošín, 29. (?) 1. 1826 (č. 1). Ženich Václav, 22 let, syn Františka Hampla, výměnkáře z Mečíře čp. 12. Nevěsta Marie, 20 let, pozůstalá dcera po Janu Zedníkovi, sedlákovi ze Sovenic čp. 42. Oba helvetského vyznání, svobodní. Svědci Jan Hampl ze Sovenic čp. 44 (?) a Josef Jirků (?) z Bošína čp. 5 (?).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8571/66"
+ },
+ {
+  "klic": "bosin_krest_vaclav_hampl_1804",
+  "svazek": "ebad_8573",
+  "snimek": 16,
+  "druh": "N",
+  "datum": "7. 2. 1804",
+  "nazev": "Křest Václava Hampla, Mečíř čp. 12",
+  "shrnuti": "Evangelický sbor Bošín, list 14, č. 6: Václav, * a pokřtěn 7. 2. 1804, Mečíř čp. 12, manželský. Otec František Hampl, sedlák; matka Dorota, dcera Václava Ládra, sedláka z téhož čísla. Oba helvetského vyznání. Kmotři Jan Roza, chalupník z Mečíře čp. 11, Jan Kunc, chalupník ze Sovenic čp. 44, a Barbora, manželka Jiřího Zedníka, sedláka ze Sovenic čp. 42. Později připsáno: † 28. listopadu 1875.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8573/16"
+ },
+ {
+  "klic": "bosin_krest_mariana_zednikova_1806",
+  "svazek": "ebad_8573",
+  "snimek": 21,
+  "druh": "N",
+  "datum": "16. 3. 1806 (křest 17. 3.)",
+  "nazev": "Křest Mariany Zedníkové, Zábrdovice čp. 20",
+  "shrnuti": "Evangelický sbor Bošín, list 19, č. 6: Mariana, * 16. 3. a pokřtěna 17. 3. 1806, Zábrdovice čp. 20, manželská. Otec Jan Zedník, chalupník, evangelického reformovaného vyznání; matka Mariana, dcera po nebožtíku Václavu Sobotovi, chalupníkovi z Doubravan čp. 8, katolíkovi. Kmotři Matěj Knytl, sedlák ze Zábrdovic čp. 23, a Barbora Rozová, selka ze Sovenic. Později připsáno: † 31/1 1889.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8573/21"
+ },
+ {
   "klic": "liban_krest_vaclav_rambousek_1708",
   "svazek": "dfb0f59a",
   "snimek": 114,
@@ -3696,6 +3816,96 @@
   "nazev": "Křest Václava Rambouska v Bartoušově",
   "shrnuti": "Bartoušov (fara Libáň): Václav, syn Václava Rambouska a Ludmily. Nejspíš ten, který se roku 1732 oženil do Dolan.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b/dao/dfb0f59a-40ae-4fe1-93d4-cb1db7c6285b/file/fdf6e907-009d-47cd-95a9-4373d0a71a33"
+ },
+ {
+  "klic": "bosin_krest_jiri_hampl_1789",
+  "svazek": "ebad_8574",
+  "snimek": 39,
+  "druh": "N",
+  "datum": "3. 10. 1789",
+  "nazev": "Křest Jiřího Hampla, Mečíř",
+  "shrnuti": "Evangelický sbor Bošín, Mečíř čp. 11: 3. 10. 1789 Jiří, manželský, evangelík. Otec Franc Hampl; matka Dorota, dcera po nebožtíku Václavu Ládrovi. Kmotři Jiří Zedník, sedlák, Jan Kunc, chalupník, a Mařie Rozová, chalupnice. Na téže dvojstraně další děti týchž rodičů z čp. 12: Barbora (2. 11. 1791), Marie (26. 12. 1793) a Rozálie (30. 3. 1796).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8574/39"
+ },
+ {
+  "klic": "bosin_umrti_barbora_zednikova_1796",
+  "svazek": "ebad_8574",
+  "snimek": 88,
+  "druh": "Z",
+  "datum": "24. 8. 1796",
+  "nazev": "Úmrtí Barbory Zedníkové, Sovenice",
+  "shrnuti": "Evangelický sbor Bošín, Sovenice čp. 42: 24. 8. 1796 zemřela Barbora, dcera Jiřího Zedníka „z manželky jeho zemřelé Kateřiny Barákovy“, 11½ roku, na spukliny, pohřbena 25. srpna. Dokládá rodné příjmení první manželky Jiřího Zedníka.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8574/88"
+ },
+ {
+  "klic": "bosin_umrti_katerina_zednikova_1787",
+  "svazek": "ebad_8574",
+  "snimek": 87,
+  "druh": "Z",
+  "datum": "duben 1787",
+  "nazev": "Úmrtí Kateřiny Zedníkové, Sovenice",
+  "shrnuti": "Evangelický sbor Bošín, Sovenice čp. 22: v dubnu 1787 (den 11., nebo 18., nejisté) zemřela Kateřina, manželka Jiříka Zedníka, 32 let. Nejspíš první manželka Jiřího Zedníka z čp. 42; číslo domu nesouhlasí.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/8574/87"
+ },
+ {
+  "klic": "krinec_krest_jan_zednik_1773",
+  "svazek": "ebad_7326",
+  "snimek": 158,
+  "druh": "N",
+  "datum": "23. 4. 1773",
+  "nazev": "Křest Jana Zedníka, Sovenice",
+  "shrnuti": "Farnost Křinec, 23. 4. 1773, Sovenice čp. 2[2 (?)] (konec čísla je v hřbetu knihy): Jan. Rodiče Jiří Zedník, podruh, a manželka Kateřina, poddaní křineckého panství. Kmotr Jan Malík, sedlák z Bošína; svědci Jakub Hájek, chalupník, a Barbora, manželka kováře Jiřího, ze Sovenic.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7326/158"
+ },
+ {
+  "klic": "krinec_krest_frantisek_hampl_1762",
+  "svazek": "ebad_7326",
+  "snimek": 99,
+  "druh": "N",
+  "datum": "25. 4. 1762",
+  "nazev": "Křest Františka Hampla, Mečíř",
+  "shrnuti": "Farnost Křinec, ves Mečíř: 25. 4. 1762 pokřtěn František, narozený 24. 4., manželský syn Františka Hampla a jeho manželky Rozálie, křineckých poddaných. Kmotr Václav Liška; svědci Václav Ládr a Alžběta, manželka Matěje Novotného.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7326/99"
+ },
+ {
+  "klic": "krinec_krest_katerina_ladrova_1762",
+  "svazek": "ebad_7326",
+  "snimek": 100,
+  "druh": "N",
+  "datum": "31. (?) 7. 1762",
+  "nazev": "Křest Kateřiny Ládrové, Mečíř",
+  "shrnuti": "Farnost Křinec, ves Mečíř, konec července 1762 (den čten 31.): Kateřina, manželská dcera Václava Ládra a jeho manželky Doroty, křineckých poddaných, narozená téhož dne. Kmotra Kateřina, manželka Jana Šmelhause; svědci Ludmila, manželka Josefa Císaře, a Matěj Turnovský.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7326/100"
+ },
+ {
+  "klic": "krinec_krest_dorota_ladrova_1764",
+  "svazek": "ebad_7326",
+  "snimek": 111,
+  "druh": "N",
+  "datum": "10. 6. 1764",
+  "nazev": "Křest Doroty Ládrové, Mečíř",
+  "shrnuti": "Farnost Křinec, ves Mečíř: 10. 6. 1764 narozena a pokřtěna Dorota, manželská dcera Václava Ládra a jeho manželky Doroty, křineckých poddaných. Kmotra Kateřina, manželka Pavla Mikoty (?); svědci Anna, manželka Matěje Turnovského, a František Hampl.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7326/111"
+ },
+ {
+  "klic": "krinec_snatek_jiri_zednik_katerina_barakova_1771",
+  "svazek": "ebad_7327",
+  "snimek": 73,
+  "druh": "O",
+  "datum": "30. 6. 1771",
+  "nazev": "Sňatek Jiřího Zedníka a Kateřiny Barákové, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice čp. 22: 30. 6. 1771 oddáni Jiří, syn sedláka Jiřího Zedníka, a Kateřina, dcera zemřelého Jana Baráka, oba ze Sovenic, křinečtí poddaní. Svědci Tomáš Lorenc (?), tesař, a Jiří Vitauský (?), pekař, oba z Křince.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7327/73"
+ },
+ {
+  "klic": "krinec_snatek_frantisek_hampl_dorota_ladrova_1783",
+  "svazek": "ebad_7327",
+  "snimek": 86,
+  "druh": "O",
+  "datum": "28. 1. 1783",
+  "nazev": "Sňatek Františka Hampla a Doroty Ládrové, Mečíř",
+  "shrnuti": "Farnost Křinec, Mečíř čp. 6: 28. 1. 1783 oddáni sedlák František Hampl a Dorota, dcera zemřelého sedláka Václava Ládra, oba nekatolíci helvétského vyznání z Mečíře. Svědci Josef Schmelhaus a František Czerwinka, chalupníci (?), katolíci.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7327/86"
  },
  {
   "klic": "ostruzno_umrti_jiri_rychna_1723",
@@ -3728,6 +3938,16 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1e708df9-af53-4cbe-8f3f-df6cc9ed98ba/dao/1e708df9-af53-4cbe-8f3f-df6cc9ed98ba/file/a986aa2c-964c-4a93-81ba-f6c8e1f78855"
  },
  {
+  "svazek": "zao_N_VM_1770",
+  "druh": "N",
+  "datum": "27. 11. 1777",
+  "nazev": "Křest Jiřího, syna Johanna Kubeje",
+  "shrnuti": "Juřinka čp. 10, 27. 11. 1777: pokřtěn Jiří (Georgius), syn sedláka Johanna Kubeje a Mariny; kmotři Georg Blabla, sedlák, a jeho manželka Kateřina. Křtil děkan Dominik Deml. VM I 5, snímek 53, str. 102. Rodiče se vzali 27. 1. 1777. Že jde o Jiřího Kubeje (114), je velmi pravděpodobné, ne výslovně doložené.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 53,
+  "klic": "jurinka_krest_jiri_kubej_1777"
+ },
+ {
   "klic": "ostruzno_krest_vaclav_bares_1730",
   "svazek": "1e708df9",
   "snimek": 139,
@@ -3738,13 +3958,44 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1e708df9-af53-4cbe-8f3f-df6cc9ed98ba/dao/1e708df9-af53-4cbe-8f3f-df6cc9ed98ba/file/851bbbdd-9207-4783-aa9e-892f07b4b193"
  },
  {
-  "klic": "stipa_krest_anna_oskerova_1771",
-  "svazek": "mza_stipa_4710",
-  "druh": "N",
-  "datum": "5. 3. 1771",
-  "nazev": "Křest Anny Oškerové, dcery Josefa, Štípa 1771",
-  "shrnuti": "5. března 1771: křest Anny, dcery sedláka Josefa Oškery a Anny. Ves zapsána jako Ostrata, kmotři ale byli Václav Stopa, sedlák „odtud“, a jeho žena Kateřina, stejní jako u Josefova syna z Veselé v roce 1774. Štípa, kniha 4710, snímek 40.",
-  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4707"
+  "klic": "krinec_snatek_frantisek_hampl_rozina_dedkova_1756",
+  "svazek": "ebad_7327",
+  "snimek": 37,
+  "druh": "O",
+  "datum": "10. 10. 1756",
+  "nazev": "Sňatek Františka Hampla a Roziny Dětkové, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice: 10. 10. 1756 oddáni František, pozůstalý syn po zemřelém Václavu Hamplovi z Mečíře, a Rozina, dcera Jiřího Dětka ze Sovenic, křinečtí poddaní. Družba Jan Šimáček (?) z Křince, družička Eleonora, dcera Tomáše Lorce ze Sovenic.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7327/37"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "O",
+  "datum": "13. 1. 1766",
+  "nazev": "Sňatek Martina Juříčka a Barbory Vašicové",
+  "shrnuti": "Jarcová (fara Valašské Meziříčí), 13. 1. 1766: Martin, syn Jana Juříčka, a Barbora, dcera Pavla Vašici, z Jarcové. Svědci Jan Kudrna z Krásna a Jan Juříček z Jarcové. Oddával kooperátor Josef Křenek. VM I 4, oddaní, snímek 464, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 464,
+  "klic": "jarcova_snatek_martin_juricek_1766"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "O",
+  "datum": "27. 7. 1760",
+  "nazev": "Sňatek Jiřího Fagoše, syna Jiřího, a Alžběty Vlčkové",
+  "shrnuti": "27. 7. 1760: Jiří, syn Jiřího Fagoše z Jarcové, a Alžběta, dcera Václava Vlčka z Poličné. Svědci Jan Kubla a Ondřej Jinek z Poličné. Oddával kooperátor Karel Kayl. VM I 4, oddaní, snímek 454, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 454,
+  "klic": "jarcova_snatek_jiri_fagos_1760"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "O",
+  "datum": "22. 1. 1769",
+  "nazev": "Sňatek Josefa Mikundy a Rosiny Blablové",
+  "shrnuti": "22. 1. 1769: Josef, syn Jiřího Mikundy z Krhové, a Rosina, dcera Václava Blably z Juřinky, propuštěná do Krhové. Svědci Jiří Holčák a Václav Andrla z Krhové. Oddával kooperátor Antonín Marek. VM I 4, oddaní, snímek 468, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 468,
+  "klic": "jurinka_snatek_rosina_blablova_1769"
  },
  {
   "klic": "slatiny_krest_anna_havlikova_1791",
@@ -3807,6 +4058,16 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/dc9c2897-bf03-4767-b631-b2192529250c"
  },
  {
+  "svazek": "zao_2167",
+  "druh": "N",
+  "datum": "2. 12. 1743",
+  "nazev": "Křest Barbory Vašicové",
+  "shrnuti": "Jarcová (fara Valašské Meziříčí), 2. 12. 1743: Barbora, dcera Pavla Vašici a Mariny. Kmotři Jan Czurnik a Zuzana, manželka, z Jarcové. Křtil kooperátor Karel Titl. VM I 4, křty, snímek 157, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 157,
+  "klic": "jarcova_krest_barbora_vasicova_1743"
+ },
+ {
   "klic": "velis_snatek_jan_horacek_anna_hrda_1753",
   "svazek": "4da69625",
   "snimek": 345,
@@ -3857,6 +4118,66 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/61f68cc1-534f-4a0f-85eb-de63297c53d7/dao/61f68cc1-534f-4a0f-85eb-de63297c53d7/file/c1e87cb0-a7c1-4916-a9a4-336226578141"
  },
  {
+  "svazek": "zao_2167",
+  "druh": "N",
+  "datum": "11. 2. 1729",
+  "nazev": "Křest Martina Juříčka",
+  "shrnuti": "Jarcová (fara Valašské Meziříčí), 11. 2. 1729: Martin, syn Jana Juříčka a Zuzany. Kmotři Jan Knápek z Krásna a Veronika Přerovská z Meziříčí. Měsíc podle nadpisu „Februarius“ na předchozím snímku. VM I 4, křty, snímek 39, levá strana, první zápis.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 39,
+  "klic": "jarcova_krest_martin_juricek_1729"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "N",
+  "datum": "6. 11. 1753",
+  "nazev": "Křest Mariny Blablové",
+  "shrnuti": "Juřinka (fara Valašské Meziříčí), 6. 11. 1753: Marina, dcera Václava Blably a Mariny. Kmotři Jiří Dvorský a Rosina, manželka, z Krhové. VM I 4, křty, snímek 235, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 235,
+  "klic": "jurinka_krest_marina_blablova_1753"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "N",
+  "datum": "2. 7. 1750",
+  "nazev": "Křest Marianny Hinkové",
+  "shrnuti": "Juřinka (fara Valašské Meziříčí), 2. 7. 1750: Marianna, dcera Matěje Hinka a Barbory. Kmotři Jan Vivala (?) a Alžběta Mikč… (?). VM I 4, křty, snímek 211, levá strana, poslední zápis.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 211,
+  "klic": "jurinka_krest_marianna_hinkova_1750"
+ },
+ {
+  "klic": "krinec_krest_katerina_barakova_1755",
+  "svazek": "ebad_7326",
+  "snimek": 57,
+  "druh": "N",
+  "datum": "14. (?) 4. 1755",
+  "nazev": "Křest Kateřiny Barákové, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice: v dubnu 1755 (den přepisovaný, nejspíš 14.) narozena a téhož dne pokřtěna Kateřina, dcera Jana Baráka a Doroty, křineckých poddaných. Kmotra Ludmila, manželka Václava Podmníšila (?) ze Sovenic, svědci Marie, vdova po Karlu Zavadilovi z Křince, a Jan Kunzý (?) z Jitolzi (?).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7326/57"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "O",
+  "datum": "14. 6. 1734",
+  "nazev": "Sňatek Pavla Vašici a Marianny Kabeláčové",
+  "shrnuti": "14. 6. 1734, Jarcová (fara Valašské Meziříčí): Pavel, syn zemřelého Mikuláše Vašici, a Marianna, dcera Jiřího Kabeláče. Svědci Jan Kabeláč a Václav Červenka z Jarcové. Měsíc podle nadpisu na snímku. VM I 4, oddaní, snímek 384, levá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 384,
+  "klic": "jarcova_snatek_pavel_vasica_1734"
+ },
+ {
+  "svazek": "zao_2167",
+  "druh": "O",
+  "datum": "22. 4. 1742",
+  "nazev": "Sňatek Martina (?) Javorka a Kateřiny Škrobákové",
+  "shrnuti": "22. 4. 1742, Jarcová (fara Valašské Meziříčí): mládenec Javorek a Kateřina Škrobáková. Křestní jméno ženicha „Georgius“ je škrtnuté a hned vedle, už ve sloupci oddávajícího, stojí „Martinus“ – nejspíš oprava jména ženicha. Svědci Jiří Urban a Martin Kozák z Jarcové. VM I 4, oddaní, snímek 412, pravá strana.",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 412,
+  "klic": "jarcova_snatek_martin_javorek_1742"
+ },
+ {
   "klic": "velis_krest_jakub_havlik_1722",
   "svazek": "9c6ffe8c",
   "snimek": 169,
@@ -3897,6 +4218,16 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/783cdd17-bf8f-4249-bf2c-c36d926f88d2"
  },
  {
+  "svazek": "zao_2167",
+  "druh": "O",
+  "datum": "17. 5. 1746",
+  "nazev": "Sňatek Václava Blably a Marianny Kubejové (?)",
+  "shrnuti": "17. 5. 1746, Juřinka (fara Valašské Meziříčí): mládenec Václav Blabla a dívka Marianna, příjmení psáno „Kübingin“ (?), nejspíš Kubejová. Svědci Ondřej Blabla a Martin Kubej z Juřinky. Rodiče neuvedeni. Měsíc a rok podle nadpisů. VM I 4, oddaní, snímek 425, pravá strana (ražené číslo 426).",
+  "odkaz": "https://digi.archives.cz/da/",
+  "snimek": 425,
+  "klic": "jurinka_snatek_vaclav_blabla_1746"
+ },
+ {
   "klic": "velis_snatek_jakub_havlik_anna_pechanova_1708",
   "svazek": "9c6ffe8c",
   "snimek": 195,
@@ -3905,6 +4236,16 @@
   "nazev": "Sňatek Jakuba Havlíka ze Židovic a Anny Pecháňové ze Slatin",
   "shrnuti": "Fara Veliš: Jakub Havlík ze Židovic, syn Václava Havlíka, a Anna, dcera Jana Pecháně (?) ze Slatin.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/273d5be2-0aec-4cea-ab7a-a50d7d1ee055"
+ },
+ {
+  "klic": "krinec_snatek_vaclav_ladr_dorota_jerabkova_1749",
+  "svazek": "ebad_7327",
+  "snimek": 13,
+  "druh": "O",
+  "datum": "29. 4. 1749",
+  "nazev": "Sňatek Václava Ládra a vdovy Doroty Jeřábkové, Zábrdovice",
+  "shrnuti": "Farnost Křinec, Zábrdovice: 29. 4. 1749 oddáni poctivý mládenec Václav, pozůstalý syn po nebožtíku Janu Ládrovi z Mečíře, a Dorota, vdova po Jeremiáši Jeřábkovi ze Zábrdovic, křinečtí poddaní. Družba Jan Vonka z Křince, družička Dorota, dcera Jana Šlechara (?) z Mečíře. Výřez je složený ze záhlaví stránky a zápisu.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7327/13"
  },
  {
   "klic": "velis_krest_jan_horak_1696",
@@ -3917,6 +4258,16 @@
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/35a302df-8960-4431-b2d2-bf69108faf79"
  },
  {
+  "klic": "krinec_snatek_jeremias_jerabek_dorota_zednikova_1746",
+  "svazek": "ebad_7325",
+  "snimek": 90,
+  "druh": "O",
+  "datum": "8. 5. 1746",
+  "nazev": "Sňatek Jeremiáše Jeřábka a Doroty Zedníkové, Zábrdovice",
+  "shrnuti": "Farnost Křinec, Zábrdovice, fol. 87: 8. 5. 1746 oddáni vdovec Jeremiáš Jeřábek ze Zábrdovic a Dorota, vlastní dcera Václava Zedníka také ze Zábrdovic, oba poddaní. Družba Jan Vonka, kovář z Křince, družička Dorota Lacinová (?) z Podlužan. První sňatek Doroty, která se roku 1749 jako vdova provdala za Václava Ládra.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/90"
+ },
+ {
   "klic": "velis_umrti_matej_horak_1719",
   "svazek": "9c6ffe8c",
   "snimek": 256,
@@ -3925,6 +4276,15 @@
   "nazev": "Úmrtí Matěje Horáka v Chyjicích",
   "shrnuti": "Chyjice (fara Veliš): Matěj Horák, 59 let, zaopatřen svátostmi, pochován u kostela v Chyjicích.",
   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/52fe2831-dcf6-4204-a324-ee8f91f02fd2"
+ },
+ {
+  "klic": "stipa_krest_anna_oskerova_1771",
+  "svazek": "mza_stipa_4710",
+  "druh": "N",
+  "datum": "5. 3. 1771",
+  "nazev": "Křest Anny Oškerové, dcery Josefa, Štípa 1771",
+  "shrnuti": "5. března 1771: křest Anny, dcery sedláka Josefa Oškery a Anny. Ves zapsána jako Ostrata, kmotři ale byli Václav Stopa, sedlák „odtud“, a jeho žena Kateřina, stejní jako u Josefova syna z Veselé v roce 1774. Štípa, kniha 4710, snímek 40.",
+  "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4707"
  },
  {
   "klic": "velis_umrti_tomas_hukal_1717",

@@ -160,11 +160,12 @@ Vše je online na SOA Praha (eBadatelna), jen se to musí projít v prohlížeč
 - Sňatek Vojtěch × Kateřina: Deštná 11 (id 3134), v rejstříku hledat i pod „Adalbert“ (latinsky/německy Vojtěch).
 - Starší: sňatky Jan Čarhoun × Alžběta a Jakub Vondruška × Barbora (před asi 1805).
 
-## Fagošova větev – další snímky (ZA Opava, digi.archives.cz, fara Valašské Meziříčí), stav 29. 12. 2026
-1. **VM I 5 (inv. č. 2168), křty, snímky 50–59** (ražené číslo vpravo nahoře = číslo snímku, tedy 50–59; dřívější údaj „snímek + 72“ tu neplatí): křest **Georgius**, rodiče **Kubieg Joannes × Marina**, Juřinka (čp. 10), asi X 1777 – IX 1778. Potvrdil by sňatek 1777 jako sňatek rodičů Jiřího (osoby 228, 229). Zároveň si všímat dětí Martina Juříčka × Barbory z Jarcové.
-2. **VM I 4 (inv. č. 2167), oddaní, snímky 452–468** (1759–1769): **Martinus Juřiček × Barbara**, Jarcová (rodiče Martina a příjmení Barbory). Ve VM I 6 od I 1770 do VIII 1780 sňatek není (všechny strany přečteny ve zvětšení). Nejstarší známé dítě je až z června 1780, proto je možná i svatba kolem 1775–1780 v jiné farnosti, odkud byla nevěsta.
-3. **VM I 4, oddaní, snímky 414–421** (asi 1743–1746, odhad): **Joannes Juřiček × Eva**, Jarcová.
-4. **VM I 4, oddaní, snímky 382–446** (1733–1755): první sňatek **Georgius Fagosch**, Jarcová (i Juřičkové cestou).
+## Fagošova větev – další snímky (ZA Opava, digi.archives.cz, fara Valašské Meziříčí), stav 30. 12. 2026
+1. **VYŘEŠENO 30. 12. 2026:** VM I 5, snímky 50–59 přečteny; křest Jiřího Kubeje 27. 11. 1777, Juřinka čp. 10 (sn. 53).
+2. **VYŘEŠENO 30. 12. 2026:** VM I 4, oddaní, snímky 452–468 přečteny; sňatek Martina Juříčka a Barbory Vašicové 13. 1. 1766 (sn. 464).
+3. **VYŘEŠENO 30. 12. 2026:** VM I 4, křty, snímky 141–159 přečteny; křest Barbory Vašicové 2. 12. 1743 (sn. 157).
+4. **VM I 4 (inv. č. 2167), oddaní:** snímky 382–437 a 439–468 PŘEČTENY 30. 12. 2026. Zbývá: **a) 381 a 438** (chybějící stránky: I–VI 1733 a X 1751 – III 1752); **b) asi 345–360** (odhad 1712–1722, hranice křtů a oddaných neověřená): **Joannes Juržiczek × Susanna**, Jarcová (453).
+5. **Kniha zemřelých fary Valašské Meziříčí pro asi 1750–1780** (signatura ani dostupnost online neověřena): rozhodla by o Johannu Kubejovi (228; zemřelo malé dítě * 1751, nebo * 1756?) a mohla by dát věk při úmrtí Johanna Kubeje st. (456, † před 1777), Václava Blably (458, † 1760–1777), Martina Javorka (460, † před VIII 1775) a Jiřího Fagoše (448, † před XI 1780).
 
 ## Větev Zdenka Janouška – přehled nejasností (osoby 12, 13 a předci), stav 29. 12. 2026
 Seřazeno podle přínosu. Vše v části A je SOA Praha (eBadatelna, jen v prohlížeči). „Ověřeno“ = knihu už někdo z nás otevřel nebo viděl její popis; „odhad“ = knihu je potřeba teprve najít.
@@ -172,9 +173,9 @@ Seřazeno podle přínosu. Vše v části A je SOA Praha (eBadatelna, jen v proh
 ### A. Dá se řešit online
 | # | Co je nejasné | Co to rozhodne | Kniha | Online | Co už se prošlo |
 |---|---|---|---|---|---|
-| 1 | Matka Anny Hamplové (55): Rozálie, nebo Mariana? Na tom stojí i 110, 111, 220–223, 444–447 (z velké části cizí strom). | Sňatek Matěj Karban × Anna Hamplová (asi 1860–1864), pak křest Anny (asi 1840, Mečíř) | Libice-ev 02 (9330, O 1845–1867); jinak evangelické knihy Bošína | 9330 ověřeno, Bošín po 1831 odhad | 9330 sn. 65–68 (5/1861 – 2/1862) s dokladem není; dál sn. 69–80, pak 64–58 |
+| 1 | **Vyřešeno 30. 12. 2026:** matka Anny Hamplové (55) je Marie (Mariana) Zedníková (111), ne Rozálie. Hamplovi, Ládrovi, Zedníkovi a Barákovi doloženi do doby kolem 1760–1771. Zbývají rodná příjmení Rozálie Hamplové (441) a Doroty Ládrové (443) a Marie Sobotová (223) s rodiči (jen z cizího stromu) | Sňatky Hampl × Rozálie a Ládr × Dorota (před 5/1759); sňatek Jan Zedník × Marie Sobotová (1790 podle MyHeritage) a její křest 1773 v Doubravanech | Křinec 04 (7327, O 1747–1788, od sn. 44 dolů), Rožďalovice 03 (11181, N 1749–1788) a 10 (11192, O 1734–1814), Bošín-ev 06 (8569, Z 1800–1843) | ověřeno | křest Anny 1842 (8572 sn. 58), sňatky 1863 (8570 sn. 42) a 1826 (8571 sn. 66) přečteny |
 | 2 | **Z větší části vyřešeno 29. 12. 2026** (snímky od uživatelky): matka je Sochová, její otec Jan Socha (?) (430). Zbývá, zda Kateřina Kovaříková (107) je ta pokřtěná 1795 | Mladší Kateřina kolem 1799 nebo úmrtí té z 28. 12. 1795 | Skramníky 11 (11920) N sn. 33–34, Z sn. 90–95 | ověřeno | křest 1795 a sňatek 1785 přečteny; N 1797–1813 jen orientačně |
-| 3 | Anna Potměšilová (201): křest a příjmení matky Magdaleny (403); úmrtí otce Václava (402) | Křest asi 1788, Kostelní Lhota čp. 33; úmrtí 10. 3. (?) 1817, fol. 57 | rejstřík Kostelní Lhota 08 (7011), P před sn. 40 (sn. 39, pak 38 – odhad) → Kostelní Lhota 01 (7004); kniha zemřelých Kostelní Lhoty 1817 | 7011 a 7004 ověřeno, zemřelí odhad | sn. 40 = P 1815–1827, rok 1788 na něm není |
+| 3 | **Z části vyřešeno 30. 12. 2026:** matka Magdalena (403) je nejspíš Povolná, její otec Vít (806). Zbývá potvrdit, že rodina z čp. 68 je ta naše (čp. 33) | Křest Anny (201) asi 1788 a sňatek Potměšil × Povolná, nejspíš Poděbrady (nebo Libice); úmrtí Václava 10. 3. (?) 1817, fol. 57 | matriky Poděbrad 1780–1790; kniha zemřelých Kostelní Lhoty 1817 | odhad | rejstřík 7011 sn. 37–40, písmeno P 1785–1827: Anna 1787–1793 není; Anny 4. 3. a 2. 11. 1785 mají jiné otce (7004 sn. 194, 196) |
 | 4 | Vokner, nebo Vobner? (101, 202) a Millerová (203) | Křest Marie 7. 3. 1820 | Kovanice 03 (7143) oddíl Chvalovice od sn. 100; Kostelní Lhota 01 (7004), rok 1820; Pňov | první dvě ověřeno, Pňov odhad | Hořátev 1820 (7144 sn. 123) s dokladem, Kovanice 1820 orientačně |
 | 5 | Rodiče Josefa Janouška (392, 393) jsou jen pravděpodobní | Úmrtí Josefa (po 1843), sňatek František × Kateřina (před 1785) | rejstřík ve Vranově 04 (7575) je až od 1786; starší kniha a zemřelí | 7575 ověřeno, ostatní odhad | sňatek 1812 otce neuvádí |
 | 6 | Příjmení Anny, matky Anny Kopjatové (395) | Křest Anny asi 1794, Drahňovice | křty farnosti Divišov | odhad (oddaní Divišov online jsou) | nic |
