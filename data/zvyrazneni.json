@@ -5212,5 +5212,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_umrti_vaclav_holis_1745": {
+  "boxes": [
+   [
+    0.01,
+    0.2,
+    0.98,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_eva_fagosova_1747": {
+  "boxes": [
+   [
+    0.01,
+    0.27,
+    0.98,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_marina_fagosova_1782": {
+  "boxes": [
+   [
+    0.01,
+    0.33,
+    0.98,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

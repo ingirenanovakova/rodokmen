@@ -4825,5 +4825,35 @@
   "nazev": "Křest Kateřiny Barbory Sobotové, Doubravany čp. 17",
   "shrnuti": "Farnost Rožďalovice, Doubravany čp. 17: 4. 8. 1775 pokřtěna Kateřina Barbora, otec Václav Sobota, chalupník (casarius), matka Kateřina. Kmotra Barbora, manželka Josefa Budeho (?), myslivce, a Jan Rybín (?), oba z Křince. Stejná kmotra jako u dcer 1770 a 1773.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/11181/141"
+ },
+ {
+  "snimek": 135,
+  "datum": "3. 7. 1745",
+  "nazev": "Úmrtí Václava Holiše, zabitého bleskem",
+  "shrnuti": "3. 7. 1745, Jarcová (fara Valašské Meziříčí): Václav, syn Matěje Holiše, 9 let, zabit bleskem se šesti ovcemi pod lípou. VM I 7, snímek 135, pravá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_vaclav_holis_1745"
+ },
+ {
+  "snimek": 151,
+  "datum": "2. 8. 1747",
+  "nazev": "Úmrtí Evy Fagošové",
+  "shrnuti": "2. 8. 1747, Jarcová (fara Valašské Meziříčí): Eva Fagošová, 90 (?) let. Manžel není uveden. VM I 7, snímek 151, levá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_eva_fagosova_1747"
+ },
+ {
+  "snimek": 306,
+  "datum": "18. 6. 1782",
+  "nazev": "Úmrtí Mariny, dcery Martina Fagoše",
+  "shrnuti": "18. 6. 1782, Jarcová čp. 8 (fara Valašské Meziříčí): Marina, dcera podruha Martina Fagoše, 4 měsíce. VM I 7, snímek 306, levá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_marina_fagosova_1782"
  }
 ]
