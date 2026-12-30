@@ -4573,7 +4573,47 @@
   "druh": "N",
   "datum": "26. 7. 1698",
   "nazev": "Křest Václava Hampla, Mečíř",
-  "shrnuti": "Farnost Křinec, Mečíř: 26. 7. 1698 pokřtěn Václav, otec Jindřich Hampl, matka Dorota. Kmotři Jan Dědek, Pavel Kožíšek (?) a Kateřina Jirsová (?). Rok podle nadpisu „Létha Páně 1698“ na snímku 111.",
+  "shrnuti": "Farnost Křinec, Mečíř: 26. 7. 1698 pokřtěn Václav, otec Jindřich Hampl, matka Dorota. Kmotři Jan Dědek, Pavel Kožabek (?) a Kateřina Jirsová (?). Rok podle nadpisu „Létha Páně 1698“ na snímku 111.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/7325/113"
+ },
+ {
+  "snimek": 58,
+  "datum": "14. 2. 1737",
+  "nazev": "Úmrtí Martina Fagoše",
+  "shrnuti": "14. 2. 1737, Jarcová (fara Valašské Meziříčí): Martin Fagoš, asi 70 let. Manželka ani povolání neuvedeny. VM I 7, snímek 58, pravá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_martin_fagos_1737"
+ },
+ {
+  "klic": "krinec_krest_jiri_dedek_1706",
+  "svazek": "ebad_7325",
+  "snimek": 140,
+  "druh": "N",
+  "datum": "18. 4. 1706",
+  "nazev": "Křest Jiřího Dědka, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice: 18. 4. 1706 pokřtěn Jiřík, otec Jiřík Dědek, matka Kateřina. Kmotři Matěj Jirsa, Václav Šandera a Anna Šilhavá.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/140"
+ },
+ {
+  "klic": "krinec_snatek_jiri_dedek_katerina_volkova_1694",
+  "svazek": "ebad_7325",
+  "snimek": 7,
+  "druh": "O",
+  "datum": "23. 5. 1694",
+  "nazev": "Sňatek Jiřího Dědka a Kateřiny Volkové, Sovenice",
+  "shrnuti": "Farnost Křinec: 23. 5. 1694 oddáni Jiřík, syn nebožtíka Jana Dědka, a Kateřina, dcera Jana Volka ze vsi Sovenic. Družba Karel Malec (?).",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/7"
+ },
+ {
+  "klic": "krinec_krest_dorota_pleskacova_1691",
+  "svazek": "ebad_7325",
+  "snimek": 96,
+  "druh": "N",
+  "datum": "7. 1. 1691",
+  "nazev": "Křest Doroty Pleskačové, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice: 7. 1. 1691 pokřtěna Dorota, otec Václav Pleskač, matka Manda (Magdaléna). Kmotři Kateřina Malá, Rozina Lyšková a Kryštof Erben.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/96"
  }
 ]

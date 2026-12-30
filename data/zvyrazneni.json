@@ -4912,5 +4912,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_umrti_martin_fagos_1737": {
+  "boxes": [
+   [
+    0.01,
+    0.32,
+    0.98,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_jiri_dedek_1706": {
+  "boxes": [
+   [
+    0.03,
+    0.18,
+    0.98,
+    0.59
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_snatek_jiri_dedek_katerina_volkova_1694": {
+  "boxes": [
+   [
+    0.04,
+    0.31,
+    0.92,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_dorota_pleskacova_1691": {
+  "boxes": [
+   [
+    0.02,
+    0.5,
+    0.97,
+    0.75
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
