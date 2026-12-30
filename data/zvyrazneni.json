@@ -4984,5 +4984,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jarcova_snatek_matej_holis_1714": {
+  "boxes": [
+   [
+    0.08,
+    0.47,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_veronika_holisova_1726": {
+  "boxes": [
+   [
+    0.0,
+    0.81,
+    0.8,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_marina_kabelacova_1727": {
+  "boxes": [
+   [
+    0.01,
+    0.68,
+    0.99,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_jan_barak_1716": {
+  "boxes": [
+   [
+    0.05,
+    0.09,
+    0.98,
+    0.53
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_krest_vaclav_barak_1696": {
+  "boxes": [
+   [
+    0.05,
+    0.08,
+    0.94,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

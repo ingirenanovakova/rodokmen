@@ -4635,5 +4635,55 @@
   "nazev": "Křest Doroty Novotné, Bošín",
   "shrnuti": "Farnost Křinec, Bošín: 2. 4. 1709 pokřtěna Dorota, otec Jan Novotný, matka Voršila. Kmotři Kateřina Hofmanová, Marie Vancová, Jan Volek a Jan Vonka.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/7325/153"
+ },
+ {
+  "snimek": 346,
+  "datum": "25. 11. 1714",
+  "nazev": "Sňatek Matěje Holiše a Veroniky Pečivové",
+  "shrnuti": "25. 11. 1714: svobodný Matěj, syn Jana Holiše z Jarcové × Veronika, dcera † Jiřího Pečivy z Poličné. Svědci Martin Fagoš z Jarcové a Bartoloměj Fogt z Poličné. VM I 4, oddaní, snímek 346, levá strana.",
+  "svazek": "zao_2167",
+  "druh": "O",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_snatek_matej_holis_1714"
+ },
+ {
+  "snimek": 22,
+  "datum": "29. 3. 1726",
+  "nazev": "Úmrtí Veroniky Holišové",
+  "shrnuti": "29. 3. 1726, Jarcová (fara Valašské Meziříčí): Veronika, manželka Matěje Holiše, 40 let. VM I 7, snímek 22, pravá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_veronika_holisova_1726"
+ },
+ {
+  "snimek": 26,
+  "datum": "25. 9. 1727",
+  "nazev": "Úmrtí Mariny Kabeláčové",
+  "shrnuti": "25. 9. 1727, Jarcová (fara Valašské Meziříčí): Marina Kabeláčová, 41 let. Manžel neuveden. VM I 7, snímek 26, levá strana.",
+  "svazek": "zao_2170",
+  "druh": "Z",
+  "odkaz": "https://digi.archives.cz/da/",
+  "klic": "jarcova_umrti_marina_kabelacova_1727"
+ },
+ {
+  "klic": "krinec_krest_jan_barak_1716",
+  "svazek": "ebad_7325",
+  "snimek": 182,
+  "druh": "N",
+  "datum": "14. 12. 1716",
+  "nazev": "Křest Jana Baráka, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice: 14. 12. 1716 pokřtěn Jan, otec Václav Barák, matka Veruna (Veronika). Kmotři Jan Klinger, Pavel Moucha (?) z Duchomě (?) a Marie, manželka Jana Svobody, šenkýře z Bošína.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/182"
+ },
+ {
+  "klic": "krinec_krest_vaclav_barak_1696",
+  "svazek": "ebad_7325",
+  "snimek": 107,
+  "druh": "N",
+  "datum": "3. 6. 1696",
+  "nazev": "Křest Václava Baráka, Sovenice",
+  "shrnuti": "Farnost Křinec, Sovenice: 3. 6. 1696 pokřtěn Václav, otec Petr Barák, matka Kateřina. Kmotři Jáchym Flašek (?), Jan Petrtýl, Kateřina Šilinková a Dorota Močková (?). Rok vyplývá z pořadí listů: na snímku 108 následuje podzim a pak nadpis 1697.",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/7325/107"
  }
 ]
