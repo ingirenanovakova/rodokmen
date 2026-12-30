@@ -4696,5 +4696,89 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "velis_umrti_dorota_hukalova_1712": {
+  "boxes": [
+   [
+    0.02,
+    0.51,
+    0.99,
+    0.76
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_umrti_johann_kubej_1775": {
+  "boxes": [
+   [
+    0.0,
+    0.78,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_martin_javorek_1774": {
+  "boxes": [
+   [
+    0.0,
+    0.46,
+    1.0,
+    0.83
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_martin_juricek_1771": {
+  "boxes": [
+   [
+    0.0,
+    0.69,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_snatek_johann_kubej_1750": {
+  "boxes": [
+   [
+    0.0,
+    0.28,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jurinka_krest_johann_kubej_1751": {
+  "boxes": [
+   [
+    0.0,
+    0.5,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_snatek_vaclav_zednik_katerina_holantova_1719": {
+  "boxes": [
+   [
+    0.01,
+    0.262,
+    0.99,
+    0.42
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
