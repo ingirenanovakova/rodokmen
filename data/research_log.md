@@ -2708,3 +2708,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 ### 31. 12. 2026 (po půlnoci) – křest Kateřiny Mirelové 1794
 - **Nalezeno:** Předhradí 02 (10015) sn. 13, fol. 11, * 3. 8. 1794 Předhradí čp. 12 (?) (`predhradi_krest_katerina_mirelova_1794`): otec Václav „Miller“, krejčí, matka Marie Holakovská, evangelíci. Rodina tedy tehdy žila v Předhradí, ne v Pňově, a příjmení se psalo Miller i Mirel.
 - **Stopa:** 2. 7. 1796 (sn. 15, čp. 12, křest Jana Škopka (?)) je uveden Matěj Mirel, sedlák z Libice, otec Kateřiny provdané Malé. Vztah k Václavu Mirelovi nedoložen. Sňatek Mirel × Hollakovská před 1794 proto hledat v Libici.
+
+### 31. 12. 2026 (po půlnoci) – Šimonovi z Předhradí (předci Miroslavy Karbanové)
+- **Nalezeno, pravděpodobné:** Předhradí 06 (10019) sn. 4, 17. 1. 1787 Václav Šimon ze Sokolče × Dorota, dcera † Václava Trnky (`predhradi_snatek_vaclav_simon_dorota_trnkova_1787`); Předhradí 02 (10015) sn. 12, * 5. 8. 1793 Alžběta (`predhradi_krest_alzbeta_simonova_1793`). Sourozenci: Václav 3/1795 (sn. 14), Václav 3/1796 (sn. 15), Václav 6/1798 (sn. 17, babička Anna „Malyn“), Dorota 8/1800 (sn. 20).
+- **Rozpor:** křest vnuka 1827 má „Potměssil z Wodřepec“, zápisy 1787–1800 Trnku. Alžbětě by při sňatku 1816 bylo 22, ne 19 let. Noví pravděpodobní předci 964, 966, 967.
+- **Přečíslování domů:** v dubnu a květnu 1805 mají zápisy starší i nové číslo (Kolačný starý 11, nový 8, sn. 26).
+- **Mapa 10015, Předhradí:** sn. 12 = 4–12/1793, 13 = 1–11/1794, 14 = 12/1794 – 1/1796, 15 = 3–7/1796, 16 = 9/1796 – 6/1797, 17 = 8/1797 – 1/1799, 18 = 1–8/1799, 19 = 9/1799 – 5/1800, 20 = 6/1800 – 2/1801, 21 = 5/1801 – 4/1802, 23 = 6–10/1803, 26 = 3–5/1805; sn. 22, 24, 25 nečteny.
+- **Mapa 10019:** Předhradí sn. 4 = 1787–1789, 5 = 11/1789 – 1/1792, 6 = 1793 – 1/1796, 7 = 1799–1800; Pňov sn. 16 = 1786 – 9/1788 (ves nevyplněna, odhad), 17 = 1789 – 5/1793, 18 = 5/1794 – 11/1796. Sňatek Mirel × Hollakovská tam není.
+- **Kde dál:** křest Václava Šimona asi 1766 v Sokolči a Doroty Trnkové asi 1768 v Předhradí (starší matriky).

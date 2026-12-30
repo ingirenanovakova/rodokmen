@@ -5584,5 +5584,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "predhradi_snatek_vaclav_simon_dorota_trnkova_1787": {
+  "boxes": [
+   [
+    0.005,
+    0.61,
+    0.95,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "predhradi_krest_alzbeta_simonova_1793": {
+  "boxes": [
+   [
+    0.005,
+    0.664,
+    0.995,
+    0.966
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
