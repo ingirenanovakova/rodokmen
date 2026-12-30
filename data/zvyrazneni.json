@@ -4576,5 +4576,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zlunice_krest_jakub_havlik_1688": {
+  "boxes": [
+   [
+    0.03,
+    0.755,
+    0.95,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zlunice_krest_dorota_havlikova_1691": {
+  "boxes": [
+   [
+    0.03,
+    0.605,
+    0.98,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_snatek_jan_barak_dorota_rozova_1740": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
