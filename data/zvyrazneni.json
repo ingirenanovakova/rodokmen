@@ -4636,5 +4636,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zlunice_umrti_jan_havlik_1681": {
+  "boxes": [
+   [
+    0.02,
+    0.22,
+    0.99,
+    0.44
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_jiri_fagos_1770": {
+  "boxes": [
+   [
+    0.0,
+    0.36,
+    1.0,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jarcova_umrti_katerina_javorkova_1769": {
+  "boxes": [
+   [
+    0.0,
+    0.06,
+    1.0,
+    0.37
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "krinec_snatek_jiri_detek_dorota_novotna_1727": {
+  "boxes": [
+   [
+    0.02,
+    0.755,
+    0.97,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
