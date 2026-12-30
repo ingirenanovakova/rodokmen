@@ -2704,3 +2704,7 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Kopečtí z Úlibic:** 16. 7. 1775 (sn. 43) Matěj, syn sedláka Matěje Kopeckého, × Kateřina, dcera šafáře Jana Vrány, čp. 24 – nejspíš Ludmilin bratr. Matěj Kopecký z Kamenice (1772 chalupník, 8/1774 zemřelý) je jiný.
 - **Rejstřík 94-17:** oddaní N = sn. 85 (řazeno po vsích, list); sn. 100 se kvůli přerušenému spojení nestáhl.
 - **Další:** křest Ludmily (Úlibice, 94-2, N 1738–1769) a Jiřího (Studeňany, Jičín 70-19, 1744–1770).
+
+### 31. 12. 2026 (po půlnoci) – křest Kateřiny Mirelové 1794
+- **Nalezeno:** Předhradí 02 (10015) sn. 13, fol. 11, * 3. 8. 1794 Předhradí čp. 12 (?) (`predhradi_krest_katerina_mirelova_1794`): otec Václav „Miller“, krejčí, matka Marie Holakovská, evangelíci. Rodina tedy tehdy žila v Předhradí, ne v Pňově, a příjmení se psalo Miller i Mirel.
+- **Stopa:** 2. 7. 1796 (sn. 15, čp. 12, křest Jana Škopka (?)) je uveden Matěj Mirel, sedlák z Libice, otec Kateřiny provdané Malé. Vztah k Václavu Mirelovi nedoložen. Sňatek Mirel × Hollakovská před 1794 proto hledat v Libici.
