@@ -5369,6 +5369,42 @@
   "status": "ok",
   "note": ""
  },
+ "slatiny_krest_frantisek_kozak_1821": {
+  "boxes": [
+   [
+    0.005,
+    0.765,
+    0.985,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_krest_marie_kozakova_1818": {
+  "boxes": [
+   [
+    0.01,
+    0.835,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_krest_vaclav_kozak_1820": {
+  "boxes": [
+   [
+    0.01,
+    0.885,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "rozdalovice_svedek_vaclav_sobota_1741": {
   "boxes": [
    [
@@ -5376,6 +5412,18 @@
     0.17,
     0.89,
     0.55
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "usti_snatek_vaclav_kozak_ignacie_tumova_1819": {
+  "boxes": [
+   [
+    0.01,
+    0.63,
+    0.99,
+    0.985
    ]
   ],
   "status": "ok",

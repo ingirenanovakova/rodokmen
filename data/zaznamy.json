@@ -4949,6 +4949,36 @@
   "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4604"
  },
  {
+  "klic": "slatiny_krest_frantisek_kozak_1821",
+  "svazek": "248111f8",
+  "snimek": 109,
+  "druh": "N",
+  "datum": "18. 11. 1821",
+  "nazev": "Křest Františka Kozáka, syna výměnkáře, Žitětín čp. 10",
+  "shrnuti": "Žitětín čp. 10: František Serafínský, syn Václava Kozáka, výměnkáře ze žitětínského mlýna, a Marie, dcery Václava Růžičky z Doubravice. O necelé čtyři měsíce později je v témže čp. 10 mlynářem Václav Kozák s manželkou Ignácií (tatáž strana), jsou to tedy dva různí Václavové.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/25630b20-a3d2-4f95-84b7-e9d6fdbe4d90"
+ },
+ {
+  "klic": "slatiny_krest_marie_kozakova_1818",
+  "svazek": "248111f8",
+  "snimek": 108,
+  "druh": "N",
+  "datum": "8. 9. 1818",
+  "nazev": "Křest Marie Kozákové, Žitětín čp. 10",
+  "shrnuti": "Žitětín čp. 10: Marie, dcera Václava Kozáka staršího, mlynáře, a Marie, dcery Václava Růžičky z Doubravice a Antonie z Turnova. Poslední zápis, kde je starší Václav ještě mlynářem.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/65f7ff65-eace-4901-bac7-64d24cee823c"
+ },
+ {
+  "klic": "slatiny_krest_vaclav_kozak_1820",
+  "svazek": "248111f8",
+  "snimek": 108,
+  "druh": "N",
+  "datum": "15. 5. 1820",
+  "nazev": "Křest Václava Kozáka, syna mlynáře, Žitětín čp. 10",
+  "shrnuti": "Žitětín čp. 10: Václav, syn Václava Kozáka mladšího, mlynáře, a Ignácie, dcery Josefa Tůmy, mlynáře z Ústí, a Anny Sedláčkové ze Studňan. Nejstarší známé dítě tohoto páru.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/65f7ff65-eace-4901-bac7-64d24cee823c"
+ },
+ {
   "klic": "rozdalovice_svedek_vaclav_sobota_1741",
   "svazek": "ebad_11192",
   "snimek": 24,
@@ -4957,5 +4987,15 @@
   "nazev": "Václav Sobota, šenkýř a rychtář doubravanský, svědkem na svatbě v Kuchomi (?)",
   "shrnuti": "Farnost Rožďalovice: 9. 7. 1741 oddáni vdovec Václav Erben, soused a rychtář, a Kateřina, dcera Jana Všenského (?), oba poddaní křineckého panství. Družbou byl Václav Sobota, šenkýř a rychtář doubravanský, družičkou Dorota, dcera Václava Erbena. Zápis není o svatbě našeho předka, dokládá jeho stav.",
   "odkaz": "https://ebadatelna.soapraha.cz/d/11192/24"
+ },
+ {
+  "klic": "usti_snatek_vaclav_kozak_ignacie_tumova_1819",
+  "svazek": "82d97197",
+  "snimek": 136,
+  "druh": "O",
+  "datum": "5. 7. 1819",
+  "nazev": "Sňatek Václava Kozáka a Ignácie Tůmové, Ústí čp. 40",
+  "shrnuti": "Ústí čp. 40: Václav Kozák, 24 let, mlynář ze Žitětína čp. 10, panství Jičíněves, a Ignácie, 23 let, dcera mlynáře Josefa Tůmy. Oddáni ve filiálním kostele ve Staré Pace. Rodiče ženicha zápis neuvádí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/82d97197-4d64-4f04-a2b6-27e5837fcccd/dao/82d97197-4d64-4f04-a2b6-27e5837fcccd/file/8137ae49-0166-4560-ba45-04c4e244d3a9"
  }
 ]
