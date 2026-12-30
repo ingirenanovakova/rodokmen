@@ -3850,5 +3850,233 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "slatiny_krest_anna_havlikova_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.83,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_snatek_jan_havlik_anna_horackova_1790": {
+  "boxes": [
+   [
+    0.01,
+    0.69,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_anna_krejci_1861": {
+  "boxes": [
+   [
+    0.01,
+    0.7,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_havlik_1764": {
+  "boxes": [
+   [
+    0.01,
+    0.77,
+    0.96,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_anna_horackova_1764": {
+  "boxes": [
+   [
+    0.01,
+    0.72,
+    0.96,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_jakub_havlik_katerina_knobova_1751": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_jan_horacek_anna_hrda_1753": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_jan_krejci_1866": {
+  "boxes": [
+   [
+    0.01,
+    0.77,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_katerina_havlikova_1772": {
+  "boxes": [
+   [
+    0.01,
+    0.845,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_snatek_jakub_havlik_anna_hronkova_1772": {
+  "boxes": [
+   [
+    0.01,
+    0.33,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "slatiny_umrti_jakub_havlik_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.875,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jakub_havlik_1722": {
+  "boxes": [
+   [
+    0.01,
+    0.835,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_anna_hrda_1731": {
+  "boxes": [
+   [
+    0.01,
+    0.845,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_horak_1726": {
+  "boxes": [
+   [
+    0.01,
+    0.888,
+    0.99,
+    0.988
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_jan_horak_anna_hukalova_1721": {
+  "boxes": [
+   [
+    0.01,
+    0.74,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_snatek_jakub_havlik_anna_pechanova_1708": {
+  "boxes": [
+   [
+    0.01,
+    0.765,
+    0.99,
+    0.925
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_krest_jan_horak_1696": {
+  "boxes": [
+   [
+    0.01,
+    0.8,
+    0.99,
+    0.895
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_matej_horak_1719": {
+  "boxes": [
+   [
+    0.01,
+    0.41,
+    0.99,
+    0.552
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "velis_umrti_tomas_hukal_1717": {
+  "boxes": [
+   [
+    0.01,
+    0.085,
+    0.92,
+    0.235
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -3745,5 +3745,195 @@
   "nazev": "Křest Anny Oškerové, dcery Josefa, Štípa 1771",
   "shrnuti": "5. března 1771: křest Anny, dcery sedláka Josefa Oškery a Anny. Ves zapsána jako Ostrata, kmotři ale byli Václav Stopa, sedlák „odtud“, a jeho žena Kateřina, stejní jako u Josefova syna z Veselé v roce 1774. Štípa, kniha 4710, snímek 40.",
   "odkaz": "https://www.mza.cz/actapublica/matrika/detail/4707"
+ },
+ {
+  "klic": "slatiny_krest_anna_havlikova_1791",
+  "svazek": "248111f8",
+  "snimek": 6,
+  "druh": "N",
+  "datum": "25. 12. 1791",
+  "nazev": "Křest Anny Havlíkové ze Slatin čp. 44",
+  "shrnuti": "Slatiny čp. 44: Anna, dcera chalupníka Jana Havlíka a Anny Horáčkové. Později připsáno úmrtí 21. 12. 1861.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/248111f8-f25b-413b-be72-29aed131ff3b/dao/248111f8-f25b-413b-be72-29aed131ff3b/file/f87e0d08-f942-479b-a229-6edbd84c938d"
+ },
+ {
+  "klic": "slatiny_snatek_jan_havlik_anna_horackova_1790",
+  "svazek": "09f64098",
+  "snimek": 9,
+  "druh": "O",
+  "datum": "19. 10. 1790",
+  "nazev": "Sňatek Jana Havlíka a Anny Horáčkové, Slatiny čp. 44",
+  "shrnuti": "Slatiny čp. 44: Jan Havlík, chalupník, 24 let, svobodný, a Anna Horáčková, 27 let, svobodná. Svědkem je Jan Horáček, bratr. Rodiče zápis neuvádí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/09f64098-44ce-4496-ba67-9c3885ce21ce/dao/09f64098-44ce-4496-ba67-9c3885ce21ce/file/02728aab-3fbd-40ec-b63c-ed83665be334"
+ },
+ {
+  "klic": "slatiny_umrti_anna_krejci_1861",
+  "svazek": "61f68cc1",
+  "snimek": 56,
+  "druh": "Z",
+  "datum": "20. 12. 1861",
+  "nazev": "Úmrtí Anny Krejčí, rozené Havlíkové, Slatiny čp. 50",
+  "shrnuti": "Slatiny čp. 50: Anna, manželka výměnkáře Jana Krejčího, rozená Havlíková, 70 let, sešlost věkem; pohřbena 22. 12. Muž v té době ještě žil.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/61f68cc1-534f-4a0f-85eb-de63297c53d7/dao/61f68cc1-534f-4a0f-85eb-de63297c53d7/file/ef97ad16-3be0-43d9-900b-452224749ef8"
+ },
+ {
+  "klic": "velis_krest_jan_havlik_1764",
+  "svazek": "5a2c3df3",
+  "snimek": 197,
+  "druh": "N",
+  "datum": "24. 6. 1764",
+  "nazev": "Křest Jana Havlíka ze Slatin",
+  "shrnuti": "Slatiny (křest ve Veliši): Jan, syn Jakuba Havlíka a Kateřiny. Nejspíš ženich z roku 1790 (24 let).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5a2c3df3-cff6-42a2-8c96-2993506e3800/dao/5a2c3df3-cff6-42a2-8c96-2993506e3800/file/9f61ddf1-893a-4391-9de9-19e5868a870e"
+ },
+ {
+  "klic": "velis_krest_anna_horackova_1764",
+  "svazek": "5a2c3df3",
+  "snimek": 197,
+  "druh": "N",
+  "datum": "9. 6. 1764",
+  "nazev": "Křest Anny Horáčkové ze Slatin",
+  "shrnuti": "Slatiny (křest ve Veliši): Anna, dcera Jana Horáčka a Anny. Nejspíš nevěsta z roku 1790 (27 let).",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5a2c3df3-cff6-42a2-8c96-2993506e3800/dao/5a2c3df3-cff6-42a2-8c96-2993506e3800/file/9f61ddf1-893a-4391-9de9-19e5868a870e"
+ },
+ {
+  "klic": "velis_snatek_jakub_havlik_katerina_knobova_1751",
+  "svazek": "4da69625",
+  "snimek": 339,
+  "druh": "O",
+  "datum": "19. 10. 1751",
+  "nazev": "Sňatek Jakuba Havlíka a Kateřiny Knobové ze Slatin",
+  "shrnuti": "Jakub, syn Jakuba Havlíka ze Slatin, a Kateřina, dcera Matěje Knoba, také ze Slatin. Oba poddaní panství Bartoušov.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/dc9c2897-bf03-4767-b631-b2192529250c"
+ },
+ {
+  "klic": "velis_snatek_jan_horacek_anna_hrda_1753",
+  "svazek": "4da69625",
+  "snimek": 345,
+  "druh": "O",
+  "datum": "17. 2. 1753",
+  "nazev": "Sňatek Jana Horáčka ze Střevače a Anny Hrdé ze Slatin",
+  "shrnuti": "Jan, syn Jana Horáčka z městyse Střevače, a Anna, dcera Matěje Hrdého ze Slatin. Oba poddaní panství Bartoušov. Svědkem je i Václav, syn Jana Horáčka ze Střevače.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/0f3082ed-830b-4ef6-835c-11c652842e84"
+ },
+ {
+  "klic": "slatiny_umrti_jan_krejci_1866",
+  "svazek": "61f68cc1",
+  "snimek": 62,
+  "druh": "Z",
+  "datum": "4. 10. 1866",
+  "nazev": "Úmrtí Jana Krejčího, Slatiny čp. 50",
+  "shrnuti": "Slatiny čp. 50: Jan Krejčí, výměnkář na chalupě, 83 let, úplavice; pohřben 5. 10. 1866.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/61f68cc1-534f-4a0f-85eb-de63297c53d7/dao/61f68cc1-534f-4a0f-85eb-de63297c53d7/file/c6a00c52-26da-4c39-ae30-fed4474d6dba"
+ },
+ {
+  "klic": "slatiny_umrti_katerina_havlikova_1772",
+  "svazek": "1e4087c1",
+  "snimek": 70,
+  "druh": "Z",
+  "datum": "1. 5. 1772",
+  "nazev": "Úmrtí Kateřiny Havlíkové, Slatiny čp. 44",
+  "shrnuti": "Slatiny čp. 44: Kateřina, manželka čtvrtláníka Jakuba Havlíka, 43 let. Na jaře 1772 jsou na téže dvoustraně i neznámí žebráci a mnoho dětí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1e4087c1-9f52-41c2-9fce-2921b4430368/dao/1e4087c1-9f52-41c2-9fce-2921b4430368/file/a9fea468-c1d2-402b-b165-842699c0924d"
+ },
+ {
+  "klic": "slatiny_snatek_jakub_havlik_anna_hronkova_1772",
+  "svazek": "1e4087c1",
+  "snimek": 6,
+  "druh": "O",
+  "datum": "31. 7. 1772",
+  "nazev": "Druhý sňatek Jakuba Havlíka s Annou Hronkovou, Slatiny čp. 44",
+  "shrnuti": "Slatiny čp. 44: vdovec Jakub Havlík, čtvrtláník, a Anna, vdova po Martinu Hronkovi. Tři měsíce po smrti první ženy.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1e4087c1-9f52-41c2-9fce-2921b4430368/dao/1e4087c1-9f52-41c2-9fce-2921b4430368/file/ca65aff1-6b73-4898-b073-496ea1f9659a"
+ },
+ {
+  "klic": "slatiny_umrti_jakub_havlik_1791",
+  "svazek": "61f68cc1",
+  "snimek": 8,
+  "druh": "Z",
+  "datum": "23. 7. 1791",
+  "nazev": "Úmrtí Jakuba Havlíka, Slatiny čp. 44",
+  "shrnuti": "Slatiny čp. 44: Jakub Havlík, výměnkář, 68 let, „starostí a mdlobou“. V domě tehdy hospodařil Jan Havlík.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/61f68cc1-534f-4a0f-85eb-de63297c53d7/dao/61f68cc1-534f-4a0f-85eb-de63297c53d7/file/c1e87cb0-a7c1-4916-a9a4-336226578141"
+ },
+ {
+  "klic": "velis_krest_jakub_havlik_1722",
+  "svazek": "9c6ffe8c",
+  "snimek": 169,
+  "druh": "N",
+  "datum": "26. 6. 1722",
+  "nazev": "Křest Jakuba Havlíka ze Slatin",
+  "shrnuti": "Slatiny (fara Veliš): Jakub, syn Jakuba Havlíka a Anny. Zemřel jako výměnkář v čp. 44 roku 1791, zapsán s věkem 68 let.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/44a0de9b-5132-4293-98c9-cd41caa0e0eb"
+ },
+ {
+  "klic": "velis_krest_anna_hrda_1731",
+  "svazek": "4da69625",
+  "snimek": 187,
+  "druh": "N",
+  "datum": "22. 4. 1731",
+  "nazev": "Křest Anny Hrdé ze Slatin",
+  "shrnuti": "Slatiny (fara Veliš): Anna, dcera Matěje Hrdého a Alžběty. Nejspíš nevěsta z roku 1753. Rok na straně není, je z rejstříku.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/a80fd027-8324-442e-90c2-4bc7ba33e9be"
+ },
+ {
+  "klic": "velis_krest_jan_horak_1726",
+  "svazek": "4da69625",
+  "snimek": 67,
+  "druh": "N",
+  "datum": "25. 5. 1726",
+  "nazev": "Křest Jana Horáka (Horáčka) ze Střevače",
+  "shrnuti": "Střevač (fara Veliš): Jan, syn Jana Horáka a Anny. Nejspíš ženich z roku 1753, zapsaný tam jako Horáček.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4da69625-c0ad-43c3-8bdd-b2af7275f44a/dao/4da69625-c0ad-43c3-8bdd-b2af7275f44a/file/145e894e-4fc8-4262-b63b-2914f0155fb7"
+ },
+ {
+  "klic": "velis_snatek_jan_horak_anna_hukalova_1721",
+  "svazek": "9c6ffe8c",
+  "snimek": 210,
+  "druh": "O",
+  "datum": "16. 1. 1721",
+  "nazev": "Sňatek Jana Horáka z Chyjic a Anny Hukalové ze Střevače",
+  "shrnuti": "Veliš: Jan, pozůstalý syn po Horákovi z Chyjic, a Anna, dcera po Tomáši Hukalovi ze Střevače. Křestní jméno ženichova otce chybí.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/783cdd17-bf8f-4249-bf2c-c36d926f88d2"
+ },
+ {
+  "klic": "velis_snatek_jakub_havlik_anna_pechanova_1708",
+  "svazek": "9c6ffe8c",
+  "snimek": 195,
+  "druh": "O",
+  "datum": "19. 11. 1708",
+  "nazev": "Sňatek Jakuba Havlíka ze Židovic a Anny Pecháňové ze Slatin",
+  "shrnuti": "Fara Veliš: Jakub Havlík ze Židovic, syn Václava Havlíka, a Anna, dcera Jana Pecháně (?) ze Slatin.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/273d5be2-0aec-4cea-ab7a-a50d7d1ee055"
+ },
+ {
+  "klic": "velis_krest_jan_horak_1696",
+  "svazek": "9c6ffe8c",
+  "snimek": 98,
+  "druh": "N",
+  "datum": "25. 11. 1696",
+  "nazev": "Křest Jana Horáka z Chyjic",
+  "shrnuti": "Chyjice (fara Veliš): Jan, syn Matěje Horáka a Magdaleny. Nejspíš ženich z roku 1721.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/35a302df-8960-4431-b2d2-bf69108faf79"
+ },
+ {
+  "klic": "velis_umrti_matej_horak_1719",
+  "svazek": "9c6ffe8c",
+  "snimek": 256,
+  "druh": "Z",
+  "datum": "5. 5. 1719",
+  "nazev": "Úmrtí Matěje Horáka v Chyjicích",
+  "shrnuti": "Chyjice (fara Veliš): Matěj Horák, 59 let, zaopatřen svátostmi, pochován u kostela v Chyjicích.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/52fe2831-dcf6-4204-a324-ee8f91f02fd2"
+ },
+ {
+  "klic": "velis_umrti_tomas_hukal_1717",
+  "svazek": "9c6ffe8c",
+  "snimek": 250,
+  "druh": "Z",
+  "datum": "15. 2. 1717",
+  "nazev": "Úmrtí Tomáše Hukala ve Střevači",
+  "shrnuti": "Střevač (fara Veliš): Tomáš Hukal, dlouho dušný, zemřel náhle; pochován v Nadslavi. Věk je zakrytý přelepkou, rok je z rejstříku.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/dao/9c6ffe8c-1494-43d3-b062-3cef6a3b7c32/file/88f837a6-889c-4350-bb5d-c7a9d947d4af"
  }
 ]

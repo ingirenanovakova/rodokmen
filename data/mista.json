@@ -482,5 +482,12 @@
   "lat": 50.4193,
   "lon": 15.347,
   "osm": "Čejkovice, Podhradí, okres Jičín, Královéhradecký kraj, 506 42, Česko"
+ },
+ "Židovice": {
+  "re": "Židovic",
+  "dotaz": "Židovice, okres Jičín, Česko",
+  "lat": 50.2954,
+  "lon": 15.3205,
+  "osm": "Židovice, okres Jičín, Královéhradecký kraj, Česko"
  }
 }
