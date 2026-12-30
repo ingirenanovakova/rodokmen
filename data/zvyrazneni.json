@@ -5368,5 +5368,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "rozdalovice_svedek_vaclav_sobota_1741": {
+  "boxes": [
+   [
+    0.03,
+    0.17,
+    0.89,
+    0.55
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
