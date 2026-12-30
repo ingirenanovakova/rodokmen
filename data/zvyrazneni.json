@@ -5320,5 +5320,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "rozdalovice_snatek_jan_zednik_marie_sobotova_1790": {
+  "boxes": [
+   [
+    0.0,
+    0.8,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
