@@ -4612,5 +4612,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zlunice_krest_magdalena_havlikova_1685": {
+  "boxes": [
+   [
+    0.03,
+    0.6,
+    0.97,
+    0.785
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zlunice_snatek_vaclav_havlik_eva_zenata_1679": {
+  "boxes": [
+   [
+    0.02,
+    0.255,
+    0.97,
+    0.345
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

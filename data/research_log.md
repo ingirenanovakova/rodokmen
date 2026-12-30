@@ -2285,7 +2285,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **NALEZENO:** sestra Dorota, křest 25. 1. 1691, tíž rodiče (190-1 sn. 84, list 79) → `zlunice_krest_dorota_havlikova_1691`.
 - **NALEZENO:** sestra Magdalena, křest 3. 6. 1685, tíž rodiče (190-1 sn. 64 vlevo, rub listu 58; rejstřík ji mylně vede jako Marii) → `zlunice_krest_magdalena_havlikova_1685`.
 - **Sňatek Václava Havlíka a Evy NENALEZEN s dokladem:** 190-1, oddaní, sn. 115–121 (4. 5. 1681 až 11. 2. 1685). Oddaní začínají před sn. 115 (nečteno) a sahají za sn. 130 (rok 1695).
-- **Další krok:** oddaní 190-1 před květnem 1681 (sn. 114 a níž), křest Marie list 92 (sn. 97), úmrtí Václava a Evy po roce 1697 (190-8, 1698–1761, bez známého rejstříku).
+- **NALEZENO (patnácté kolo): sňatek Václava Havlíka (4784) a Evy Ženaté (4785) 5. 2. 1679, Židovice** (190-1 sn. 113 vlevo; rok z nadpisu na sn. 112 vpravo). Otcové Jan Havlík (nový 9568) a Petr Ženatý (nový 9570), ani jeden není uveden jako zemřelý → `zlunice_snatek_vaclav_havlik_eva_zenata_1679`.
+- Související: 9. 2. 1681 Alžběta, dcera Petra Ženatého ze Židovic × Jakub (příjmení nejisté), Vršce (?) (sn. 114 vpravo, č. 8). Alžběta byla 1679 Evinou družičkou.
+- Oddaní 190-1 sn. 113–114 (I 1679 – II 1681) prohlédnuti celí, další Havlík ani Ženatý kromě uvedených tam není; sn. 112 (II 1678 – I 1679) čten jen kvůli roku, orientačně. Starší svatby (sn. 111 a níž) nečteny.
+- **Další krok:** úmrtí Jana Havlíka a Petra Ženatého po únoru 1679 (190-1, zemřelí 1668–1697), křest Marie list 92 (sn. 97), úmrtí Václava a Evy po roce 1697 (190-8, 1698–1761, bez známého rejstříku).
 - Jen z rejstříku: Marie Havlíková, Židovice, list 92 (nečteno). **Václav Havlík v rejstříku křtů 1668–1697 není** (s dokladem, sn. 17–19), narodil se tedy nejspíš před rokem 1668 nebo jinde.
 
 ## 2026-12-30 – VM I 4, oddaní sn. 345–360 (I 1714 – VIII 1723), 381 (I–VI 1733) a 438 (X 1751 – II 1752), od uživatelky
