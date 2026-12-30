@@ -2637,6 +2637,17 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Dále:** sňatek Josefa Tlamichy před 1790 a sňatek Jana asi 1812–1814 (kniha oddaných Chocerady před 1819, číslo neznáme).
 - **Rožďalovice 10 (11192) sn. 11** = 10/1735 – 2/1736: Kunc ani Sobota není; zbývá sn. 10 a níž a sn. 30.
 
+## 2026-12-30 – Tůmovi z Ústí a Sedláčkovi ze Studeňan (větev Josefa Komárka, pětadvacáté kolo)
+- **Rejstřík 113-22 (Nová Paka 1790–1834), písmeno T:** sn. 112 vpravo až 116; sn. 112 čten ve zvětšení, 113–115 ve zmenšenině 1900 px, 116 jen orientačně. Ignácie Tůmová, Ústí, křty str. 353 (sn. 114 vlevo). H = sn. 40, K = 50–60, S do 112 vlevo.
+- **Křty 113-5 (1796–1812):** jedno číslo strany na dvojstranu; str. 353 = sn. 352, str. 357 = sn. 356, str. 178 = sn. 181. Ignácie 24. 10. 1796, Ústí čp. 27 (sn. 352); Anna Marie 3. 1799 (den nejistý), Ústí čp. 2 (sn. 356), nejspíš pozdější manželka Josefa Riegera.
+- **Sňatky 113-14 (1784–1812):** sn. 20–22 (Nová Paka 1794–1795), sn. 50 (Nová Paka 1810), sn. 84 (Ústí 11/1792–8/1795), sn. 87 (Ústí 1805–1809); sňatek Josefa Tůmy a Anny Sedláčkové tam není. Rejstříkový odkaz „Tuma, Neupaka, 18“ jsem na listu 18 (sn. 21) nenašel. Josef Tůma, × 1806 Ústí čp. 32, je tkadlec a vdovec, jiný člověk.
+- **Marie Tůmová:** × 27. 8. 1795 Ústí čp. 27, Jan Niderle ze Staré Paky; dcera mlynáře Jana Tůmy, tedy sestra Josefa (týž otec, ves i dům).
+- **Fara Radim (Studeňany), sňatky 137-6, oddíly podle vsí:** Studeňany začínají sn. 96. Čteno sn. 96–98 (11/1784–1798). Sňatek 606 × 607: 13. 10. 1795, sn. 98 vlevo.
+- **Rozpor ve jménu otce Anny:** 1795 Georg, 1796 Wenzl, 1799 Jos./Joh. (?). Veden jako Jiří podle sňatku v nevěstině farnosti; čp. 34 souhlasí 1795 i 1799.
+- **Nejasné:** mlynář „Jozeff Tuma“ je v Ústí svědkem už 1. 8. 1793 a 23. 2. 1794; našemu Josefovi by bylo asi 19 let, může jít o jiného.
+- **Oprava čtení:** v křtu 15. 5. 1820 je „Kartaušskeho“ panství (Valdice), ne „Bartaušskeho“.
+- **Další:** křest Anny Sedláčkové asi 1777 (137-1, rejstřík 137-9, 1765–1801); křest Josefa Tůmy asi 1774 (Nová Paka před 1784, kniha zatím nevyhledána); sňatek Jana Tůmy (113-12 nebo 113-13).
+
 ## 2026-12-30 (noc) – Marie Voknerová (101), křest 7. 3. 1820
 - **S dokladem není v Chvalovicích:** Kovanice 03 (7143) sn. 133 = 5–9/1819, 134 = 11/1819 – 18. 1. 1820, 135 = 22. 2. – 6. 6. 1820 (v březnu jen Josef 16. 3. čp. 32 a Marie Littera 22. 3. čp. 29). Oddíl Chvalovice: sn. 101 = 1786–87, 131 = 1818.
 - **S dokladem není v Kostelní Lhotě:** 7004 sn. 117 = 12/1819 – 7. 4. 1820 (v březnu jen Josef Blažej (?) 8. 3. čp. 27), sn. 118 = 4–6/1820.
@@ -2652,14 +2663,3 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
   - 8611 sn. 14, 20. 5. 1802 čp. 32: Kateřina, otec Franc Wogner, kovář; 15. 8. 1802 kmotr Jan Wogner, sedlák čp. 29, katolík. https://ebadatelna.soapraha.cz/d/8611/14
   - 8611 sn. 98, 1. 6. 1820: kmotra Anna, dcera po Janu Wognerovi (?), panna z Hořátve čp. 47, katolička.
 - **Dále hledat i pod „Wogner“:** sourozenci Marie v Hořátvi (7144 sn. 115–122 a 127–135; u matky bývá uveden její otec), křest Václava asi 1785–1800 (7143, Hořátev do sn. 98).
-
-## 2026-12-30 – Tůmovi z Ústí a Sedláčkovi ze Studeňan (větev Josefa Komárka, pětadvacáté kolo)
-- **Rejstřík 113-22 (Nová Paka 1790–1834), písmeno T:** sn. 112 vpravo až 116; sn. 112 čten ve zvětšení, 113–115 ve zmenšenině 1900 px, 116 jen orientačně. Ignácie Tůmová, Ústí, křty str. 353 (sn. 114 vlevo). H = sn. 40, K = 50–60, S do 112 vlevo.
-- **Křty 113-5 (1796–1812):** jedno číslo strany na dvojstranu; str. 353 = sn. 352, str. 357 = sn. 356, str. 178 = sn. 181. Ignácie 24. 10. 1796, Ústí čp. 27 (sn. 352); Anna Marie 3. 1799 (den nejistý), Ústí čp. 2 (sn. 356), nejspíš pozdější manželka Josefa Riegera.
-- **Sňatky 113-14 (1784–1812):** sn. 20–22 (Nová Paka 1794–1795), sn. 50 (Nová Paka 1810), sn. 84 (Ústí 11/1792–8/1795), sn. 87 (Ústí 1805–1809); sňatek Josefa Tůmy a Anny Sedláčkové tam není. Rejstříkový odkaz „Tuma, Neupaka, 18“ jsem na listu 18 (sn. 21) nenašel. Josef Tůma, × 1806 Ústí čp. 32, je tkadlec a vdovec, jiný člověk.
-- **Marie Tůmová:** × 27. 8. 1795 Ústí čp. 27, Jan Niderle ze Staré Paky; dcera mlynáře Jana Tůmy, tedy sestra Josefa (týž otec, ves i dům).
-- **Fara Radim (Studeňany), sňatky 137-6, oddíly podle vsí:** Studeňany začínají sn. 96. Čteno sn. 96–98 (11/1784–1798). Sňatek 606 × 607: 13. 10. 1795, sn. 98 vlevo.
-- **Rozpor ve jménu otce Anny:** 1795 Georg, 1796 Wenzl, 1799 Jos./Joh. (?). Veden jako Jiří podle sňatku v nevěstině farnosti; čp. 34 souhlasí 1795 i 1799.
-- **Nejasné:** mlynář „Jozeff Tuma“ je v Ústí svědkem už 1. 8. 1793 a 23. 2. 1794; našemu Josefovi by bylo asi 19 let, může jít o jiného.
-- **Oprava čtení:** v křtu 15. 5. 1820 je „Kartaušskeho“ panství (Valdice), ne „Bartaušskeho“.
-- **Další:** křest Anny Sedláčkové asi 1777 (137-1, rejstřík 137-9, 1765–1801); křest Josefa Tůmy asi 1774 (Nová Paka před 1784, kniha zatím nevyhledána); sňatek Jana Tůmy (113-12 nebo 113-13).
