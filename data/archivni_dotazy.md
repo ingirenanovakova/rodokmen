@@ -189,3 +189,19 @@ Seřazeno podle přínosu. Vše v části A je SOA Praha (eBadatelna, jen v proh
 - **Zita (13):** narození po 1908, sňatek a úmrtí 1. 5. 1945 → farní úřad ČCE Hořátev, matriční úřad. Výjimka: zemřela-li v Praze, je v online rejstříku zemřelých 1940–1949 (AHMP, UP-IZ 17b, ženské strany kolem sn. 76–88 a 90+); o čtení tohoto archivu rozhoduje Irena.
 - **Josef Janoušek (12):** celý zápis o narození 1912 (známe jen rejstřík) a úmrtí asi 1952 → matriční úřad. Že je to otec Zdenka, potvrzuje křestní list i rodina.
 - **Otec Františka Janouška (48) a otec Josefa Kadeřábka st. (104):** nemanželské děti, zápisy otce neuvádějí. Z matrik se to nejspíš nezjistí.
+
+## Gruntovní (purkrechtní) knihy panství Veliš-Vokšice, větev Josefa Komárka (30. 12. 2026)
+Říkají, kdo po kom převzal grunt, často i vztah (syn, zeť) a podíly sourozenců. **V ARONu jsou jen popsané, bez snímků**, čtou se v badatelně Archivního oddělení Zámrsk. Fond **Velkostatek Vokšice (NAD 421)**. Knihy jsou vedené podle čísel gruntů a na začátku mají rejstřík podle křestních jmen držitelů. Čísla gruntů nemusí být stejná jako pozdější čísla popisná.
+
+| Pořadí | Inv. č. | Kniha | Koho hledat |
+|---|---|---|---|
+| 1 | 966 | Staré Místo 1692–1806 | Jan Rychna (2404), rychtář, dům čp. 7, † 1773: od koho grunt převzal; Václav († 1736) a Jiří († 1723) Rychnovi |
+| 2 | 955 | Chyjice 1692–1806 | Jan Rambousek (2400, † 1764) a Josef (1200, † 1771), poloviční grunt, dům čp. 16; Jiří Komárek (1184, † 1760) |
+| 3 | 949 | Čejkovice 1692–1806 | Matěj Skaloud (2406, † 1772), dům čp. 5, po něm zeť Jan Rychna (1202) |
+| 4 | 972 | Žitětín a Žitětínek 1692–1806 | Václav Komárek (592, † 1787), dům čp. 23; Hlaváčkovi čp. 6 |
+| 5 | 936 | Bartoušov 1692–1806 | Václav Rambousek († před 1732), jeho děti; co se stalo s gruntem po zrušení vsi 1722 |
+| 6 | 948 | Bukvice 1692–1806 | Jan Hlaváček, otec Václava (602) |
+
+- Další v pořadí: Liběšice 959 (Matěj Bydžovský), chalupy („baráky“): Žitětín 975, Staré Místo a Čejkovice 976, Bukvice a Chyjice 974; pozdější kniha Staré Místo a Čejkovice 987 (1806–1881).
+- **Badatelna** (podle webu soahradec.gov.cz, oznámení z 20. 11. 2026): zavřeno 14. 12. 2026 – 4. 1. 2027 včetně. Potom jen předem objednaní, žádost nejméně týden předem přes kontaktní formulář, nejvýš 6 jednotek na návštěvu.
+- Místo cesty se dá zeptat, zda archiv pořídí placené kopie nebo rešerši (podmínky a cenu neznáme).

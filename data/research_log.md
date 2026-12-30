@@ -2033,3 +2033,63 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Proti jistotě u sňatku 1755:** druhý pár Jan a Anna Janečkovi v Jičíněvsi, křty Josef 18. 3. 1756 (169-3 sn. 149, s. 323) a Jan 13. 8. 1757 (sn. 150, s. 324). V rejstříku je sňatek Jan × Anna jen jeden (1755). V Bukvici navíc * 23. 2. 1724 Jan, syn Augustina a Alžběty (II 87, jen rejstřík). Osoby 611, 1220, 1222 proto zůstávají `prob`.
 - **Nenalezeno:** křest Jana, syna Matěje Janečka, 1720–1738 (rejstřík 169-17).
 - **Další krok:** úmrtí Jana a Anny Janečkových v Bukvici čp. 10 (rejstřík 169-17, zemřelí J; věk Jana rozhodne mezi * 1724 a mladším); křest 1724 (169-2, s. 87); Augustin Janeček × Alžběta Záhorská (?) 14. 8. 1717 (I 422, v rejstříku „Anton“ ?).
+## 2026-12-29 (pokračování 5) – Rambouskovi z Chyjic, větev Josefa Komárka (18), ARON
+- **Úmrtí 1200:** Josef Rambousek, pololáník, Chyjice čp. 16, 18. 3. 1771, 35 let (169-3, 5a2c3df3, sn. 349). V čp. 16 se narodil i vnuk Jan 1796.
+- **Vdova Kateřina (1201):** předsvatební výslech 18. 5. 1771 s Václavem, synem Matěje Havelky z Češova (sn. 444); sňatek čp. 16 na s. 587 (sn. 277) stojí pod nadpisem „únor“ s datem 18., což odporuje úmrtí prvního muže i výslechu. Nadpis měsíce nejspíš chybí. Rodné příjmení nikde.
+- **Křest 1200 (nejspíš):** 28. 3. 1740, rodiče Jan Rambousek a Judita (169-2, 4da69625, sn. 99, s. 189) → noví 2400, 2401 (`prob`). Věk při úmrtí by ukazoval na rok 1736, tehdy se ale narodil bratr Jiří (11. 4. 1736, sn. 95, s. 181; † 12. 5. 1758 ve 20 letech, 169-3 sn. 343). Bratr Václav * 1742 (rejstřík), † 27. 12. 1759 v 17 letech (sn. 344).
+- **Úmrtí 2400 (nejspíš):** Jan Rambousek 6. 3. 1764, 63 (?) let (sn. 346). První syn Josefa a Kateřiny Jan † 26. 5. 1769 (sn. 348).
+- **Komárkovi, vedlejší nález:** Jiří Komárek † 23. 1. 1760, 52 let (sn. 344), vdova Dorota † 15. 1. 1764, věk 35 (sn. 346). Nejspíš 1184 a 1185; Dorotin věk se sňatkem 1738 nesedí.
+- **Nenalezeno, s dokladem:** sňatek Josefa × Kateřiny: rejstřík 169-17 (R, sn. 247) a předsvatební výslechy leden 1761 – květen 1764 (169-3, sn. 428–433). Sňatek Jana × Judity v rejstříku 169-17 také není. Úmrtí Judity: zemřelí z Chyjic srpen 1757 – leden 1774 (sn. 343–351) a rejstřík do roku 1748.
+- **Stavba knihy 169-3:** zemřelí z Chyjic sn. asi 342–352, zemřelí z Kostelce kolem sn. 370, předsvatební výslechy sn. asi 400–450 (425 = 1759, 429 = 1762, 432 = konec 1763, 444 = 1771).
+- **Další krok:** sňatek Josefa × Kateřiny (asi 1763) hledat u far, kde by mohla být doma nevěsta; pro sousední Žlunice, Vysoké Veselí a Kopidlno rejstřík sňatků pro rok 1763 není, šlo by o čtení po stránkách. Původ Jana Rambouska: rejstřík uvádí v roce 1732 Václava Rambouska v Dolanech.
+- **Upřesnění k úmrtí Judity (2401):** přečten i sn. 342 knihy 169-3 (září 1754 – červenec 1757), Judita ani jiný Rambousek tam není. Prošlé s dokladem je tedy září 1754 – leden 1774; neprojité zůstává 1749 – srpen 1754.
+
+## 2026-12-30 – Rambouskovi z Bartoušova (Dolany), větev Josefa Komárka (18), ARON
+
+- **Cíl:** původ Jana Rambouska (2400) a Judity (2401) z Chyjic přes Rambousky v Dolanech.
+- **Rejstřík Veliš 169-17 (R), s dokladem:** křty od 1685 (sn. 145–146) před rokem 1733 žádný Rambousek; sňatky od 1692 (sn. 247) první 1732; zemřelí sn. 308.
+- **Sňatek 26. 5. 1732 (169-2, s. 557, sn. 284):** Václav, syn † Václava Rambouska **z Bartoušova**, × Anna, dcera † Václava Valše (?) z Dolan. Rambouskovi tedy přišli z Bartoušova (fara Libáň, filiálka Drahoraz).
+- **Dolany:** Kateřina, dcera † Václava Rambouska, † 13. 5. 1736, 36 let (169-2, s. 771, sn. 391). Ludmila Rambousková, vdova, † 2. 4. 1743, 60 let (s. 808, sn. 410), nejspíš vdova po Václavovi.
+- **Chyjice:** Matěj, syn Jana Rambouska, † 19. 5. 1735, 4 roky (169-2, s. 766, sn. 389; jen čteno, bez výřezu). Václav, Jakub a Anna, děti Jana, pohřbeni 6. a 12. 4. 1739 ve věku 4, 9 a 10 dní, nejspíš trojčata (s. 792, sn. 402).
+- **Křty Libáň 87-2, oddíl Bartoušov 1711 – leden 1746 (sn. 329–334), přečten celý:** Václav Rambousek × Ludmila: Josef 17. 3. 1715 (sn. 330) a Jan Vavřinec (?) 9. 8. 1719 (sn. 331). Jiný Rambousek jako otec tam není. 14. 2. 1743 je svědkyní křtu Kateřiny Kosinové Judita, manželka Jana Rambouska z Chyjic (sn. 334). K roku 1722 farář zapsal, že ves byla zrušena a lidé se rozešli po šlikovských panstvích (sn. 331).
+- **Vyhodnocení:** Jan (2400) k bartoušovským Rambouskům nejspíš patřil. Otce doloženého nemá: Václav má děti už kolem roku 1700 (Kateřina), ale roku 1719 křtí dalšího Jana. Ten není 2400, protože našemu Janovi se kolem roku 1731 narodil syn Matěj. Vedeno jako hypotéza, noví předci nepřidáni.
+- **Nenalezeno, s dokladem:** sňatek Jana × Judity v Libáni 1726–1731 (87-13, sn. 66–88, všechny snímky přečteny: sn. 66 = začátek 1726, 69 = 1727, 74 = 1728, 78 = 1729, 81 = 1730, 84 = 1731, 88 = začátek 1732).
+- **Neprojito:** sňatky Libáň před rokem 1726 (87-13, sn. 65 a níž), křty ostatních vsí fary Libáň 1711–1735, společný oddíl křtů 1684–1710 (87-2).
+- **Další krok:** křty Libáň asi 1698–1704 (87-2) – hledat Jana, syna Václava Rambouska z Bartoušova; potom sňatky 1722–1725.
+
+## 2026-12-30 – Rambouskovi z Bartoušova, křty a sňatky v Libáni (předci Josefa Komárka 18, osmé kolo)
+- **Cíl:** křest Jana Rambouska (2400, * asi 1701) a jeho sňatek s Juditou (2401).
+- **Nalezeno (87-2, sn. 82, květen 1701):** 28. 5. 1701 Bartoušov, Anna Kateřina, dcera Václava Rambouska a **Kateřiny**; kmotři na začátku sn. 83. Nejspíš Kateřina, dcera † Václava, † 13. 5. 1736 v Dolanech (uvedeno 36 let). U dětí z let 1715 a 1719 je matkou Ludmila, Václav byl tedy nejspíš ženatý dvakrát; sňatky nečteny.
+- **Rambouskovi jako kmotři a svědci (jen čteno, bez výřezů):** Kateřina 11. 12. 1696 (sn. 61), 1. 12. 1697 (sn. 65), 25. 10. a 11. 11. 1699 (sn. 75); Václav 30. 6. 1698 (sn. 69), září 1698 (sn. 70), 9. 4. 1702 (sn. 86).
+- **Nenalezeno, s dokladem: křest Jana Rambouska v Libáni 3. 9. 1696 – 11. 5. 1706** (87-2, sn. 61–103, všechny snímky přečteny, společný oddíl všech vsí). Opory: sn. 61 = září–prosinec 1696, 62 = leden–březen 1697, 66 = přelom 1697/98, 71 = přelom 1698/99, 76 = začátek 1700, 81 = přelom 1700/01, 85 = přelom 1701/02, 89 = přelom 1702/03, 93 = přelom 1703/04, 97 = září–prosinec 1704, 98 = začátek 1705, 102 = prosinec 1705 a začátek 1706, 103 = 28. 2. – 11. 5. 1706. Kromě Anny Kateřiny tam žádný Rambousek jako otec není.
+- **Nenalezeno, s dokladem: sňatek Jana × Judity v Libáni 31. 1. 1723 – konec 1725** (87-13, sn. 60–65; 60 = 1723, 61–63 = 1724, 64–65 = 1725). S předchozím kolem je tedy přečteno 31. 1. 1723 – začátek 1732.
+- **Souvislost:** 28. 1. 1725 se Jan Hladáček z Chyjic oženil s Magdalenou, dcerou † Václava Janečka z Bartoušova (87-13, sn. 64). Mezi oběma vesnicemi tedy vazby byly.
+- **Vyhodnocení:** Janův původ zůstává hypotézou, noví předci nepřidáni. Buď je věk při úmrtí 1764 (63 (?), druhá číslice přepsaná) nepřesný, nebo se Jan narodil v jiné farnosti.
+- **Neprojito:** křty Libáň před 3. 9. 1696 a od 11. 5. 1706 do roku 1711 (87-2, sn. 60 a níž, 104 a dál), sňatky před 31. 1. 1723 (87-13, sn. 59 a níž).
+- **Další krok:** křty Libáň květen 1706 – 1711 (kdyby byl Jan mladší, než uvádí zápis o úmrtí), sňatky 1720 – leden 1723.
+
+## 2026-12-30 – Libáň dočtena: křty 1706–1710 a sňatky 1720–1723 (předci Josefa Komárka 18, deváté kolo)
+- **Cíl:** křest Jana Rambouska (2400) a jeho sňatek s Juditou (2401).
+- **Nalezeno (87-2, sn. 114):** 9. 7. 1708 Bartoušov, Václav, syn Václava Rambouska a **Ludmily**. Nejspíš ženich z Dolan z roku 1732. Ludmila byla tedy Václavovou ženou nejpozději roku 1708; Kateřina je jako matka doložena naposledy 1701. Druhý sňatek (1701–1708) nečten.
+- **Nenalezeno, s dokladem: křest Jana Rambouska v Libáni 16. 5. 1706 – 29. 12. 1710** (87-2, sn. 104–127 vlevo, společný oddíl všech vsí). Opory: sn. 104 = od 16. 5. 1706, 107 = leden–březen 1707, 111 = přelom 1707/08, 116 = přelom 1708/09, 119 = červenec–25. 8. 1709, 121 = listopad 1709 a začátek 1710, 124 = duben–24. 6. 1710, 126 = 25. 9. – 20. 11. 1710, 127 = 25. 11. – 29. 12. 1710. Od roku 1711 jsou křty po vsích; oddíl Bartoušov 1711–1746 byl přečten už dřív. Celkem je tedy přečteno 3. 9. 1696 – 1710 a Bartoušov do 1746.
+- **Nenalezeno, s dokladem: sňatek Jana × Judity v Libáni leden 1720 – 31. 1. 1723** (87-13, sn. 49 vpravo – 59). Opory: 49 vpravo = leden 1720, 50 = únor–září 1720, 51 = září–listopad 1720, 52 = leden 1721, 53 = únor–květen 1721, 54 = květen–září 1721, 55 = podzim 1721 a leden 1722, 56–58 = 1722, 59 = leden 1723. S předchozími koly je přečteno leden 1720 – začátek 1732.
+- **Prověřená stopa (jiná Judita):** 26. 1. 1723 se Jan, syn † Matěje Mottmana z Chyjic, oženil s Juditou, dcerou † Jiřího Kyznaka (?) z Pševsi (87-13, sn. 59). Domněnka, že jde o naši Juditu jako ovdovělou Mottmanovou, se nepotvrdila: 22. 7. 1732 zemřel v Chyjicích půldenní Jan, syn Jana Mottmana (169-2, s. 751, sn. 381), otec tedy nejspíš ještě žil, zatímco Matěj, syn Jana Rambouska, se narodil asi 1731. Rejstřík 169-17, sn. 297–298 (zemřelí M, do 1744): Matěj Motman, Chyjice 16. 5. 1721; Jan Motman, Chyjice 25. 8. 1724 (nečten; ženich to být nemusí, 31. 1. 1725 je Jan Mottman z Chyjic svědkem). Dospělý Jan po roce 1732 v rejstříku pod M není; odkazy na tvar „Votman“ (s. 781 a 792) nečteny.
+- **Vyhodnocení:** Libáň je pro Jana uzavřená, noví předci nepřidáni. Původ z Bartoušova zůstává hypotézou.
+- **Neprojito:** sňatky Libáň před rokem 1720 (87-13, sn. 49 vlevo a níž, kromě sn. 49 vlevo = únor–listopad 1719, přečteno, nic).
+- **Další krok:** Rambouskovy odložit. Rychnovi ve Starém Místě: úmrtí Jiřího a Václava Rychny (123-1), možných otců rychtáře Jana (2404).
+
+## 2026-12-30 – Rychnovi ve Starém Místě: možní rodiče rychtáře Jana (2404) (SOA Zámrsk, ARON, desáté kolo)
+- **Úmrtí, 123-1 (1e708df9), oddíl zemřelých:** Jiří Rychna 10. 4. 1723, „přes 94 let“ (sn. 212, s. 27; rok není na straně, plyne z věku dítěte Kateřiny Pávové, křtěné 3. 5. 1721 a zemřelé v březnu ve věku 1 rok 44 týdnů); Václav Rychna 8. 2. 1736, 60 let (sn. 232, s. 66); Kateřina Rychnová 17. 7. 1737, 47 let (sn. 235, s. 72). Zápis na s. 82 (sn. 240) je čtrnáctitýdenní Kateřina, dcera Václava, tedy ne předek. Domy ani příbuzní u nich nejsou.
+- **Křty Starého Místa 5/1715 – 1739 přečteny celé (123-1 sn. 136–141, s. 225–236), s dokladem:** křest Jana Rychny tam není. Děti Rychnových: Alžběta 1717 (Jiří a Kateřina), Anna 1718 a Alžběta Růžena srpen 1720 (Václav a Kateřina); Matěj, únor 1716, otec Václav „Rygner“, matka Kateřina (nejspíš též Rychna).
+- **Svědci:** Kateřina, manželka Václava Rychny, 8. 3. 1724 (sn. 138); Václav, syn Václava Rychny, říjen 1729 a 16. 8. 1730 (sn. 139) a 27. 8. 1733 (sn. 140); Dorota, dcera Václava Rychny, 29. 4. 1736 (sn. 140). Jan Rychna je poprvé svědkem v dubnu 1739 (sn. 141), bez jména otce.
+- **Závěr:** Václav mladší (manžel Uršuly) byl synem Václava staršího. Jan (2404) mohl být jeho bratr narozený před rokem 1715, ale žádný zápis to neříká; do linie nedán, viz `HYPOTEZY`. Věk 49 let při úmrtí 1773 (* asi 1724) křestní kniha Starého Místa nepotvrzuje.
+- **Rejstřík Veliše 169-17, křty R (sn. 145–146), 1685–1696 a 1708–1734:** žádný Rychna. Roky 1697–1707 v rejstříku nejsou.
+- **Starší kniha:** rejstřík 123-16 (sn. 84) uvádí před rokem 1715 křty Kateřiny (s. 9), Doroty (s. 46) a Jiřího Rychny (s. 69) a úmrtí Kateřiny (s. 15); jejich zápisy nečteny, ověřit v 123-1 na vevázaných listech 1–13 (1705–1713). Jan tam v rejstříku není.
+- **Další krok:** sňatek Josefa Rambouska × Kateřiny (1200 × 1201), nebo jiná větev. U Rychnových by mohly pomoci gruntovní knihy (držitelé gruntu čp. 7).
+
+## 2026-12-30 – Gruntovní knihy pro Staré Místo a okolní vsi: kde jsou (ARON, web)
+- **Nalezeny:** fond Velkostatek Vokšice (NAD 421), Archivní oddělení Zámrsk. „Kniha purkrechtní pro ves Staré Místo“ 1692–1806, inv. č. 966 (apu 048c486f-bdbc-4777-89f9-9a6131a452a6). Stejné knihy pro Chyjice 955, Čejkovice 949, Žitětín 972, Bartoušov 936, Bukvici 948, Liběšice 959 a další vsi (celkem 41 výsledků na „purkrechtní“).
+- **Online nejsou:** ARON u knih 966 a 987 uvádí 0 snímků, u 955, 972, 949 a 936 žádný digitální objekt; ostatní knihy jednotlivě neověřeny. Na FamilySearch je hledání na webu nenašlo (jen orientačně, katalog přímo neprohledán). Výroční zprávy archivu 2023 a 2024 nešlo otevřít (503).
+- Starší dochovaná gruntovní kniha panství je jen pro zámostskou rychtu 1638–1691 (inv. č. 945: Březka, Dolní Lochov, Ohařice), Staré Místo v ní není.
+- Seznam pro badatelnu: `archivni_dotazy.md`, oddíl „Gruntovní (purkrechtní) knihy panství Veliš-Vokšice“.
+
