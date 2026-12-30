@@ -5453,6 +5453,42 @@
   "status": "ok",
   "note": ""
  },
+ "usti_krest_ignacie_tumova_1796": {
+  "boxes": [
+   [
+    0.01,
+    0.635,
+    0.99,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "usti_krest_anna_marie_tumova_1799": {
+  "boxes": [
+   [
+    0.01,
+    0.595,
+    0.99,
+    0.785
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "usti_snatek_jan_niderle_marie_tumova_1795": {
+  "boxes": [
+   [
+    0.01,
+    0.79,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "chocerady_krest_jan_tlamicha_1793": {
   "boxes": [
    [
@@ -5460,6 +5496,18 @@
     0.204,
     0.98,
     0.291
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_snatek_josef_tuma_anna_sedlackova_1795": {
+  "boxes": [
+   [
+    0.01,
+    0.785,
+    0.99,
+    0.975
    ]
   ],
   "status": "ok",

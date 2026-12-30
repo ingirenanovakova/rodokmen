@@ -2001,8 +2001,8 @@
   "cs": "8. září 1818, čp. 10. Marie. Otec Václav Kozák, mlynář. Matka Marie, dcera Václava Růžičky, hajného (?) z Doubravice, a Antonie rozené Kloscové (?) z Turnova. Kmotři Anna Neuwirthová, rychtářka ze Žitětína, a Václav Hladík z Jičíněvsi, podepsaný křížky. Bába Kateřina Pavová, čp. 3. Křtil Jan Eduard Arnold, kurát. Přípis: křestní list vydán kvůli sňatku (?) 7. listopadu 1845."
  },
  "slatiny_krest_vaclav_kozak_1820": {
-  "orig": "[1820] Maji 15. [č. d.] 10. Wenceslaus. [Otec] Waclaw Kozak mlinář. [Matka] Ignacia dcera Jozefa Tumy mlinare z Austy, a Anny Sedlačkowe z Studian Bartaušskeho (?) pstwj. [Kmotři] Jozef Ryger (?) mlinář z Lhotty […] pstwj. Anna Nagwirtowa +++ sedlka z Žitětina N. 7. B. Barbora Fridrišska. Bap. Joan. Ed. Arnold cur. [Přípis:] Taufschein ausgefolgt am 29. 7br. 841.",
-  "cs": "15. května 1820, čp. 10. Václav. Otec Václav Kozák, mlynář. Matka Ignácie, dcera Josefa Tůmy, mlynáře z Ústí, a Anny Sedláčkové ze Studňan, panství Bartoušov (?). Kmotři Josef Ryger (?), mlynář ze Lhoty […], a Anna Neuwirthová, selka ze Žitětína čp. 7, podepsaná křížky. Bába Barbora Fridrišská. Křtil Jan Eduard Arnold, kurát. Přípis: křestní list vydán 29. září 1841."
+  "orig": "[1820] Maji 15. [č. d.] 10. Wenceslaus. [Otec] Waclaw Kozak mlinář. [Matka] Ignacia dcera Jozefa Tumy mlinare z Austy, a Anny Sedlačkowe z Studian Kartaušskeho pstwj. [Kmotři] Jozef Ryger (?) mlinář z Lhotty […] pstwj. Anna Nagwirtowa +++ sedlka z Žitětina N. 7. B. Barbora Fridrišska. Bap. Joan. Ed. Arnold cur. [Přípis:] Taufschein ausgefolgt am 29. 7br. 841.",
+  "cs": "15. května 1820, čp. 10. Václav. Otec Václav Kozák, mlynář. Matka Ignácie, dcera Josefa Tůmy, mlynáře z Ústí, a Anny Sedláčkové ze Studňan, kartouzské (valdické) panství. Kmotři Josef Ryger (?), mlynář ze Lhoty […], a Anna Neuwirthová, selka ze Žitětína čp. 7, podepsaná křížky. Bába Barbora Fridrišská. Křtil Jan Eduard Arnold, kurát. Přípis: křestní list vydán 29. září 1841."
  },
  "rozdalovice_svedek_vaclav_sobota_1741": {
   "orig": "[Julius Ao 1741] Eodem [9. dito] z Kuchomie (?) oddani gsau: poniewadž po trogi ohlassce, genž se stala po 1 dne 25 Junij, po 2 dne 29 dito, po 3 dne 2 July, žadna pržekažka se newygewila: Pocztiwy wdowecz Waczslaw Erben, saused a rychtarž Kuchomsky (?), s pocztiwau diewecžkau Kateržinau, wlastni dczerau Jana Wssenskyho (?), oba poddani k panstwi Kržineczskymu, cžehož swiedkowe byli: družba Waczslaw Sobota, ssenkyrž a rychtarž Dobrowansky, a Dorota, dczera Waczl: Erbena. Copul: P. Geor: Endler.",
@@ -2020,8 +2020,24 @@
   "orig": "1790 dne 9 Februar. N: 9 Hradek. Anna, Apollenia (?), pokrz: w Kapli Hradku od […] Ber: Xstopha Capl. Mista (?). [Katolička, ženského pohlaví, manželská.] [Otec] Antonin Kyssanek, Mistr Sswecz[owsky], poddani k Hradku Komor[nimu]. [Matka] Anna Drozowa. [Kmotři] Anna Francowa (?), dczera Pana Direktora; Jann Rutner (?), Podstarssy z Hradku +.",
   "cs": "9. února 1790, Komorní Hrádek čp. 9. Anna Apolena, pokřtěná v hrádecké kapli místním kaplanem Bernardem Kryštofem (?). Otec Antonín Kyšánek, mistr ševcovský, poddaný ke Komornímu Hrádku. Matka Anna Drozová. Kmotři Anna Francová (?), dcera pana direktora, a Jan Rutner (?), podstarší z Hrádku."
  },
+ "usti_krest_ignacie_tumova_1796": {
+  "orig": "[1796] October den 24ten. [č. d.] 27. Ignatzia Tuma, getauf: Ant: Kraupa Kapell:, Hebamme Dorothea Wik. [katol.] 1, [Mädchen] 1, [ehlich] 1. [Vater] Joseph Tuma Müller. [Mutter] Anna Wenzl-Sedlackin von Studian N. […] Walditzer Herrschaft. [Pathen] Jan Radimsky, Richtarz; Jozeff Baumert +++, ½ Sedlak.",
+  "cs": "24. října 1796, Ústí čp. 27. Ignácie Tůmová, pokřtil Antonín Kraupa, kaplan, bába Dorota Viková. Katolička, dívka, manželská. Otec Josef Tůma, mlynář. Matka Anna, dcera Václava Sedláčka ze Studeňan, panství Valdice (číslo domu nevyplněno). Kmotři Jan Radimský, rychtář, a Josef Baumert, podepsaný křížky, půlsedlák."
+ },
+ "usti_krest_anna_marie_tumova_1799": {
+  "orig": "[1799] Martius den 5. (?) [č. d.] 2. Anna Marya Tumin. Bap. P. Ant. Kraupa. [katol.] 1, [Mädchen] 1, [ehlich] 1. [Vater] Joseph Tuma Müller. [Mutter] Anna Tochter des Jos. (?) Sedlaček v. Studian N. 34 Bauers. [Pathen] Kath. Radimskin, Weberin; Jos. (?) Radimski, Richter; Elis. Wikin, Hebame.",
+  "cs": "Března 1799 (den čten jako 5., nejistě), Ústí čp. 2. Anna Marie Tůmová, křtil P. Antonín Kraupa. Katolička, dívka, manželská. Otec Josef Tůma, mlynář. Matka Anna, dcera Josefa nebo Jana (?) Sedláčka, sedláka ze Studeňan čp. 34. Kmotři Kateřina Radimská, tkadlena, a Jos. (?) Radimský, rychtář. Bába Alžběta Viková."
+ },
+ "usti_snatek_jan_niderle_marie_tumova_1795": {
+  "orig": "[1795] August den 27. [č. d.] 27. Johann Sohn nach dem Wenzl Niderle Müllers-gesell gebürtig von Altpaka N. 4 (?). [katol.] 1, [Alter] 26, [unverehligt] 1. Maria Tochter des Johann Tuma Müllers aus dem Dorfe Austi. [katol.] 1, [Alter] 19, [unverehligt] 1. [Beystand] Jan Pilarz, kregczj; Jozeff Radimsky, tkadlec z Nowe Paky. Copulirt von dem Franz Reim Kapellan. Dispensirt in zweiter und dritter Aufkündigung von K. K. Kreisamte dt. Gitschin den 26. August 1795.",
+  "cs": "27. srpna 1795, Ústí čp. 27. Jan, syn zemřelého Václava Niderle, mlynářský tovaryš rodem ze Staré Paky čp. 4 (?), katolík, 26 let, svobodný. Marie, dcera Jana Tůmy, mlynáře ze vsi Ústí, katolička, 19 let, svobodná. Svědkové Jan Pilař, krejčí, a Josef Radimský, tkadlec z Nové Paky. Oddal kaplan František Reim. Od druhé a třetí ohlášky osvobozeni krajským úřadem v Jičíně 26. srpna 1795."
+ },
  "chocerady_krest_jan_tlamicha_1793": {
   "orig": "[Kocerad pokrsstěni 1793] Dne 9 Xbris. N: 39 Kocerad. Jann Evang[elista], bapt: a B: Ber: Xstoph Cap: l[oci]. [Katolík, mužského pohlaví, manželský.] [Otec] Joseph Tlamicha, nadenik, poddany k Hradku Komor[nimu]. [Matka] Anna Markowa (?). [Kmotři] Jann Janowsky, mlynarz z Poddubi +; Jann Ertych (?), […] z Kocerad +.",
   "cs": "9. prosince 1793, Chocerady čp. 39. Jan Evangelista, manželský syn Josefa Tlamichy, nádeníka, poddaného ke Komornímu Hrádku, a Anny Markové (?). Křtil místní kaplan Bernard Kryštof (?). Kmotři Jan Janovský, mlynář z Poddubí, a Jan Ertych (?) z Chocerad."
+ },
+ "studenany_snatek_josef_tuma_anna_sedlackova_1795": {
+  "orig": "[1795] Octob. 13. [č. d.] 34. Joseph Sohn des Johann Tuma von Austj Kumburger Herrschaft N: 27. [Cathol.] 1, [Alter] 21, [unverehlig.] 1. Anna Tochter des Georg Sedlaczek Bauers von Studian N: 34. [Cathol.] 1, [Alter] 18, [unverehlig.] 1. [Beistand] Jan Radimský, saused Austj; Jan Pilař, saused Austj. Copulavit Curatus.",
+  "cs": "13. října 1795, Studeňany čp. 34. Josef, syn Jana Tůmy z Ústí čp. 27, panství Kumburk, katolík, 21 let, svobodný. Anna, dcera Jiřího Sedláčka, sedláka ze Studeňan čp. 34, katolička, 18 let, svobodná. Svědkové Jan Radimský a Jan Pilař, sousedé z Ústí. Oddal kurát."
  }
 }

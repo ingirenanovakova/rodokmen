@@ -5019,6 +5019,36 @@
   "shrnuti": "Komorní Hrádek čp. 9, 9. 2. 1790: Anna Apolena, manželská dcera Antonína Kyšánka, mistra ševcovského, poddaného ke Komornímu Hrádku, a Anny Drozové. Pokřtěna v zámecké kapli. Kmotři Anna Francová (?), dcera pana direktora, a Jan Rutner (?), podstarší z Hrádku. Ztotožnění s Annou, matkou Barbory Tlamichové, je pravděpodobné: shodují se jméno otce, místo a doba, ale roku 1843 se u Anny uvádí čp. 13."
  },
  {
+  "klic": "usti_krest_ignacie_tumova_1796",
+  "svazek": "bf412817",
+  "snimek": 352,
+  "druh": "N",
+  "datum": "24. 10. 1796",
+  "nazev": "Křest Ignácie Tůmové, Ústí čp. 27",
+  "shrnuti": "Ústí čp. 27: Ignácie, dcera mlynáře Josefa Tůmy a Anny, dcery Václava Sedláčka ze Studeňan na valdickém panství.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/bf412817-69a9-40a9-bf2c-39ee96b91282/dao/bf412817-69a9-40a9-bf2c-39ee96b91282/file/93754ac3-f5ce-4063-adec-12ace8d03338"
+ },
+ {
+  "klic": "usti_krest_anna_marie_tumova_1799",
+  "svazek": "bf412817",
+  "snimek": 356,
+  "druh": "N",
+  "datum": "3. 1799",
+  "nazev": "Křest Anny Marie Tůmové, Ústí čp. 2",
+  "shrnuti": "Ústí čp. 2, březen 1799 (den nejistý): Anna Marie, dcera mlynáře Josefa Tůmy a Anny, dcery sedláka Jos. (?) Sedláčka ze Studeňan čp. 34.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/bf412817-69a9-40a9-bf2c-39ee96b91282/dao/bf412817-69a9-40a9-bf2c-39ee96b91282/file/d7d79186-93b5-4143-a298-f0cbec38ae30"
+ },
+ {
+  "klic": "usti_snatek_jan_niderle_marie_tumova_1795",
+  "svazek": "02cdb438",
+  "snimek": 84,
+  "druh": "O",
+  "datum": "27. 8. 1795",
+  "nazev": "Sňatek Jana Niderle a Marie Tůmové, Ústí čp. 27",
+  "shrnuti": "Ústí čp. 27: Jan Niderle, 26 let, mlynářský tovaryš ze Staré Paky, a Marie, 19 let, dcera mlynáře Jana Tůmy z Ústí. V témže domě se o rok později narodila Ignácie Tůmová.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/02cdb438-bd9d-4d94-9046-3a91ac325436/dao/02cdb438-bd9d-4d94-9046-3a91ac325436/file/65e64bdb-9df8-48f3-be2e-958dc985bf23"
+ },
+ {
   "klic": "chocerady_krest_jan_tlamicha_1793",
   "svazek": "ebad_5911",
   "snimek": 10,
@@ -5027,5 +5057,15 @@
   "nazev": "Křest Jana Tlamichy, Chocerady čp. 39",
   "odkaz": "https://ebadatelna.soapraha.cz/d/5911/10",
   "shrnuti": "Chocerady čp. 39, 9. 12. 1793: Jan Evangelista, manželský syn Josefa Tlamichy, nádeníka, poddaného ke Komornímu Hrádku, a Anny Markové (?). Kmotři Jan Janovský, mlynář z Poddubí, a Jan Ertych (?) z Chocerad. Ztotožnění s Janem Tlamichou, ševcem ve stejném domě čp. 39 (1814, 1815), je pravděpodobné: sedí jméno i dům, při narození prvního známého dítěte by mu bylo 20 let."
+ },
+ {
+  "klic": "studenany_snatek_josef_tuma_anna_sedlackova_1795",
+  "svazek": "4dee24db",
+  "snimek": 98,
+  "druh": "O",
+  "datum": "13. 10. 1795",
+  "nazev": "Sňatek Josefa Tůmy a Anny Sedláčkové, Studeňany čp. 34",
+  "shrnuti": "Studeňany čp. 34 (fara Radim): Josef, 21 let, syn Jana Tůmy z Ústí čp. 27 na panství Kumburk, a Anna, 18 let, dcera sedláka Jiřího Sedláčka ze Studeňan čp. 34.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4dee24db-4e81-4b5c-8637-516cb3e6b4fb/dao/4dee24db-4e81-4b5c-8637-516cb3e6b4fb/file/ecaaa37a-5088-439e-9767-34f0eeffa404"
  }
 ]
