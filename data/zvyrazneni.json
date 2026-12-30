@@ -5332,5 +5332,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "rozdalovice_snatek_vaclav_sobota_katerina_kuncova_1763": {
+  "boxes": [
+   [
+    0.02,
+    0.625,
+    0.985,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
