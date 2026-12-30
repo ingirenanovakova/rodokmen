@@ -5188,5 +5188,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "rozdalovice_krest_barbora_sobotova_1770": {
+  "boxes": [
+   [
+    0.05,
+    0.16,
+    0.96,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
