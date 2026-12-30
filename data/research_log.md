@@ -2663,3 +2663,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
   - 8611 sn. 14, 20. 5. 1802 čp. 32: Kateřina, otec Franc Wogner, kovář; 15. 8. 1802 kmotr Jan Wogner, sedlák čp. 29, katolík. https://ebadatelna.soapraha.cz/d/8611/14
   - 8611 sn. 98, 1. 6. 1820: kmotra Anna, dcera po Janu Wognerovi (?), panna z Hořátve čp. 47, katolička.
 - **Dále hledat i pod „Wogner“:** sourozenci Marie v Hořátvi (7144 sn. 115–122 a 127–135; u matky bývá uveden její otec), křest Václava asi 1785–1800 (7143, Hořátev do sn. 98).
+
+### 23:50 – Hořátev (7144), křty 11/1818 – 3/1823
+- Čteno po polovinách stran: sn. 119 = 11/1818 – 2/1819, 120 = 2–6/1819, 121 = 7–12/1819, 122 = 1/1820, 125–127 = 2–12/1821, 128 = 1–3/1822, 129 = 4–7/1822, 131 = 1–3/1823. **Dítě Václava Voknera a Kateřiny Millerové z Pňova tam není.** Sn. 124 a 130 jen orientačně (dřívější čtení).
+- **Pozor na jmenovce:** Václav Wogner, baráčník v Hořátvi **čp. 8**, manželka Kateřina, dcera Václava Horn[…] (?), chalupníka z Hořátve, syn Jan pokřtěn 8. 12. 1819 (sn. 121). Podle data ani původu ženy to není náš Václav (202). Další: Václav Wokner (?), chalupník čp. 47, kmotr 4. 2. 1819 (sn. 119).
+- V čp. 15 žil v 12/1818 a 8/1821 Matěj Kubíček, tesař, s Kateřinou, dcerou Jana Wognera, chalupníka z Hořátve; v letech 1820 a 1823 tam jsou nemanželské děti Anny Mikšovské.
+- **Možnost:** Marie (101) se mohla narodit mimo Hořátev, například v Pňově u rodiny matky. Dále kniha pro Pňov.
