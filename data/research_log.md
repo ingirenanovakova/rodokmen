@@ -2735,3 +2735,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Mapa oddaných Osek:** sn. 64 = 7/1793 – 11/1800, 65 = 9/1801 – 9/1806, 66 = 9/1806 – 10/1811, 67 = 2/1812 – 1/1814. Sňatek Karban × Vrkotová tam není. Josef Zmátlo (?), kovář (?), × 6/1794 čp. 12 (sn. 64) – vztah k Zmátlovým z Veletova neznámý.
 - **Zemřelí Osek (13489), hledán Jan Karban:** sn. 5 = 9/1790 – 3/1792, 6 = 4/1792 – 1/1795, 7 = 1/1795 – 7/1797, 8 = 1/1800 – 5/1801, 9 = 10/1801 – 8/1802, 10 = 1/1803 – 1/1805 (čteny celé, bez přiblížení). **Nenalezen**; strany 10–11 (asi 8/1797 – 1799) mezi snímky chybějí. Karbanové čp. 2, evangelíci: Václav, podruh, 47, † 8. 9. 1790; Jan, 2, a Josef, 19, synové Alžběty Karbanky, † 5. 10. a 15. 12. 1790.
 - **Josef Hůla (438):** syn Karel, 20, † 30. 4. 1794 čp. 2 „od koně zabitý“, otec „Richtář, sedlák“ (sn. 6).
+
+### 31. 12. 2026 (kolem 1:30) – Bobnice: dvě svatby předků Miroslavy Karbanové
+- **Nalezeno, vše na jednom snímku** Chleby 09 (5839) sn. 9, str. 6: 2. 2. 1836 Václav Vojtíšek × Kateřina Pšenská (`bobnice_snatek_vaclav_vojtisek_1836`) s rodiči obou; 18. 7. 1830 Jiří Grospič × Dorota, dcera † Jana Šrámka (`bobnice_snatek_jiri_grospic_1830`). Snímek 9 byl čten už 21. 12. (deník 379), dopsaný rok 1830 dole na stránce byl přehlédnut.
+- **Rejstřík Chleby 16 (5846):** W sn. 27 (1783–1835) a 28 (1835–36). Jiný Václav Vojtíšek × 13. 8. 1821 Vestec.
+- **Noví předci:** 490, 492–495, 990 doložení; 491 a 982 pravděpodobní.
+- **Kde dál:** svatba Vojtíšek × Antošová (Doubravany: Rožďalovice, 11192, asi 1790–1802); svatba Pšenský × Kropáčková a křest Kateřiny asi 1802 (Bošín-ev); křest Jiřího Grospiče asi 1804 v Kovansku (Chleby 03, 5833).

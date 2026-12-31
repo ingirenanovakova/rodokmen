@@ -5644,5 +5644,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "bobnice_snatek_vaclav_vojtisek_1836": {
+  "boxes": [
+   [
+    0.005,
+    0.655,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "bobnice_snatek_jiri_grospic_1830": {
+  "boxes": [
+   [
+    0.005,
+    0.755,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
