@@ -2157,11 +2157,43 @@
   "cs": "27. listopadu 1809, dům čp. 23. Ženich: František Piskáč (?), sedlák ze Záboří; evangelík, 60 let, vdovec. Nevěsta: Kateřina, vdova po Václavu Fraňkovi, sedlákovi z Veletova; katolička, 50 let. Svědci: Pavel Viktorin, rychtář, a Karel Čábelka, sedlák. Oddával administrátor fary František Vambera (?)."
  },
  "veletov_snatek_vaclav_zmatlo_1794": {
-  "orig": "1794 dne 31. August. [Nro. domu] 45. [Ženich] Waclaw Zmatlo Syn Waclawa Zmatly Podruha. [Katolický, 20 let, neženatý.] [Newěsta] Magdalena pozustala Dcera po Neboštikowy Pawlowy Honzykowy (?). [Katolická, 22 let, newdaná.] [Swědkové] Matieg Nowak Chalupnik; Waclaw Czabelka Sedlak. Kopulyrowal Jann Frantz Berka Farny Administrator.",
-  "cs": "31. srpna 1794, dům čp. 45. Ženich: Václav Zmátlo, syn podruha Václava Zmátla; katolík, 20 let, svobodný. Nevěsta: Magdalena, dcera nebožtíka Pavla Honzíka (?); katolička, 22 let, svobodná. Svědci: Matěj Novák, chalupník, a Václav Čábelka, sedlák. Oddával farní administrátor Jan František Berka."
+  "orig": "1794 dne 31. August. [Nro. domu] 45. [Ženich] Waclaw Zmatlo Syn Waclawa Zmatly Podruha. [Katolický, 20 let, neženatý.] [Newěsta] Magdalena pozustala Dcera po Neboštikowy Pawlowy Haukalowy (?). [Katolická, 22 let, newdaná.] [Swědkové] Matieg Nowak Chalupnik; Waclaw Czabelka Sedlak. Kopulyrowal Jann Frantz Berka Farny Administrator.",
+  "cs": "31. srpna 1794, dům čp. 45. Ženich: Václav Zmátlo, syn podruha Václava Zmátla; katolík, 20 let, svobodný. Nevěsta: Magdalena, dcera nebožtíka Pavla Haukala (?); katolička, 22 let, svobodná. Svědci: Matěj Novák, chalupník, a Václav Čábelka, sedlák. Oddával farní administrátor Jan František Berka."
  },
  "veletov_snatek_alzbeta_viktorinova_1834": {
   "orig": "Rok 1834. Unor dne 3. [Nro. domu] 11. [Ženich] Jozef Zpiwak domkař, syn po Matěgi Zpiwaku domkaři z Weletowa No. 11, matky Anny rozene Pawla Čabelky Chalupnjka z Weletowa N. C. […]. [Katolický, 20 let, neženatý.] [Newěsta] Alžbieta dcera Pawla Wiktoryna chalupnjka z Weletowa Nro. C. 42, matky Kateřiny rozene Wacława Fraňka Pulnjka z Weletowa N. C. 23. [Katolická, 18 let, newdaná.] Otec newěsty Pawel Wiktoryn k temu manželstwj swoluge ode dne 25. Ledna 1834. [Swědkové] Swoboda Franz […] z Weletowa; Jozef […] Swědek domkař N. C. 12. Oddáwal Jan Prochjzka (?) Farař.",
   "cs": "3. února 1834, dům čp. 11. Ženich: Josef Zpěvák, domkář, syn zemřelého Matěje Zpěváka, domkáře z Veletova čp. 11, a Anny, dcery Pavla Čábelky, chalupníka z Veletova; katolík, 20 let, svobodný. Nevěsta: Alžběta, dcera Pavla Viktorina, chalupníka z Veletova čp. 42, a Kateřiny, dcery Václava Fraňka, půlníka z Veletova čp. 23; katolička, 18 let, svobodná. Otec nevěsty Pavel Viktorin dal k sňatku svolení 25. ledna 1834. Oddával farář Jan Procházka (?)."
+ },
+ "veletov_krest_josef_viktorin_1803": {
+  "orig": "[1803] Marty 16. [Nro. domu] 1. Jozef Wiktorin. [Katolický, mužského, z manželstwa.] [Otec] Pawel Wiktorin chalupnjk. [Matka] Kateřina Waclawa a Kateřiny Frankowich dcera. [Kmotři] Girzik Beness saused; Dorota Pawla Benesse sedlaka manzelka. Kateřina Wokolkowa baba. Křtil Lambert Pelikan.",
+  "cs": "16. března 1803, dům čp. 1. Josef Viktorin, katolík, manželský. Otec: Pavel Viktorin, chalupník. Matka: Kateřina, dcera Václava a Kateřiny Fraňkových. Kmotři: Jiřík Beneš, soused, a Dorota, manželka sedláka Pavla Beneše. Porodní bába Kateřina Vokolková. Křtil Lambert Pelikán."
+ },
+ "veletov_krest_katerina_viktorinova_1811": {
+  "orig": "[1811 Listopadu] 28. [Nro. domu] 1. Kateřina. [Katolická, ženského, z manželstwa.] Křtil Fr. Wámbera farář, bába Kateřina Wokolkowá. [Otec] Pawel Wiktoryn chalupnjk. [Matka] Kateřina dcera Jana Franka, matky Kateřiny Mazánkowé. [Kmotři] Dorota manž. Pawla Benesse sedláka; Girj Beness chalupnjk. [Pozdější německá poznámka, čteno jen zčásti: wurde ihr […]]",
+  "cs": "28. listopadu 1811, dům čp. 1. Kateřina, katolička, manželská. Křtil farář František Vambera, porodní bába Kateřina Vokolková. Otec: Pavel Viktorin, chalupník. Matka: Kateřina, dcera Jana (!) Fraňka a Kateřiny Mazánkové. Kmotři: Dorota, manželka sedláka Pavla Beneše, a Jiří Beneš, chalupník. Dole je pozdější německá poznámka, kterou se nepodařilo celou přečíst."
+ },
+ "veletov_krest_jan_benes_1801": {
+  "orig": "[1801 May] 19. [Nro. domu] 7. Jann Beness. [Katolický, mužského, z manželstwa.] [Otec] Pawel Beness sedlak. [Matka] Dorota Jana Robiczka a Lidmili N. rodiczuw dczera. [Kmotři] Girj Nowak sedlak; Anna Kratochwilka ssenkyrka. Kateřina Wokolkowa baba. Křtil Lambert Pelikan.",
+  "cs": "19. května 1801, dům čp. 7. Jan Beneš, katolík, manželský. Otec: Pavel Beneš, sedlák. Matka: Dorota, dcera Jana Roubíčka a Ludmily, jejíž příjmení písař neznal („N.“). Kmotři: Jiří Novák, sedlák, a Anna Kratochvílová, šenkýřka. Porodní bába Kateřina Vokolková. Křtil Lambert Pelikán."
+ },
+ "veletov_krest_vaclav_benes_1807": {
+  "orig": "[1807 Máge] 29. [Nro. domu] 7. Beness Wáclaw. Křtil týž [Fr. Wambera]. [Katolický, mužského, z manželstwa.] [Otec] Beness Pawel sedlák. [Matka] Dorota dcera Jana Raubjčka z Gestřabj Lhoty, matky Lidmily Žertowé. [Kmotři] Anntonin Kratochwil saused; Čábelka Pawel chalupnjk.",
+  "cs": "29. května 1807, dům čp. 7. Václav Beneš, katolík, manželský; křtil František Vambera. Otec: Pavel Beneš, sedlák. Matka: Dorota, dcera Jana Roubíčka z Jestřabí Lhoty a Ludmily Žertové. Kmotři: Antonín Kratochvíl, soused, a Pavel Čábelka, chalupník."
+ },
+ "veletov_krest_jan_horacek_1804": {
+  "orig": "[1804 Augusty] 16. [Nro. domu] 22. Jann Horaczek. [Katolický, mužského, z manželstwa.] [Otec] Girj Horaczek chalupnjk. [Matka] Anna Jana Raubiczka a Lidmili Pexowy dcera. [Kmotři] Girzik Beness saused; Barbora Matěge Czabelky manzelka. Dorota Ruziczkowa z Teynice [baba]. Křtil Lambert Pelikan. [Poznámka:] Den 30 Jänner 1859 N. E. 16 einen Taufschein ausgestellt.",
+  "cs": "16. srpna 1804, dům čp. 22. Jan Horáček, katolík, manželský. Otec: Jiří Horáček, chalupník. Matka: Anna, dcera Jana Roubíčka a Ludmily Pexové. Kmotři: Jiřík Beneš, soused, a Barbora, manželka Matěje Čábelky. Porodní bába Dorota Růžičková z Týnce. Křtil Lambert Pelikán. Pozdější poznámka: 30. ledna 1859 vystaven křestní list č. 16."
+ },
+ "veletov_krest_jiri_anna_horackovi_1812": {
+  "orig": "[1812] Máge 15. [Nro. domu] 22. Giřj, Anna } Posthumi. [Katoličtí, z manželstwa.] Bapt. Fr. Wámbera Curat. Bába Anna Gedličkowá. [Otec] Horáček Giřj chalupnjk, giž zemřelý. [Matka] Anna dcera Jana Raubjčka, matky Lidmily Žertowé. [Kmotři] Girj Beness chalupnik; Matěg Czabelka rychtář; Anna manželka Gozefa Czabelky; Kateřina manželka Matěge Lexy. [Poznámka:] Den 30 Jänner 1859 N. E. 13 einen Taufschein ausgestellt.",
+  "cs": "15. května 1812, dům čp. 22. Jiří a Anna, pohrobci (narození po otcově smrti), katolíci, manželští. Křtil František Vambera, porodní bába Anna Jedličková. Otec: Jiří Horáček, chalupník, již zemřelý. Matka: Anna, dcera Jana Roubíčka a Ludmily Žertové. Kmotři: Jiří Beneš, chalupník; Matěj Čábelka, rychtář; Anna, manželka Josefa Čábelky; Kateřina, manželka Matěje Lexy. Pozdější poznámka: 30. ledna 1859 vystaven křestní list č. 13."
+ },
+ "veletov_krest_anna_cabelkova_1804": {
+  "orig": "[1804 May] 7. [Nro. domu] 37. Anna Czabelkowa. [Katolická, ženského, z manželstwa.] [Otec] Matěg Czabelka sedlak. [Matka] Barbora Jana Machaczka a Kateřiny Massinowy rodiczuw dcera. [Kmotři] Anna Kratochwilka řeznjka manzelka; Karel Czabelka richtař. Kateřina Wokolkowa baba. Křtil Lambert Pelikan.",
+  "cs": "7. května 1804, dům čp. 37. Anna Čábelková, katolička, manželská. Otec: Matěj Čábelka, sedlák. Matka: Barbora, dcera Jana Macháčka a Kateřiny Mašínové. Kmotři: Anna Kratochvílová, manželka řezníka, a Karel Čábelka, rychtář. Porodní bába Kateřina Vokolková. Křtil Lambert Pelikán."
+ },
+ "veletov_krest_frantisek_zmatlo_1812": {
+  "orig": "[1812] Zářj 12. [Nro. domu] 29. Frantissek. [Katolický, mužského, z manželstwa.] Bapt. Fr. Wámbera Curat. Bába Kateřina Wokolkowá. [Otec] Zmátlo Wáclaw baráčnjk. [Matka] Barbora dcera po Frantisskowi Žákowi, matky Magdaleny. [Kmotři] Girj Beness chalupnjk; Alzběta Benesse Pawla sedláka. [Poznámka:] Den 30 Jänner 1859 N. E. 15 einen Taufschein zur Erlangung einer Ehedispens ausgestellt.",
+  "cs": "12. září 1812, dům čp. 29. František, katolík, manželský. Křtil František Vambera, porodní bába Kateřina Vokolková. Otec: Václav Zmátlo, baráčník. Matka: Barbora, dcera zemřelého Františka Žáka a Magdaleny. Kmotři: Jiří Beneš, chalupník, a Alžběta [dcera?] sedláka Pavla Beneše. Pozdější poznámka: 30. ledna 1859 vystaven křestní list č. 15 k získání svatebního dispensu."
  }
 }

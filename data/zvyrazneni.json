@@ -5884,5 +5884,101 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_krest_josef_viktorin_1803": {
+  "boxes": [
+   [
+    0.01,
+    0.704,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_katerina_viktorinova_1811": {
+  "boxes": [
+   [
+    0.01,
+    0.696,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_jan_benes_1801": {
+  "boxes": [
+   [
+    0.01,
+    0.7,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_vaclav_benes_1807": {
+  "boxes": [
+   [
+    0.01,
+    0.565,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_jan_horacek_1804": {
+  "boxes": [
+   [
+    0.01,
+    0.693,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_jiri_anna_horackovi_1812": {
+  "boxes": [
+   [
+    0.01,
+    0.462,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_anna_cabelkova_1804": {
+  "boxes": [
+   [
+    0.01,
+    0.718,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_krest_frantisek_zmatlo_1812": {
+  "boxes": [
+   [
+    0.01,
+    0.61,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

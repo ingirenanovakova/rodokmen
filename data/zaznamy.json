@@ -5364,9 +5364,9 @@
   "snimek": 8,
   "druh": "O",
   "datum": "31. 8. 1794",
-  "nazev": "První svatba Václava Zmátla s Magdalenou, dcerou Pavla Honzíka (?), Veletov čp. 45",
+  "nazev": "První svatba Václava Zmátla s Magdalenou, dcerou Pavla Haukala (?), Veletov čp. 45",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6764/8",
-  "shrnuti": "Veletov čp. 45, 31. srpna 1794 (levá strana před fol. 6): Václav Zmátlo, 20 let, svobodný, syn podruha Václava Zmátla, a Magdalena, 22 let, dcera zemřelého Pavla Honzíka (?). Nejspíš první svatba našeho Václava Zmátla, který si jako vdovec vzal roku 1804 Barboru Žákovou: souhlasí jméno, vesnice i věk (20 let 1794, 31 let 1804)."
+  "shrnuti": "Veletov čp. 45, 31. srpna 1794 (levá strana před fol. 6): Václav Zmátlo, 20 let, svobodný, syn podruha Václava Zmátla, a Magdalena, 22 let, dcera zemřelého Pavla Haukala (?). Nejspíš první svatba našeho Václava Zmátla, který si jako vdovec vzal roku 1804 Barboru Žákovou: souhlasí jméno, vesnice i věk (20 let 1794, 31 let 1804)."
  },
  {
   "klic": "veletov_snatek_alzbeta_viktorinova_1834",
@@ -5377,5 +5377,85 @@
   "nazev": "Svatba Alžběty Viktorinové a Josefa Zpěváka, Veletov čp. 11",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6764/21",
   "shrnuti": "Veletov čp. 11, 3. února 1834 (fol. 19): Josef Zpěvák, domkář, 20 let, a Alžběta, 18 let, dcera chalupníka Pavla Viktorina z Veletova čp. 42 a Kateřiny, dcery Václava Fraňka, půlníka z Veletova čp. 23. Alžběta byla sestra Josefa Viktorina; zápis potvrzuje rodiče i dům její matky."
+ },
+ {
+  "klic": "veletov_krest_josef_viktorin_1803",
+  "svazek": "ebad_6762",
+  "snimek": 25,
+  "druh": "N",
+  "datum": "16. 3. 1803",
+  "nazev": "Křest Josefa Viktorina, Veletov čp. 1",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/25",
+  "shrnuti": "Veletov čp. 1, 16. března 1803: Josef, syn chalupníka Pavla Viktorina a Kateřiny, dcery Václava a Kateřiny Fraňkových. Rok 1803 je na stránce připsaný u ledna, záhlaví má ještě 1802."
+ },
+ {
+  "klic": "veletov_krest_katerina_viktorinova_1811",
+  "svazek": "ebad_6762",
+  "snimek": 32,
+  "druh": "N",
+  "datum": "28. 11. 1811",
+  "nazev": "Křest Kateřiny Viktorinové, sestry Josefa, Veletov čp. 1",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/32",
+  "shrnuti": "Veletov čp. 1, 28. listopadu 1811: Kateřina, dcera chalupníka Pavla Viktorina a Kateřiny, jejíž matka se jmenovala Kateřina Mazánková. Otce matky písař uvedl jako Jana Fraňka; zápisy z let 1799, 1803 a 1834 mají Václava, jde tedy nejspíš o omyl."
+ },
+ {
+  "klic": "veletov_krest_jan_benes_1801",
+  "svazek": "ebad_6762",
+  "snimek": 23,
+  "druh": "N",
+  "datum": "19. 5. 1801",
+  "nazev": "Křest Jana Beneše, Veletov čp. 7",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/23",
+  "shrnuti": "Veletov čp. 7, 19. května 1801: Jan, syn sedláka Pavla Beneše a Doroty, dcery Jana Roubíčka a Ludmily."
+ },
+ {
+  "klic": "veletov_krest_vaclav_benes_1807",
+  "svazek": "ebad_6762",
+  "snimek": 28,
+  "druh": "N",
+  "datum": "29. 5. 1807",
+  "nazev": "Křest Václava Beneše, bratra Jana, Veletov čp. 7",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/28",
+  "shrnuti": "Veletov čp. 7, 29. května 1807: Václav, syn sedláka Pavla Beneše a Doroty, dcery Jana Roubíčka z Jestřabí Lhoty a Ludmily, zde s příjmením Žertová. Jiné křty stejných rodičů (1803, 1806, 1811, 1813) mají Ludmilu Pexovou."
+ },
+ {
+  "klic": "veletov_krest_jan_horacek_1804",
+  "svazek": "ebad_6762",
+  "snimek": 26,
+  "druh": "N",
+  "datum": "16. 8. 1804",
+  "nazev": "Křest Jana Horáčka, Veletov čp. 22",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/26",
+  "shrnuti": "Veletov čp. 22, 16. srpna 1804: Jan, syn chalupníka Jiřího Horáčka a Anny, dcery Jana Roubíčka a Ludmily Pexové. Dole německá poznámka, že mu byl 30. ledna 1859 vystaven křestní list č. 16; týž den dostali listy i jeho zesnulá sestra Anna (č. 13) a její vdovec František Zmátlo (č. 15), který si pak vzal Janovu dceru Alžbětu a potřeboval svatební dispens."
+ },
+ {
+  "klic": "veletov_krest_jiri_anna_horackovi_1812",
+  "svazek": "ebad_6762",
+  "snimek": 32,
+  "druh": "N",
+  "datum": "15. 5. 1812",
+  "nazev": "Křest dvojčat Jiřího a Anny Horáčkových, pohrobků, Veletov čp. 22",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/32",
+  "shrnuti": "Veletov čp. 22, 15. května 1812: dvojčata Jiří a Anna, narozená po smrti otce, chalupníka Jiřího Horáčka. Matka Anna byla dcera Jana Roubíčka a Ludmily, zde s příjmením Žertová. Anna se roku 1835 stala první ženou Františka Zmátla; poznámka uvádí křestní list č. 13 z 30. ledna 1859."
+ },
+ {
+  "klic": "veletov_krest_anna_cabelkova_1804",
+  "svazek": "ebad_6762",
+  "snimek": 26,
+  "druh": "N",
+  "datum": "7. 5. 1804",
+  "nazev": "Křest Anny Čábelkové, Veletov čp. 37",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/26",
+  "shrnuti": "Veletov čp. 37, 7. května 1804: Anna, dcera sedláka Matěje Čábelky a Barbory, dcery Jana Macháčka a Kateřiny Mašínové."
+ },
+ {
+  "klic": "veletov_krest_frantisek_zmatlo_1812",
+  "svazek": "ebad_6762",
+  "snimek": 33,
+  "druh": "N",
+  "datum": "12. 9. 1812",
+  "nazev": "Křest Františka Zmátla, Veletov čp. 29",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6762/33",
+  "shrnuti": "Veletov čp. 29, 12. září 1812: František, syn baráčníka Václava Zmátla a Barbory, dcery zemřelého Františka Žáka a Magdaleny. Německá poznámka z 30. ledna 1859 říká, že mu byl vystaven křestní list č. 15 k získání svatebního dispensu. Potvrzuje to, že si bral příbuznou své první ženy: neteř Alžbětu Horáčkovou."
  }
 ]
