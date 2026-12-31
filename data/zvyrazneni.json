@@ -6316,5 +6316,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "studenany_krest_katerina_sedlackova_1699": {
+  "boxes": [
+   [
+    0.02,
+    0.03,
+    0.98,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_jan_jiri_sedlacek_1702": {
+  "boxes": [
+   [
+    0.01,
+    0.51,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "soberaz_snatek_jan_sedlacek_katerina_bartonova_1697": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.96,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
