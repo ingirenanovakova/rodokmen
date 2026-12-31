@@ -6292,5 +6292,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "ovcary_snatek_josef_viktorin_1835": {
+  "boxes": [
+   [
+    0.03,
+    0.665,
+    0.88,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ovcary_krest_anna_veverkova_1811": {
+  "boxes": [
+   [
+    0.015,
+    0.815,
+    0.79,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
