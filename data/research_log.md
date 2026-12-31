@@ -2956,3 +2956,6 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Tatce 11917 sn. 29 (křty 1/1790 – 9/1791), celý snímek:** v čp. 2 žádný křest, Jan Žďára (204) tam není. Sn. 6 vlevo dole přiblížen (1808–1810): Žďára není.
 - **Po cestě, Prejzovi čp. 4:** sn. 29 vpravo, 10. 2. 1791 Jiří, syn Jana Prejze, baráčníka, a Doroty rozené Bryčkové (?) = bratr Václava Prejzy (106).
 - **Archiv:** 503 na celou stránku u 11917 sn. 28 (31. 12. asi 22:42). **Navázat:** 11917 sn. 26–28 (křest Jana Žďáry před 1790), sn. 3–5 (sňatek Jiří Žďára × Alžběta Sochová, případně Žďára × Vedralová před 1805), 13680 a 13681 (Lipany před 1785).
+- **22:47 archiv zase odpovídá. NALEZENO, Tatce 11917 sn. 28 (křty 8/1787 – 12/1789, celý snímek):** pravděpodobný křest Jana Žďáry staršího (204) 8. 7. 1788, čp. 35, otec Jiří „Zdiarsky“, baráčník, matka Alžběta, oba kmotři z Chvalovic (`tatce_krest_jan_zdara_1788`).
+- **Tatce 11917 sn. 3 a 4 (oddaní 1785 – 1798), celé snímky bez přiblížení:** Žďára × Sochová není; sňatek byl před 1785 nebo v Chvalovicích.
+- Tamtéž sn. 28: 20. 6. 1788 v čp. 16 křest Jana, syna Jiřího Prejze, baráčníka (voják na neurčitou dovolenou), a Anny.

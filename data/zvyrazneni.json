@@ -6484,5 +6484,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "tatce_krest_jan_zdara_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.42,
+    0.99,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
