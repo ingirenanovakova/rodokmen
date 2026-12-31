@@ -6352,5 +6352,77 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "studenany_krest_tobias_sedlacek_1664": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_alzbeta_sedlackova_1670": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_salomena_sedlackova_1673": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_ludmila_sedlackova_1675": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "soberaz_krest_mikulas_barton_1686": {
+  "boxes": [
+   [
+    0.01,
+    0.46,
+    0.97,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "soberaz_krest_samuel_barton_1688": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

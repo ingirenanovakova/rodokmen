@@ -2907,6 +2907,15 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Kde dál:** křest Jana Sedláčka a Kateřiny Bartoňové (asi 1670–1680) v rejstřících 70-36 (N 1626–1706, `eba2b521`) a 70-37 (N 1649–1706, `12ef46ae`), a sňatky jejich rodičů (70-30 začíná 1681).
 - **Úmrtí Matěje Veverky (1811–1835), zatím nenalezeno:** Ovčáry 15 (10802) sn. 49–50 = 7/1828 – 12/1829, Ovčáry 21 (10808) sn. 4 = 1831 (levá strana bez sloupce s datem) – 3/1832. Zbývá 10802 sn. asi 33–48 a 51–52, 10808 sn. 3 a 5–8. V 10:26 archiv u 10808 sn. 5 vrátil chybu 500 (porucha serveru), proto konec.
 
+## 2026-12-31 – Rodiče Jana Sedláčka ze Studeňan (větev Josefa Komárka, třicáté kolo)
+- **70-37 (rejstřík N 1649–1706), písmeno S sn. 82–88 = 1659–1688 a B sn. 7–10 = 1667–1688, čteno celé:** Jan Sedláček ze Studeňan tam není, Kateřina Bartoňová ze Soběrazi také ne. Janové Sedláčkovi jen Vitiněves 1672 (kniha 4, str. 563) a Lháň 1687. Rejstřík je řazený podle písmen, uvnitř podle knih a let; kniha 4 = 70-4, 5 = 70-5, 6 = 70-6. Roky S před 1659 a B před 1667 v 70-37 nečteny.
+- **Křty dětí Jiřího Sedláčka a Kateřiny, Studeňany:** Tobiáš 15. 6. 1664 (70-4, str. 338, sn. 175), Alžběta 9. 6. 1670 (str. 495, sn. 253), Salomena 6. 3. 1673 (str. 564, sn. 288; rejstřík má mylně 1672, nadpis 1673 je na sn. 286), Ludmila 28. (?) 2. 1675 (70-5, str. 33, sn. 20). Alžběta a Salomena odpovídají nevěstám 1697 a 1696. Mezi 1664 a 1670 a po 1675 je místo pro Jana.
+- **Křty dětí Mikuláše Bartoně a Anny, Soběraz:** Mikuláš 30. 11. 1686 (70-5, str. 275, sn. 143), Samuel Antonín 3. 6. 1688 (str. 302, sn. 157).
+- **Vyloučené Kateřiny Bartoňové:** Čejkovice 23. (?) 1671, otec Jan, matka Dorota (70-4, str. 537, sn. 274); Železnice 16. 10. 1677, otec Martin, matka Anna (70-5, str. 74, sn. 41).
+- **Přepočet:** 70-5 sn. = str./2 + 4 na začátku (str. 32 = sn. 20, 74 = 41), + 6 na konci (270 = 141, 302 = 157); 70-4: str. 338 = sn. 175, 494 = 253, 536 = 274, 564 = 288. Křty v 70-4 končí na sn. 288, tam začínají oddaní 1651.
+- **Další stopa:** Tobiáš Sedláček (* 1664) je nejspíš ten, který žil ve Studeňanech současně s Janem s manželkou Kateřinou. Rejstřík uvádí i Tobiáše „Sedláka“ ze Studeňan 1685 (str. 252) a Václava (1687) a Kateřinu (1688) Sedláčkovy ze Soběrazi; nečteno.
+- **Kde dál:** sňatek Jiřího Sedláčka a Kateřiny před 6/1664 v 70-4 od sn. 288.
+
 ## 2026-12-31 – Starší Roubíčkovi z Jestřabí Lhoty (větev Miroslavy Karbanové), od 10:31
 - **Kde je Jestřabí Lhota před rokem 1761:** seznam knih SOA Praha ji (i Ovčáry) uvádí u Kolína 01–05 (6672–6676, křty 1610–1761) a u rejstříků 6723–6727 a 6730. Zkusmo otevřená kniha křtů 6676 má na sn. 255 (12/1730 – 1/1731) zápisy z Kolína a Kutlíř a na sn. 600 (str. 596) jen z Kolína; Jestřabí Lhota na nich není.
 - **Rejstřík Kolín 56 (6727), čteno ve zvětšení:** křty R 1718–1761 (sn. 24), včetně nemanželských: žádný Roubíček, jen Roubalovi. Křty V 1718–1746 (sn. 29): žádný Vrchota ani Vrkota; sn. 30 je prázdný, pokračování po roce 1746 nenalezeno. Křty P: na sn. 23 jen nemanželské 1747–1761, bez Peksy; sn. 22 (1718–1739) jen letmo. Křty K 1718–1735 (sn. 14): žádný Karban.
