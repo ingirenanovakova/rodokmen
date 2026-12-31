@@ -2906,3 +2906,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **70-38 (rejstřík N 1690–1706) sn. 24–27:** u písmene S chybí roky před 1698; Sedláčkovi ze Studeňan jen tři děti výše. V Soběrazi 1698 Vojtěch Sedláček (str. 155).
 - **Kde dál:** křest Jana Sedláčka a Kateřiny Bartoňové (asi 1670–1680) v rejstřících 70-36 (N 1626–1706, `eba2b521`) a 70-37 (N 1649–1706, `12ef46ae`), a sňatky jejich rodičů (70-30 začíná 1681).
 - **Úmrtí Matěje Veverky (1811–1835), zatím nenalezeno:** Ovčáry 15 (10802) sn. 49–50 = 7/1828 – 12/1829, Ovčáry 21 (10808) sn. 4 = 1831 (levá strana bez sloupce s datem) – 3/1832. Zbývá 10802 sn. asi 33–48 a 51–52, 10808 sn. 3 a 5–8. V 10:26 archiv u 10808 sn. 5 vrátil chybu 500 (porucha serveru), proto konec.
+
+## 2026-12-31 – Starší Roubíčkovi z Jestřabí Lhoty (větev Miroslavy Karbanové), od 10:31
+- **Kde je Jestřabí Lhota před rokem 1761:** seznam knih SOA Praha ji (i Ovčáry) uvádí u Kolína 01–05 (6672–6676, křty 1610–1761) a u rejstříků 6723–6727 a 6730. Zkusmo otevřená kniha křtů 6676 má na sn. 255 (12/1730 – 1/1731) zápisy z Kolína a Kutlíř a na sn. 600 (str. 596) jen z Kolína; Jestřabí Lhota na nich není.
+- **Rejstřík Kolín 56 (6727), čteno ve zvětšení:** křty R 1718–1761 (sn. 24), včetně nemanželských: žádný Roubíček, jen Roubalovi. Křty V 1718–1746 (sn. 29): žádný Vrchota ani Vrkota; sn. 30 je prázdný, pokračování po roce 1746 nenalezeno. Křty P: na sn. 23 jen nemanželské 1747–1761, bez Peksy; sn. 22 (1718–1739) jen letmo. Křty K 1718–1735 (sn. 14): žádný Karban.
+- **Zemřelí R 1720–1761 (sn. 74):** jediný Roubíček je **Václav, 1758, str. 1572** v knize 6701 (asi sn. 325). Odkud byl, zatím nevíme; Vojtěch v rejstříku není.
+- **Mapa:** 6701 sn. 326 = str. 1573/1574 (únor 1758), úmrtí dál pokračují za oddanými (od str. 1063); 6676 má snímek = strana + 3 až 4.
+- **Archiv:** 503 u pomocných souborů v 10:37 a 10:41, v 10:44 celá stránka 6701 sn. 325.
