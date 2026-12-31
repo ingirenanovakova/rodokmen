@@ -6148,5 +6148,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jestrabi_lhota_snatek_pavel_benes_1790": {
+  "boxes": [
+   [
+    0.03,
+    0.43,
+    0.99,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jestrabi_lhota_snatek_jiri_horacek_1796": {
+  "boxes": [
+   [
+    0.04,
+    0.53,
+    0.95,
+    0.665
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
