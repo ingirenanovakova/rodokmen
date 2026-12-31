@@ -2927,3 +2927,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Seznam knih k Jestřabí Lhotě přečten celý (63 knih):** pro léta 1718–1761 žádná jiná kniha než Kolín 05 a rejstřík 56 uvedená není.
 - **Závěr:** v kolínských rejstřících Roubíčkovi z Jestřabí Lhoty nejsou. Buď rejstřík vesnice vynechává, nebo se zápisy z té doby vedly jinde či nedochovaly. **Kde dál:** prolistovat zkusmo další místa knihy 6676 (873 snímků; obec je na okraji), gruntovní kniha Jestřabí Lhoty (grunty čp. 22 a 28), stopa Roubíček ve Veltrubech.
 - **Archiv:** 503 u pomocných souborů v 10:53. Čtení skončeno v 10:56.
+
+## 2026-12-31 – Žďára × Vedralová z Lipan (větev Zdenka Janouška, 204 × 205), od 10:59
+- **Farnost určena:** Lipany (obec Vitice, okr. Kolín) patřily pod faru **Vitice**. Vlastní kniha **Vitice 10 = 13674** (N 1785–1845, O 1785–1844, Z 1785–1845, 93 sn.). Další: Vitice 17 = 13667 (O a rejstřík 1765–1825), 03 = 13681 (N 1765–77), 04 = 13680 (N 1777–83), 20 = 13665 (Z 1765–83), 02 = 13682 (N/O/Z 1754–65), 16 = 13668 (1846–60).
+- **Mapa 13674:** oddaní na začátku, sn. 7 = 7/1798–6/1806, sn. 8 = 6/1807–1818; narození sn. 50 = 1832 (str. 61).
+- **Sňatek Žďára × Vedralová v Lipanech 1798–1818 není** (sn. 7 pravá strana a sn. 8 levá strana čteny ve zvětšení, zbytek celá strana).
+- **Vedralovi v Lipanech:** sedlák **Jakub Vedral, čp. 9**; jeho děti: Václav (23 let) × 29. 2. 1808 Anna, dcera Jana Vondráka, vrchního (?) v Lipanech; Kateřina (21) × 25. 6. 1811 Jan Zubík (?), sedlák ze Lstiboře; Barbora (18) × 10. 5. 1814 Jan, syn Jiřího Horáka (?) z Miškovic. Anna by mohla být jejich sestra, doklad zatím není.
+- **Skramníky 30 = 11932: rejstřík oddaných 1666–1949 celé farnosti včetně Tatců** (70 sn., řazeno podle ženicha; sloupce ženich, nevěsta, rok, den, obec). Sn. 60 = V 1865–1895. Skramníky 31 = 11933 je rejstřík zemřelých 1664–1949.
+- **Archiv:** 503 (celá stránka) v 11:03 a 11:11, pokaždé pětiminutová pauza.
