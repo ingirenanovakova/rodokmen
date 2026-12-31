@@ -5824,5 +5824,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_snatek_pavel_viktorin_1799": {
+  "boxes": [
+   [
+    0.01,
+    0.667,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_snatek_vaclav_zmatlo_1804": {
+  "boxes": [
+   [
+    0.01,
+    0.66,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_snatek_katerina_frankova_vdova_1809": {
+  "boxes": [
+   [
+    0.01,
+    0.596,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

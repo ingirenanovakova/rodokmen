@@ -2802,3 +2802,7 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
   - Pavel Viktorin byl podle svědeckých podpisů 1809–1810 rychtář (sn. 11).
 - **Meze pro starší svatby:** Jiří Horáček † před 5/1815, dcera Anna × 29. 1. 1811 (19 let), tedy Horáček × Roubíčková před ~1792; Anna Benešová, dcera Pavla, × 8. 10. 1809 (17 let), tedy Beneš × Roubíčková také před ~1792. Čábelka × Macháčková v 6/1798–1819 ve Veletově není, zkusit faru Lošan.
 - **31. 12. 2026, 2:55–3:18:** SOA Praha třikrát za sebou odmítla celou stránku (503), pauza hodinu. Zbývá sn. 1–8, 27, 29–36.
+- **Zapsány tři svatby z přehledových snímků 6764** (`veletov_snatek_pavel_viktorin_1799`, `veletov_snatek_vaclav_zmatlo_1804`, `veletov_snatek_katerina_frankova_vdova_1809`); noví pravděpodobní předci 994 Václav Franěk a 995 jeho žena Kateřina. Výřezy jsou jen z přehledu strany, až archiv poběží, vyměnit za ostřejší a ověřit věk Pavla Viktorina a „Čankovice“.
+- **Nehledat v Čankovicích** sňatek Zmátlo × Žáková, je ve Veletově. Zbývá křest Barbory asi 1782 v Čankovicích (Hrochův Týnec, SOA Zámrsk).
+- **Stopa:** 4. 7. 1802 čp. 1 Kateřina, 18 let, dcera † Pavla Viktorina (sn. 9) – starší Pavel mohl být otcem našeho Pavla (992).
+- SOA Praha odmítla i ve 4:20 (počtvrté za sebou), další pokus asi 6:17.
