@@ -2928,6 +2928,13 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Závěr:** v kolínských rejstřících Roubíčkovi z Jestřabí Lhoty nejsou. Buď rejstřík vesnice vynechává, nebo se zápisy z té doby vedly jinde či nedochovaly. **Kde dál:** prolistovat zkusmo další místa knihy 6676 (873 snímků; obec je na okraji), gruntovní kniha Jestřabí Lhoty (grunty čp. 22 a 28), stopa Roubíček ve Veltrubech.
 - **Archiv:** 503 u pomocných souborů v 10:53. Čtení skončeno v 10:56.
 
+## 2026-12-31 – Svatba Jiřího Sedláčka a Kateřiny, Studeňany (větev Josefa Komárka, jednatřicáté kolo)
+- **Hledáno:** sňatek Jiřího Sedláčka (9712) a Kateřiny (9713) před křtem Tobiáše 15. 6. 1664. Jičín 70-4, oddaní bez rejstříku.
+- **Přečteno souvisle sn. 289–315** (konec roku 1651 až červen 1664; letopočty: 1652 sn. 289, 1653 sn. 291, 1654 sn. 293, 1655 sn. 296, 1656 sn. 298, 1657 sn. 300, 1658 sn. 302, 1659 sn. 304, 1660 sn. 306, 1661 sn. 308, 1662 sn. 310, 1663 sn. 312, 1664 sn. 314). **Žádný Sedláček ze Studeňan se tu nežení.** Dolní rohy listů jsou zničené, u okrajů několik řádků chybí; sn. 290 a 291 místy vybledlé.
+- **Rejstřík křtů 70-37, písmeno S, sn. 80–81 (1652–1659):** Sedláček ze Studeňan není. Svatba byla tedy nejspíš krátce před rokem 1664. S 1649–1652 (sn. 79) nečteno.
+- **Prověřená a vyloučená stopa:** 19. 11. 1662 se ve Studeňanech ženil Jiří Kalifáš („Kalipasß“) s Kateřinou, dcerou zemřelého Václava Mačka (sn. 312 vpravo). Jména, ves i doba by seděly, příjmení ne. V rejstříku K 1657–1684 (sn. 39–45) jsou jen dva Kalifášovi: Anna ze Studeňan 24.(?) 3. 1660, otec Václav (70-4 str. 265, sn. 138; Václav se ženil 13. 6. 1655, sn. 296), a Anna ze Zámostí, leden 1674, otec **Jiří Kalifáš, matka Anna** (70-5 str. 13, sn. 10). Jiří Kalifáš tedy v roce 1674 vystupuje pod vlastním příjmením a s jinou ženou, zatímco Jiří Sedláček a Kateřina křtí ve Studeňanech 1673 a 1675. Nejspíš jde o dva různé muže; Kateřinu Mačkovou k 9713 nepřipojovat.
+- **Závěr:** svatba v Jičíně 1652–6/1664 není; rodné příjmení Kateřiny zůstává neznámé. Mohla být v jiné farnosti, nebo na zničeném okraji listu.
+
 ## 2026-12-31 – Žďára × Vedralová z Lipan (větev Zdenka Janouška, 204 × 205), od 10:59
 - **Farnost určena:** Lipany (obec Vitice, okr. Kolín) patřily pod faru **Vitice**. Vlastní kniha **Vitice 10 = 13674** (N 1785–1845, O 1785–1844, Z 1785–1845, 93 sn.). Další: Vitice 17 = 13667 (O a rejstřík 1765–1825), 03 = 13681 (N 1765–77), 04 = 13680 (N 1777–83), 20 = 13665 (Z 1765–83), 02 = 13682 (N/O/Z 1754–65), 16 = 13668 (1846–60).
 - **Mapa 13674:** oddaní na začátku, sn. 7 = 7/1798–6/1806, sn. 8 = 6/1807–1818; narození sn. 50 = 1832 (str. 61).
