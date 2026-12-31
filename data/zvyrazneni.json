@@ -5764,5 +5764,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_snatek_frantisek_zmatlo_1835": {
+  "boxes": [
+   [
+    0.005,
+    0.195,
+    0.965,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_snatek_marie_cabelkova_1835": {
+  "boxes": [
+   [
+    0.03,
+    0.29,
+    0.995,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_snatek_katerina_viktorinova_1835": {
+  "boxes": [
+   [
+    0.02,
+    0.29,
+    0.995,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

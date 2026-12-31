@@ -2783,3 +2783,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rejstřík ženichů** Chleby 18 (5848) sn. 7–8: Schramek Wenzel a Schramek Johann, oba list 61. Sn. 45 = křty, svatby a úmrtí 1814–1821, písmena B a C.
 - **Stopa:** 4. 2. 1800 Václav Šrámek (22), syn domkáře Jana Šrámka z čp. 38, × Dorota Baštecká (?) z čp. 44 (týž snímek).
 - **Kde dál:** křty a svatby v Bobnicích před 1785 (tehdejší fara ještě není určená), první sňatek Jana Šrámka, svatba Václava Otty.
+
+### 31. 12. 2026 – Konárovice 13 (6764), svatby z Veletova
+- **Kniha** má 36 snímků, jen Veletov 1784–1845. Čteno orientačně sn. 22–26 a 28 (2/1835 – 6/1836 a 11/1836 – 7/1837).
+- **František Zmátlo × Anna Horáčková 11. 11. 1835**, sn. 24 (`veletov_snatek_frantisek_zmatlo_1835`): dědeček František Žák z Čankovic; matka nevěsty Anna Roubíčková, dcera Jana z Jestřabí Lhoty.
+- **Marie Čábelková 9. (?) 6. 1835**, sn. 22 (`veletov_snatek_marie_cabelkova_1835`) a **Barbora Čábelková 21. 6. 1836**, sn. 26: matka Barbora, dcera Jana Macháčka, sedláka z Lošan čp. 13.
+- **Kateřina Viktorinová 3. 3. 1835**, sn. 22 (`veletov_snatek_katerina_viktorinova_1835`): rodiče Pavel Viktorin čp. 42 a Kateřina „rodem Franiek“ z čp. 23.
+- **Stopy:** Jan Franěk, sedlák z Veletova čp. 23, † před 6/1835 (sn. 22 vpravo dole, svatba dcery Anny). Barbora roz. Viktorinová z čp. 1, vdova po Janu Němečkovi čp. 62 (sn. 22). Dorota Roubíčková (501) je možná také z Jestřabí Lhoty.
+- **Kde dál:** sn. 1–21, 27, 29–36.
