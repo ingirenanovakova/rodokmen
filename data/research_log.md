@@ -2741,3 +2741,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rejstřík Chleby 16 (5846):** W sn. 27 (1783–1835) a 28 (1835–36). Jiný Václav Vojtíšek × 13. 8. 1821 Vestec.
 - **Noví předci:** 490, 492–495, 990 doložení; 491 a 982 pravděpodobní.
 - **Kde dál:** svatba Vojtíšek × Antošová (Doubravany: Rožďalovice, 11192, asi 1790–1802); svatba Pšenský × Kropáčková a křest Kateřiny asi 1802 (Bošín-ev); křest Jiřího Grospiče asi 1804 v Kovansku (Chleby 03, 5833).
+
+### 31. 12. 2026 (kolem 1:30) – Košík: křest Kateřiny Pšenské 1800, rodina psaná i Mšenský
+- **Nalezeno:** Bošín-ev 02 (8573) sn. 3, list 1, č. 3 (`bosin_krest_katerina_psenska_1800`), s poznámkou o křestním listu z 18. 1. 1836.
+- **Pozor na příjmení:** do roku 1810 Mšenský (rejstřík M, sn. 107), od 1821 Pšenský (rejstřík P, sn. 109). Rejstřík: M sn. 107, N 108, O a P 109, R 110; list = snímek − 2.
+- **Bošín-ev 01 (8574), rozvržení:** oddavky Doubravany sn. 8, Zavadilka a Jizbice 14; křty Doubravany 28, Košík 31–32 (10/1788–1799), Tuchom 34, Zavadilka 45, Libichov 52. Sn. 10 = oběžník.
+- **Kde dál:** svatba Václav Mšenský × Anna Kropáčková před 1795 (Košík v 8574, nebo Nové Zámky); křest Václava asi 1770 a rodina Petra Mšenského z čp. 27 (Rožďalovice 03, 11181).
