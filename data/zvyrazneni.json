@@ -5812,5 +5812,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_snatek_jan_horacek_1822": {
+  "boxes": [
+   [
+    0.03,
+    0.63,
+    0.99,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
