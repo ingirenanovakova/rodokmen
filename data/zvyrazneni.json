@@ -6532,5 +6532,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "tatce_krest_matej_zdara_1784": {
+  "boxes": [
+   [
+    0.1,
+    0.3,
+    0.99,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "chotutice_krest_dorota_sochova_1784": {
+  "boxes": [
+   [
+    0.03,
+    0.03,
+    0.97,
+    0.3
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "chotutice_krest_dvojcata_kovarikova_1781": {
+  "boxes": [
+   [
+    0.04,
+    0.14,
+    0.94,
+    0.61
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "chotutice_snatek_jiri_kovarik_anna_1772": {
+  "boxes": [
+   [
+    0.03,
+    0.32,
+    1.0,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
