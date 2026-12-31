@@ -6172,5 +6172,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jestrabi_lhota_snatek_jan_roubicek_1773": {
+  "boxes": [
+   [
+    0.04,
+    0.55,
+    0.9,
+    0.715
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jestrabi_lhota_krest_dorota_roubickova_1776": {
+  "boxes": [
+   [
+    0.12,
+    0.865,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jestrabi_lhota_krest_anna_roubickova_1778": {
+  "boxes": [
+   [
+    0.03,
+    0.325,
+    0.95,
+    0.44
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
