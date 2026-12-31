@@ -2791,3 +2791,4 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Kateřina Viktorinová 3. 3. 1835**, sn. 22 (`veletov_snatek_katerina_viktorinova_1835`): rodiče Pavel Viktorin čp. 42 a Kateřina „rodem Franiek“ z čp. 23.
 - **Stopy:** Jan Franěk, sedlák z Veletova čp. 23, † před 6/1835 (sn. 22 vpravo dole, svatba dcery Anny). Barbora roz. Viktorinová z čp. 1, vdova po Janu Němečkovi čp. 62 (sn. 22). Dorota Roubíčková (501) je možná také z Jestřabí Lhoty.
 - **Kde dál:** sn. 1–21, 27, 29–36.
+- **31. 12. 2026:** příběh Veletova v `zajimavosti.md` doplněn o svatby z roku 1835 (Alžběta byla nejspíš neteř první ženy Františka Zmátla, ne sestra).
