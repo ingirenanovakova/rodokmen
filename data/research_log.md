@@ -2968,3 +2968,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rejstřík T (sn. 151, čten ve zvětšení):** Josef Tůma z Ústí tu **není**. Tůmovi z Ústí: Marie str. 12 a 23, další děti (Alžběta, Kateřina, František, Františka, Jan, Antonín) na jiných stranách, jejich křty nečteny.
 - **Nalezeno:** Marie Dorota 17. 5. 1773 a Marie 8. 12. 1774, obě Ústí čp. 27, otec mlynář Jan Tůma, **matka Anna** → nová 1213 (`prob`). Svědek 1773 Josef Tůma: nejspíš starší příbuzný, možná mlynář Josef Tůma doložený jako svědek 1793–1794. Dne 13. 6. 1773 je svědkyní v Ústí Dorota, žena mlynáře Josefa Tůmy (sn. 98 vpravo).
 - **Závěr:** Josef se narodil nejspíš před 3/1771 nebo jinde. Rejstřík 113-3426 (1720–1771, 196 sn.) nečten, jen sn. 168 (W 1722–1725); sn. 180 stažen, nečten. Hledání zastaveno na pokyn uživatele.
+- **11928 sn. 110 a 111 (oddaní 1/1770 – 11/1772), celé snímky bez přiblížení:** Žďára × Sochová není. Sňatek tedy v přečtených částech 1770–1784 nevidím; zápis je jinde, starší, nebo jsem ho přehlédla. **Navázat: sn. 109–92**, křty v první části knihy (Chvalovice), sn. 140 určit rok.
+- **Konec čtení 31. 12. 2026 asi 23:03**, eBadatelna uvolněna.
