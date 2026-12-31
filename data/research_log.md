@@ -2795,3 +2795,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **6764 sn. 19 (1830 – 2/1831), 20 (2–8/1832), 21 (11/1832 – 8/1834)** přečteny. **Václav Beneš čp. 7 × 21. 2. 1830** (`veletov_snatek_vaclav_benes_1830`): matka Dorota Roubíčková je z **Jestřabí Lhoty** (dřívější „Strubá Lhota“ bylo chybné čtení). 2. 2. 1831 se vdávala Marie Zmátlová, dcera Václava čp. 29 a Barbory Žákové z Čankovic u Hrochova Týnce. Další dcery Pavla Viktorina čp. 42: Barbora × 22. 8. 1832, Alžběta × 3. 2. 1834 (matka tam má uvedeného i otce, zatím nepřiblíženo).
 - **Jan Horáček × Anna Čábelková 5. 11. 1822 Veletov čp. 22**, sn. 16 (`veletov_snatek_jan_horacek_1822`). Přečteny i sn. 15 (1820 – 2/1822), 17 (5/1825 – 1/1827) a 18 (8/1827 – 8/1829): Viktorin × Veverková ani Beneš × Fuříková v nich nejsou.
 - **Stopy:** 18. 1. 1820 Alžběta, dcera † Jiřího Horáčka čp. 22, × vdovec Josef Čábelka (Jiří tedy nejspíš zemřel už před 1820); 28. 1. 1820 Pavel, syn Pavla Viktorina, × Anna Vokolková (?); 8/1821 Alžběta, dcera Pavla Beneše, × Josef Masima (?).
+- **6764 sn. 9–14 (6/1798 – 1819) přečteny jen v přehledu celé strany, čeká přiblížení a zápis do dat:**
+  - sn. 9 vlevo: **20. 1. 1799 čp. 23 Pavel Viktorin, chalupník, × Kateřina, dcera † Václava Fraňka (?), 16 let** – nejspíš 496 × 497, nový předek 994.
+  - sn. 9 vpravo: **15. 4. 1804 čp. 29 Václav Zmátlo, baráčník, 31 let, vdovec, × Barbora, dcera Františka Žáka, 22 let** – nejspíš 252 × 253.
+  - sn. 11 vlevo: 27. 11. 1809 čp. 23 František Piskáč (?), sedlák ze Záboří, 60, × Kateřina, vdova po Václavu Fraňkovi, 50 – nejspíš matka Kateřiny Fraňkové (995).
+  - Pavel Viktorin byl podle svědeckých podpisů 1809–1810 rychtář (sn. 11).
+- **Meze pro starší svatby:** Jiří Horáček † před 5/1815, dcera Anna × 29. 1. 1811 (19 let), tedy Horáček × Roubíčková před ~1792; Anna Benešová, dcera Pavla, × 8. 10. 1809 (17 let), tedy Beneš × Roubíčková také před ~1792. Čábelka × Macháčková v 6/1798–1819 ve Veletově není, zkusit faru Lošan.
+- **31. 12. 2026, 2:55–3:18:** SOA Praha třikrát za sebou odmítla celou stránku (503), pauza hodinu. Zbývá sn. 1–8, 27, 29–36.
