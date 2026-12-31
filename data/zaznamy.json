@@ -5487,5 +5487,115 @@
   "nazev": "Úmrtí Jiřího Horáčka, Veletov čp. 22",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6765/22",
   "shrnuti": "Veletov čp. 22: chalupník Jiří Horáček zemřel 3. ledna 1812 ve 40 letech na křeče (konvulze), pohřben byl 5. ledna. O čtyři měsíce později se jeho vdově Anně narodila dvojčata."
+ },
+ {
+  "klic": "veletov_umrti_pavel_viktorin_1788",
+  "svazek": "ebad_6765",
+  "snimek": 6,
+  "druh": "Z",
+  "datum": "10. 12. 1788",
+  "nazev": "Úmrtí Pavla Viktorina, Veletov čp. 1",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/6",
+  "shrnuti": "Veletov čp. 1, 10. prosince 1788: Pavel Viktorin, chalupník a rychtář, 62 let, na horkou nemoc. V zápisu z roku 1782 je ve stejném domě jako sedlák."
+ },
+ {
+  "klic": "veletov_umrti_barbora_viktorinova_1805",
+  "svazek": "ebad_6765",
+  "snimek": 18,
+  "druh": "Z",
+  "datum": "26. 12. 1805",
+  "nazev": "Úmrtí Barbory, vdovy po Pavlu Viktorinovi, Veletov čp. 1",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/18",
+  "shrnuti": "Veletov čp. 1, 26. prosince 1805: Barbora, vdova po Pavlu Viktorinovi, 65 let, na píchání."
+ },
+ {
+  "klic": "veletov_snatek_barbora_viktorinova_vdova_1789",
+  "svazek": "ebad_6757",
+  "snimek": 25,
+  "druh": "O",
+  "datum": "26. 5. 1789",
+  "nazev": "Druhý sňatek Barbory, vdovy po Pavlu Viktorinovi, Veletov",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6757/25",
+  "shrnuti": "26. května 1789: Josef Vitkajzl (?) si vzal Barboru, vdovu po Pavlu Viktorinovi; oba poddaní kutnohorského špitálu. Svědčili chalupník Jan Horáček a Josef Vokolek z Veletova. Při úmrtí 1805 je Barbora přesto zapsaná jako vdova po Viktorinovi."
+ },
+ {
+  "klic": "veletov_umrti_pavel_benes_1807",
+  "svazek": "ebad_6765",
+  "snimek": 19,
+  "druh": "Z",
+  "datum": "9. 7. 1807",
+  "nazev": "Úmrtí Pavla Beneše staršího, Veletov čp. 50",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/19",
+  "shrnuti": "Veletov čp. 50, 9. července 1807: sedlák Pavel Beneš, 70 let, na záduchu; pohřben 11. července. Není to náš mladší Pavel Beneš z čp. 7, tomu se ještě v prosinci 1809 narodil a zemřel syn Jiří."
+ },
+ {
+  "klic": "veletov_umrti_barbora_benesova_1817",
+  "svazek": "ebad_6765",
+  "snimek": 24,
+  "druh": "Z",
+  "datum": "26. 5. 1817",
+  "nazev": "Úmrtí Barbory, vdovy po Pavlu Benešovi, Veletov čp. 7",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/24",
+  "shrnuti": "Veletov čp. 7, 26. května 1817: Barbora, vdova po sedláku Pavlu Benešovi, 80 let, zemřela věkem; pohřbena 28. května."
+ },
+ {
+  "klic": "veletov_snatek_jan_benes_1787",
+  "svazek": "ebad_6757",
+  "snimek": 24,
+  "druh": "O",
+  "datum": "4. 2. 1787",
+  "nazev": "Sňatek Jana Beneše a Doroty Čábelkové, Veletov",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6757/24",
+  "shrnuti": "4. února 1787: Jan Beneš, syn veletovského sedláka Pavla Beneše, si vzal Dorotu, dceru rychtáře a sedláka Václava Čábelky. Svědky byli chalupník Pavel Beneš a krejčí Jan Zmátlo z Veletova. Sedlák Pavel měl tedy už tehdy dospělého syna."
+ },
+ {
+  "klic": "veletov_umrti_jiri_horacek_1809",
+  "svazek": "ebad_6765",
+  "snimek": 20,
+  "druh": "Z",
+  "datum": "8. 11. 1809",
+  "nazev": "Úmrtí Jiřího Horáčka staršího, Veletov čp. 22",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/20",
+  "shrnuti": "Veletov čp. 22, 8. listopadu 1809: chalupník Jiří Horáček, 80 let, na horkou zimnici; pohřben 10. listopadu. Ve stejném domě zemřel o dva roky později čtyřicetiletý chalupník téhož jména, nejspíš jeho syn."
+ },
+ {
+  "klic": "veletov_krest_matej_horacek_1782",
+  "svazek": "ebad_6753",
+  "snimek": 16,
+  "druh": "N",
+  "datum": "31. 1. 1782",
+  "nazev": "Křest Matěje Horáčka, Veletov čp. 22",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6753/16",
+  "shrnuti": "Veletov čp. 22, narozen i pokřtěn 31. ledna 1782: Matěj, syn sedláka Jiřího Horáčka a jeho ženy Anny, poddaných kutnohorského špitálu. Kmotrem byl sedlák Karel Horáček, svědky sedlák Jiří Franěk (?) a Alžběta Horáčková (?)."
+ },
+ {
+  "klic": "veletov_umrti_vaclav_zmatlo_1808",
+  "svazek": "ebad_6765",
+  "snimek": 19,
+  "druh": "Z",
+  "datum": "2. 12. 1808",
+  "nazev": "Úmrtí Václava Zmátla staršího, Veletov čp. 49",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/19",
+  "shrnuti": "Veletov čp. 49, 2. prosince 1808: baráčník Václav Zmátlo, 70 let, zemřel věkem; pohřben 4. prosince. Nejspíš otec našeho Václava, který v té době žil v čp. 29."
+ },
+ {
+  "klic": "veletov_umrti_katerina_zmatlova_1816",
+  "svazek": "ebad_6765",
+  "snimek": 24,
+  "druh": "Z",
+  "datum": "11. 2. 1816",
+  "nazev": "Úmrtí Kateřiny Zmátlové, Veletov čp. 49",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/24",
+  "shrnuti": "Veletov čp. 49, 11. února 1816: Kateřina, vdova po baráčníkovi Václavu Zmátlovi, 65 let, na křeče; pohřbena 13. února."
+ },
+ {
+  "klic": "veletov_umrti_magdalena_zmatlova_1803",
+  "svazek": "ebad_6765",
+  "snimek": 18,
+  "druh": "Z",
+  "datum": "10. 10. 1803",
+  "nazev": "Úmrtí Magdaleny Zmátlové, Veletov čp. 29",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6765/18",
+  "shrnuti": "Veletov čp. 29, 10. října 1803: Magdalena, manželka baráčníka Václava Zmátla, 28 let, na horkou zimnici. První žena našeho Václava; sedm týdnů předtím jim zemřela třínedělní dcera Kateřina."
  }
 ]
