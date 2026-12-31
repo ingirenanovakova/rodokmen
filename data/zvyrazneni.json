@@ -5620,5 +5620,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "libice_krest_katerina_hnevsova_1814": {
+  "boxes": [
+   [
+    0.01,
+    0.5,
+    0.995,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
