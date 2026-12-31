@@ -149,7 +149,7 @@ id 4601 Veselá 1803–1808: Joseph Krischka × Barbara Schwozak (Thomas 1805). 
 ## Hněvsové (Choťánky) a Hulové (Velký Osek) – další kroky (24. 12. 2026)
 Vše je online na SOA Praha (eBadatelna), jen se to musí projít v prohlížeči, až archiv zase poběží.
 - **Úmrtí Jana a Ludmily Hněvsových** (podle MyHeritage před / k 22. 3. 1853, Choťánky čp. 1): Libice 07 (7667, zemřelí 1785–1876) a Libice-ev 03 (9331, zemřelí 1845–1864). Dá věk obou. Stav 24. 12.: Libice 16 (ne 07 – ta má Choťánky jen do 1821) rok 1853 prošlý bez nálezu; zbývá Libice-ev 03 asi sn. 40–50 (1853) a roky před 1853 (Jan mohl zemřít dřív).
-- **Sňatek Jan Hněvsa × Alžběta Hůlová** (před 4/1814): v rejstříku Libice 08 (písmeno H, sn. 28) není; zkusit Velký Osek, Veltruby 05 (13489), oddaní Osek asi sn. 60–68.
+- **Sňatek Jan Hněvsa × Alžběta Hůlová – vyřešeno 31. 12. 2026:** 22. 9. 1801 Osek čp. 2, Veltruby 05 (13489) sn. 65.
 - **Křest Kateřiny – vyřešeno 31. 12. 2026:** * 27. 4. 1814, Libice 01 (7661) sn. 135; matka Alžběta, dcera Josefa Hůly z Oseka.
 - **Křest Alžběty** (podle MyHeritage 3. 3. 1783, Velký Osek): matrika narozených pro Velký Osek; rozhodne, zda čp. 2, nebo 19.
 
@@ -180,7 +180,7 @@ Seřazeno podle přínosu. Vše v části A je SOA Praha (eBadatelna, jen v proh
 | 5 | Rodiče Josefa Janouška (392, 393) jsou jen pravděpodobní | Úmrtí Josefa (po 1843), sňatek František × Kateřina (před 1785) | rejstřík ve Vranově 04 (7575) je až od 1786; starší kniha a zemřelí | 7575 ověřeno, ostatní odhad | sňatek 1812 otce neuvádí |
 | 6 | Příjmení Anny, matky Anny Kopjatové (395) | Křest Anny asi 1794, Drahňovice | křty farnosti Divišov | odhad (oddaní Divišov online jsou) | nic |
 | 7 | Jan Tlamicha (198, dříve čten Flamich): potvrdit rodiče Josefa a Annu Markovou (?) | Sňatek Jana s Annou Kisánkovou asi 1812–1814, sňatek jeho rodičů před 1790 | kniha oddaných Chocerady před 1819 (číslo najít) | ověřeno | Barbora nalezena 27. 12. 1815 (5912 sn. 7), matka Anny Kisánkové = Anna Drozová (5911 sn. 34); křest Jana 9. 12. 1793 čp. 39 (5911 sn. 10) |
-| 8 | Hněvsovi (218, 219): sňatek a věk, data jen z cizího stromu | Sňatek Hněvsa × Hůlová před 4/1814; úmrtí 1853 | Veltruby 05 (13489), oddaní Osek asi sn. 60–68; Libice-ev 03 (9331) asi sn. 40–50 | ověřeno | jméno Alžběta potvrzeno křtem 1814 (7661 sn. 135), otec Josef Hůla (438); Libice 16, rok 1853, bez nálezu |
+| 8 | Hněvsovi (218, 219): narození a úmrtí jen z cizího stromu, rodiče Jana | Úmrtí 1853; křest Alžběty 1783 v Oseku a Jana 1782 (starší knihy) | Libice-ev 03 (9331) asi sn. 40–50; starší matriky pro Velký Osek a Choťánky | odhad | sňatek 22. 9. 1801 (13489 sn. 65) a křest dcery 1814 (7661 sn. 135) nalezeny, otec Josef Hůla (438); Libice 16, rok 1853, bez nálezu |
 | 9 | Rodiče Jana Prejzy a Doroty Bryčkové (212, 213) | Sňatek před 1794 | Skramníky 05 (11928), Dobřichov 05 (4998) | ověřen popis knih | Radim 1785–1799 orientačně |
 | 10 | Kadeřábek × Korotvičková (210, 211), věk Magdaleny (105) | Úmrtí Ludmily po 1830 a Magdaleny po 1839 | rejstřík Vyšehořovice 26 (8153) sn. 23–24 → 22 (8148) | ověřeno | zemřelí 1795–1813, Přistoupim, bez nálezu |
 | 11 | Žďára × Vedralová (204, 205) | Sňatek asi 1805–1813 | farnost, kam patřily Lipany | odhad | Škrámník a Tatce bez nálezu |
