@@ -2806,3 +2806,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Nehledat v Čankovicích** sňatek Zmátlo × Žáková, je ve Veletově. Zbývá křest Barbory asi 1782 v Čankovicích (Hrochův Týnec, SOA Zámrsk).
 - **Stopa:** 4. 7. 1802 čp. 1 Kateřina, 18 let, dcera † Pavla Viktorina (sn. 9) – starší Pavel mohl být otcem našeho Pavla (992).
 - SOA Praha odmítla i ve 4:20 (počtvrté za sebou), další pokus asi 6:17.
+
+### 31. 12. 2026 – Hrochův Týnec (SOA Zámrsk): Barbora Žáková * asi 1782 a František Žák
+- **Rejstřík narozených 1757–1800** (71ba2f31, sn. 75–77, celé písmeno Z/Ž přečteno na celých stranách): Barbora, dcera Františka Žáka, tam **není**. Žákovi v Čankovicích jsou až od 1787. Barbora Žáková * 23. 3. 1789 Čankovice čp. 28 je dcera **Václava** Žáka a Barbory Hojkové (?) (fb675bc4, sn. 75) – není naše. Barbora z Libanic * 1. 12. 1786 (kniha K, str. 198): otec neověřen, ve 1804 by jí bylo 17, ne 22.
+- **Rejstřík oddaných 1658–1806** (73563c4e, sn. 24–25, celé Z/Ž): František Žák × […] před 1788 tam **není**; jen František Žák × Pudilova 1788 Přestavlky. Jan Žák × Havlova (?) 1748 Čankovice, str. 602, by mohl být předek (nedoloženo).
+- V čp. 25 žil Matěj Žák s Kateřinou, v čp. 31 František **Žlesák** s Alžbětou Černou.
+- **Závěr:** Barbora se nejspíš narodila jinde a rodina se do Čankovic přistěhovala. Další stopa: úmrtí Františka Žáka, chalupníka v Čankovicích (po 1804), a chybějící číslo domu ze zápisu 1835.
