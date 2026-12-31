@@ -51,7 +51,7 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 
 - **Potvrzení linie Josef Komárek * 17. 12. 1897 Žitětín čp. 43 → Bohumila Komárková * 1873 → Jan Komárek × Anna Rambousková (21. 12. 2026):** online to nejde, protože řk narozené Slatin/Žitětína po 10/1855 a zemřelé po 1866 online nejsou a sčítání 1921 pro Jičínsko online není. Kroky podle síly důkazu: (1) **křestní zápis Josefa * 17. 12. 1897** (Slatiny N, Žitětín čp. 43) – v zápise je u matky uveden její otec a matka, tedy zda je Bohumila „dcera Jana Komárka, kováře, a Anny roz. Rambouskové“; žádá se u matričního úřadu (Slatiny/Jičín) nebo SOA Zámrsk, rodina jako potomci v přímé linii; (2) **křestní zápis Bohumily * 27. 11. 1873** (kniha VIII s. 34) – uvádí přímo rodiče; (3) **rodný list Marie Komárkové 1929** (rodiče Josef a Marie, Žitětín) – potvrdí aspoň Josefa jako otce; (4) **parte, domovské listy, rodinné vyprávění** – kdo bydlel v Žitětíně čp. 43 a čp. 35; (5) **zemřelí Žitětín (Anna Komárková roz. Rambousková, † čp. 43)** – matriční úřad, po 30 letech volně. Nepřímé stopy již mám: Josef se narodil v čp. 43 (dům Novotných, kde Anna Rambousková † podle cizího stromu; Annina dcera Anna * 1876 se 1901 provdala za Josefa Novotného z čp. 43).
 
-- **Grospičové: sňatek Jiřího Grospiče a Doroty Šrámkové – vyřešeno 31. 12. 2026:** 18. 7. 1830, Chleby 09 (5839) sn. 9 dole. Dotaz archivu už není potřeba. Zbývá křest Jiřího asi 1804 (Kovansko, Chleby 03, 5833).
+- **Grospičové: sňatek Jiřího Grospiče a Doroty Šrámkové – vyřešeno 31. 12. 2026:** 18. 7. 1830, Chleby 09 (5839) sn. 9 dole. Dotaz archivu už není potřeba. Pravděpodobný křest Jiřího: 9. 8. 1803 Kovansko čp. 1 (5833 sn. 147), psán „Pitsch“.
 
 ## Rodiče Jana Misaře a Kateřiny Havlíčkové (Velká Losenice) – snímky z MZA Brno (23. 12. 2026)
 Knihy jsou online, ale jen v prohlížeči archivu (ne v tom vestavěném v Claude, skripty MZA zakazuje). Stačí snímky obrazovky.
@@ -140,7 +140,7 @@ id 4601: 3. 3. 1803 křest Josefa (otec Joseph Krischka, matka Barbara Schefczak
 id 4601 Veselá 1803–1808: Joseph Krischka × Barbara Schwozak (Thomas 1805). Dál: úmrtí Barbory Schwozak (1805–1817) a sňatek Krischka × Juras tamtéž/po 1809; křest Josefa Křížka kolem 1775 (starší část id 4601, čp. 15) a sňatek Johanna Křížka.
 
 ## Grospičové – další kroky (24. 12. 2026), až půjde SOA Praha (eBadatelna)
-1. **Sňatek Georga Grospitsche 17. 8. 1790 v Kovansku:** kniha oddaných Chleby 08 (5838, 1785–1828); rejstřík uvádí „III. n. litt. fol. 146“. Může říct, odkud přišel a kolik mu bylo.
+1. **Sňatek Georga Grospitsche 17. 8. 1790 – vyřešeno 31. 12. 2026** (5838 sn. 130): slezský emigrant, vdovec, 55 (?) let; nevěsta Elisabeth, dcera † Andrease Löweho.
 2. Rejstřík Chleby 18 (5848): písmeno G v letech 1808–1835 a Š/Sch od 1785 (křty Jiřího a Doroty).
 3. Chleby 03 (5833) a 04 (5834): křty Grospitschů v Kovansku kolem 1798–1806, pak Dorota v Bobnicích čp. 18.
 4. Úmrtí Jiřího Grospiče a Doroty po 1859 (Chleby 30 = 15808, Bobnice; Kovansko má vlastní oddíl) – věk dá rok narození.

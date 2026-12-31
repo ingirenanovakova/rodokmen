@@ -5728,5 +5728,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kovansko_krest_jiri_grospic_1803": {
+  "boxes": [
+   [
+    0.01,
+    0.5,
+    0.99,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "kovansko_snatek_georg_grospitsch_1790": {
+  "boxes": [
+   [
+    0.01,
+    0.44,
+    0.99,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

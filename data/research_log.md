@@ -2768,3 +2768,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Vojtíšek, stopa:** 25. 7. 1773 Košík, tkadlec Jan Vojtíšek × Rozina, dcera † Václava Zaplatílka (sn. 91; sloupce svědků a snoubenců jsou v zápisu prohozené a písař to opravil čísly). U křtu 1777 je vdova Rozina po **Václavu** Vojtíškovi, jména nesedí. 9. 9. 1772 Podlužany (?), nádeník Jan Vojtíšek × Dorota Šimáčková (sn. 90) = rodiče Anny 1778 ze Svoluše.
 - **Rozsah:** sn. 89–94 (1/1771 – 2/1776) po celých stránkách, orientačně. **Mezera:** pravá strana sn. 89 má str. 171 a levá str. 168, takže str. 169–170 nejspíš chybí na snímku; 3–12/1772 začíná až na sn. 90 zářím.
 - **Kde dál:** křest Kateřiny Cyrenové (?) asi 1745–1753 v Tuchomi a svatba jejích rodičů; úmrtí první ženy Jana Antoše (Rožďalovice 13, 11196).
+
+### 31. 12. 2026 (po 2:00) – Grospičové v Kovansku
+- **Svatba Georga Grospitsche a Elisabeth Löwové 17. 8. 1790**, Chleby 08 (5838) sn. 130 (`kovansko_snatek_georg_grospitsch_1790`): „Schlesischer Emigrant“, vdovec, 55 (?) let.
+- **Pravděpodobný křest Jiřího (244): 9. 8. 1803 Kovansko čp. 1**, Chleby 03 (5833) sn. 147 (`kovansko_krest_jiri_grospic_1803`), příjmení zkrácené na „Pitsch“, proto v rejstříku pod G chybí. Shoda: dům čp. 1, otec Georg, matka Elisabeth dcera † Andrease Löweho, věk 26 let v 7/1830. Noví pravděpodobní předci 488, 489, 978.
+- **Stopa:** 1802–1803 je v Kovansku i Terezie, dcera Georga „Pitsche“ familianta v čp. 1, manželka Ignatze Bittnera (sn. 144, 148) – nejspíš dcera z prvního manželství.
+- **Mapa 5833:** Kovansko sn. 255 = 7–8/1793, 276 = 1797, 278 = 1798, 281 = 1798/99, 287 = 1801, 289 = 10/1801–1/1802 (fol. 299, „Continuatio sub fol. 149“); pokračování sn. 144 = 6–10/1802 (fol. 150), 146 = 12/1802–4/1803, 147 = 6–8/1803, 148 = 9–11/1803, 149 = 12/1803–2/1804. Vestec sn. 200, Rašovice konec sn. 141.
+- **Rozsah:** sn. 144 a 146–149 po celých stránkách, orientačně; sn. 143, 145 a od 150 nečteno.
+- **Kde dál:** úmrtí Georga Grospitsche a Elisabeth v Kovansku; svatba z prvního manželství byla asi ještě ve Slezsku.
