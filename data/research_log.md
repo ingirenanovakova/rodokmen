@@ -2762,3 +2762,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rozsah:** sn. 143–155 (12/1775 – 6/1779) po celých stránkách, orientačně; sn. 149 a 153 ve zvětšení.
 - **Vedlejší:** 13. (?) 3. 1776 Kateřina, dcera Jana Antoše a Kateřiny, Doubravany čp. 15 (sn. 144); 17. 6. 1777 Matěj, syn Matěje Antoše a Ludmily, Košík čp. 32 (sn. 148); 11. 3. 1778 Anna, dcera Jana Vojtíška (?), nádeníka, a Doroty, Svoluše 2 (?) (sn. 151); 26. 10. 1778 Václav, syn Václava Soboty a Kateřiny, Doubravany čp. 17 (?), nejspíš bratr Marie Sobotové 223 (sn. 153).
 - **Kde dál:** svatba Jana Antoše a Kateřiny před 1776 (Rožďalovice 10, 11192, asi sn. 85–100).
+
+### 31. 12. 2026 – Rožďalovice 10 (11192): svatba Antošových 1771
+- **Jan Antoš × Kateřina Cyrenová (?): 20. 5. 1771 Doubravany čp. 15**, sn. 89 (`rozdalovice_snatek_jan_antos_katerina_cyrenova_1771`); ženich vdovec. Nový předek 1974 Jan Cyren (?) z Tuchomi, † před 5/1771.
+- **Vojtíšek, stopa:** 25. 7. 1773 Košík, tkadlec Jan Vojtíšek × Rozina, dcera † Václava Zaplatílka (sn. 91; sloupce svědků a snoubenců jsou v zápisu prohozené a písař to opravil čísly). U křtu 1777 je vdova Rozina po **Václavu** Vojtíškovi, jména nesedí. 9. 9. 1772 Podlužany (?), nádeník Jan Vojtíšek × Dorota Šimáčková (sn. 90) = rodiče Anny 1778 ze Svoluše.
+- **Rozsah:** sn. 89–94 (1/1771 – 2/1776) po celých stránkách, orientačně. **Mezera:** pravá strana sn. 89 má str. 171 a levá str. 168, takže str. 169–170 nejspíš chybí na snímku; 3–12/1772 začíná až na sn. 90 zářím.
+- **Kde dál:** křest Kateřiny Cyrenové (?) asi 1745–1753 v Tuchomi a svatba jejích rodičů; úmrtí první ženy Jana Antoše (Rožďalovice 13, 11196).

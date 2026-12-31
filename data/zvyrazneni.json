@@ -5716,5 +5716,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "rozdalovice_snatek_jan_antos_katerina_cyrenova_1771": {
+  "boxes": [
+   [
+    0.03,
+    0.68,
+    0.95,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
