@@ -2819,3 +2819,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Starší Pavel Viktorin** † před 8/1794 (dcery Barbora 1794 a Kateřina 1802): možný otec našeho Pavla, přímý doklad chybí, do osob nezapsán.
 - **Stopa Čábelkovi:** 22. 11. 1789 čp. 13 Matěj Čábelka, syn Pavla mladšího Čábelky, 19 let, evangelík, × Kateřina, dcera Jana H[…], 16 let (sn. 5). Mohl by to být náš Matěj (510) před sňatkem s Barborou Macháčkovou; neověřeno.
 - **Nenašlo se** ve Veletově 10/1784–1819 (celé strany, čteno ve čtvrtinách do 9/1796): Jiří Horáček × Anna Roubíčková, Pavel Beneš × Dorota Roubíčková → hledat u nevěst v Jestřabí Lhotě. Václav Franěk × Kateřina bylo před 10/1784.
+- **Svatba 3. 2. 1834** (`veletov_snatek_alzbeta_viktorinova_1834`, 6764 sn. 21): Alžběta, dcera Pavla Viktorina čp. 42 a Kateřiny rozené Václava Fraňka, půlníka z Veletova čp. 23. Potvrzuje 994 Václava Fraňka jako otce naší Kateřiny.
+- Kniha 6754 (Konárovice 03) má rejstřík od sn. 74 podle let, ale jen pro Konárovice (nadpis „Poznamenání … Místa Konárovic“). Veletovské křty hledat v 6762.

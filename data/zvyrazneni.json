@@ -5872,5 +5872,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_snatek_alzbeta_viktorinova_1834": {
+  "boxes": [
+   [
+    0.01,
+    0.44,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
