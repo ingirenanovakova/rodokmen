@@ -5752,5 +5752,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "bobnice_snatek_jan_sramek_anna_ottova_1800": {
+  "boxes": [
+   [
+    0.005,
+    0.44,
+    0.995,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

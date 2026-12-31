@@ -2776,3 +2776,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Mapa 5833:** Kovansko sn. 255 = 7–8/1793, 276 = 1797, 278 = 1798, 281 = 1798/99, 287 = 1801, 289 = 10/1801–1/1802 (fol. 299, „Continuatio sub fol. 149“); pokračování sn. 144 = 6–10/1802 (fol. 150), 146 = 12/1802–4/1803, 147 = 6–8/1803, 148 = 9–11/1803, 149 = 12/1803–2/1804. Vestec sn. 200, Rašovice konec sn. 141.
 - **Rozsah:** sn. 144 a 146–149 po celých stránkách, orientačně; sn. 143, 145 a od 150 nečteno.
 - **Kde dál:** úmrtí Georga Grospitsche a Elisabeth v Kovansku; svatba z prvního manželství byla asi ještě ve Slezsku.
+
+### 31. 12. 2026 – Bobnice: svatba Šrámek × Ottová
+- **Jan Šrámek, vdovec, × Anna, dcera domkáře Václava Otty: 10. 11. 1800 Bobnice čp. 2**, Chleby 08 (5838) sn. 60, fol. 61 (`bobnice_snatek_jan_sramek_anna_ottova_1800`). Příjmení Otta je tím potvrzené.
+- **Mapa 5838:** Chleby do sn. ~49; **Bobnice od sn. 50 (fol. 51)**: 50 = 1785–86, 51 = 1787–88, 60 = 1800, 66 = 1805–06; list = snímek + 1. Kovansko sn. 130 = fol. 146.
+- **Rejstřík ženichů** Chleby 18 (5848) sn. 7–8: Schramek Wenzel a Schramek Johann, oba list 61. Sn. 45 = křty, svatby a úmrtí 1814–1821, písmena B a C.
+- **Stopa:** 4. 2. 1800 Václav Šrámek (22), syn domkáře Jana Šrámka z čp. 38, × Dorota Baštecká (?) z čp. 44 (týž snímek).
+- **Kde dál:** křty a svatby v Bobnicích před 1785 (tehdejší fara ještě není určená), první sňatek Jana Šrámka, svatba Václava Otty.
