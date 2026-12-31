@@ -2755,3 +2755,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Vedlejší:** 7. 2. 1796 Košík čp. 19 Václav Pšenský, katolík, 21 let × Kateřina Drobečková (?) (sn. 136), není to náš krejčí z čp. 42.
 - **Bošín-ev 01 (8574):** sn. 7, 9 a 10 jen oběžníky z let 1816–1818, sn. 11 oddavky Mečíř; oddavky Košíka (Mšenský × Kropáčková, před 2/1795) nenalezeny.
 - **Kde dál:** křty Václava Vojtíška asi 1776 a Doroty Antošové asi 1778 v Doubravanech (Rožďalovice 03, 11181).
+
+### 31. 12. 2026 – Rožďalovice 03 (11181): křty Antošová a Vojtíšek
+- **Dorota Antošová (493): 25. 10. 1778 Doubravany čp. 15**, sn. 153 (`rozdalovice_krest_dorota_antosova_1778`), rodiče sedlák Jan Antoš a Kateřina; nová předkyně 987 (pravděpodobná).
+- **Václav Vojtíšek (492), jen kandidát:** 19. 8. 1777 Košík čp. 10, pohrobek, matka Rozina, vdova (sn. 149, `rozdalovice_krest_vaclav_vojtisek_1777`). Rozhodl by zápis úmrtí Václava Vojtíška staršího před 8/1777 (Rožďalovice 13, 11196) nebo křest jiného Václava Vojtíška v letech 1774–1776.
+- **Rozsah:** sn. 143–155 (12/1775 – 6/1779) po celých stránkách, orientačně; sn. 149 a 153 ve zvětšení.
+- **Vedlejší:** 13. (?) 3. 1776 Kateřina, dcera Jana Antoše a Kateřiny, Doubravany čp. 15 (sn. 144); 17. 6. 1777 Matěj, syn Matěje Antoše a Ludmily, Košík čp. 32 (sn. 148); 11. 3. 1778 Anna, dcera Jana Vojtíška (?), nádeníka, a Doroty, Svoluše 2 (?) (sn. 151); 26. 10. 1778 Václav, syn Václava Soboty a Kateřiny, Doubravany čp. 17 (?), nejspíš bratr Marie Sobotové 223 (sn. 153).
+- **Kde dál:** svatba Jana Antoše a Kateřiny před 1776 (Rožďalovice 10, 11192, asi sn. 85–100).
