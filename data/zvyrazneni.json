@@ -5800,5 +5800,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_snatek_vaclav_benes_1830": {
+  "boxes": [
+   [
+    0.035,
+    0.525,
+    0.995,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
