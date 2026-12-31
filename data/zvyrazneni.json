@@ -5992,5 +5992,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "veletov_umrti_vaclav_franek_1795": {
+  "boxes": [
+   [
+    0.03,
+    0.59,
+    0.93,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "veletov_umrti_jiri_horacek_1812": {
+  "boxes": [
+   [
+    0.15,
+    0.52,
+    0.99,
+    0.625
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

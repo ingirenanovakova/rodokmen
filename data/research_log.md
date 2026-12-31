@@ -2835,3 +2835,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Čp. 22:** 31. 1. 1782 Matěj, syn sedláka Jiřího Horáčka a Anny. Anna Roubíčková to být nemůže (dvojčata měla ještě 1812), jde o první ženu Jiřího (508), nebo o jeho rodiče. Rozhodne svatba asi 1789.
 - **Zmátlo:** krejčí Václav a Barbora v Konárovicích čp. 70, syn Václav 28. 6. 1782; krejčí Jan a Terezie ve Veletově, dcera Alžběta 19. 6. 1782. Pro našeho Václava (* asi 1774) nic.
 - Křest Kateřiny Fraňkové (asi 1782–1783) na sn. 16–20 (10/1781–3/1784) není.
+- **31. 12. 2026, 7:00–7:10, SOA Praha, Konárovice 14 (6765, úmrtí Veletov 1784–1845, 49 snímků)** a rejstřík Konárovice 16 (6767). V 6765 přečteny sn. 12–15 (5/1795–1799) a 22 (11/1811–1813); folio = snímek − 2.
+- **Václav Franěk (994)** † 4. 9. 1795, 55 let (`veletov_umrti_vaclav_franek_1795`); číslo domu chybí. **Jiří Horáček (508)** † 3. 1. 1812 čp. 22, 40 let (`veletov_umrti_jiri_horacek_1812`), tedy * asi 1772.
+- Tím padá možnost, že křest Matěje v čp. 22 (31. 1. 1782, rodiče Jiří a Anna) patří k prvnímu manželství našeho Jiřího: bylo mu deset let. Jde nejspíš o jeho rodiče; zápis zatím není uložený, dořešit s rejstříkem.
+- **Oprava dřívější stopy:** sňatek Matěje Čábelky z čp. 13 z 22. 11. 1789 nepatří našemu 510. Je to jiný Matěj, chalupník čp. 13, s ženou Kateřinou Horáčkovou.
+- **Rejstříky farnosti Konárovice:** Konárovice 15 (6766, 88 sn.) pokrývá 1688–1740 a 1820–1834, Konárovice 16 (6767, 94 sn.) 1741–1820; **pro Veletov chybí 12/1762–9/1781.** Křty našich předků z těchto let tam tedy nejsou. V 6767 jsou úmrtí B na sn. 41, D/E 45, H 49–50, R/S 63.
+- Další knihy s Veletovem: 6752 (N 1688–1770, O 1719–1793, Z 1725–1760), 6757 (O 1745–1789), 6759 (Z 1760–1792), Kolín 02 = 6673 (1648–1667).
