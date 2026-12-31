@@ -2747,3 +2747,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Pozor na příjmení:** do roku 1810 Mšenský (rejstřík M, sn. 107), od 1821 Pšenský (rejstřík P, sn. 109). Rejstřík: M sn. 107, N 108, O a P 109, R 110; list = snímek − 2.
 - **Bošín-ev 01 (8574), rozvržení:** oddavky Doubravany sn. 8, Zavadilka a Jizbice 14; křty Doubravany 28, Košík 31–32 (10/1788–1799), Tuchom 34, Zavadilka 45, Libichov 52. Sn. 10 = oběžník.
 - **Kde dál:** svatba Václav Mšenský × Anna Kropáčková před 1795 (Košík v 8574, nebo Nové Zámky); křest Václava asi 1770 a rodina Petra Mšenského z čp. 27 (Rožďalovice 03, 11181).
+
+### 31. 12. 2026 – Doubravany: svatba Vojtíšek × Antošová nalezena
+- **6. 2. 1798 Doubravany čp. 13**, Rožďalovice 10 (11192) sn. 140 (`rozdalovice_snatek_vaclav_vojtisek_dorota_antosova_1798`): Václav, syn Václava Vojtíška × Dorota, dcera † Jana Antoše. Noví předci **984 Václav Vojtíšek** a **986 Jan Antoš**.
+- **Rozsah:** sn. 121–142 (5/1790 – 10/1798) po celých stránkách, orientačně; sn. 140 ve zvětšení.
+- **Stopy Antošů z Doubravan:** 7. 6. 1790 Jan Antoš, vdovec, 38 let × Marie, dcera † Václava Kunce (?) z Podlužan (sn. 121; totožnost s 986 neověřena); 2. 10. 1791 Anna, dcera Jana Antoše (sn. 123); 26. 6. 1792 Barbora Antošová (sn. 125); 21. 7. 1793 Kateřina, dcera Jana Antoše (sn. 128).
+- **Vedlejší:** 7. 2. 1796 Košík čp. 19 Václav Pšenský, katolík, 21 let × Kateřina Drobečková (?) (sn. 136), není to náš krejčí z čp. 42.
+- **Bošín-ev 01 (8574):** sn. 7, 9 a 10 jen oběžníky z let 1816–1818, sn. 11 oddavky Mečíř; oddavky Košíka (Mšenský × Kropáčková, před 2/1795) nenalezeny.
+- **Kde dál:** křty Václava Vojtíška asi 1776 a Doroty Antošové asi 1778 v Doubravanech (Rožďalovice 03, 11181).
