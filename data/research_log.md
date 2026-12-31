@@ -2913,3 +2913,8 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Zemřelí R 1720–1761 (sn. 74):** jediný Roubíček je **Václav, 1758, str. 1572** v knize 6701 (asi sn. 325). Odkud byl, zatím nevíme; Vojtěch v rejstříku není.
 - **Mapa:** 6701 sn. 326 = str. 1573/1574 (únor 1758), úmrtí dál pokračují za oddanými (od str. 1063); 6676 má snímek = strana + 3 až 4.
 - **Archiv:** 503 u pomocných souborů v 10:37 a 10:41, v 10:44 celá stránka 6701 sn. 325.
+- **Václav Roubíček † 1758** (6701 sn. 325, str. 1572): 24 let, pohřben 8. 2. 1758 ve Veltrubech u kostela Panny Marie; rodiče ani obec zápis neuvádí, okraj s místem je na snímku zakrytý. Náš předek to není, příbuzenství neznámé. Do osob nezapsáno.
+- **Rejstřík Kolín 55 (6726, křty 1694–1717, uvádí rodiče a někdy obec), čteno celé R (sn. 33–34):** žádný Roubíček. V 1694–1702 (sn. 44): žádný Vrchota; další roky písmene V a písmeno W nečteny. Mapa: sn. 35 = S, 38 = Š.
+- **Seznam knih k Jestřabí Lhotě přečten celý (63 knih):** pro léta 1718–1761 žádná jiná kniha než Kolín 05 a rejstřík 56 uvedená není.
+- **Závěr:** v kolínských rejstřících Roubíčkovi z Jestřabí Lhoty nejsou. Buď rejstřík vesnice vynechává, nebo se zápisy z té doby vedly jinde či nedochovaly. **Kde dál:** prolistovat zkusmo další místa knihy 6676 (873 snímků; obec je na okraji), gruntovní kniha Jestřabí Lhoty (grunty čp. 22 a 28), stopa Roubíček ve Veltrubech.
+- **Archiv:** 503 u pomocných souborů v 10:53. Čtení skončeno v 10:56.
