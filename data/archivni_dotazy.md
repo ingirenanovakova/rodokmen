@@ -183,7 +183,7 @@ Seřazeno podle přínosu. Vše v části A je SOA Praha (eBadatelna, jen v proh
 | 8 | Hněvsovi (218, 219): narození a úmrtí jen z cizího stromu, rodiče Jana | Úmrtí 1853; křest Alžběty 1783 v Oseku a Jana 1782 (starší knihy) | Libice-ev 03 (9331) asi sn. 40–50; starší matriky pro Velký Osek a Choťánky | odhad | sňatek 22. 9. 1801 (13489 sn. 65) a křest dcery 1814 (7661 sn. 135) nalezeny, otec Josef Hůla (438); Libice 16, rok 1853, bez nálezu |
 | 9 | Rodiče Jana Prejzy a Doroty Bryčkové (212, 213) | Sňatek před 1794 | Skramníky 05 (11928), Dobřichov 05 (4998) | ověřen popis knih | Radim 1785–1799 orientačně |
 | 10 | Kadeřábek × Korotvičková (210, 211), věk Magdaleny (105) | Úmrtí Ludmily po 1830 a Magdaleny po 1839 | rejstřík Vyšehořovice 26 (8153) sn. 23–24 → 22 (8148) | ověřeno | zemřelí 1795–1813, Přistoupim, bez nálezu |
-| 11 | Žďára × Vedralová (204, 205) | Sňatek asi 1805–1813 | farnost, kam patřily Lipany | odhad | Škrámník a Tatce bez nálezu |
+| 11 | Žďára × Vedralová (204, 205) | Sňatek asi 1805–1813 | Lipany = fara Vitice: Vitice 10 = 13674, rejstřík 13667; křest Anny Vedralové nebo Mukarovské asi 1775–1792 | online | sňatek v Lipanech 1795–1818 a v rejstříku Skramníky 30 (11932, mezera 1728–1807) není; příjmení nevěsty kolísá Vedralová / Mukarovská |
 | 12 | František Sedláček (50): datum křtu | Křest podle věku asi podzim 1843 | Kovanice 05 (7145), oddíly Kovanice a Chvalovice | ověřeno | Hořátev 11/1842–3/1846 a Kostelní Lhota 1843–1846; rodiče známe, přínos malý |
 
 ### B. Online nejde
