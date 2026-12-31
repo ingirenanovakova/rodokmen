@@ -5119,6 +5119,26 @@
   "shrnuti": "Farnost Křinec, 10. 10. 1706: Jan Novotný ze vsi Podlužan a Voršila, vdova po nebožtíku Janu Petráčkovi z Bošína. Družba Matěj Kulhánek. Pravděpodobně rodiče Doroty Novotné, pokřtěné 2. 4. 1709 v Bošíně: sedí jména obou rodičů, Bošín i doba. Rodné příjmení Voršily zápis neuvádí."
  },
  {
+  "klic": "ulibice_krest_ludmila_kopecka_1753",
+  "svazek": "5ee588e0",
+  "snimek": 78,
+  "druh": "N",
+  "datum": "8. 3. 1753",
+  "nazev": "Křest Ludmily Kopecké, Úlibice",
+  "shrnuti": "Úlibice (fara Lužany): Ludmila, dcera Matěje Kopeckého a Doroty.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5ee588e0-07f2-4fa5-952b-123abbe8613f/dao/5ee588e0-07f2-4fa5-952b-123abbe8613f/file/c1e77157-38c8-4195-ad03-8bc3ccef795e"
+ },
+ {
+  "klic": "ulibice_krest_ludmila_kopecka_1751",
+  "svazek": "5ee588e0",
+  "snimek": 68,
+  "druh": "N",
+  "datum": "3. 3. 1751",
+  "nazev": "Křest starší Ludmily Kopecké, Úlibice",
+  "shrnuti": "Úlibice (fara Lužany): Ludmila, dcera Matěje Kopeckého a Doroty; starší sestra stejného jména.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5ee588e0-07f2-4fa5-952b-123abbe8613f/dao/5ee588e0-07f2-4fa5-952b-123abbe8613f/file/94edac3d-b03e-46f3-b352-1fbe42337a5a"
+ },
+ {
   "klic": "predhradi_krest_katerina_mirelova_1794",
   "svazek": "ebad_predhradi_02",
   "snimek": 13,
@@ -5157,6 +5177,16 @@
   "nazev": "Křest Václava Voknera, Hořátev čp. 7",
   "odkaz": "https://ebadatelna.soapraha.cz/d/8612/9",
   "shrnuti": "Hořátev čp. 7, narozen 24. 6. 1793, pokřtěn 25. 6. (str. 12): Václav, manželský syn baráčníka Jiřího Wognera a Kateřiny Petrajskové (?), helvetského vyznání. Kmotři sedlák Matěj Kubíček z čp. 25 a Rozálie, žena rychtáře Václava Mikšovského z čp. 23. K Václavovi oddanému 14. 2. 1820 v Pňově sedí obec, otec baráčník Jiří, vyznání i věk 26 let."
+ },
+ {
+  "klic": "ulibice_umrti_ludmila_kopecka_1751",
+  "svazek": "5ee588e0",
+  "snimek": 281,
+  "druh": "Z",
+  "datum": "24. 3. 1751",
+  "nazev": "Pohřeb starší Ludmily Kopecké, Úlibice",
+  "shrnuti": "Úlibice (fara Lužany): Ludmila, dítě Matěje Kopeckého, tři neděle staré.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/5ee588e0-07f2-4fa5-952b-123abbe8613f/dao/5ee588e0-07f2-4fa5-952b-123abbe8613f/file/f31cad54-74bf-464d-ac33-890edc03fa18"
  },
  {
   "klic": "libice_krest_katerina_hnevsova_1814",
@@ -5617,6 +5647,36 @@
   "nazev": "Sňatek Jiřího Horáčka a Anny Roubíčkové, Jestřabí Lhota",
   "odkaz": "https://ebadatelna.soapraha.cz/d/10576/7",
   "shrnuti": "20. září 1796: Jiří Horáček, chalupník z Veletova, 21 let, si vzal osmnáctiletou Annu Roubíčkovou. Svědkem byl sedlák Pavel Beneš, nejspíš manžel její sestry Doroty."
+ },
+ {
+  "klic": "studenany_krest_jiri_sedlacek_1746",
+  "svazek": "4d256616",
+  "snimek": 10,
+  "druh": "N",
+  "datum": "12. 3. 1746",
+  "nazev": "Křest Jiřího Sedláčka, Studeňany",
+  "shrnuti": "Studeňany (fara Jičín), str. 12: Jiří, * 11. 3. a pokřtěn 12. 3. 1746, rodiče Jiří Sedláček a Kateřina.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4d256616-982c-4129-8535-8bfb8609098e/dao/4d256616-982c-4129-8535-8bfb8609098e/file/f0871b2d-598e-4646-a6b3-72ccd0afdfe8"
+ },
+ {
+  "klic": "studenany_krest_jiri_jan_sedlacek_1741",
+  "svazek": "da6c455f",
+  "snimek": 296,
+  "druh": "N",
+  "datum": "5. 8. 1741",
+  "nazev": "Křest staršího Jiřího Jana Sedláčka, Studeňany",
+  "shrnuti": "Studeňany (fara Jičín), str. 131: Jiří Jan, rodiče Jiří Sedláček a Kateřina; starší bratr Jiřího pokřtěného 1746.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/da6c455f-7df6-4364-b585-99500fd61e01/dao/da6c455f-7df6-4364-b585-99500fd61e01/file/4c9e6c9e-76fe-4450-bd1e-daa44926dc0d"
+ },
+ {
+  "klic": "studenany_krest_jan_jiri_sedlacek_1711",
+  "svazek": "da6c455f",
+  "snimek": 239,
+  "druh": "N",
+  "datum": "9. 8. 1711",
+  "nazev": "Křest Jana Jiřího Sedláčka, Studeňany",
+  "shrnuti": "Studeňany (fara Jičín), str. 15: Jan Jiří, rodiče Jan Sedláček a Kateřina.",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/da6c455f-7df6-4364-b585-99500fd61e01/dao/da6c455f-7df6-4364-b585-99500fd61e01/file/de2862e7-1519-42f5-b75c-d38f30cedab3"
  },
  {
   "klic": "jestrabi_lhota_snatek_jan_roubicek_1773",

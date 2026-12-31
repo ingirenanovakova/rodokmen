@@ -5573,6 +5573,30 @@
   "status": "ok",
   "note": ""
  },
+ "ulibice_krest_ludmila_kopecka_1753": {
+  "boxes": [
+   [
+    0.01,
+    0.5,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ulibice_krest_ludmila_kopecka_1751": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "predhradi_krest_katerina_mirelova_1794": {
   "boxes": [
    [
@@ -5616,6 +5640,18 @@
     0.645,
     0.97,
     0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "ulibice_umrti_ludmila_kopecka_1751": {
+  "boxes": [
+   [
+    0.01,
+    0.4,
+    0.99,
+    0.96
    ]
   ],
   "status": "ok",
@@ -6168,6 +6204,42 @@
     0.53,
     0.95,
     0.665
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_jiri_sedlacek_1746": {
+  "boxes": [
+   [
+    0.01,
+    0.12,
+    0.99,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_jiri_jan_sedlacek_1741": {
+  "boxes": [
+   [
+    0.01,
+    0.16,
+    0.99,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "studenany_krest_jan_jiri_sedlacek_1711": {
+  "boxes": [
+   [
+    0.01,
+    0.2,
+    0.98,
+    0.93
    ]
   ],
   "status": "ok",

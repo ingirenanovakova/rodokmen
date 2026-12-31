@@ -2065,7 +2065,11 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Fryšták, křty 1715–1759 (id 3830), snímky 129–131 = str. 256–261, 27. 1. – 17. 8. 1738, a doplněná horní část sn. 125** (od uživatelky 30. 12. 2026, `pracovni/mza3830/129_1–131_3.png`, nový `125_1.png`; čteny všechny strany po zápisech). Mezera u sn. 125 (3.–28. 3. a 26. 4. – 9. 5. 1737) je zaplněná, z Veselé tam nikdo není. **Jiří Ševčák, Anna Chalupová ani Jan Křížek tu nejsou.**
   - Z Veselé: 18. 3. 1738 Catharina, Mathias Witek × Catharina, kmotři Georgius Danek a Rosina (sn. 129; Zanek na sn. 124 je tedy nejspíš také Daněk); 24. 3. (?) 1738 Augustinus (?), Franciscus Kolařik × Marina (sn. 129); 18. 5. 1738 Josephus, Georgius Trczek (?) × Rosina (sn. 131).
   - **Závěr k Jiřímu Ševčákovi (466):** celé období podle věku při úmrtí (5/1737 – 5/1738) je teď přečtené ve Slušovicích i ve Fryštáku a jeho křest tam není. Zbývá nepřesný věk: jediný nalezený kandidát je Georgius, Martinus Schvecz[-ak?] × Anna, Veselá, 4/1745 (Slušovice sn. 150), nebo rok mimo přečtené úseky. Neztotožněno, strom beze změny.
-  - **Další:** sn. 169–175 (asi 1744: Anna Oškerová, Anna Chalupová), pak 188–195 (1747).
+  - **Další:** viz sn. 169–175 níže.
+- **Fryšták, křty 1715–1759 (id 3830), snímky 169–175 = str. 336–349, 15. 10. 1743 – 29. 12. 1744** (od uživatelky 30. 12. 2026, `pracovni/mza3830/169_1–175_3.png`; čteny všechny strany po zápisech; nadpis „Anno 1744“ na sn. 169 vpravo). Navazuje na sn. 176, takže 10/1743 – 12/1746 je přečteno souvisle. **Anna Oškerová, Anna Chalupová ani Jan Křížek z Veselé tu nejsou**, žádný Oškera ani Chalupa mezi rodiči.
+  - Z Veselé pět křtů, křtili kněží ze Slušovic: 16. 10. 1743 Franciscus, Wenceslaus Divila × Rosina (sn. 169); 2. 12. 1743 Joannes, Martinus Bellega (?) × Marina, kmotři Martinus Kohut a Marina (sn. 169); 11. 6. 1744 Margaretha, Martinus Seda × Marina (sn. 172); 2. 7. 1744 Paulus, Paulus Walek × Rosina, kmotři Wenceslaus Stopa (?) a Catharina (sn. 172); 28. 7. 1744 Maria Anna, Franciscus Kovařik (? Kolařik) × Marina (sn. 172).
+  - Farářova poznámka na konci roku 1744 (sn. 175): pokřtěno 153 dětí; Prus lstivě a nečekaně vpadl do Čech, několik měsíců držel Prahu a nakonec byl vytlačen a přinucen k návratu; pak obsadil část Slezska.
+  - **Další:** Fryšták sn. 188–195 (1747) a Slušovice (id 4600) sn. 161–170 (od 11/1747): obě Anny mohly být mladší, než se čekalo (Chalupová × 9/1766, Oškerová × 8/1770).
 - **OPRAVA číslování:** soubory `pracovni/mza4604/97–117` a `pracovni/mza4601/118–184` mají v názvu jen pořadové číslo obrázku od uživatelky z 24. 12. 2026 (jedna průběžná řada přes obě knihy), **ne číslo snímku v archivu**. Veselá 1785 tedy není na sn. 97 knihy 4604 a kde oddíl Veselá v knihách 4604 a 4601 začíná, nevíme. Svatby po 5/1766 nejspíš pokračují na sn. 97 a dál; při tempu asi 1,6 snímku na rok (sn. 85 = 1/1759, sn. 96 = 5/1766) vychází 1766–1776 zhruba na sn. 97–112.
 - **Slušovice, zemřelí 1765–1808 (kniha 4676, id 4608):** 162 snímků, 8 obcí, „Části matriky“ prázdné, bez rejstříku (hlavička od uživatelky 30. 12. 2026).
 - **Ověření Dohnálek = Křížek a Juráš = Ševčák (30. 12. 2026, na žádost uživatelky, z už uložených snímků `mza4601/118–184`, `mza4604/97–117`; všechny znovu přečteny):**
@@ -2670,23 +2674,6 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - V čp. 15 žil v 12/1818 a 8/1821 Matěj Kubíček, tesař, s Kateřinou, dcerou Jana Wognera, chalupníka z Hořátve; v letech 1820 a 1823 tam jsou nemanželské děti Anny Mikšovské.
 - **Možnost:** Marie (101) se mohla narodit mimo Hořátev, například v Pňově u rodiny matky. Dále kniha pro Pňov.
 
-### 23:58 – sňatek Václav Vokner × Kateřina Mirelová, Pňov 1820
-- **Nalezeno:** Předhradí 07 (10020) sn. 18, pag. 21, Pňov čp. 12, 14. 2. 1820 (`predhradi_snatek_vaclav_vokner_katerina_mirelova_1820`). Noví pravděpodobní předci: Jiří Vokner (404), Václav Mirel (406), Marie Hollakovská (407). „Millerová“ (203) je nejspíš zkomolenina jména Mirel.
-- Oba snoubenci byli evangelíci a oddával pastor z Velimi; křest Marie 7. 3. 1820 může být i v evangelické knize Velim nebo v Předhradí (oddíl Pňov).
-- Mapa Předhradí 07: sn. 3 = Předhradí 1816, 17 = Pňov 1815 – 2/1819, 18 = Pňov 1819 – 2/1821, 20 = Pňov 1824–1826, 38 = Oseček 1817–1821, 60 = Klipec 1825–1827. Svědek 22. 10. 1815: Jan Wokner, familiant z Pňova čp. 2 (sn. 17).
-- **Nesedí:** v 1844 je Kateřina z Pňova čp. 14, svatba byla v čp. 12.
-
-### 31. 12. 2026 (po půlnoci) – křest Marie Voknerové, Pňov 1820
-- **Nalezeno:** Předhradí 03 (10016) sn. 26, fol. 27, * 7. 3. 1820 Pňov čp. 18 (`predhradi_krest_marie_voknerova_1820`). Rodiče i prarodiče z matčiny strany se shodují se sňatkem 14. 2. 1820, takže Jiří Vokner (404), Václav Mirel (406) a Marie Hollakovská (407) jsou doložení. Václav Mirel byl krejčí, Václav Vokner zeměbranec.
-- Mapa Předhradí 03, oddíl Pňov: sn. 26 = 1–5/1820, 27 = 6–9/1820, 30 = 8–10/1821.
-- **Dále:** křest Kateřiny Mirelové asi 1793–1794 (Předhradí 02, 10015, 272 sn.), sňatek Mirel × Hollakovská před 1794 (Předhradí 06, 10019), křest Václava Voknera asi 1794 v Hořátvi.
-
-### 31. 12. 2026 (po půlnoci) – uložené snímky projité pomocníky, sňatek Novotných 1706
-- **Nalezeno a ověřeno:** Křinec 02 (7325) sn. 15, 10. 10. 1706 Jan Novotný z Podlužan × Voršila, vdova po Janu Petráčkovi z Bošína (`krinec_snatek_jan_novotny_vorsila_1706`), pravděpodobně 1766 × 1767. Tamtéž 1. 11. 1705 Jan Ládr × Anna, dcera † Jana Petráčka (?) z Bošína: vztah k 884 a 885 nedoložen.
-- **Orientačně (čtení pomocníků, neověřeno):** 19. 6. 1693 Zábrdovice Anna, dcera Kryštofa a Lidmily Zedníčkových (7325 sn. 104). Děti Martina Kunce a Magdaleny: Anna 18. 9. 1768 (11181 sn. 108), Magdalena Dorota 17. 3. 1774 Podlužany čp. 19 (sn. 136). Jan Pšenský z Košíka, evangelík, svědek 1825–1831 (8571 sn. 66, 68, 70).
-- **Kde dál:** Jiří Zedník v rejstříku 7326 (sn. 288) listy 17 a 34; úmrtí 1690–1746 v 7325; Kateřina Pšenská (247): Bošín-ev 02 (8573), rejstřík P.
-- **Kateřina Mirelová (203) – křest:** Předhradí 02 (10015), Pňov: sn. 55 = 2–10/1793, 56 = 12/1793 – 4/1794, 57 = 9/1794 – 4/1795, celé strany čteny, Mirel není. Sn. 80 = Pňov 6–10/1807.
-
 ## 2026-12-30 – Anna Sedláčková ze Studeňan čp. 34 (větev Josefa Komárka, šestadvacáté kolo)
 - **Fara Radim, rejstřík 137-9 (1765–1801):** písmeno S celé (sn. 58–63) a B jen z části (sn. 6–8: sňatky do listu 29, křty do listu 187; další strany B ani úmrtí na B nečteny). Křest Anny, dcery Jiřího, ani sňatek Jiřího Sedláčka z čp. 34 tam není. Rejstřík označuje jedním číslem líc listu i rub, který je až na dalším snímku.
 - **Matrika 137-1, čtené zápisy jiných Sedláčkových:** 14. 3. 1779 Anna Kateřina, Studeňany čp. 1, otec Jan (sn. 121); 26. 10. 1777 Anna, Soběraz čp. 5, otec Jan, zahradník (sn. 113); † 23. 11. 1775 Dorota, 40 let, dcera Jana, Studeňany čp. 1 (sn. 295); † 16. 8. 1776 Anna, 54 let, manželka Jana, Studeňany čp. 1 (sn. 297). Křty: list 151 = sn. 112, list 159 = sn. 120; úmrtí: list 333 = sn. 294.
@@ -2698,6 +2685,17 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Stopa:** v lednu 1771 je svědkem Jan Sedláček, rychtář ve Studeňanech (sn. 4); příbuzenství s Jiřím neznáme.
 - **Další:** sňatek Jiřího a Ludmily, 94-16 (oddaní fary Lužany 1764–1786, 69 sn.) a rejstřík 94-17 (126 sn.).
 
+### 23:58 – sňatek Václav Vokner × Kateřina Mirelová, Pňov 1820
+- **Nalezeno:** Předhradí 07 (10020) sn. 18, pag. 21, Pňov čp. 12, 14. 2. 1820 (`predhradi_snatek_vaclav_vokner_katerina_mirelova_1820`). Noví pravděpodobní předci: Jiří Vokner (404), Václav Mirel (406), Marie Hollakovská (407). „Millerová“ (203) je nejspíš zkomolenina jména Mirel.
+- Oba snoubenci byli evangelíci a oddával pastor z Velimi; křest Marie 7. 3. 1820 může být i v evangelické knize Velim nebo v Předhradí (oddíl Pňov).
+- Mapa Předhradí 07: sn. 3 = Předhradí 1816, 17 = Pňov 1815 – 2/1819, 18 = Pňov 1819 – 2/1821, 20 = Pňov 1824–1826, 38 = Oseček 1817–1821, 60 = Klipec 1825–1827. Svědek 22. 10. 1815: Jan Wokner, familiant z Pňova čp. 2 (sn. 17).
+- **Nesedí:** v 1844 je Kateřina z Pňova čp. 14, svatba byla v čp. 12.
+
+### 31. 12. 2026 (po půlnoci) – křest Marie Voknerové, Pňov 1820
+- **Nalezeno:** Předhradí 03 (10016) sn. 26, fol. 27, * 7. 3. 1820 Pňov čp. 18 (`predhradi_krest_marie_voknerova_1820`). Rodiče i prarodiče z matčiny strany se shodují se sňatkem 14. 2. 1820, takže Jiří Vokner (404), Václav Mirel (406) a Marie Hollakovská (407) jsou doložení. Václav Mirel byl krejčí, Václav Vokner zeměbranec.
+- Mapa Předhradí 03, oddíl Pňov: sn. 26 = 1–5/1820, 27 = 6–9/1820, 30 = 8–10/1821.
+- **Dále:** křest Kateřiny Mirelové asi 1793–1794 (Předhradí 02, 10015, 272 sn.), sňatek Mirel × Hollakovská před 1794 (Předhradí 06, 10019), křest Václava Voknera asi 1794 v Hořátvi.
+
 ## 2026-12-31 – Sňatek Jiřího Sedláčka a Ludmily Kopecké (větev Josefa Komárka, šestadvacáté kolo, dokončení)
 - **Lužany 94-16 (oddaní 1764–1786, 69 sn.):** dvojstrana 70–71 = sn. 40, strana 30–31 = sn. 20. Od roku 1772 latinské sloupce, svatby celé farnosti podle data; písmeno u oddávajícího zřejmě značí kostel (A = Úlibice). Sn. 34–44 čteny (7/1772 – začátek 2/1776), sn. 20 (1767) ukázka.
 - **Nález:** 8. 5. 1774, str. 69 (sn. 39): Jiří, syn Jana Jiřího (?) Sedláčka, sedláka ze Studeňan, čp. 34, a Ludmila, dcera Matěje Kopeckého, sedláka z Úlibic, poddaní kartuziánů. Svědek Jan Sedláček, sedlák ze Studeňan.
@@ -2705,9 +2703,22 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rejstřík 94-17:** oddaní N = sn. 85 (řazeno po vsích, list); sn. 100 se kvůli přerušenému spojení nestáhl.
 - **Další:** křest Ludmily (Úlibice, 94-2, N 1738–1769) a Jiřího (Studeňany, Jičín 70-19, 1744–1770).
 
+### 31. 12. 2026 (po půlnoci) – uložené snímky projité pomocníky, sňatek Novotných 1706
+- **Nalezeno a ověřeno:** Křinec 02 (7325) sn. 15, 10. 10. 1706 Jan Novotný z Podlužan × Voršila, vdova po Janu Petráčkovi z Bošína (`krinec_snatek_jan_novotny_vorsila_1706`), pravděpodobně 1766 × 1767. Tamtéž 1. 11. 1705 Jan Ládr × Anna, dcera † Jana Petráčka (?) z Bošína: vztah k 884 a 885 nedoložen.
+- **Orientačně (čtení pomocníků, neověřeno):** 19. 6. 1693 Zábrdovice Anna, dcera Kryštofa a Lidmily Zedníčkových (7325 sn. 104). Děti Martina Kunce a Magdaleny: Anna 18. 9. 1768 (11181 sn. 108), Magdalena Dorota 17. 3. 1774 Podlužany čp. 19 (sn. 136). Jan Pšenský z Košíka, evangelík, svědek 1825–1831 (8571 sn. 66, 68, 70).
+- **Kde dál:** Jiří Zedník v rejstříku 7326 (sn. 288) listy 17 a 34; úmrtí 1690–1746 v 7325; Kateřina Pšenská (247): Bošín-ev 02 (8573), rejstřík P.
+- **Kateřina Mirelová (203) – křest:** Předhradí 02 (10015), Pňov: sn. 55 = 2–10/1793, 56 = 12/1793 – 4/1794, 57 = 9/1794 – 4/1795, celé strany čteny, Mirel není. Sn. 80 = Pňov 6–10/1807.
+
 ### 31. 12. 2026 (po půlnoci) – křest Kateřiny Mirelové 1794
 - **Nalezeno:** Předhradí 02 (10015) sn. 13, fol. 11, * 3. 8. 1794 Předhradí čp. 12 (?) (`predhradi_krest_katerina_mirelova_1794`): otec Václav „Miller“, krejčí, matka Marie Holakovská, evangelíci. Rodina tedy tehdy žila v Předhradí, ne v Pňově, a příjmení se psalo Miller i Mirel.
 - **Stopa:** 2. 7. 1796 (sn. 15, čp. 12, křest Jana Škopka (?)) je uveden Matěj Mirel, sedlák z Libice, otec Kateřiny provdané Malé. Vztah k Václavu Mirelovi nedoložen. Sňatek Mirel × Hollakovská před 1794 proto hledat v Libici.
+
+## 2026-12-31 – Křest Ludmily Kopecké z Úlibic (větev Josefa Komárka, sedmadvacáté kolo)
+- **Rejstřík 94-17 (Lužany 1662–1786):** křty C = sn. 10, H = sn. 18, K = sn. 28–32 (do poloviny sn. 30 kniha 94-1 po vsích, dál 94-2 od roku 1738 podle stran). Ludmila Kopecká z Úlibic je v 94-2 na str. 129 a 150; na stranách 106–212 čteno ve zvětšení, jiná není.
+- **Nález v 94-2 (N 1738–1769):** str. 129 (sn. 68) 3. 3. 1751 a str. 150 (sn. 78) 8. 3. 1753, obě dcery Matěje Kopeckého a Doroty. Roky podle nadpisů 1751 (sn. 66) a 1753 (sn. 77). Starší byla pohřbena 24. 3. 1751, tři neděle stará (str. 50, sn. 281), naše (× 1774) je tedy mladší; nová 2431 Dorota.
+- **Zemřelí v 94-2:** sn. 280 = 6–12/1750, 281 = 12/1750 – 5/1751, 282 = 5–11/1751, 284 = 7/1752 – 2/1753, 285 = 2–8/1753 (sn. 283 nestažen). Rejstřík zemřelých K v 94-17 (sn. 108–110) obsahuje jen 94-1 po vsích, Úlibice v něm nejsou.
+- **Další Kopečtí z Úlibic v rejstříku (křty nečteny):** Dorota str. 33, Kateřina 45, Magdalena 62, Matěj 75 a 87, Josef 85, Jan 163, František 195. Starší Matějové v 94-1 (předběžně str. 362, 378, 380, 392, 398): možný křest 2430.
+- **Mapa 94-2:** str. 125–126 = sn. 66, 129–130 = sn. 68, 149–150 = sn. 78.
 
 ### 31. 12. 2026 (po půlnoci) – Šimonovi z Předhradí (předci Miroslavy Karbanové)
 - **Nalezeno, pravděpodobné:** Předhradí 06 (10019) sn. 4, 17. 1. 1787 Václav Šimon ze Sokolče × Dorota, dcera † Václava Trnky (`predhradi_snatek_vaclav_simon_dorota_trnkova_1787`); Předhradí 02 (10015) sn. 12, * 5. 8. 1793 Alžběta (`predhradi_krest_alzbeta_simonova_1793`). Sourozenci: Václav 3/1795 (sn. 14), Václav 3/1796 (sn. 15), Václav 6/1798 (sn. 17, babička Anna „Malyn“), Dorota 8/1800 (sn. 20).

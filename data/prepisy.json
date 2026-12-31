@@ -2060,6 +2060,14 @@
   "orig": "[1706] Dne 10. 8bris Potwrzeni W staw S° Manželstwj Jan Nowotny ze wsy Podlužan, S Worssylau Wdowau, po Neb: Janowi Petraczkowi z Bossyna. Družba Mateg Kulhanek.",
   "cs": "10. října 1706 byli oddáni Jan Novotný ze vsi Podlužan a Voršila, vdova po nebožtíku Janu Petráčkovi z Bošína. Družba Matěj Kulhánek."
  },
+ "ulibice_krest_ludmila_kopecka_1753": {
+  "orig": "[1753, Mense Martio] Z Aulibycz. Dito [8.] pokřtieno gest ditie Lydmila, otcze Matiege Kopeczkiho, matky Doroty. Lev. Dorota m[anželka] Jana Wicha. T. Kateržina Pregzlerowa z Aulibycz a Jan Sůwa (?) ze Ržeheče (?). Bapt. F. D. Curaty.",
+  "cs": "[Březen 1753] Z Úlibic. Téhož dne [8. března] bylo pokřtěno dítě Ludmila, otce Matěje Kopeckého, matky Doroty. Kmotra (levans) Dorota, manželka Jana Vícha. Svědkové Kateřina Preglerová z Úlibic a Jan Sůva (?) z Řeheče (?). Křtil F. D. [František Dvorský], kurát."
+ },
+ "ulibice_krest_ludmila_kopecka_1751": {
+  "orig": "[1751] Z Aulybicz. D. 3. Martij pokržt. gest ditie Lydmila, otcze Matiege Kopeczkyho, m. Doroty. Lev. Kateržina m. po neb. Adamowi Pregzlerowi. T. Kateržina m. Wanczslawa Wolssyczky (?). Ko. Wanczslaw Kazda. Kržt. od velebneho P. P. Frantisska Dvorskyho, p. t. p. fararže zdegssyho.",
+  "cs": "[1751] Z Úlibic. Dne 3. března bylo pokřtěno dítě Ludmila, otce Matěje Kopeckého, matky Doroty. Kmotra (levans) Kateřina, manželka [vdova] po nebožtíku Adamovi Preglerovi. Svědkyně Kateřina, manželka Václava Volšičky (?). Kmotr Václav Kazda. Křtěno od velebného pana pátera Františka Dvorského, toho času zdejšího faráře."
+ },
  "predhradi_krest_katerina_mirelova_1794": {
   "orig": "[Bidschawer Kreiß, k. k. Kammeral Herrschaft Podiebrad, N. II. Geburtsbuch Ort Przedhrad, Fol. 11. A. 1794.] August. Tertia nat. 4 bapt. [Haus N.] 12 (?). Millerin Catharina. [Protestantisch, Mädchen, ehlich.] [Vater] Miller Wencesl. Sartor. [Mutter] Maria Helakovskin. [Pathen] Jan Wrssowsky (?), ½ (?) Sedl.; Maria Jana Pohanky (?) manž., Famil. Obstetrix Dorothea Kralin. Baptisavit Joan. Breznay P. H. C. Welimensis.",
   "cs": "Srpen 1794, Předhradí, dům čp. 12 (?). Kateřina Millerová, narozena 3., pokřtěna 4. srpna, evangelička, manželská. Otec Václav Miller, krejčí. Matka Marie Holakovská. Kmotři: Jan Vršovský (?), sedlák, a Marie, manželka Jana Pohanky (?), familianta. Porodní bába Dorota Králová. Křtil Jan Breznay, pastor helvetského vyznání z Velimi."
@@ -2075,6 +2083,10 @@
  "horatev_krest_vaclav_vokner_1793": {
   "orig": "[12. Knjha narozenj Wsy Hořatwe. Čas narozenj 1793.] Čzerwna 24. se narodil, 25. pokřtěn gest. [No domu] 7. Waclaw. [Protestantské, chlapec, z lože manželského.] [Otec] Giržjk Wogner baračnjk Helw. [Mater] Kateřina Petrayskowa (?) tehož Wyznanj. [Kmotři] Matěg Kubiczek + Helw. Wyznanj, Sedlak No 25; Rozalie Waclawa Mikssowskyho, Rychtaře No 23 Katholickeho Nabož.; Marye Prknowa (?) Helw. Wyznanj, Baba No 18, gsau z Hořatwe. Baptizawit Lad: Baka in Oratorio Horzatevens.",
   "cs": "Hořátev čp. 7: Václav, narozen 24. června 1793, pokřtěn 25. června, evangelík, manželský. Otec Jiří Wogner, baráčník, helvetského vyznání. Matka Kateřina Petrajsková (?), téhož vyznání. Kmotři: Matěj Kubíček, sedlák z čp. 25, a Rozálie, žena Václava Mikšovského, rychtáře z čp. 23, katolička. Porodní bába Marie Prknová (?) z čp. 18, všichni z Hořátve. Křtil Ladislav Baka v hořátevské modlitebně."
+ },
+ "ulibice_umrti_ludmila_kopecka_1751": {
+  "orig": "[1751, Martij] Z Aulibicz. Dne 24 pohržb. ditie Lidmila, otcze Matiege Kopeczkiho, 3 nediele staržy.",
+  "cs": "[Březen 1751] Z Úlibic. Dne 24. pohřbeno dítě Ludmila, otce Matěje Kopeckého, tři neděle staré."
  },
  "libice_krest_katerina_hnevsova_1814": {
   "orig": "[A. 1814, Dorf Chotianek, Fol. 138] Aprilis. Den 27 narozena a křtil Mojž. Tardy Pastor. [Haus N.] 1. Kateřina. Kateřina […] (?) Baba. [Protestantisch, Mädchen, ehlich.] [Vater] Gan Hniewsa Ssenkýř. [Mutter] Alžběta dcera Jozefa Hully z Woseka. [Pathen] Kateřina Tomkowa (?), Selka; Alžběta Hniewsowa, Chalupnice. No Allej (?) 17.",
@@ -2259,6 +2271,18 @@
  "jestrabi_lhota_snatek_jiri_horacek_1796": {
   "orig": "1796 Septembris 20. [Nro. Domu] 45. Giržy Horaczek chalupnjk z Weletowa. [Katolický] 1, [starý let] 21, [neženatý] 1. Anna Roubiczkowa. [Katolická] 1, [stará let] 18, [nevdaná] 1. [Svědkové] Pawel Beness Sedlak, Remedy (?) Nowak chalupnik. Copul[avit] Lambertus Pelican Local[ista].",
   "cs": "20. září 1796. Dům čp. 45. Jiří Horáček, chalupník z Veletova, katolík, 21 let, svobodný. Anna Roubíčková, katolička, 18 let, svobodná. Svědkové: Pavel Beneš, sedlák, a Remedy (?) Novák, chalupník. Oddal lokalista Lambert Pelikán."
+ },
+ "studenany_krest_jiri_sedlacek_1746": {
+  "orig": "[1746, Martius] nat. 11. Bap. 12. | [Patria] Studianae | [Infans] Georgius | [Parentes] Georgius Sedlaczek, Catharina | [Baptizans] Joannes Uhl | [Levans] Georgius Polak | [Testes] Anna Sedlaczkowa.",
+  "cs": "[Březen 1746] Narozen 11., pokřtěn 12. | [Místo] Studeňany | [Dítě] Jiří | [Rodiče] Jiří Sedláček, Kateřina | [Křtil] Jan Uhl | [Kmotr] Jiří Polák | [Svědkové] Anna Sedláčková."
+ },
+ "studenany_krest_jiri_jan_sedlacek_1741": {
+  "orig": "[1741] Die 5 Augusti nat. et baptis. hora 7. mat. (?) | Studiana | Georgius Joannes | Georgius Sedlaczek, Catharina | Idem | Wencesl. Noziczka | Joannes Sedlaczek, Catharina Noziczkowa.",
+  "cs": "[1741] Dne 5. srpna narozen a pokřtěn, v 7 hodin ráno (?) | Studeňany | Jiří Jan | Jiří Sedláček, Kateřina | křtil týž | kmotr Václav Nožička | svědkové Jan Sedláček, Kateřina Nožičková."
+ },
+ "studenany_krest_jan_jiri_sedlacek_1711": {
+  "orig": "[1711] Augustus. 9na Ex Studian. Inf: Joannes Georgius. Pr: Joannes Sedlaczek. Mr: Catharina. L: Georgius Koczperk (?). T: Christianus Tom. ex Carthusia, et Dorothea Georgy Czerveny uxor.",
+  "cs": "[1711] Srpen. Dne 9., ze Studeňan. Dítě: Jan Jiří. Otec: Jan Sedláček. Matka: Kateřina. Kmotr: Jiří Kočperk (?). Svědkové: Kristián Tom z Kartouz a Dorota, manželka Jiřího Červeného."
  },
  "jestrabi_lhota_snatek_jan_roubicek_1773": {
   "orig": "1773 In Mense Junio. 14. Idem [P. Joes Rosacin (?) Capellan(us)]. Joannes filius post + Adalbertum Roubiczeck ex Nro 28. Cum Ludmilla Vidua post + Joan(nem) Marstaleck rusticum ambo Gestrzabo Lehottenses. Testes: Joannes Souczeck rusticus et judex, Thomas Kohout gazarius ambo Gestrzabo Lehottenses. Gestrzabi Lehotta, 22.",
