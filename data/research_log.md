@@ -2948,3 +2948,6 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **1830 Jan Žďára × Anna Prejzová:** našemu Janovi (102) bylo 17, mohl by to být jeho otec (204) jako vdovec. Zápis nečten.
 - **Lipany 13674 sn. 6 (1793 – 2/1797, celý snímek, pravá strana ve zvětšení):** Žďára není. Sn. 20 = rejstřík oddaných, písmena N–P.
 - **Archiv:** HTTP 500 v 11:19 zapsáno brzdě, ta archiv zastavila do 19:19. Přehlédnuto a do 11:36 otevřeno ještě pět snímků; pak čtení zastaveno.
+- **22:31 čtení obnoveno (zákaz vypršel v 19:19, uživatelka ho i výslovně nechala zrušit).** Lipany 13674 sn. 22–27, celé snímky, křty 2/1785 – 2/1791: **NALEZEN pravděpodobný křest Anny Vedralové (205)**, Lipany čp. 9, 16. (?) září, rodiče Jakub Vedral, sedlák, a Kateřina (`lipany_krest_anna_vedralova_1786`). Zápis je na vloženém lístku (fol. 34) bez roku; 1786 podle sourozenců. Jiná Anna Vedralová v tom rozsahu není.
+- Rodné příjmení matky **Pejskalová** z křtu dcery Kateřiny 30. 11. 1789 (`lipany_krest_katerina_vedralova_1789`). Noví pravděpodobní předci **410 Jakub Vedral, 411 Kateřina Pejskalová**.
+- **Mukařovští v Lipanech:** sedlák Jan Mukařovský, častý kmotr (manželka Anna 1789, Ludmila 1/1789 – možná dva Janové), porodní bába Terezie, vdova po Jiřím Mukařovském z Vitic. Dcera Anna v křtech 1785 – 2/1791 není; starší křty nečteny, proto Mukarovská není vyloučená.
