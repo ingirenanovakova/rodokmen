@@ -489,5 +489,26 @@
   "lat": 50.2954,
   "lon": 15.3205,
   "osm": "Židovice, okres Jičín, Královéhradecký kraj, Česko"
+ },
+ "Čankovice": {
+  "re": "Čankovic",
+  "dotaz": "Čankovice, okres Chrudim, Česko",
+  "lat": 49.9636,
+  "lon": 15.9369,
+  "osm": "Čankovice, okres Chrudim, Pardubický kraj, Česko"
+ },
+ "Lošany": {
+  "re": "Lošan",
+  "dotaz": "Lošany, okres Kolín, Česko",
+  "lat": 49.9976,
+  "lon": 15.126,
+  "osm": "Lošany, okres Kolín, Středočeský kraj, Česko"
+ },
+ "Jestřabí Lhota": {
+  "re": "Jestřabí Lhot",
+  "dotaz": "Jestřabí Lhota, okres Kolín, Česko",
+  "lat": 50.0899,
+  "lon": 15.2611,
+  "osm": "Jestřabí Lhota, okres Kolín, Středočeský kraj, Česko"
  }
 }
