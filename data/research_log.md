@@ -2812,3 +2812,10 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rejstřík oddaných 1658–1806** (73563c4e, sn. 24–25, celé Z/Ž): František Žák × […] před 1788 tam **není**; jen František Žák × Pudilova 1788 Přestavlky. Jan Žák × Havlova (?) 1748 Čankovice, str. 602, by mohl být předek (nedoloženo).
 - V čp. 25 žil Matěj Žák s Kateřinou, v čp. 31 František **Žlesák** s Alžbětou Černou.
 - **Závěr:** Barbora se nejspíš narodila jinde a rodina se do Čankovic přistěhovala. Další stopa: úmrtí Františka Žáka, chalupníka v Čankovicích (po 1804), a chybějící číslo domu ze zápisu 1835.
+- **31. 12. 2026, 6:18–6:30, SOA Praha znovu odpovídá.** Kniha 6764 (Veletov, svatby) přečtena celé strany od začátku: sn. 3 (10/1784–1/1785), 4 (11/1785–5/1787), 5 (7/1787–11/1789), 6 (1/1790–1/1792), 7 (1/1792–2/1794), 8 (8/1794–9/1796), 9. Sn. 1–2 desky.
+- **Nález:** 31. 8. 1794 čp. 45 první svatba Václava Zmátla (`veletov_snatek_vaclav_zmatlo_1794`, sn. 8) → **nový pravděpodobný předek 504 Václav Zmátlo starší, podruh**. Pozor, v téže době žil i jiný Václav Zmátlo († před 10/1786; dcery Alžběta × 1. 10. 1786 a Ludmila × 20. 11. 1791) a kočí či krejčí Jan Zmátlo.
+- **Pavel Viktorin** byl 1799 čtyřiadvacetiletý (ostrý snímek), ne 21 → * asi 1775. „Čankovice“ se ani na ostrém snímku nedají přečíst s jistotou.
+- **Václav Franěk** svědčil 17. 8. 1794 jako sedlák na svatbě Barbory, dcery † Pavla Viktorina (18 let, čp. 57). Zemřel tedy 1794–1799.
+- **Starší Pavel Viktorin** † před 8/1794 (dcery Barbora 1794 a Kateřina 1802): možný otec našeho Pavla, přímý doklad chybí, do osob nezapsán.
+- **Stopa Čábelkovi:** 22. 11. 1789 čp. 13 Matěj Čábelka, syn Pavla mladšího Čábelky, 19 let, evangelík, × Kateřina, dcera Jana H[…], 16 let (sn. 5). Mohl by to být náš Matěj (510) před sňatkem s Barborou Macháčkovou; neověřeno.
+- **Nenašlo se** ve Veletově 10/1784–1819 (celé strany, čteno ve čtvrtinách do 9/1796): Jiří Horáček × Anna Roubíčková, Pavel Beneš × Dorota Roubíčková → hledat u nevěst v Jestřabí Lhotě. Václav Franěk × Kateřina bylo před 10/1784.

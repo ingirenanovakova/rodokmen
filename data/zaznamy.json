@@ -5336,7 +5336,7 @@
   "datum": "20. 1. 1799",
   "nazev": "Svatba Pavla Viktorina a Kateřiny, dcery Václava Fraňka, Veletov čp. 23",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6764/9",
-  "shrnuti": "Veletov čp. 23, 20. ledna 1799 (levá strana před fol. 7): Pavel Viktorin, chalupník, asi 21 let (?), svobodný, a Kateřina, 16 let, dcera zemřelého Václava Fraňka. Nejspíš rodiče našeho Josefa Viktorina: jména i dům čp. 23 souhlasí se zápisem o svatbě jejich dcery Kateřiny z roku 1835."
+  "shrnuti": "Veletov čp. 23, 20. ledna 1799 (levá strana před fol. 7): Pavel Viktorin, chalupník, 24 let, svobodný, a Kateřina, 16 let, dcera zemřelého Václava Fraňka. Nejspíš rodiče našeho Josefa Viktorina: jména i dům čp. 23 souhlasí se zápisem o svatbě jejich dcery Kateřiny z roku 1835."
  },
  {
   "klic": "veletov_snatek_vaclav_zmatlo_1804",
@@ -5357,5 +5357,15 @@
   "nazev": "Druhá svatba Kateřiny, vdovy po Václavu Fraňkovi, Veletov čp. 23",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6764/11",
   "shrnuti": "Veletov čp. 23, 27. listopadu 1809 (levá strana před fol. 9): František Piskáč (?), sedlák ze Záboří, evangelík, 60 let, vdovec, a Kateřina, katolička, 50 let, vdova po Václavu Fraňkovi, sedlákovi z Veletova. Nejspíš matka Kateřiny Fraňkové; svědkem byl rychtář Pavel Viktorin, tedy patrně její zeť."
+ },
+ {
+  "klic": "veletov_snatek_vaclav_zmatlo_1794",
+  "svazek": "ebad_6764",
+  "snimek": 8,
+  "druh": "O",
+  "datum": "31. 8. 1794",
+  "nazev": "První svatba Václava Zmátla s Magdalenou, dcerou Pavla Honzíka (?), Veletov čp. 45",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6764/8",
+  "shrnuti": "Veletov čp. 45, 31. srpna 1794 (levá strana před fol. 6): Václav Zmátlo, 20 let, svobodný, syn podruha Václava Zmátla, a Magdalena, 22 let, dcera zemřelého Pavla Honzíka (?). Nejspíš první svatba našeho Václava Zmátla, který si jako vdovec vzal roku 1804 Barboru Žákovou: souhlasí jméno, vesnice i věk (20 let 1794, 31 let 1804)."
  }
 ]

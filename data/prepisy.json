@@ -2145,8 +2145,8 @@
   "cs": "5. listopadu 1822, dům čp. 22. Ženich: Jan, syn zemřelého chalupníka Jiřího Horáčka; katolík, 20 let, svobodný. Nevěsta: Anna, dcera Matěje Čábelky, sedláka z Veletova; katolička, 17 let, svobodná. Svědci: Martin Jankovský (?), kovář, a Matěj Lepa (?), sedlák. Oddával týž jako výše, farář Jan Prečlík (?)."
  },
  "veletov_snatek_pavel_viktorin_1799": {
-  "orig": "1799 January 20. [Nro. domu] 23. [Ženich] Pawel Wiktorin chalupnjk. [Katolický, 21 (?) let, neženatý.] [Newěsta] Kateřina po + Waclawowy Frankowy. [Katolická, 16 let, newdaná.] [Swědkové] Jann Nemeček (?) Saused; Bernard Spiwak (?) Saused, [oba (?)] z Weletowa. Oddawal Lambert Pelikan Administrator.",
-  "cs": "20. ledna 1799, dům čp. 23. Ženich: Pavel Viktorin, chalupník; katolík, 21 (?) let, svobodný. Nevěsta: Kateřina, dcera zemřelého Václava Fraňka; katolička, 16 let, svobodná. Svědci: Jan Němeček (?) a Bernard Zpěvák (?), sousedé z Veletova. Oddával administrátor Lambert Pelikán."
+  "orig": "1799 January 20. [Nro. domu] 23. [Ženich] Pawel Wiktorin chalupnjk. [Katolický, 24 let, neženatý.] [Newěsta] Kateřina po + Waclawowy Frankowy. [Katolická, 16 let, newdaná.] [Swědkové] Jann Nemeček (?) Saused; Bernard Spiwak (?) Saused, [oba (?)] z Weletowa. Oddawal Lambert Pelikan Administrator.",
+  "cs": "20. ledna 1799, dům čp. 23. Ženich: Pavel Viktorin, chalupník; katolík, 24 let, svobodný. Nevěsta: Kateřina, dcera zemřelého Václava Fraňka; katolička, 16 let, svobodná. Svědci: Jan Němeček (?) a Bernard Zpěvák (?), sousedé z Veletova. Oddával administrátor Lambert Pelikán."
  },
  "veletov_snatek_vaclav_zmatlo_1804": {
   "orig": "[1804] Aprilis 15. [Nro. domu] 29. [Ženich] Waclaw Zmatlo baračnjk. [Katolický, 31 let, wdowec.] [Newěsta] Barbora Franze Žaka z Čzankowitz (?). [Katolická, 22 let, newdaná.] [Swědkové] Matieg Wokolek (?) Swědek; Johann […] Swiedek. Copul. Lambert Pelican Administrator.",
@@ -2155,5 +2155,9 @@
  "veletov_snatek_katerina_frankova_vdova_1809": {
   "orig": "[Roku 1809] Listopad 27. [Nro. domu] 23. [Ženich] Frantissek Piskač (?) sedlak ze Zaborj. [Protestantský, 60 let, wdowec.] [Newěsta] Kateřina wdowa po Waclawu Frankowi sedlaku z Weletowa. [Katolická, 50 let, wdowa.] [Swědkové] Pawel Wiktorin Richtarz; Karel Czabelka [sedlak]. Copul. Fr. Wambera (?) Paroch. Adm.",
   "cs": "27. listopadu 1809, dům čp. 23. Ženich: František Piskáč (?), sedlák ze Záboří; evangelík, 60 let, vdovec. Nevěsta: Kateřina, vdova po Václavu Fraňkovi, sedlákovi z Veletova; katolička, 50 let. Svědci: Pavel Viktorin, rychtář, a Karel Čábelka, sedlák. Oddával administrátor fary František Vambera (?)."
+ },
+ "veletov_snatek_vaclav_zmatlo_1794": {
+  "orig": "1794 dne 31. August. [Nro. domu] 45. [Ženich] Waclaw Zmatlo Syn Waclawa Zmatly Podruha. [Katolický, 20 let, neženatý.] [Newěsta] Magdalena pozustala Dcera po Neboštikowy Pawlowy Honzykowy (?). [Katolická, 22 let, newdaná.] [Swědkové] Matieg Nowak Chalupnik; Waclaw Czabelka Sedlak. Kopulyrowal Jann Frantz Berka Farny Administrator.",
+  "cs": "31. srpna 1794, dům čp. 45. Ženich: Václav Zmátlo, syn podruha Václava Zmátla; katolík, 20 let, svobodný. Nevěsta: Magdalena, dcera nebožtíka Pavla Honzíka (?); katolička, 22 let, svobodná. Svědci: Matěj Novák, chalupník, a Václav Čábelka, sedlák. Oddával farní administrátor Jan František Berka."
  }
 }
