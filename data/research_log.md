@@ -3079,3 +3079,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Vyloučeno: Magdalena Povolná, Sadská 05 (11453) sn. 144 vpravo dole, 20./21. 3. 1756** – otec Martin Povolný, měšťan v Sadské, matka Kateřina. Otec naší Magdaleny (403) se podle křtu vnuka 1799 jmenoval Vít a byl z Poděbrad.
 
 - **Rejstřík svateb Sadská 48 (11512) sn. 82 = ženiši P 11/1774 – 5/1798** (levá strana ve zvětšení, pravá většinou jen v celku): Václav Potměšil × Magdalena (402 × 403) není. **Jiný Václav Potměšil × Barbora Konrádová (?), Třebestovice, 12. 6. 1796 (VIII str. 168)** – křest 1. 8. 1750 může patřit i jemu, rozhodne věk ženicha. Další: Josef × Anna Procházková, Písty 26. 1. 1777 (VI 81); Matěj × Anna Černá, Písková Lhota 20. 6. 1780 (VI 96); František × Alžběta, Písková Lhota 2. 3. 1783 (VI 113). Sn. 81 (1756–1774) nečten.
+
+- **Čísla knih oddaných v rejstříku Sadská 48 od roku 1784:** VII = Sadská 20 (11468, jen 1784), VII a VIII „a“ = Sadská 21 (11469, kostel Kersko 1785–1842), VII a VIII „b“ = Sadská 22 (11470, kostel Písty 1785–1842). Samotná VIII (Sadská, Třebestovice) je nejspíš Sadská 23 (11471). Číslo snímku mimo rozsah ukáže jen desky.
