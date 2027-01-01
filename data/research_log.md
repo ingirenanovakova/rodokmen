@@ -3098,3 +3098,8 @@ Porovnána příjmení, obce a doba u všech předků. Mezi Michalovou a Irenino
 - Doplněno 17 příčin: 18, 38, 60, 61, 75, 170, 177, 304, 305, 354, 355, 466, 467, 504, 992, 993, 1001. U 1196 „starostí“ znamená stářím.
 - **Nečitelná příčina:** 214, 296, 994. **215:** zápis z 18. 5. 1840 (stáří?) nejspíš není její, nedoplněno.
 - **Zápis příčinu neuvádí:** 216, 445, 544 a zápisy z Jarcové, Juřinky, Chyjic, Slatin, Střevače a Starého Místa z 18. století (příčiny se tam běžně nepsaly).
+
+## 2027-01-01 – Povolání předků doplněna z uložených přepisů (bez archivů)
+- Porovnány přepisy zápisů připojených k předkům s jejich fakty; doplněno 12 osob: 98, 100, 102, 156, 214, 226, 230, 234, 470, 480, 482, 1018.
+- **Nedoplněno:** „soused“ a „poddaný“ (postavení, ne povolání) a svědci stejného jména, u nichž není jisté, že jde o předka (Václav Hampl, sedlák z Mečíře čp. 12, 1863; Pavel Beneš, chalupník, 1787).
+- U většiny žen matriky uvádějí jen povolání otce nebo manžela.
