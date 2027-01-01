@@ -3062,3 +3062,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Konec čtení 1. 1. 2027 (týdenní limit 97 %).** Začaté: rejstřík křtů Sadská 49 (11513), písmeno P, sn. 164 = 1826–1834, jen orientačně. Dál zpátky k letům 1750–1770 kvůli Václavu Potměšilovi (402).
 
 - **Rejstřík křtů Sadská 49 (11513), písmeno P, sn. 155 = 6/1764 – 9/1768** (čteno po čtvrtinách ve zvětšení): Václav Potměšil (402) tam není. Jediná Potměšilová: Magdalena, Písková Lhota, 27. 11. 1766 (V str. 320). Sn. 156 = 1768–1773 jen orientačně, bez zvětšení. Dál zpátky sn. 154 a níž (před 6/1764).
+
+- **11513 sn. 154 = 1/1760 – 5/1764** (po čtvrtinách ve zvětšení): Václav Potměšil (402) tam není. Jiní Potměšilovi, všichni Písková Lhota: František 20. 3. 1760 (V str. 195), František 31. 1. 1763 (V str. 235), Alžběta asi 17. 1. 1764 (V str. 271). Rodina tedy žila v Pískové Lhotě nejméně od roku 1760; dál sn. 153 (před 1760).
