@@ -3017,3 +3017,9 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 
 - **NALEZENO: křest Alžběty Tomkové, Sadská 02 (11450) sn. 45 vlevo, 16. 4. 1691, Písková Lhota** (`sadska_krest_alzbeta_tomkova_1691`), rodiče Jan Tomek, soused, a Rozina. Nová pravděpodobná předkyně 1607. Kmotra Alžběta, dcera Daniela Lonského; na svatbě 1713 svědčil Jan Lonský (?).
 - **Rejstřík křtů Sadská 33 (11497) pokrývá po písmenech jen 1687–1700** (C od sn. 36, T sn. 59, W do sn. 62), takže křest Kateřiny Svobodové (401, asi 1715–1730) v něm není. Tomkovi z Pískové Lhoty: Jiří 10. 3. 1689, Jan 4. 5. 1689 (II str. 19, 21), Alžběta 1691, Václav 9. 9. 1693 (str. 64). Písmeno S sn. 57 = 23. 10. 1691 – 18. 10. 1696: Václav Svoboda není, jen Martin Svoboda, Písková Lhota, 15. 10. 1696 (str. 82).
+
+- **Křest Václava Svobody (802), hledání kandidátů.** Podle sňatku 1713 měl otce Václava. Rejstřík S: 11513 sn. 181 (1671–4/1683), sn. 182 vlevo (5/1683–1687), 11497 sn. 56–57 (5/1687–10/1696), čteno ve zvětšení, sn. 181 zčásti jen celé strany. Kandidáti:
+  - Písková Lhota 24. 8. 1690 (11450 sn. 38 vpravo): **otec Martin, matka Salomena, vyloučen** podle otce; kmotr Jan Tomek, soused.
+  - Velenka 22. 9. 1685 (11449 sn. 95 vlevo): **otec Tobiáš, matka Dorota, vyloučen**.
+  - Zbývá ověřit: Písková Lhota 29. 8. 1673 (I str. 17), Přední Lhota 25. 9. 1676 (I str. 41), Sadská 1680 (I str. 91).
+  - Sadská 01 (11449): str. 182 = sn. 95, str. 92 = sn. 50, str. 18 = sn. 13, str. 364 = sn. 186 (dvě strany na snímku). Na sn. 186 vlevo sňatek Jana Lonského z Pískové Lhoty 13. 5. 1696 (pozdější svědek 1713?).
