@@ -14,6 +14,15 @@ Církev československá vznikla v roce 1920 a brzy do ní přestoupilo nejmén�
 ## Dvojí víra, dvojí ohlášky (Veletov 1925)
 Krejčí [Jan Karban](/osoba/jan-karban-1900/) patřil k nové církvi československé, jeho dvacetiletá nevěsta [Anna Viktorinová](/osoba/anna-viktorinova-1905/) byla katolička. Než se 21. listopadu 1925 vzali ve veletovském kostele, museli mít od biskupského úřadu povolení kvůli rozdílnému vyznání. Ohlášky se četly v Konárovicích i v kostele církve československé v Kolíně. A protože Anna ještě nebyla zletilá, podepsal do matriky svolení i její otec.
 
+## Manželé se společnými předky (Veletov 1896)
+Sestry [Dorota](/osoba/dorota-roubickova-1776/) a [Anna](/osoba/anna-roubickova-1778/) Roubíčkovy z Jestřabí Lhoty se obě vdaly do Veletova, Dorota za Pavla Beneše a Anna za Jiřího Horáčka. O tři generace později se v roce 1896 vzali Dorotin potomek [Václav Viktorin](/osoba/vaclav-viktorin-1870/) a [Anna Zmátlová](/osoba/anna-zmatlova-1868/), která pocházela z Anny. Byli tedy nejspíš vzdálení bratranec a sestřenice a možná o tom ani nevěděli. Rodiče obou sester, [Jan Roubíček](/osoba/jan-roubicek-1750/) a Ludmila, jsou proto v našem rodokmenu dvakrát.
+
+## Krejčí, který hlídal město z věže (Jičín 1865)
+[Jan Splítek](/osoba/jan-splitek-1820/) z Jičína byl vyučený krejčí, ale matriky ho uvádějí i jako hlásného na věži. Hlásný býval na věži ve dne v noci, vyhlížel požáry a ohlašoval hodiny. Mezi předky máme i další méně obvyklá povolání: [Jakub Kopjata](/osoba/jakub-kopjata-1765/) byl podle nejistě čteného zápisu obecní pastýř, [Josef Kubín](/osoba/josef-kubin-1735/) vrchnostenský šafář, [Jakub Svoboda](/osoba/jakub-svoboda/) hajný a [Václav Vojtíšek](/osoba/vaclav-vojtisek-1802/) voják, který si prodloužil službu a pak se živil jako tkadlec.
+
+## Jak faráři psali o smrti
+U příčin smrti nebývala jen jména nemocí. [Tomáš Hukal](/osoba/tomas-hukal/) zemřel v roce 1717 náhle a farář k němu připsal: „dušný byl dávný čas“. O vdově [Alžbětě](/osoba/alzbeta-1705/) ze Slatin stojí v roce 1764, že k ní nezavolali kněze, protože „až do konce chodila“. [Václav Komárek](/osoba/vaclav-komarek-1741/) zemřel v roce 1787 „na kámen“ a [Jakub Havlík](/osoba/jakub-havlik-1722/) v roce 1791 „starostí a mdlobou“, tedy stářím a slabostí. Ve Velkém Oseku byl 30. dubna 1794 „od koně zabitý“ dvacetiletý Karel, syn rychtáře [Josefa Hůly](/osoba/josef-hula-1755/).
+
 ## Jan se dvěma příjmeními (Veselá 1766)
 Rodina z Veselé čp. 15 je v matrikách psaná jednou Křížek a jindy Dohnálek. Vysvětlení je nejspíš ve svatbě ze 14. září 1766: [Jan](/osoba/johann-jan-krizek-1745/) je v ní zapsaný jako „filius adoptivus“, adoptivní syn Martina Dohnálka. Křížek by tedy bylo jeho rodné příjmení a Dohnálek jméno po muži, který ho přijal za vlastního. Kdo byli Janovi rodiče, zatím nevíme. Ještě jeho syn [Josef](/osoba/josef-krizek-1776/) byl nejspíš pokřtěn jako Dohnálek a oženil se jako Křížek.
 

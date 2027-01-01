@@ -3082,6 +3082,19 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 
 - **Čísla knih oddaných v rejstříku Sadská 48 od roku 1784:** VII = Sadská 20 (11468, jen 1784), VII a VIII „a“ = Sadská 21 (11469, kostel Kersko 1785–1842), VII a VIII „b“ = Sadská 22 (11470, kostel Písty 1785–1842). Samotná VIII (Sadská, Třebestovice) je nejspíš Sadská 23 (11471). Číslo snímku mimo rozsah ukáže jen desky.
 
+## 2027-01-01 – Porovnání předků mezi liniemi (jen z dat, bez archivů)
+Porovnána příjmení, obce a doba u všech předků. Mezi Michalovou a Ireninou stranou nic.
+- **Skoro jisté:** Jan Roubíček × Ludmila (1002 = 1018) jsou předky Václava Viktorina (62, přes Dorotu 501) i Anny Zmátlové (63, přes Annu 509). Manželé 62 × 63 mají společné prapraprarodiče (4 generace nad nimi).
+- **Karbanovi 216 (Úmyslovice, evangelíci) a 480 (Velký Osek, katolíci):** nedoloženo. Stopa: evangeličtí Karbanové v Oseku čp. 2 v roce 1790 (Václav, podruh, 47, † 8. 9. 1790; synové Alžběty Karbanky); v čp. 2 je 1794 Josef Hůla (438). Dál: odkud byl Václav (216, * asi 1782) a jestli jsou Karbanové z čp. 2 příbuzní s Janem (480).
+- **Jan Horáček ze Střevače 1222 a 2396:** možná týž muž (viz poznámka u 2396). Ověřit křtem Anny (611), asi 1730–1735; 2396 měl dceru Annu * 6. 4. 1730.
+- **Sochovi 409 (Velké Chvalovice) a 430 (Chotutice):** nedoloženo, jen příjmení a doba.
+- **Slabé stopy (jen příjmení na Jičínsku):** Hrdá 287 (Chyjice) a Hrdý 2398 (Slatiny); Kubín 359 (Holín) a 622 (Chyjice); Kozák 356 (Libuň) a 604 (Žitětín).
+
 - **Vyloučeno: Václav Potměšil × Barbora Semrádová, Třebestovice čp. 2, 12. 6. 1796, Sadská 23 (11471) sn. 63 = fol. 168.** Ženich 18 let, syn zemřelého Josefa, chalupníka a rychtáře v Pístech; nevěsta 18 let, dcera Václava Semráda, sedláka v Třebestovicích (v rejstříku jsem příjmení chybně četla Konrádová). Křest 1. 8. 1750 mu patřit nemůže. Kniha VIII = Sadská 23 (1785–1799, 67 snímků).
 
 - **Rejstřík svateb Sadská 48 (11512) sn. 81 vpravo = ženiši P 5/1765 – asi 10/1774** (ve zvětšení, poslední řádek oříznutý): žádný Potměšil. Levá strana (1756–1765) nečtena. Sňatek Václava Potměšila (402) s Magdalenou Povolnou tedy v Sadské 5/1765–1784 není; dál Poděbrady.
+
+## 2027-01-01 – Příčiny smrti předků doplněny z uložených přepisů (bez archivů)
+- Doplněno 17 příčin: 18, 38, 60, 61, 75, 170, 177, 304, 305, 354, 355, 466, 467, 504, 992, 993, 1001. U 1196 „starostí“ znamená stářím.
+- **Nečitelná příčina:** 214, 296, 994. **215:** zápis z 18. 5. 1840 (stáří?) nejspíš není její, nedoplněno.
+- **Zápis příčinu neuvádí:** 216, 445, 544 a zápisy z Jarcové, Juřinky, Chyjic, Slatin, Střevače a Starého Místa z 18. století (příčiny se tam běžně nepsaly).
