@@ -6604,5 +6604,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "sadska_snatek_svoboda_tomkova_1713": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.995,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
