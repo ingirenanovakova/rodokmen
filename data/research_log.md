@@ -3083,3 +3083,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Čísla knih oddaných v rejstříku Sadská 48 od roku 1784:** VII = Sadská 20 (11468, jen 1784), VII a VIII „a“ = Sadská 21 (11469, kostel Kersko 1785–1842), VII a VIII „b“ = Sadská 22 (11470, kostel Písty 1785–1842). Samotná VIII (Sadská, Třebestovice) je nejspíš Sadská 23 (11471). Číslo snímku mimo rozsah ukáže jen desky.
 
 - **Vyloučeno: Václav Potměšil × Barbora Semrádová, Třebestovice čp. 2, 12. 6. 1796, Sadská 23 (11471) sn. 63 = fol. 168.** Ženich 18 let, syn zemřelého Josefa, chalupníka a rychtáře v Pístech; nevěsta 18 let, dcera Václava Semráda, sedláka v Třebestovicích (v rejstříku jsem příjmení chybně četla Konrádová). Křest 1. 8. 1750 mu patřit nemůže. Kniha VIII = Sadská 23 (1785–1799, 67 snímků).
+
+- **Rejstřík svateb Sadská 48 (11512) sn. 81 vpravo = ženiši P 5/1765 – asi 10/1774** (ve zvětšení, poslední řádek oříznutý): žádný Potměšil. Levá strana (1756–1765) nečtena. Sňatek Václava Potměšila (402) s Magdalenou Povolnou tedy v Sadské 5/1765–1784 není; dál Poděbrady.
