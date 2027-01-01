@@ -6580,5 +6580,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kostelni_lhota_krest_jan_sedlacek_1768": {
+  "boxes": [
+   [
+    0.01,
+    0.07,
+    0.97,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
