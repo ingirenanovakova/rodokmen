@@ -2986,3 +2986,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **NALEZENO: křest Jana Sedláčka (200)**, Sadská 06 (11454) sn. 29 vpravo nahoře, * 14. 5. 1768, pokřtěn 15. 5., Kostelní Lhota, rodiče Jan Sedláček, podruh, a Kateřina (`kostelni_lhota_krest_jan_sedlacek_1768`). Noví předci 400 a 401 (prob). Sn. 25–32 = 31. 1. – 1. 8. 1768 přečtené celé, jiný Sedláček není. Pro ztotožnění mluví jméno, ves a věk (1808: 41 let), sňatek 1808 ale rodiče neuvádí.
 
 - **Sňatek Jana Sedláčka staršího (400) a Kateřiny (401):** Sadská 05 (11453) sn. 363–369 = oddaní 21. 1. – 29. 10. 1766, celé snímky, jména ženichů (na okraji je tužkou první písmeno příjmení ženicha): není. Nečteno sn. 370 (závěr 1766) a starší roky od sn. 362 zpátky.
+
+- **Sňatek Jana Sedláčka staršího (400) a Kateřiny (401), pokračování:** Sadská 05 (11453) sn. 354–362 = oddaní 11. 11. 1764 – 21. 1. 1766, celé snímky bez přiblížení (jména ženichů, orientačně): není. Pozor na záměnu: 10. 11. 1765 (sn. 361 vlevo) se v Kostelní Lhotě ženil Jan **Strnad** s Kateřinou ze Zvěřínka, ověřeno ve zvětšení, není náš. Dál sn. 353 zpátky a sn. 370.
