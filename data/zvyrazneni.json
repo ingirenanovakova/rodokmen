@@ -6592,5 +6592,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "sadska_snatek_sedlacek_svobodova_1749": {
+  "boxes": [
+   [
+    0.005,
+    0.14,
+    0.965,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
