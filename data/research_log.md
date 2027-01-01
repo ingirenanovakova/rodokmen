@@ -3023,3 +3023,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
   - Velenka 22. 9. 1685 (11449 sn. 95 vlevo): **otec Tobiáš, matka Dorota, vyloučen**.
   - Zbývá ověřit: Písková Lhota 29. 8. 1673 (I str. 17), Přední Lhota 25. 9. 1676 (I str. 41), Sadská 1680 (I str. 91).
   - Sadská 01 (11449): str. 182 = sn. 95, str. 92 = sn. 50, str. 18 = sn. 13, str. 364 = sn. 186 (dvě strany na snímku). Na sn. 186 vlevo sňatek Jana Lonského z Pískové Lhoty 13. 5. 1696 (pozdější svědek 1713?).
+
+- **NALEZENO: křest Václava Svobody, Sadská 01 (11449) sn. 12 vpravo, 29. 8. 1673, Písková Lhota** (`sadska_krest_vaclav_svoboda_1673`), otec Václav, matka Anna, kmotři Bartoloměj Tomek a Jan Šváb. Ostatní kandidáti vyloučeni podle otce: Přední Lhota 25. 9. 1676 (sn. 24, otec Jan), Sadská 15. 9. 1680 (sn. 49, otec Daniel), 1685 a 1690 viz výše. Jediný s otcem Václavem, ale věk při sňatku 40 let: jen prob. Nová 1605 Anna.
