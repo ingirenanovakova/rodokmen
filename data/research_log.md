@@ -3077,3 +3077,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Stopa k Magdaleně Povolné (403):** rejstřík křtů 11513 sn. 153, Magdalena, Sadská 20. 3. 1756 (V str. 143 = 11453 sn. 144). Otec nečten.
 
 - **Vyloučeno: Magdalena Povolná, Sadská 05 (11453) sn. 144 vpravo dole, 20./21. 3. 1756** – otec Martin Povolný, měšťan v Sadské, matka Kateřina. Otec naší Magdaleny (403) se podle křtu vnuka 1799 jmenoval Vít a byl z Poděbrad.
+
+- **Rejstřík svateb Sadská 48 (11512) sn. 82 = ženiši P 11/1774 – 5/1798** (levá strana ve zvětšení, pravá většinou jen v celku): Václav Potměšil × Magdalena (402 × 403) není. **Jiný Václav Potměšil × Barbora Konrádová (?), Třebestovice, 12. 6. 1796 (VIII str. 168)** – křest 1. 8. 1750 může patřit i jemu, rozhodne věk ženicha. Další: Josef × Anna Procházková, Písty 26. 1. 1777 (VI 81); Matěj × Anna Černá, Písková Lhota 20. 6. 1780 (VI 96); František × Alžběta, Písková Lhota 2. 3. 1783 (VI 113). Sn. 81 (1756–1774) nečten.
