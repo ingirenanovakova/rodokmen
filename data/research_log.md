@@ -3060,3 +3060,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Rejstřík svateb Sadská 48 (11512), starší sňatky obou rodin nenalezeny.** Ženiši S sn. 95 vpravo (2/1672 – 5/1689): Václav Svoboda × Anna není, syn se narodil 1673, brali se tedy nejspíš před začátkem knih (1671). Ženiši T sn. 110 vpravo (11/1671 – 5/1738): **Jan Tomek × Rozina není**, brali se před 3/1689 jinde. Jiní Tomkovi z Pískové Lhoty: Jan × Anna Němečková 15. 10. 1702 (III str. 196), Jiří × Dorota Steblík (?) 15. 8. 1717, Matěj × Alžběta Servus (?) 30. 5. 1719, Václav × Kateřina Němec 15. 10. 1719. Čteno ve zvětšení. Orientace: S 19.–20. stol. sn. 106–109, T do sn. 112.
 
 - **Konec čtení 1. 1. 2027 (týdenní limit 97 %).** Začaté: rejstřík křtů Sadská 49 (11513), písmeno P, sn. 164 = 1826–1834, jen orientačně. Dál zpátky k letům 1750–1770 kvůli Václavu Potměšilovi (402).
+
+- **Rejstřík křtů Sadská 49 (11513), písmeno P, sn. 155 = 6/1764 – 9/1768** (čteno po čtvrtinách ve zvětšení): Václav Potměšil (402) tam není. Jediná Potměšilová: Magdalena, Písková Lhota, 27. 11. 1766 (V str. 320). Sn. 156 = 1768–1773 jen orientačně, bez zvětšení. Dál zpátky sn. 154 a níž (před 6/1764).
