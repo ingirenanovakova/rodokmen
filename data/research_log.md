@@ -3070,3 +3070,5 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **11513 sn. 152 = 2/1749 – 4/1755** (po čtvrtinách ve zvětšení): **Václav Potměšil, Písková Lhota, 1. 8. 1750, V str. 70 (11453 sn. 71)** – jediný Václav mezi 2/1749 a 9/1768, kandidát na 402. Jen rejstřík. Další: Anna, Písková Lhota 25. 7. 1753; Matěj, Písková Lhota 9. 11. 1753; Alžběta, Písty 20. 11. 1753.
 
 - **NALEZENO: křest Václava Potměšila, Sadská 05 (11453) sn. 71 vlevo nahoře, 1. 8. 1750, Písková Lhota** (`sadska_krest_vaclav_potmesil_1750`), otec Václav, matka Kateřina. Ztotožnění s 402 stojí na jménu a na tom, že jiný Václav v rejstříku 2/1749–9/1768 není: jen prob. Ověřit úmrtím 1817 (Kostelní Lhota, fol. 57) podle věku a sňatkem rodičů před 8/1750 (11512).
+
+- **NALEZENO: úmrtí Václava Potměšila (402), Kostelní Lhota 06 (7009) sn. 60 = fol. 57, 10. 3. 1817, čp. 33, baráčník, 65 (?) let** (`kostelni_lhota_umrti_vaclav_potmesil_1817`). Dům a povolání sedí, doloženo. Podle věku * asi 1752 (při čtení 63 asi 1754): křest 1. 8. 1750 zůstává jen pravděpodobný. Konec čtení, týdenní limit 99 %.

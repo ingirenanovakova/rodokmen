@@ -6652,5 +6652,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "kostelni_lhota_umrti_vaclav_potmesil_1817": {
+  "boxes": [
+   [
+    0.0,
+    0.08,
+    1.0,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
