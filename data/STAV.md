@@ -27,6 +27,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 | `vyrezy/`, `zdroje/` | Výřezy zápisů pro web (1800 px) a v plném rozlišení. |
 | `dokumenty/` | Rodinné dokumenty a fotky od uživatele (originály). |
 | `pracovni/` | Pracovní soubory (stažené stránky, kontrolní obrázky) – nejdou na web. |
+| `data/pribehy.md` | Příběhy rodů kromě Fagošů (ti jsou v `pribeh.md`); na webu pod „Příběhy“, každý má vlastní stránku. Přidáno 1. 1. 2027, sestavení webu ještě nevyzkoušeno (chybí Node). |
 | `web/` | Rodinný web. `cd web && npm run nahled` (data + sestavení + náhled); po změně dat stačí `npm run data && npm run build`. |
 
 ## Pravidla

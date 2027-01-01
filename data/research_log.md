@@ -2970,11 +2970,42 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **Závěr:** Josef se narodil nejspíš před 3/1771 nebo jinde. Rejstřík 113-3426 (1720–1771, 196 sn.) nečten, jen sn. 168 (W 1722–1725); sn. 180 stažen, nečten. Hledání zastaveno na pokyn uživatele.
 - **11928 sn. 110 a 111 (oddaní 1/1770 – 11/1772), celé snímky bez přiblížení:** Žďára × Sochová není. Sňatek tedy v přečtených částech 1770–1784 nevidím; zápis je jinde, starší, nebo jsem ho přehlédla. **Navázat: sn. 109–92**, křty v první části knihy (Chvalovice), sn. 140 určit rok.
 - **Konec čtení 31. 12. 2026 asi 23:03**, eBadatelna uvolněna.
+
+## 2026-12-31 – Matiaštík × Brávencová (238, 239): rejstřík narozených, písmeno M (výřezy od uživatelky)
+- Zdroj: podle zadání nejspíš Jasenná 4268 (id 4080), **číslo snímku ani kniha na výřezech nejsou, ověřit u uživatelky**. `pracovni/mza4080/rejstrik_M_1–3.webp`, `rejstrik_M_4.png`. Sloupce: rok, dítě, jméno rodiče, strana; roky 1831–1883 (poslední výřez = „Littera M.“ 1846–1859).
+- **Že jde o narozené,** usuzuji ze jména rodiče za dítětem a z položek „unehel.“ a „mrtvorozené“; nadpis rejstříku na výřezech není.
+- **Matiaštíkovi (čteno ve zvětšení), otec vždy Franz:** Theresia 1832 str. 4, Susanna 1834 str. 12, Johann 1837 str. 26. Ostatní jména na M jsou hlavně Mikulaštík, Macek/Maček, Machovský, Minář.
+- Dítě Jana Matiaštíka tu není. Franz může být příbuzný Jana (238), **vztah nedoložen**, do dat nezapsáno.
+- **Dál:** rejstřík oddaných (K, M) a zemřelých (M) v téže knize; případně křest na str. 26 (1837), jestli uvádí otcovy rodiče.
+- **Rejstřík oddaných, písmeno M (řazeno podle ženichů), 1831–1879** (`pracovni/mza4080/rejstrik_oddani_M_1–2.png`, výřezy od uživatelky, číslo snímku neznámé; čteno celé): **žádný ženich Matiaštík.**
+  - Je tu 1836 Georg Mikulaštík × Anna Tomeček, str. 9 = sňatek z výřezu 8. 11. 1836 (`pracovni/kolda_4080`), který oddával evangelický pastor. Rejstřík tedy patří ke stejné knize a zahrnuje i tyto zápisy.
+  - Stopy k Brávencovým (vztah k 239 nedoložen): 1831 Thomas Macek × Anna Brawenec, str. 1; 1843 Martin Mikulaštík × Rosina Brawenec (konec jména u hřbetu), str. 27.
+  - **Dál:** totéž písmeno K (ženich Pavel Kolda, asi 1840–1846), potom rejstřík zemřelých M.
+- **Rejstřík oddaných, písmeno K, 1834–1863** (`pracovni/mza4080/rejstrik_oddani_K_1–2.png`, výřezy od uživatelky, číslo snímku neznámé; čteno celé): **ženich Kolda tam není.** Ženiši: Kovář, Kvačala/Kračala, Kratina, Krupala, Krajča, Krampta (?), Kurner (?), Kašpárek. Sňatek Pavel Kolda × Anna Matiaštíková tedy podle rejstříku v této knize není; ruční listování knihou kvůli němu už není potřeba.
+  - 1838 Paul Krupala × Anna Tomschu, str. 15 = výřez 17. 10. 1838, znovu potvrzuje stejnou knihu.
+  - Další nevěsty Brávencovy (vztah k 239 nedoložen): 1843 Johann Kovář × Anna Brawenetz, str. 28; 1844 Georg Kovář × Rosina Brawenec, str. 30.
+  - **Dál:** rejstřík zemřelých, písmeno M (Jan a Marianna Matiaštíkovi).
+- **Rejstřík zemřelých, písmeno M, 1831–1883** (`pracovni/mza4080/rejstrik_zemreli_M_1–4.webp`, výřezy od uživatelky, číslo snímku neznámé; čteno celé ve zvětšení; tužkou připsaná čísla domů): **Jan ani Marianna Matiaštíkovi tam nejsou.**
+  - Matiaštíkovi jen dva: **Rosina 1844 str. 40** a **Martin 1846 str. 47** (dům snad 88). Vztah k Janovi (238) nedoložen.
+  - Na ověření kvůli kolísání příjmení (1877 „Matúšík“): Marianna Mikulaštík 1878 str. 88 a Jan Mikulaštík 1878 str. 89 (číslo přepsané). Jiné příjmení, slabá stopa; Mikulaštíků je ve vsi mnoho.
+  - Rejstřík zemřelých, písmeno K, 1831–1883 (`rejstrik_zemreli_K_1–5.png`): žádný Kolda.
+  - **Dál (strany oddílu, ne čísla snímků):** zemřelí str. 47, 40, 88–89; narození str. 26, 12, 4 (děti Franze Matiaštíka). Když nic, Jan mohl zemřít jinde, po roce 1883, nebo je v evangelické knize zemřelých (5049, id 4862, 1846–1858).
+- **Zemřelí Jasenná str. 47 a 40 přečteny ve zvětšení** (`pracovni/mza4080/zemreli_47_a.webp`, `_b.png`, `zemreli_40_a.webp`, `_b.png`, od uživatelky):
+  - † 19. 4. 1846, pohřben 21. 4., čp. 88: Martin, syn po † (?) Martinu Matiaštíkovi, sedlákovi z Jasenné, a po jeho manželce Rosině roz. Jarigaček (?) z Ubla; 36 let 7 měsíců 27 dní (* asi srpen 1809), ochrnutí plic; pohřbil Paul Pellar (?), evangelický učitel A. V.
+  - † 24. 2. 1844, pohřbena 26. 2., čp. 13: Rosina, 4 roky 2 měsíce 1 den, dcera Rosiny roz. Matiaštíkové z Lutoniny, provdané za Martina Chabiše (?), domkáře z Jasenné; pohřbil evangelický pastor Adam Trambokrety.
+  - **Oba zápisy jsou evangelické** (značka v druhém sloupci vyznání, evangelický pastor a učitel). První doklad, že Matiaštíkovi v Jasenné a Lutonině byli aspoň zčásti evangelíci. Vyznání Jana (238) a Anny (119) tím doložené není; vztah k nim také ne, do dat nezapsáno.
+  - **Důsledek:** křty Anny (asi 1820) a Jana (asi 1790) hledat v evangelických knihách Jasenné, které online jsou: N 1796–1856 (5048, id 4861, 175 sn.) a N 1782–1856 (5047, id 4860, 243 sn.). Rejstřík katalog neuvádí.
 - **Skramníky 05 (11928), oddaní sn. 101–109 (1/1765 – 1/1770), celé snímky:** Žďára × Sochová není; sn. 118 (6/1781 – 11/1782) znovu ve zvětšení, také není. Sňatky 9/1764 – 2/1784 jsou tím prošlé (kromě sn. 118 jen orientačně, bez přiblížení).
 - **Křty 11928 sn. 69–78 (10/1780 – 8/1784), celé snímky:** NALEZENO Matěj Žďárský 26. 1. 1784, Tatce čp. 35 (`tatce_krest_matej_zdara_1784`), stejný dům a kmotr jako Jan 1788. Alžběta, žena Jiřího Žďárského z Tatců, kmotrou i v březnu 1784 (sn. 77); Jiří svědkem v Tatcích 5. 10. 1781 (sn. 71).
 - **Kovaříkovi a Sochovi, Chotutice čp. 3:** Jan Socha × Ludmila, dcera Dorota 3. 4. 1784 (`chotutice_krest_dorota_sochova_1784`), nový pravděpodobný předek 431; 4. 7. 1781 křest Marie Magdaleny Sochové, čp. 5 (sn. 70). Jiří Kovařík × Anna: dvojčata 20. 12. 1781 (`chotutice_krest_dvojcata_kovarikova_1781`), sňatek 22. 11. 1772 (`chotutice_snatek_jiri_kovarik_anna_1772`).
 - **Stopy na otce Jiřího Kovaříka (214), vztah nedoložen:** 30. 10. 1769 Jiří, syn Tomáše Sochy z Chvalovic × Kateřina, vdova po Jiřím Kovaříkovi z Chotutic (sn. 109); leden 1768 Anna, dcera Jiřího Kovaříka z Chotutic × Jan Kozelský z Hořan (?) (sn. 106); 7. 1. 1768 Jiří Novák × Kateřina, dcera Jana Sochy z Chotutic (sn. 106).
 - Úmrtí Kateřiny Žďárské (sn. 140): na sn. 139 jsou strany 14–15, jde tedy nejspíš o polovinu 60. let; otec by pak byl o generaci starší než 408.
+- **Narození Jasenná str. 26, 12 a 4 přečteny** (`pracovni/mza4080/narozeni_26.webp`, `_12`, `_4`, od uživatelky; roky podle rejstříku). Děti Franze Matiaštíka, sedláka v Jasenné čp. 103 (?), a Anny; vše evangelické (značka vyznání, 1837 pastor Johann Widowsky A. C.):
+  - Johann, 13./19. 8. 1837: **otec Franz je syn po † Franzi Matiaštíkovi, sedlákovi tamtéž**; matka Anna, dcera po † Nikolausi Kovářovi, sedlákovi v Uble, a Anny, dcery Georga Weverky z Lhotska.
+  - Susanna, 29. 7. 1834, a Theresia, 2./3. 3. 1832: matka zapsána jako dcera † Josepha Ježe (?), sedláka v Jasenné; u Susanny tužkou opraveno na Nikolause Kováře z Ubla. Kmotři vždy Joseph Jež (?), sedlák z Jasenné, a Rosina.
+  - Jan Matiaštík (238) v zápisech není, vztah k Franzovi nedoložen, do dat nezapsáno. V Jasenné tak byly nejméně dvě selské rodiny Matiaštíků: Franz (čp. 103) a Martin (čp. 88).
+  - **Dál:** evangelické křty 5048 (id 4861): Části matriky, sn. 70 a 175.
+- **Zemřelí Jasenná str. 88–89 přečteny** (`pracovni/mza4080/zemreli_88.webp`, `_89.webp`): Marianna Mikulaštíková † 27. 6. 1878, čp. 145, 2 roky 4 měsíce 3 dny, dcera Jana, domkáře, a Anny roz. Kovaříkové z Lutoniny; Jan Mikulaštík † 27. 11. 1878, čp. 107, 3 měsíce 24 dní, syn Josefa, podruha, a Terezie, dcery Jana Řepy, rolníka z Lutoniny; oba na neštovice. **Jsou to děti, ne Jan a Marianna Matiaštíkovi (238, 239) – vyloučeno.** Úmrtí 238 a 239 v knize 4268 podle rejstříku není.
 
 ## 2027-01-01 – Větev Zdenka Janouška: Žďárovi a Sedláčkovi
 - **Skramníky 05 (11928), křty sn. 65–68 (2/1779 – 9/1780), celé snímky:** dítě Žďárských není. 27. 5. 1780 (sn. 68 vlevo, Tatce čp. 6, křest Antonína Červinky (?)) je kmotrou „Cath. uxor Georgii Zdiarsky“, všichni z Tatců. V březnu 1784 je to už Alžběta. Buď dvě manželství, nebo písařův omyl.

@@ -67,6 +67,29 @@ def strip_comments(md):
     return re.sub(r"<!--.*?-->\n?", "", md, flags=re.S)
 
 
+def read_stories():
+    """Příběhy rodů: pribeh.md (hlavní rod, první) a oddíly „## Příběh …“ z pribehy.md; každý má vlastní stránku."""
+    out = []
+    main_story = os.path.join(DATA, "pribeh.md")
+    if os.path.exists(main_story):
+        text = strip_comments(open(main_story, encoding="utf-8-sig").read())
+        m = re.match(r"---\n(.*?)\n---\n(.*)", text, flags=re.S)
+        head = dict(re.findall(r"^(\w+):\s*(.*)$", m.group(1), flags=re.M)) if m else {}
+        out.append(dict(title=head.get("title", "Příběh").strip("'\" "), lead=head.get("lead", "").strip("'\" "),
+                        text=m.group(2) if m else text))
+    others = os.path.join(DATA, "pribehy.md")
+    if os.path.exists(others):
+        text = strip_comments(open(others, encoding="utf-8-sig").read())
+        for part in re.split(r"^## ", text, flags=re.M)[1:]:
+            title, _, body = part.partition("\n")
+            m = re.match(r"\s*\*([^*\n]+)\*[ ]*\n", body)
+            out.append(dict(title=title.strip(), lead=m.group(1) if m else "",
+                            text=re.sub(r"^###", "##", body[m.end():] if m else body, flags=re.M)))
+    for s in out:
+        s["slug"] = slugify(re.sub(r"^Příběh\s+", "", s["title"]))
+    return out
+
+
 def slugify(text):
     t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
@@ -392,7 +415,8 @@ def main():
     has_story = os.path.exists(os.path.join(DATA, "pribeh.md"))
     public_cfg = {k: v for k, v in cfg.items() if k != "prihlaseni"}
     public_cfg["maPribeh"] = has_story
-    site = dict(config=public_cfg, places=places, root=slugs[1], aliases={a: slugs[a] for a in SAME}, people=people,
+    stories = read_stories()
+    site = dict(config=public_cfg, stories=[{k: s[k] for k in ("slug", "title", "lead")} for s in stories], places=places, root=slugs[1], aliases={a: slugs[a] for a in SAME}, people=people,
                 families=families, records=records, lines=lines,
                 issues=[dict(title=i, text="") if isinstance(i, str) else dict(title=i[0], text=i[1]) for i in ISSUES
                         if isinstance(i, str) or (isinstance(i, (tuple, list)) and len(i) == 2)],   # jiné hlásí kontrola.py
@@ -408,6 +432,12 @@ def main():
         write(os.path.join(gen_dir, dst), strip_comments(re.sub(r"^# .*\n", "", text, count=1)))
     story = os.path.join(DATA, "pribeh.md")
     write(os.path.join(gen_dir, "pribeh.md"), strip_comments(open(story, encoding="utf-8-sig").read()) if has_story else "---\ntitle: Příběh\nlead: ''\n---\n")
+
+    story_dir = os.path.join(gen_dir, "pribehy")
+    shutil.rmtree(story_dir, ignore_errors=True)
+    os.makedirs(story_dir)
+    for s in stories:
+        write(os.path.join(story_dir, s["slug"] + ".md"), s["text"].strip() + "\n")
 
     hrefs = os.path.join(gen_dir, "fan_hrefs.json")
     json.dump({k: f"/osoba/{s}/" for k, s in slugs.items()}, open(hrefs, "w", encoding="utf-8", newline="\n"))
@@ -441,12 +471,13 @@ def main():
           f"zkopírováno {copied} obrázků; přihlášení {'zapnuté' if gated else 'VYPNUTÉ (web je otevřený)'}")
 
     # odkazy v textech, které nikam nevedou (adresa osoby se změní třeba doplněním roku narození: jan-novak → jan-novak-1798)
-    targets = dict(osoba=people, zdroj=recs, rod=lines, rodina=families)
+    targets = dict(osoba=people, zdroj=recs, rod=lines, rodina=families, pribehy={s["slug"] for s in stories})
     texts = {f: open(os.path.join(gen_dir, f), encoding="utf-8").read() for f in ("pribeh.md", "zajimavosti.md")}
+    texts["pribehy.md"] = "\n".join(s["text"] for s in stories[1:] if s)
     texts["web.json"] = json.dumps(cfg, ensure_ascii=False)
     texts["osoby.py (hypotézy)"] = json.dumps(hypotheses, ensure_ascii=False)
     broken = [(f, m.group(0)) for f, t in texts.items()
-              for m in re.finditer(r"/(osoba|zdroj|rod|rodina)/([^/\s)\"'#?<>\]]+)", t) if m.group(2) not in targets[m.group(1)]]
+              for m in re.finditer(r"/(osoba|zdroj|rod|rodina|pribehy)/([^/\s)\"'#?<>\]]+)", t) if m.group(2) not in targets[m.group(1)]]
     for f, link in dict.fromkeys(broken):
         print(f"POZOR: nefunkční odkaz {link}/ v {f} – oprav ho (adresy stránek jsou ve web/src/data/site.json)")
 

@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import site from '../../data/site.json';
+
+export function getStaticPaths() {
+  return (site.stories ?? []).map((s) => ({ params: { slug: s.slug } }));
+}
+const stories = site.stories ?? [];
+const texts = import.meta.glob('../../generated/pribehy/*.md', { eager: true });
+const i = stories.findIndex((s) => s.slug === Astro.params.slug);
+const story = stories[i];
+const next = stories[i + 1];
+const { Content } = texts[`../../generated/pribehy/${story.slug}.md`];
+---
+<Base title={story.title}>
+  <p class="crumbs"><a href="/pribehy/">všechny příběhy</a></p>
+  <h1>{story.title}</h1>
+  {story.lead && <p class="lead">{story.lead}</p>}
+  <div class="prose"><Content /></div>
+
+  <div class="next-step">
+    {next && <p><strong>Další příběh:</strong> <a href={`/pribehy/${next.slug}/`}>{next.title}</a></p>}
+    <p><a class="btn" href="/pribehy/">Všechny příběhy →</a> <a class="btn" href="/zajimavosti/">Zajímavosti →</a></p>
+  </div>
+</Base>
