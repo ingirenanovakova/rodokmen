@@ -3072,3 +3072,6 @@ eBadatelna nepoužita (13:10 ji má jiné sezení, dopoledne po půlnoci 503).
 - **NALEZENO: křest Václava Potměšila, Sadská 05 (11453) sn. 71 vlevo nahoře, 1. 8. 1750, Písková Lhota** (`sadska_krest_vaclav_potmesil_1750`), otec Václav, matka Kateřina. Ztotožnění s 402 stojí na jménu a na tom, že jiný Václav v rejstříku 2/1749–9/1768 není: jen prob. Ověřit úmrtím 1817 (Kostelní Lhota, fol. 57) podle věku a sňatkem rodičů před 8/1750 (11512).
 
 - **NALEZENO: úmrtí Václava Potměšila (402), Kostelní Lhota 06 (7009) sn. 60 = fol. 57, 10. 3. 1817, čp. 33, baráčník, 65 (?) let** (`kostelni_lhota_umrti_vaclav_potmesil_1817`). Dům a povolání sedí, doloženo. Podle věku * asi 1752 (při čtení 63 asi 1754): křest 1. 8. 1750 zůstává jen pravděpodobný. Konec čtení, týdenní limit 99 %.
+
+- **Rejstřík svateb Sadská 48 (11512) sn. 80 = ženiši P 9/1730 – 2/1756** (jména ve zvětšení až na posledních asi 10 řádků vpravo, ty jen v celku): Václav Potměšil × Kateřina (804 × 805) před 8/1750 není, brali se nejspíš v jiné farnosti. Jediný Potměšil: Matěj × Anna Hrauda (?), Písková Lhota 4. 2. 1753 (V str. 42) – druhá rodina ve vsi.
+- **Stopa k Magdaleně Povolné (403):** rejstřík křtů 11513 sn. 153, Magdalena, Sadská 20. 3. 1756 (V str. 143 = 11453 sn. 144). Otec nečten.
